@@ -23,7 +23,7 @@ blocks:
           - text: "Er geht los ohne sich zu verabschieden."
             correct: true
             info: Vor „ohne“ fehlt das Pflichtkomma.
-        explanation: Nur fehlende Pflichtkommas sind Fehler.
+        explanation: Ein fehlendes freiwilliges Komma ist kein Fehler. Ein fehlendes Pflichtkomma schon.
   - type: section
     id: regel
     title: Die neue Frage
@@ -72,7 +72,7 @@ blocks:
         examples:
           accepted:
             - {
-                answer:
+                "answer":
                   {
                     "satzende": { "urteil": "erfuellt" },
                     "rede": { "urteil": "erfuellt" },
@@ -81,11 +81,11 @@ blocks:
                     "einschub": { "urteil": "erfuellt" },
                     "gruppe": { "urteil": "nicht-erfuellt", "stelle": 3 },
                   },
-                seed: 1,
+                "seed": 1,
               }
           rejected:
             - {
-                answer:
+                "answer":
                   {
                     "satzende": { "urteil": "erfuellt" },
                     "rede": { "urteil": "erfuellt" },
@@ -94,7 +94,7 @@ blocks:
                     "einschub": { "urteil": "erfuellt" },
                     "gruppe": { "urteil": "erfuellt" },
                   },
-                seed: 1,
+                "seed": 1,
               }
       - type: vue-component
         id: fehlertext
@@ -125,15 +125,15 @@ blocks:
         examples:
           accepted:
             - {
-                answer:
+                "answer":
                   [{ "wort": 1, "text": "rennt," }, { "wort": 11, "text": "Idee," }, { "wort": 27, "text": "darauf," }],
-                seed: 1,
+                "seed": 1,
               }
           rejected:
             - {
-                answer:
+                "answer":
                   [{ "wort": 1, "text": "rennt" }, { "wort": 11, "text": "Idee" }, { "wort": 27, "text": "darauf" }],
-                seed: 1,
+                "seed": 1,
               }
       - type: open-task
         id: eigene-gruppen
@@ -148,5 +148,5 @@ blocks:
               source: /gruppen/kannkomma/#regel,
             }
         solution: |
-          Zum Beispiel: „Oma geht in die Küche, um Tee zu kochen. Sie versucht(,) leise zu sein. Tom, vom Spielen müde,
+          Zum Beispiel: „Oma geht in die Küche, um Tee zu kochen. Sie versucht(,) leise zu sein. Tom, vom Spielen erschöpft,
           gähnt.“ Die Klammer um das Komma heißt: Es darf stehen oder fehlen.

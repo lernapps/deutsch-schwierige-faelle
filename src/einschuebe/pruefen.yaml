@@ -16,7 +16,7 @@ blocks:
         id: enge-apposition
         text: In welchem Satz ist ein Komma zu viel?
         options:
-          - text: "Morgen besucht uns Tante, Mia."
+          - text: "Morgen besucht uns Tante, Mia mit dem Zug."
             correct: true
             info: „Tante Mia“ ist eine Einheit aus Anrede und Name. Dazwischen steht kein Komma.
           - text: "Morgen besucht uns Mia, meine Tante."
@@ -25,7 +25,7 @@ blocks:
           - text: "Morgen besucht uns meine Tante, eine Ärztin."
             correct: false
             info: „eine Ärztin“ sagt mehr über die Tante. Das Komma ist richtig.
-        explanation: Frag dich, ob du eines der beiden Wörter weglassen kannst, ohne dass der Name kaputtgeht. Bei Anrede und Name geht das nicht.
+        explanation: Onkel, Frau oder Direktorin sind hier nur Anrede oder Titel. Sie beschreiben niemanden genauer. Darum bilden sie mit dem Namen eine Einheit.
   - type: section
     id: regel
     title: Wann kein Komma steht
@@ -47,6 +47,14 @@ blocks:
             text: |
               Statt Kommas kann ein Einschub zwischen Gedankenstrichen oder in Klammern stehen: „Bello – der Hund von
               nebenan – bellt laut.“ „Bello (der Hund von nebenan) bellt laut.“ Geübt wird hier das Komma.
+      - type: table
+        caption: Die vier Fragen davor, kurz wiederholt
+        header: ["Frage nach", "Darauf achtest du"]
+        rows:
+          - ["Satzende", "Frage mit ?, Aussage mit Punkt: „Kommst du?“"]
+          - ["wörtlicher Rede", "Lea ruft: „Komm her!“ Der Teil „Lea ruft“ ist der Begleitsatz."]
+          - ["Aufzählung", "Gleichrangiges trennt ein Komma: „Äpfel, Birnen und Nüsse“"]
+          - ["Teilsätzen", "Jeder hat ein gebeugtes Verb: „Ich gehe, weil es regnet.“"]
       - type: vue-component
         id: checkliste-liste
         component: ChecklisteAnzeige
@@ -67,7 +75,7 @@ blocks:
         component: Checkliste
         props:
           bisKapitel: 1
-          plaene: [ein-alle, rede-arten, zs-gefuege, reihe-wort]
+          plaene: [ein-alle, rede-arten, zs-gefuege, reihe-objekt]
           fragen: { data: checkfragen }
           maengel: { data: checkmaengel }
           nomen: { data: nomen }
@@ -88,7 +96,7 @@ blocks:
         examples:
           accepted:
             - {
-                answer:
+                "answer":
                   {
                     "satzende": { "urteil": "erfuellt" },
                     "rede": { "urteil": "nicht-erfuellt", "stelle": 2 },
@@ -96,11 +104,11 @@ blocks:
                     "satz": { "urteil": "erfuellt" },
                     "einschub": { "urteil": "nicht-erfuellt", "stelle": 3 },
                   },
-                seed: 1,
+                "seed": 1,
               }
           rejected:
             - {
-                answer:
+                "answer":
                   {
                     "satzende": { "urteil": "erfuellt" },
                     "rede": { "urteil": "erfuellt" },
@@ -108,7 +116,7 @@ blocks:
                     "satz": { "urteil": "erfuellt" },
                     "einschub": { "urteil": "nicht-erfuellt", "stelle": 3 },
                   },
-                seed: 1,
+                "seed": 1,
               }
       - type: vue-component
         id: fehlertext
@@ -138,15 +146,15 @@ blocks:
         examples:
           accepted:
             - {
-                answer:
-                  [{ "wort": 4, "text": "Demir," }, { "wort": 16, "text": "Demir," }, { "wort": 31, "text": "Woche," }],
-                seed: 1,
+                "answer":
+                  [{ "wort": 4, "text": "Demir," }, { "wort": 16, "text": "Demir," }, { "wort": 31, "text": "Sport," }],
+                "seed": 1,
               }
           rejected:
             - {
-                answer:
-                  [{ "wort": 4, "text": "Demir" }, { "wort": 16, "text": "Demir" }, { "wort": 31, "text": "Woche" }],
-                seed: 1,
+                "answer":
+                  [{ "wort": 4, "text": "Demir" }, { "wort": 16, "text": "Demir" }, { "wort": 31, "text": "Sport" }],
+                "seed": 1,
               }
       - type: open-task
         id: eigene-saetze

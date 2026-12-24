@@ -41,9 +41,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["", "", "", ",", "."], seed: 1 }
+            - { "answer": ["", "", "", ",", "."], "seed": 1 }
           rejected:
-            - { answer: ["", "", "", "", "."], seed: 1 }
+            - { "answer": ["", "", "", "", "."], "seed": 1 }
   - type: section
     id: regel
     title: Der Einschub hat zwei Zäune
@@ -150,13 +150,16 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["", "", "", ",", "."], seed: 1 }
+            - { "answer": ["", "", "", ",", "."], "seed": 1 }
           rejected:
-            - { answer: ["", "", "", "", "."], seed: 1 }
+            - { "answer": ["", "", "", "", "."], "seed": 1 }
       - type: single-choice
         id: zweiter-zaun
         text: In welchem Satz dankt Tom zwei Personen?
         options:
+          - text: "Tom dankt unserer Trainerin und Nachbarin, Frau Demir."
+            correct: false
+            info: „unserer Trainerin und Nachbarin“ ist eine Person, Frau Demir. Das „und“ verbindet nur zwei Beschreibungen.
           - text: "Tom dankt Frau Demir, unserer Trainerin."
             correct: false
             info: Das Komma macht „unserer Trainerin“ zur Apposition. Frau Demir ist die Trainerin, also eine Person.

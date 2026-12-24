@@ -47,7 +47,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Sie unterstreicht Wörter, die sie nicht kennt. Ein echtes, aber falsches Wort wie „Tip“ statt „Typ“
+              Sie unterstreicht Wörter, die sie nicht kennt. Ein echtes, aber falsches Wort wie „seid“ statt „seit“
               unterstreicht sie oft nicht. Lies deinen Satz selbst noch einmal.
   - type: section
     id: uebung
@@ -61,7 +61,7 @@ blocks:
           - { left: Grafik, right: Graphik }
           - { left: Fantasie, right: Phantasie }
           - { left: Saxofon, right: Saxophon }
-        distractors: [Rytmus]
+        distractors: [Fysik, Apoteke]
         explanation: Bei diesen Wörtern sind die Schreibungen mit f und ph beide erlaubt.
       - type: multiple-choice
         id: nur-eine
@@ -79,7 +79,21 @@ blocks:
           - text: Orthografie
             correct: false
             info: Auch „Orthographie“ ist richtig.
-        explanation: Die Schreibung mit ph bleibt oft fest. Nachschlagen klärt den Einzelfall.
+        explanation: Bei vielen Wörtern geht nur ph oder th. Nachschlagen klärt den Einzelfall.
+      - type: single-choice
+        id: leitwoerter
+        text: "Auf einer Seite stehen die Leitwörter „Grafik“ und „Megafon“. Welches Wort findest du auf dieser Seite?"
+        options:
+          - text: Joghurt
+            correct: true
+            info: J kommt im Alphabet nach G und vor M.
+          - text: Fantasie
+            correct: false
+            info: F kommt vor G, das Wort steht auf einer früheren Seite.
+          - text: Rhythmus
+            correct: false
+            info: R kommt nach M, das Wort steht auf einer späteren Seite.
+        explanation: Liegt dein Wort im Alphabet zwischen den Leitwörtern, steht es auf der Seite.
       - type: ordering
         id: nachschlagen-schritte
         text: Du bist unsicher bei einem Fremdwort. Bring die Schritte in eine sinnvolle Reihenfolge.

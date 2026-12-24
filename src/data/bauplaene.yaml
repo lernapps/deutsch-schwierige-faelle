@@ -558,6 +558,16 @@
       zeichen:
         { art: reihe, anzahl: [2, 5], stil: [plural], konj: [und, oder, keine], orte: [objekt, objekt, subjekt] },
     }
+- id: reihe-objekt
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra: { zeichen: { art: reihe, anzahl: [2, 5], stil: [plural], konj: [und, oder, keine], orte: [objekt] } }
 - id: reihe-gruppe
   satzart: aussage
   verbstellung: zweit

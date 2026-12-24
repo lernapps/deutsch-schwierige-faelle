@@ -39,9 +39,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["", "", ",", "."], seed: 1 }
+            - { "answer": ["", "", ",", "."], "seed": 1 }
           rejected:
-            - { answer: ["", "", "", "."], seed: 1 }
+            - { "answer": ["", "", "", "."], "seed": 1 }
   - type: section
     id: regel
     title: Darf oder muss?
@@ -51,6 +51,9 @@ blocks:
           Kein Pflichtgrund? Dann **darfst** du ein Komma setzen oder es weglassen. Beide Sätze sind richtig: „Lea
           versucht, das Fahrrad zu reparieren.“ und „Lea versucht das Fahrrad zu reparieren.“
 
+          Eine Ausnahme: Nach **scheinen**, **pflegen**, **brauchen** und **drohen** steht meist **kein** Komma, weil beide
+          Verben zusammengehören: „Er scheint zu schlafen.“, „Du brauchst nicht zu gehen.“
+
           Bei **Partizipgruppen** kommt es auf die Stelle an:
       - type: table
         caption: Braucht die Partizipgruppe ein Komma?
@@ -58,7 +61,7 @@ blocks:
         rows:
           - ["am Satzanfang", "Laut summend bügelt Opa die Hemden.", "darf"]
           - [
-              "als Zusatz hinter einem Namen",
+              "als Nachtrag zwischen Name und Verb",
               "Opa, laut vor sich hin summend, bügelt die Hemden.",
               "muss, auf beiden Seiten",
             ]
@@ -109,9 +112,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["", "", ",", "."], seed: 1 }
+            - { "answer": ["", "", ",", "."], "seed": 1 }
           rejected:
-            - { answer: ["", "", "", "."], seed: 1 }
+            - { "answer": ["", "", "", "."], "seed": 1 }
       - type: multiple-choice
         id: beides-richtig
         text: Welche Sätze sind richtig geschrieben?
@@ -136,7 +139,7 @@ blocks:
           - text: "Sie spart, um ein Zelt zu kaufen."
             correct: false
             info: „um“ verlangt das Komma.
-          - text: "Er hat keine Lust, aufzuräumen."
+          - text: "Er hat keine Lust, sein Zimmer aufzuräumen."
             correct: false
             info: Die Gruppe hängt am Nomen „Lust“, also Pflicht.
           - text: "Sie beschloss, morgen früher aufzustehen."

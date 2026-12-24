@@ -22,9 +22,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [3, 14], seed: 1 }
+            - { "answer": [1, 8], "seed": 1 }
           rejected:
-            - { answer: [14, 1], seed: 1 }
+            - { "answer": [8, 2], "seed": 1 }
   - type: section
     id: regel
     title: Der Kern der Nominalgruppe
@@ -43,6 +43,9 @@ blocks:
           - ["Adjektiv davor", "lautes Singen"]
           - ["Mengenwort", "etwas Neues, nichts Schlechtes, alles Gute"]
           - ["Präposition", "vor Lachen"]
+      - type: definition
+        term: Begleiter
+        explanation: Ein Begleiter wie „das“, „sein“ oder „dieses“ steht vor einem Nomen und gehört zu ihm.
       - type: definition
         term: Nominalisierung
         explanation: Eine Nominalisierung ist ein Verb oder Adjektiv, das als Nomen gebraucht wird und großgeschrieben wird.
@@ -74,9 +77,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [3, 14], seed: 1 }
+            - { "answer": [1, 8], "seed": 1 }
           rejected:
-            - { answer: [14, 1], seed: 1 }
+            - { "answer": [8, 2], "seed": 1 }
       - type: matching
         id: signal-zuordnen
         text: Ordne jedem Ausdruck das Signal zu, das das Wort zum Kern macht.

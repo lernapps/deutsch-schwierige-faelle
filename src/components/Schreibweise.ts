@@ -58,16 +58,21 @@ export interface Task {
 /** antippen: die angetippten Wortnummern; wahl: je Stelle die gewählte Schreibung. */
 export type Answer = (number | string)[];
 
-const ABSURD = 0.15;
+const ABSURD = 1 / 7;
 
 const t = (d: Pick<Props, "texte">, id: string, werte: Record<string, string> = {}) =>
   (d.texte.find((x) => x.id === id)?.text ?? id).replace(/\{(\w+)\}/g, (_, k: string) => werte[k] ?? `{${k}}`);
 
-function waehle<T extends { absurd?: boolean }>(z: ReturnType<typeof zufall>, xs: T[]): T {
-  const absurd = xs.filter((x) => x.absurd);
-  const normal = xs.filter((x) => !x.absurd);
-  if (absurd.length > 0 && (normal.length === 0 || z.zahl() < ABSURD)) return z.wahl(absurd);
-  return z.wahl(normal);
+function waehle<T extends { absurd?: boolean }>(z: ReturnType<typeof zufall>, xs: T[], absurd = false): T {
+  const passend = xs.filter((x) => !!x.absurd === absurd);
+  return z.wahl(passend.length > 0 ? passend : xs);
+}
+
+/** In etwa jeder siebten Übung ist genau eine Stelle absurd: ihre Nummer, sonst -1. */
+export function absurdeStelle(seed: number, anzahl: number): number {
+  const z = zufall(seed * 7919 + 17);
+  z.zahl();
+  return z.zahl() < ABSURD ? z.ganz(anzahl) : -1;
 }
 
 function mische<T>(z: ReturnType<typeof zufall>, xs: T[]): T[] {
@@ -108,14 +113,19 @@ function antippen(seed: number, d: Props): Task {
   z.zahl();
   const alle = d.nominalisierungen ?? [];
   const mit = alle.filter((n) => n.text.includes("^"));
-  const a = waehle(z, mit);
+  const fallen = alle.filter((n) => n.text.includes("~"));
+  const k = absurdeStelle(seed, 3);
+  const a = waehle(z, mit, k === 0);
   const b = waehle(
     z,
-    alle.filter((n) => n.id !== a.id && n.text.includes("~")),
+    fallen.filter((n) => n.id !== a.id),
+    k === 1,
   );
+  // teil „fallen“: zwei Fallensätze, sonst zwei mit Nominalisierung.
   const c = waehle(
     z,
-    mit.filter((n) => n.id !== a.id),
+    (d.teil === "fallen" ? fallen : mit).filter((n) => n.id !== a.id && n.id !== b.id),
+    k === 2,
   );
   const drei = mische(z, [a, b, c]);
   return { modus: "antippen", woerter: drei.flatMap((n, i) => zerlege(n, i + 1)), stellen: [] };
@@ -141,11 +151,13 @@ function wahl(seed: number, d: Props): Task {
   z.zahl();
   const alle = (d.schreibfaelle ?? []).filter((f) => f.kapitel === d.kapitel && (!d.teil || f.teil === d.teil));
   const gewaehlt: Fall[] = [];
+  const k = absurdeStelle(seed, 3);
   for (let i = 0; i < 3; i++)
     gewaehlt.push(
       waehle(
         z,
         alle.filter((f) => !gewaehlt.includes(f)),
+        i === k,
       ),
     );
   return { modus: "wahl", woerter: [], stellen: gewaehlt.map((f) => stelleVon(f, z)) };

@@ -30,21 +30,15 @@
     nach: ["*ist", "es", "abends", "sehr laut"],
   }
 - {
-    id: firmen,
-    vor: ["Auf der Messe", "*zeigen", "viele Firmen"],
-    zusatz: ["insbesondere aus Norwegen", "vor allem aus Schweden"],
-    nach: ["ihre Waren"],
-  }
-- {
     id: lied,
     vor: ["Alle Kinder"],
-    zusatz: ["auch die schüchternen", "nämlich die aus der ersten Reihe"],
+    zusatz: ["vor allem die Kleinen", "nämlich die aus der ersten Reihe"],
     nach: ["*singen", "heute", "mit"],
   }
 - {
     id: wetter,
     vor: ["Am Nachmittag"],
-    zusatz: ["und zwar gegen vier Uhr", "so gegen drei Uhr"],
+    zusatz: ["und zwar gegen vier Uhr", "und zwar gegen drei Uhr"],
     nach: ["*zieht", "ein Gewitter", "auf"],
   }
 - {

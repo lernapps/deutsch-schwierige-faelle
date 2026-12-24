@@ -5,7 +5,7 @@
 import { type Frage, type MangelArt, textMitMaengeln } from "./Checkliste.ts";
 import { type Vorrat } from "./SatzbaukastenZeichen.ts";
 import { zufall } from "./Satzbaukasten.ts";
-import { type Fall } from "./Schreibweise.ts";
+import { absurdeStelle, type Fall } from "./Schreibweise.ts";
 import { type Daten, text } from "./Wortarten.ts";
 
 export interface Props extends Daten, Vorrat {
@@ -103,9 +103,11 @@ function schreibungText(seed: number, d: Props): Task {
   z.zahl();
   const alle = (d.schreibfaelle ?? []).filter((f) => f.kapitel === d.kapitel);
   const faelle: Fall[] = [];
+  const k = absurdeStelle(seed, 4);
   while (faelle.length < Math.min(4, alle.length)) {
-    const f = z.wahl(alle.filter((x) => !faelle.includes(x)));
-    faelle.push(f);
+    const frei = alle.filter((x) => !faelle.includes(x));
+    const passend = frei.filter((x) => !!x.absurd === (faelle.length === k));
+    faelle.push(z.wahl(passend.length > 0 ? passend : frei));
   }
   const falsch = new Set<number>();
   const wieviele = 1 + z.ganz(3);
@@ -227,7 +229,7 @@ export function describe(task: Task, props: Props, _lang: string): { task: strin
         text(props, "fehlertext.loesung", {
           satz: String(s.satz),
           wort: form(task, s.wort),
-          richtig: s.richtig.join(" oder "),
+          richtig: s.richtig.join("“ oder „"),
         }),
       )
       .join("\n\n"),

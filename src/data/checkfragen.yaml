@@ -19,7 +19,7 @@
   nr: 4
   kapitel: 0
   text: Steht zwischen den Teilsätzen ein Komma, wo eines hingehört?
-  hinweis: Ein Teil mit eigenem Subjekt und eigenem Pfosten ist ein Teilsatz. Um jeden Nebensatz und zwischen Hauptsätzen steht ein Komma, nur vor „und“ und „oder“ zwischen Hauptsätzen ist es freiwillig.
+  hinweis: Ein Teil mit eigenem Subjekt und eigenem gebeugten Verb ist ein Teilsatz. Nebensätze grenzt du mit Komma ab. Zwischen Hauptsätzen steht ein Komma, vor „und“ und „oder“ ist es freiwillig.
 - id: einschub
   nr: 5
   kapitel: 1
@@ -29,4 +29,4 @@
   nr: 6
   kapitel: 2
   text: Gibt es eine Gruppe mit „zu“ oder mit einem Partizip, bei der ein Komma stehen muss? Steht es da?
-  hinweis: Pflicht bei um, ohne, statt, anstatt, außer, als, bei Bezug auf ein Nomen oder ein Wort wie „daran“ und beim nachgestellten Partizip als Zusatz.
+  hinweis: Pflicht bei um, ohne, statt, anstatt, außer, als, bei erweiterten Gruppen auch bei Bezug auf ein Nomen oder ein Wort wie „daran“ und beim nachgestellten Partizip als Zusatz.

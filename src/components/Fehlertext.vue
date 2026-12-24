@@ -204,7 +204,7 @@ const istGewaehlt = (i: number) => gewaehlt.value.some((g) => g.wort === i);
     <div v-if="gewaehlt.length > 0" class="ft-felder">
       <div v-for="g in gewaehlt" :key="g.wort" class="ft-feld">
         <label :for="`${id}-${g.wort}`">{{
-          t("fehlertext.feld", {
+          t(task.genau ? "fehlertext.schreibung.feld" : "fehlertext.feld", {
             wort: task.woerter[g.wort]?.text ?? "",
             satz: String(task.woerter[g.wort]?.satz ?? ""),
           })

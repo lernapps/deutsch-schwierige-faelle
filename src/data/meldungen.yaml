@@ -291,7 +291,7 @@
   }
 - {
     id: fehlertext.form,
-    text: "Satz {satz}: Bei „{wort}“ ist die Stelle richtig. „{antwort}“ ist aber noch nicht richtig. Lies den Satz noch einmal mit den Fragen der Checkliste: Wo endet er, was steht gleichrangig, wo beginnt ein neuer Satz?",
+    text: "Satz {satz}: Bei „{wort}“ ist die Stelle richtig, „{antwort}“ stimmt aber noch nicht. Lies den Satz noch einmal: Gibt es einen Einschub oder eine Gruppe mit „zu“? Wo beginnt und wo endet sie?",
   }
 - {
     id: fehlertext.fehlt.eine,
@@ -349,7 +349,7 @@
 - id: sz.erl-vor.anders
   text: "In Lücke {nr} steht ein anderes Zeichen. Vor der Erläuterung steht ein Komma."
 - id: sz.eng-mitte.zuviel
-  text: "In Lücke {nr} steht ein Zeichen zu viel. „{a} {b}“ gehört zusammen: Lass „{b}“ weg. Fehlt dann etwas, das zur Anrede gehört? Dann ist es kein Einschub."
+  text: "In Lücke {nr} steht ein Zeichen zu viel. „{a}“ ist hier nur Anrede oder Titel und beschreibt „{b}“ nicht genauer. Beide bilden eine Einheit."
 - id: sz.zwei-mitte.zuviel
   text: "In Lücke {nr} steht ein Zeichen zu viel. Frag bei „{b}“: Erklärt diese Karte „{a}“? Oder sind es zwei verschiedene Satzglieder (Wem? Wen oder was?)?"
 - id: sz.eng-mitte.anders
@@ -461,3 +461,8 @@
     id: fehlertext.schreibung.fehlt,
     text: "{anzahl} Stellen fehlen noch. Lies jeden Satz noch einmal und prüfe die Proben.",
   }
+- {
+    id: nw.gross.verschmolzen,
+    text: "„{wort}“ bleibt noch klein. In „{signal}“ steckt ein Artikel, wie in „bei dem“ oder „zu dem“. Er zeigt auf ein Nomen.",
+  }
+- { id: fehlertext.schreibung.feld, text: "„{wort}“ (Satz {satz}) richtig geschrieben" }

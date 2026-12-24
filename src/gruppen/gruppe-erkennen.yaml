@@ -23,13 +23,13 @@ blocks:
     id: gruppe-finden
     text: "„Tom versucht, seinen Schlüssel zu finden.“ Welche Wörter bilden die Infinitivgruppe?"
     options:
-      - text: versucht, seinen Schlüssel
+      - text: versucht, seinen Schlüssel zu finden
         correct: false
         info: „versucht“ ist gebeugt, es gehört zum Hauptsatz.
-      - text: Tom versucht
+      - text: zu finden
         correct: false
-        info: Das sind Subjekt und gebeugtes Verb.
+        info: Zum „zu“-Verb gehört auch, was gefunden werden soll.
       - text: seinen Schlüssel zu finden
         correct: true
         info: „zu finden“ ist der Infinitiv mit „zu“, „seinen Schlüssel“ gehört dazu.
-    explanation: Zur Gruppe gehört alles, was nach dem „zu“-Verb fragt, hier „was finden?“.
+    explanation: Zur Gruppe gehört alles, wonach du vom „zu“-Verb aus fragen kannst, hier „was finden?“.

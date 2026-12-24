@@ -1,11 +1,11 @@
 # Sätze für Nominalisierungen (E18, § 57, § 58). Ein Wort mit „^“ wird als Nomen gebraucht und groß geschrieben:
 # ^Wort/Signalart/Signalwort. Signalarten: artikel, praep, pronomen, adjektiv, menge, probe (kein Signal). „~wort/art“
 # sieht so aus, bleibt aber klein: zu (nach „zu“), am (Superlativ), verb (gebeugt oder normales Verb/Adjektiv).
-- { id: s1, text: "Beim ^Bügeln/praep/Beim hilft Opa gern." }
+- { id: s1, text: "Beim ^Bügeln/verschmolzen/Beim hilft Opa gern." }
 - { id: s2, text: "Vom langen ^Warten/adjektiv/langen wird Mia müde." }
 - { id: s3, text: "Sein lautes ^Schnarchen/adjektiv/lautes weckt das ganze Haus." }
 - { id: s4, text: "Ich mag dieses ^Blau/pronomen/dieses an deiner Tür." }
-- { id: s5, text: "Zum ^Lesen/praep/Zum braucht Oma eine Brille." }
+- { id: s5, text: "Zum ^Lesen/verschmolzen/Zum braucht Oma eine Brille." }
 - { id: s6, text: "Tom kann vor ^Lachen/praep/vor kaum sprechen." }
 - { id: s7, text: "Lea hat etwas ^Neues/menge/etwas gelernt." }
 - { id: s8, text: "Ben bringt uns nichts ^Schlechtes/menge/nichts mit." }
@@ -20,6 +20,10 @@
 - { id: s17, text: "Die Kinder versuchen leise zu ~lesen/zu." }
 - { id: s18, text: "Jonas will heute ~schwimmen/verb gehen." }
 - { id: s19, text: "Der Hund ist ~klein/verb und ~schnell/verb." }
-- { id: a1, text: "Beim ^Bügeln/praep/Beim der Wolke hilft der Giraffe etwas ^Grünes/menge/etwas.", absurd: true }
+- {
+    id: a1,
+    text: "Beim ^Bügeln/verschmolzen/Beim der Wolke hilft der Giraffe etwas ^Grünes/menge/etwas.",
+    absurd: true,
+  }
 - { id: a2, text: "Das leise ^Opernsingen/artikel/Das der Kühlschränke stört die Nachbarn.", absurd: true }
 - { id: a3, text: "Der Pinguin übt das ^Tubaspielen/artikel/das auf dem Mond.", absurd: true }

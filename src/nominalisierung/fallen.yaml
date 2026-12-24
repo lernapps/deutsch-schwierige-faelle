@@ -19,12 +19,13 @@ blocks:
         props:
           modus: antippen
           nominalisierungen: { data: nominalisierungen }
+          teil: fallen
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [3, 14], seed: 1 }
+            - { "answer": [10], "seed": 1 }
           rejected:
-            - { answer: [14, 1], seed: 1 }
+            - { "answer": [1], "seed": 1 }
   - type: section
     id: regel
     title: Drei Fallen
@@ -33,7 +34,7 @@ blocks:
         caption: Wann bleibt das Wort klein?
         header: ["Falle", "Beispiel", "Warum klein?"]
         rows:
-          - ["nach „zu“", "Er beginnt zu singen.", "Das Verb im Infinitiv"]
+          - ["Verb nach „zu“", "Er beginnt zu singen.", "Das Verb im Infinitiv"]
           - ["„am“ + Superlativ", "Sie läuft am schnellsten.", "Die höchste Stufe eines Adjektivs"]
           - ["gebeugtes Verb", "Sie singt im Bad.", "Es richtet sich nach dem Subjekt"]
       - type: definition
@@ -56,20 +57,21 @@ blocks:
         props:
           modus: antippen
           nominalisierungen: { data: nominalisierungen }
+          teil: fallen
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [3, 14], seed: 1 }
+            - { "answer": [10], "seed": 1 }
           rejected:
-            - { answer: [14, 1], seed: 1 }
+            - { "answer": [1], "seed": 1 }
       - type: matching
         id: falle-zuordnen
-        text: Ordne jedem Satz den Grund für die Schreibung zu.
+        text: Ordne jedem Wort den Grund für seine Schreibung zu.
         pairs:
-          - { left: "Er beginnt zu lachen.", right: "klein, weil nach „zu“" }
-          - { left: "Sie tanzt am schönsten.", right: "klein, weil Superlativ" }
-          - { left: "Beim Lachen hüpft er.", right: "groß, weil „beim“ auf den Kern zeigt" }
-          - { left: "Er lacht sehr laut.", right: "klein, weil gebeugtes Verb" }
+          - { left: "lachen: „Er beginnt zu lachen.“", right: "klein, Verb nach „zu“" }
+          - { left: "schönsten: „Sie tanzt am schönsten.“", right: "klein, Superlativ" }
+          - { left: "Lachen: „Beim Lachen hüpft er.“", right: "groß, „beim“ zeigt auf den Kern" }
+          - { left: "lacht: „Er lacht sehr laut.“", right: "klein, gebeugtes Verb" }
         explanation: Zeigt ein Begleiter auf das Wort, ist es ein Kern. Sonst bleibt es klein.
       - type: single-choice
         id: welcher-falsch

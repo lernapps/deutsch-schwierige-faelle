@@ -5,6 +5,7 @@
 // Modus `pruefen`: ein Text aus generierten Sätzen mit Mängeln; das Kind urteilt je Frage („erfüllt“ oder „nicht
 // erfüllt“) und zeigt bei „nicht erfüllt“ die Stelle (den Satz). Erweiterung dieser App (E04): Der Text besteht aus
 // Sätzen des Satzbaukastens (SatzbaukastenZeichen.ts), die Mängel sind weggelassene oder falsch gesetzte Zeichen.
+import { absurdeStelle } from "./Schreibweise.ts";
 import { type Props } from "./SatzKartenKern.ts";
 import { lexikon } from "./Wortarten.ts";
 import {
@@ -90,7 +91,11 @@ export function textMitMaengeln(
       const id = z.wahl(plaene);
       const plan = d.bauplaene.find((p) => p.id === id);
       if (!plan) throw new Error(`Bauplan ${id} fehlt in den Daten`);
-      saetze.push(zeichenSatz(plan, seed * 131 + versuch * 17 + i * 7, lexikon(d), d.bauplaene, d));
+      // E18: je Text höchstens ein absurder Satz, in etwa jeder siebten Übung.
+      let satz = zeichenSatz(plan, seed * 131 + versuch * 17 + i * 7, lexikon(d), d.bauplaene, d);
+      for (let n = 1; n < 20 && satz.absurd !== (i === absurdeStelle(seed, anzahl)); n++)
+        satz = zeichenSatz(plan, seed * 131 + versuch * 17 + i * 7 + n * 1009, lexikon(d), d.bauplaene, d);
+      saetze.push(satz);
     }
     // Kandidaten je Satz
     const kandidaten = saetze.map((s, si) =>

@@ -30,8 +30,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Zum Prüfen stellst du zwei Fragen: Zeigt ein Begleiter oder Adjektiv auf das Wort (dann groß)? Steht es nach „zu“
-          oder ist es „am …sten“ (dann klein)?
+          Zum Prüfen stellst du zwei Fragen: Zeigt ein Begleiter oder Adjektiv auf das Wort (dann groß)? Ist es ein Verb nach „zu“
+          oder antwortet „am …sten“ auf die Frage „Wie?“ (dann klein)?
   - type: section
     id: uebung
     title: Übung
@@ -40,11 +40,11 @@ blocks:
         id: pruefschritte
         text: In welcher Reihenfolge prüfst du ein Wort wie „schwimmen“ am besten? Bring die Schritte in Ordnung.
         items:
-          - Ich suche ein Signalwort vor dem Wort, zum Beispiel einen Artikel.
+          - Ich prüfe die Fallen, etwa „zu“ vor dem Verb oder „am“ mit Superlativ.
+          - Sonst suche ich ein Signalwort vor dem Wort, zum Beispiel einen Artikel.
           - Ohne Signalwort setze ich „das“ davor (Artikelprobe).
-          - Ich prüfe die Fallen, etwa „zu“ davor oder „am“ mit Superlativ.
           - Ich entscheide groß oder klein.
-        explanation: Erst das Signal, dann die Artikelprobe, dann die Fallen. So übersiehst du nichts.
+        explanation: Erst die Fallen, dann das Signal, dann die Artikelprobe. Sonst hältst du „am“ fälschlich für ein Signal.
       - type: vue-component
         id: fehlertext-nomen
         component: Fehlertext
@@ -55,9 +55,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [{ "wort": 4, "text": "Neues" }], seed: 1 }
+            - { "answer": [{ "wort": 4, "text": "Neues" }], "seed": 1 }
           rejected:
-            - { answer: [{ "wort": 4, "text": "neues" }], seed: 1 }
+            - { "answer": [{ "wort": 4, "text": "neues" }], "seed": 1 }
       - type: open-task
         id: eigene-nomen
         task: Schreib drei Sätze mit je einer Nominalisierung, zum Beispiel mit „beim“, „etwas“ und einem Adjektiv davor.

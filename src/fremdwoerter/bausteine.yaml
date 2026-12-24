@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Fremde Bausteine
-description: "ph, th, rh, y und fremde Endungen behalten ihre Schreibung."
+description: "ph, th, rh, y und fremde Endungen behalten meist ihre Schreibung."
 competencies: [fremdwoerter-schreiben]
 scope: |
-  Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -ieren behalten ihre Schreibung.
+  Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -ieren behalten meist ihre Schreibung. Manche Wörter darf man auch eingedeutscht schreiben.
 blocks:
   - type: section
     id: einstieg
@@ -22,9 +22,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["Symbol", "Megafon", "Saxofon"], seed: 1 }
+            - { "answer": ["Funktion", "Gymnasium", "Physik"], "seed": 1 }
           rejected:
-            - { answer: ["Simbol", "Megafon", "Saxofon"], seed: 1 }
+            - { "answer": ["Funkzion", "Gymnasium", "Physik"], "seed": 1 }
   - type: section
     id: regel
     title: Die Bausteine
@@ -40,9 +40,10 @@ blocks:
           - ["ph", "f", "Physik, Alphabet, Atmosphäre"]
           - ["th", "t", "Theater, Thermometer, Apotheke"]
           - ["rh", "r", "Rhythmus, Rhabarber"]
-          - ["y", "ü oder i", "Typ, Pyramide, System"]
+          - ["y", "ü oder i", "Typ, Pyramide, Baby"]
           - ["-tion", "zion", "Funktion, Nation"]
           - ["-ieren", "iern", "marschieren, probieren"]
+          - ["-tät, -ie", "tät, ie", "Universität, Batterie"]
       - type: definition
         term: Baustein
         explanation: Ein Baustein ist ein Teil eines Wortes, der in vielen Wörtern gleich geschrieben wird.
@@ -66,9 +67,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["Symbol", "Megafon", "Saxofon"], seed: 1 }
+            - { "answer": ["Funktion", "Gymnasium", "Physik"], "seed": 1 }
           rejected:
-            - { answer: ["Simbol", "Megafon", "Saxofon"], seed: 1 }
+            - { "answer": ["Funkzion", "Gymnasium", "Physik"], "seed": 1 }
       - type: matching
         id: baustein-partner
         text: Finde zu jedem Wort einen Partner mit demselben fremden Baustein.
@@ -77,7 +78,7 @@ blocks:
           - { left: Theater, right: Apotheke }
           - { left: Rhythmus, right: Rhabarber }
           - { left: Funktion, right: Nation }
-        explanation: ph, th, rh und -tion behalten in jedem Wort ihre Schreibung.
+        explanation: Kennst du den Baustein aus einem Wort, hilft er dir bei dem anderen.
       - type: multiple-choice
         id: welche-ph
         text: Welche Wörter sind richtig geschrieben?

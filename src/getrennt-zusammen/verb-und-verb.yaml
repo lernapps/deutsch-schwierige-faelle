@@ -25,9 +25,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["kennenlernen", "spazieren gehen", "spazieren gehen"], seed: 1 }
+            - { "answer": ["zurückzufahren", "kennenlernen", "spazieren gehen"], "seed": 1 }
           rejected:
-            - { answer: ["kennen Lernen", "spazieren gehen", "spazieren gehen"], seed: 1 }
+            - { "answer": ["zurück zu fahren", "kennenlernen", "spazieren gehen"], "seed": 1 }
   - type: section
     id: regel
     title: Die Klammer hilft
@@ -35,7 +35,7 @@ blocks:
       - type: text
         text: |
           Manche Verben trennen sich im Hauptsatz: „Sie **fährt** morgen **zurück**.“ Die beiden Teile bilden eine
-          **Verbklammer**. Stehen sie beieinander, schreibst du sie zusammen: „weil sie **zurückfährt**“, „um
+          **Verbklammer**. Gehören Verbzusatz und Verb so zusammen und stehen beieinander, schreibst du ein Wort (der Zusatz ist betont): „weil sie **zurückfährt**“, „um
           **zurückzufahren**“, „sie ist **zurückgefahren**“. Der erste Teil heißt **Verbzusatz**.
       - type: table
         caption: Wann getrennt, wann zusammen?
@@ -44,6 +44,8 @@ blocks:
           - ["Verb + Verb", "getrennt: lesen üben"]
           - ["Zusatz + Verb", "zusammen: zurückfahren"]
           - ["kennen + lernen", "beides: kennen lernen, kennenlernen"]
+          - ["sitzen bleiben (in der Schule)", "beides: sitzenbleiben"]
+          - ["als Nomen", "zusammen: beim Spazierengehen"]
       - type: definition
         term: Verbzusatz
         explanation: Ein Verbzusatz wie „zurück“ oder „ab“ gehört zum Verb. Im Hauptsatz rückt er ans Satzende.
@@ -52,7 +54,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              „Wir wollen spazierengehen.“ Zwei Verben bleiben zwei Wörter: „spazieren gehen“.
+              „Wir wollen spazierengehen.“ Zwei Verben schreibst du getrennt: „spazieren gehen“. Ausnahmen stehen in der Tabelle.
   - type: section
     id: uebung
     title: Übung
@@ -68,17 +70,17 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["kennenlernen", "spazieren gehen", "spazieren gehen"], seed: 1 }
+            - { "answer": ["zurückzufahren", "kennenlernen", "spazieren gehen"], "seed": 1 }
           rejected:
-            - { answer: ["kennen Lernen", "spazieren gehen", "spazieren gehen"], seed: 1 }
+            - { "answer": ["zurück zu fahren", "kennenlernen", "spazieren gehen"], "seed": 1 }
       - type: matching
         id: form-zuordnen
-        text: Ordne jeder Form von „zurückfahren“ den passenden Satz zu.
+        text: Wo kommt welche Form von „zurückfahren“ vor?
         pairs:
-          - { left: zurückfährt, right: "… weil er morgen ___." }
-          - { left: zurückzufahren, right: "Es ist Zeit, endlich ___." }
-          - { left: zurückgefahren, right: "Sie ist gestern ___." }
-          - { left: fährt, right: "Er ___ morgen zurück." }
+          - { left: zurückfährt, right: Nebensatz }
+          - { left: zurückzufahren, right: Infinitiv mit „zu“ }
+          - { left: zurückgefahren, right: Partizip }
+          - { left: fährt … zurück, right: Hauptsatz }
         explanation: Im Nebensatz, im Infinitiv mit „zu“ und im Partizip stehen Zusatz und Verb zusammen. Im Hauptsatz rückt der Zusatz ans Ende.
       - type: single-choice
         id: welche-form

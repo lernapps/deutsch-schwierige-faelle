@@ -25,29 +25,33 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["schwerfallen", "Rad fahren", "eislaufen"], seed: 1 }
+            - { "answer": ["stattfinden", "schwerfallen", "teilnehmen"], "seed": 1 }
           rejected:
-            - { answer: ["Schwer fallen", "Rad fahren", "eislaufen"], seed: 1 }
+            - { "answer": ["statt finden", "schwerfallen", "teilnehmen"], "seed": 1 }
   - type: section
     id: regel
     title: Proben und Merkwörter
     blocks:
       - type: text
         text: |
-          Kannst du vor das Nomen „ein“ setzen oder bleibt es ein Ding, schreibst du getrennt: „**Rad** fahren“,
-          „**Klavier** spielen“. Kannst du das Adjektiv **erweitern** („sehr laut“) oder **steigern** („lauter“), schreibst
-          du auch getrennt. Bekommt die Verbindung eine **neue Bedeutung**, schreibst du zusammen: „schwerfallen“ heißt
-          „Mühe machen“.
+          Prüf in dieser Reihenfolge:
+
+          1. **Merkwort?** Dann zusammen: „teilnehmen“, „eislaufen“, „leidtun“, „stattfinden“.
+          2. **Nomen und Verb?** Sonst meist getrennt, das Nomen bleibt groß: „**Rad** fahren“, „**Klavier** spielen“.
+          3. **Neue Bedeutung?** Dann zusammen: „schwerfallen“ heißt „Mühe machen“, nicht „schwer hinfallen“.
+          4. **Nennt das Adjektiv das Ergebnis?** Dann ist beides richtig: „blank putzen“ und „blankputzen“.
+          5. **Steht „sehr“ oder „ganz“ davor?** Dann getrennt: „**sehr** laut singen“.
       - type: table
-        caption: Die Merkwörter und zwei Erlaubnisse
-        header: ["Zusammen", "Beides"]
+        caption: Merkwörter und erlaubte Paare
+        header: ["Immer zusammen", "Beides richtig"]
         rows:
-          - ["teilnehmen, eislaufen", "achtgeben, Acht geben"]
-          - ["leidtun, stattfinden", "blank putzen, blankputzen"]
-          - ["schwerfallen", "kaputt machen, kaputtmachen"]
+          - ["teilnehmen", "achtgeben / Acht geben"]
+          - ["eislaufen", "haltmachen / Halt machen"]
+          - ["leidtun", "blankputzen / blank putzen"]
+          - ["stattfinden", "kaputtmachen / kaputt machen"]
       - type: definition
         term: Erweiterungsprobe
-        explanation: Du setzt vor das Adjektiv „sehr“ oder „ganz“. Passt das, schreibst du getrennt.
+        explanation: Steht vor dem Adjektiv „sehr“ oder „ganz“, gehört es nicht zum Verb. Dann schreibst du getrennt.
       - type: example
         title: Der typische Fehler
         blocks:
@@ -69,9 +73,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["schwerfallen", "Rad fahren", "eislaufen"], seed: 1 }
+            - { "answer": ["stattfinden", "schwerfallen", "teilnehmen"], "seed": 1 }
           rejected:
-            - { answer: ["Schwer fallen", "Rad fahren", "eislaufen"], seed: 1 }
+            - { "answer": ["statt finden", "schwerfallen", "teilnehmen"], "seed": 1 }
       - type: multiple-choice
         id: nomen-welche
         text: Welche Sätze sind richtig geschrieben?
@@ -93,13 +97,13 @@ blocks:
         id: erweitern
         text: "„Sie will das Zimmer sehr sauber halten.“ Warum getrennt?"
         options:
-          - text: Weil „sauber“ ein Nomen ist
+          - text: Weil ein Adjektiv mit einem Verb immer getrennt steht
             correct: false
-            info: „sauber“ ist ein Adjektiv.
-          - text: Weil man „sauber“ erweitern kann
+            info: Nein, „schwerfallen“ schreibt man zusammen.
+          - text: Weil „sehr“ davor steht
             correct: true
-            info: „sehr sauber“ zeigt, dass es ein eigenes Wort ist.
-          - text: Weil „halten“ ein Merkwort ist
+            info: „sehr sauber“ gehört zusammen, „halten“ bleibt ein eigenes Wort.
+          - text: Weil das Adjektiv das Ergebnis nennt
             correct: false
-            info: „halten“ ist kein Merkwort.
-        explanation: Lässt sich das Adjektiv erweitern, schreibt man getrennt.
+            info: Beim Ergebnis wären beide Schreibungen richtig. Hier entscheidet „sehr“.
+        explanation: Steht „sehr“ vor dem Adjektiv, schreibt man getrennt.

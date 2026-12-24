@@ -38,9 +38,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [",", ",", "", "", "."], seed: 1 }
+            - { "answer": [",", ",", "", "", "."], "seed": 1 }
           rejected:
-            - { answer: ["", "", "", "", "."], seed: 1 }
+            - { "answer": ["", ",", "", "", "."], "seed": 1 }
   - type: section
     id: regel
     title: Das Komma vor der Erläuterung
@@ -67,7 +67,7 @@ blocks:
             text: |
               Geht der Satz hinter der Erläuterung weiter, darfst du ein zweites Komma setzen, musst es aber nicht:
               „Viele Tiere, vor allem Igel, schlafen im Winter.“ und „Viele Tiere, vor allem Igel schlafen im Winter.“
-              sind beide richtig. Das erste Komma ist immer Pflicht.
+              sind beide richtig. Das erste Komma brauchst du, wenn der Teil nachträglich erklärt.
       - type: example
         title: Der typische Fehler
         blocks:
@@ -103,26 +103,26 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: [",", ",", "", "", "."], seed: 1 }
+            - { "answer": [",", ",", "", "", "."], "seed": 1 }
           rejected:
-            - { answer: ["", "", "", "", "."], seed: 1 }
+            - { "answer": ["", ",", "", "", "."], "seed": 1 }
       - type: multiple-choice
         id: erl-welche
         text: Welche Sätze sind richtig geschrieben?
         options:
-          - text: "Alle Kinder, auch die schüchternen singen heute mit."
+          - text: "Alle Kinder, vor allem die Kleinen singen heute mit."
             correct: true
             info: Das Komma davor steht. Das zweite darf wegbleiben.
-          - text: "Alle Kinder auch die schüchternen, singen heute mit."
+          - text: "Alle Kinder vor allem die Kleinen, singen heute mit."
             correct: false
-            info: Vor „auch die schüchternen“ fehlt das Komma. Es ist Pflicht, das zweite nicht.
+            info: Vor „vor allem die Kleinen“ fehlt das Komma. Es ist Pflicht, das zweite nicht.
           - text: "Am Nachmittag, und zwar gegen vier Uhr, zieht ein Gewitter auf."
             correct: true
             info: Beide Kommas sind richtig.
           - text: "Ben treibt viel Sport nämlich Schwimmen."
             correct: false
             info: Vor „nämlich“ fehlt das Komma.
-        explanation: Vor der Erläuterung steht immer ein Komma. Das Komma dahinter ist freiwillig.
+        explanation: Vor der nachgestellten Erläuterung steht ein Komma. Das Komma dahinter ist freiwillig.
       - type: single-choice
         id: erl-oder-nicht
         text: In welchem Satz gehört ein Komma vor „vor allem“?

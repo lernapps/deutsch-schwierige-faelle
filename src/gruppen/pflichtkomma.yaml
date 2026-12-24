@@ -5,6 +5,7 @@ competencies: [komma-infinitiv-partizip]
 scope: |
   Ein Komma ist bei Infinitivgruppen Pflicht, wenn sie mit „um“, „ohne“, „statt“, „anstatt“, „außer“ oder „als“
   beginnen, wenn sie an einem Nomen hängen oder wenn ein Verweiswort („daran“, „darauf“, „es“, „dazu“) auf sie zeigt.
+  Das gilt für erweiterte Gruppen, also für Gruppen mit mehr als „zu“ und dem Verb.
   Steht die Gruppe am Satzanfang, kommt das Komma dahinter. Mitten im Satz braucht sie ein Komma davor und dahinter.
 blocks:
   - type: section
@@ -39,13 +40,17 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["", "", ",", "."], seed: 1 }
+            - { "answer": ["", "", ",", "."], "seed": 1 }
           rejected:
-            - { answer: ["", "", "", "."], seed: 1 }
+            - { "answer": ["", "", "", "."], "seed": 1 }
   - type: section
     id: regel
     title: Die drei Gründe
     blocks:
+      - type: text
+        text: |
+          Die Regeln hier gelten für **erweiterte** Gruppen: Zum „zu“-Verb gehört noch etwas, etwa „den Zug zu
+          verpassen“. Steht „zu“ mit dem Verb allein („Er hat keine Lust **zu gehen**.“), darfst du wählen.
       - type: table
         caption: Wann muss vor der Infinitivgruppe ein Komma stehen?
         header: ["Grund", "Beispiel"]
@@ -76,7 +81,7 @@ blocks:
         props:
           modus: zeichen
           zeichen: [",", "."]
-          plaene: [inf-pflicht]
+          plaene: [inf-misch]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -95,9 +100,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["", "", ",", "."], seed: 1 }
+            - { "answer": ["", "", ",", "."], "seed": 1 }
           rejected:
-            - { answer: ["", "", "", "."], seed: 1 }
+            - { "answer": ["", "", "", "."], "seed": 1 }
       - type: multiple-choice
         id: welcher-grund
         text: In welchen Sätzen muss ein Komma stehen?
