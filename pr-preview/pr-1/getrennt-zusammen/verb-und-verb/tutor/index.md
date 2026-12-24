@@ -62,10 +62,10 @@ Manche Verben trennen sich im Hauptsatz: „Sie **fährt** morgen **zurück**.�
 **zurückzufahren**“, „sie ist **zurückgefahren**“. Der erste Teil heißt **Verbzusatz**.
 
 Wann getrennt, wann zusammen?:
-- Verbindung | Schreibung | Beispiel
-- Verb + Verb | getrennt | spazieren gehen, lesen üben
-- Verbzusatz + Verb | zusammen | zurückfahren, zurückgefahren
-- kennen + lernen | beides | kennenlernen oder kennen lernen
+- Verbindung | Schreibung und Beispiel
+- Verb + Verb | getrennt: lesen üben
+- Zusatz + Verb | zusammen: zurückfahren
+- kennen + lernen | beides: kennen lernen, kennenlernen
 
 - **Verbzusatz**: Ein Verbzusatz wie „zurück“ oder „ab“ gehört zum Verb. Im Hauptsatz rückt er ans Satzende.
 
