@@ -164,7 +164,7 @@ Nr. | Text | Lösung | F1
 
 - Aufgabe: Ordne jedem Wort den Grund für seine Schreibung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: lachen: „Er beginnt zu lachen.“ – klein, Verb nach „zu“; schönsten: „Sie tanzt am schönsten.“ – klein, Superlativ; Lachen: „Beim Lachen hüpft er.“ – groß, „beim“ zeigt auf den Kern; lacht: „Er lacht sehr laut.“ – klein, gebeugtes Verb
+- Lösung: lachen: „Er beginnt zu lachen.“ – klein, Verb nach „zu“; schönsten: „Sie tanzt am schönsten.“ – klein, Superlativ; Lachen: „Beim Lachen hüpft er.“ – groß, „beim“ zeigt auf den Kern; Essen: „Nach dem Essen lacht er.“ – groß, Artikel in „dem“; lacht: „Er lacht sehr laut.“ – klein, gebeugtes Verb
 - Erklärung: Zeigt ein Begleiter auf das Wort, ist es ein Kern. Sonst bleibt es klein.
 - Link: [../?via=tutor#falle-zuordnen](../?via=tutor#falle-zuordnen)
 

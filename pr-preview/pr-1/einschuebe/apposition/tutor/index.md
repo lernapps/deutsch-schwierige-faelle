@@ -232,14 +232,14 @@ Nr. | Satz | Lösung | F7
 
 ### Aufgabe weglassen
 
-- Aufgabe: „Unser Nachbar, ein alter Seemann, erzählt von der Insel.“ Welchen Teil kannst du weglassen?
+- Aufgabe: „Unser Nachbar ein alter Seemann erzählt von der Insel.“ Hier fehlen die Kommas. Welchen Teil kannst du weglassen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „ein alter Seemann“ – Ohne ihn bleibt „Unser Nachbar erzählt von der Insel.“ vollständig.
   - ✗ „Unser Nachbar“ – Dann fehlt, wer erzählt. Das ist das Bezugswort.
-  - ✗ „von der Insel“ – Das steht nicht zwischen Zäunen. Es ist kein Einschub.
+  - ✗ „von der Insel“ – Ohne ihn fehlt, wovon er erzählt. Es ist kein Einschub.
 - Lösung: „ein alter Seemann“
-- Erklärung: Der Einschub ist der Teil zwischen den Zäunen. Ohne ihn bleibt der Satz vollständig.
+- Erklärung: Den Einschub erkennst du daran, dass er das Wort davor erklärt. Ohne ihn bleibt der Satz vollständig.
 - Link: [../?via=tutor#weglassen](../?via=tutor#weglassen)
 
 ### Aufgabe selber-fall

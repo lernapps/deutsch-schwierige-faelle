@@ -264,8 +264,8 @@ Nr. | Text | Lösung | F1
 
 ### Aufgabe baustein-laut
 
-- Aufgabe: Welchen Baustein brauchst du in der Lücke?
+- Aufgabe: Welcher Baustein fehlt in der Lücke?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ca___arina (du sprichst t) – th; Sym___onie (du sprichst f) – ph; ___euma (du sprichst r) – rh; Akti___ität (du sprichst w) – v
-- Erklärung: Sprich das Wort und erinnere dich an ein Wort mit demselben Baustein.
+- Lösung: Biblio___ek – th; Al___abet – ph; ___abarber – Rh; P___ramide – y
+- Erklärung: Erinnere dich an ein Wort mit demselben Baustein.
 - Link: [../?via=tutor#baustein-laut](../?via=tutor#baustein-laut)

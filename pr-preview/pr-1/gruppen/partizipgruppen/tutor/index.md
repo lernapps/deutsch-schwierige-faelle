@@ -51,7 +51,8 @@ Am Satzanfang darfst du wählen, ein Nachtrag braucht zwei Kommas.
 
 ### Probier es aus
 
-Ein **Partizip** ist eine Verbform wie „summend“ oder „erschöpft“. Setz die Kommas, die du für richtig hältst.
+Ein **Partizip** ist eine Verbform wie „summend“ oder „erschöpft“. Mit den Wörtern, die dazugehören, bildet es
+eine **Partizipgruppe**: „vom Lauf erschöpft“. Setz die Kommas, die du für richtig hältst.
 
 - Aufgabe `einstieg-pz` (unten)
 
@@ -61,13 +62,14 @@ Braucht die Partizipgruppe ein Komma?:
 - Wo steht sie? | Beispiel | Komma
 - am Satzanfang | Leise pfeifend(,) kehrt Ida den Hof. | darf
 - Nachtrag nach dem Namen | Ida, leise pfeifend, kehrt den Hof. | muss, zweimal
+- Nachtrag am Satzende | Ida kehrt den Hof, leise pfeifend. | muss, davor
 
 **Merke: Das Komma macht die Gruppe zum Nachtrag**
 
 „Am Tor wartet Paul müde lächelnd.“ und „Am Tor wartet Paul, müde lächelnd.“ sind beide richtig. Ohne Komma
 sagt die Gruppe, **wie** Paul wartet. Mit Komma liest du sie als Nachtrag extra.
 
-- **Zusatz**: Ein Zusatz ist nachgeschoben und nicht fest in den Satz eingebaut. Er wird mit Komma abgetrennt.
+- **Nachtrag**: Ein Nachtrag ist nachgeschoben und nicht fest in den Satz eingebaut. Er wird mit Komma abgetrennt.
 
 **Beispiel: Der typische Fehler**
 

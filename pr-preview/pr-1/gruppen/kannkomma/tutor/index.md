@@ -63,11 +63,11 @@ zuerst: Welches Verb steht vor der Gruppe?
 Was gilt nach diesem Verb?:
 - Verb | Komma | Beispiel
 - scheinen, brauchen, pflegen, drohen | keines | Er scheint fest zu schlafen.
-- versuchen, wagen, probieren | frei | Ida wagt(,) leise zu widersprechen.
+- versuchen, versprechen, wagen, probieren | frei | Ida wagt(,) leise zu widersprechen.
 - alle anderen | Pflicht | Paul hofft, früh anzukommen.
 
-Warum keines? „scheint zu schlafen“ ist **ein** Prädikat aus zwei Verben. Warum frei? Bei „versuchen“ kann man
-beides so lesen. Steht nur „zu“ mit dem Verb da („Er hat keine Lust zu gehen.“), darfst du auch wählen, außer
+Warum keines? „scheint zu schlafen“ ist **ein** Prädikat aus zwei Verben. Warum frei? Bei „versuchen“ darfst du alles als ein Prädikat
+lesen (kein Komma) oder die Gruppe abtrennen (Komma). Steht nur „zu“ mit dem Verb da („Er hat keine Lust zu gehen.“), darfst du auch wählen, außer
 bei „um“, „ohne“ und „statt“.
 
 - **Mehrteiliges Prädikat**: Zwei Verben bilden zusammen das Prädikat, wie „scheint zu schlafen“. Dazwischen steht kein Komma.
@@ -108,7 +108,7 @@ Nr. | Satz | Lösung | F7
 1 | Jonas (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Jonas probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Jonas probiert einen Handstand zu machen
 2 | Oma (1) / will (2) / nichts weiter (3) / außer in Ruhe zu lesen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Oma will nichts weiter, außer in Ruhe zu lesen. | (1) leer; (2) leer; (3) Komma; (4) leer. Oma will nichts weiter, außer in Ruhe zu lesen
 3 | Noah (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Noah probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Noah probiert einen Handstand zu machen
-4 | Ayla (1) / plant (2) / am Samstag Kuchen zu backen (3) | (1) leer; (2) Komma; (3) Punkt. Ayla plant, am Samstag Kuchen zu backen. | (1) leer; (2) Komma; (3) leer. Ayla plant, am Samstag Kuchen zu backen
+4 | Ayla (1) / hofft (2) / am Samstag Kuchen backen zu dürfen (3) | (1) leer; (2) Komma; (3) Punkt. Ayla hofft, am Samstag Kuchen backen zu dürfen. | (1) leer; (2) Komma; (3) leer. Ayla hofft, am Samstag Kuchen backen zu dürfen
 5 | Tom (1) / scheint (2) / das Rätsel zu kennen (3) | (1) leer; (2) leer; (3) Punkt. Tom scheint das Rätsel zu kennen. | (1) leer; (2) leer; (3) leer. Tom scheint das Rätsel zu kennen
 6 | Ali (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Ali versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Ali versucht das Fahrrad zu reparieren
 7 | Der Trainer (1) / rät (2) / der Mannschaft (3) / früher schlafen zu gehen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Der Trainer rät der Mannschaft, früher schlafen zu gehen. | (1) leer; (2) leer; (3) Komma; (4) leer. Der Trainer rät der Mannschaft, früher schlafen zu gehen
@@ -117,11 +117,11 @@ Nr. | Satz | Lösung | F7
 10 | Der Nachbar (1) / scheint (2) / nichts zu hören (3) | (1) leer; (2) leer; (3) Punkt. Der Nachbar scheint nichts zu hören. | (1) leer; (2) leer; (3) leer. Der Nachbar scheint nichts zu hören
 11 | Die Mutter (1) / verbietet (2) / dem Kind (3) / allein zum See zu gehen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Die Mutter verbietet dem Kind, allein zum See zu gehen. | (1) leer; (2) leer; (3) Komma; (4) leer. Die Mutter verbietet dem Kind, allein zum See zu gehen
 12 | Der Hund (1) / scheint (2) / tief zu schlafen (3) | (1) leer; (2) leer; (3) Punkt. Der Hund scheint tief zu schlafen. | (1) leer; (2) leer; (3) leer. Der Hund scheint tief zu schlafen
-13 | Jonas (1) / plant (2) / am Samstag Kuchen zu backen (3) | (1) leer; (2) Komma; (3) Punkt. Jonas plant, am Samstag Kuchen zu backen. | (1) leer; (2) Komma; (3) leer. Jonas plant, am Samstag Kuchen zu backen
+13 | Jonas (1) / hofft (2) / am Samstag Kuchen backen zu dürfen (3) | (1) leer; (2) Komma; (3) Punkt. Jonas hofft, am Samstag Kuchen backen zu dürfen. | (1) leer; (2) Komma; (3) leer. Jonas hofft, am Samstag Kuchen backen zu dürfen
 14 | Emma (1) / scheint (2) / das Rätsel zu kennen (3) | (1) leer; (2) leer; (3) Punkt. Emma scheint das Rätsel zu kennen. | (1) leer; (2) leer; (3) leer. Emma scheint das Rätsel zu kennen
 15 | Ali (1) / verspricht (2) / pünktlich zu kommen (3) | (1) leer; (2) leer; (3) Punkt. Ali verspricht pünktlich zu kommen. | (1) leer; (2) leer; (3) leer. Ali verspricht pünktlich zu kommen
 16 | Der Junge (1) / übt (2) / jeden Tag (3) / um Tuba zu spielen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Der Junge übt jeden Tag, um Tuba zu spielen. | (1) leer; (2) leer; (3) Komma; (4) leer. Der Junge übt jeden Tag, um Tuba zu spielen
-17 | Ali (1) / plant (2) / am Samstag Kuchen zu backen (3) | (1) leer; (2) Komma; (3) Punkt. Ali plant, am Samstag Kuchen zu backen. | (1) leer; (2) Komma; (3) leer. Ali plant, am Samstag Kuchen zu backen
+17 | Ali (1) / hofft (2) / am Samstag Kuchen backen zu dürfen (3) | (1) leer; (2) Komma; (3) Punkt. Ali hofft, am Samstag Kuchen backen zu dürfen. | (1) leer; (2) Komma; (3) leer. Ali hofft, am Samstag Kuchen backen zu dürfen
 18 | Das Regal (1) / droht (2) / gleich umzukippen (3) | (1) leer; (2) leer; (3) Punkt. Das Regal droht gleich umzukippen. | (1) leer; (2) leer; (3) leer. Das Regal droht gleich umzukippen
 19 | Emma (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Emma versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Emma versucht das Fahrrad zu reparieren
 20 | Der Kühlschrank (1) / scheint (2) / vom Urlaub zu träumen (3) | (1) leer; (2) leer; (3) Punkt. Der Kühlschrank scheint vom Urlaub zu träumen. | (1) leer; (2) leer; (3) leer. Der Kühlschrank scheint vom Urlaub zu träumen
@@ -151,7 +151,7 @@ Nr. | Satz | Lösung | F7
 44 | Ayla (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Ayla versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Ayla versucht das Fahrrad zu reparieren
 45 | Der Kaktus (1) / versucht (2) / heimlich Rad zu fahren (3) | (1) leer; (2) leer; (3) Punkt. Der Kaktus versucht heimlich Rad zu fahren. | (1) leer; (2) leer; (3) leer. Der Kaktus versucht heimlich Rad zu fahren
 46 | Ben (1) / wagt (2) / vom Dreier zu springen (3) | (1) leer; (2) leer; (3) Punkt. Ben wagt vom Dreier zu springen. | (1) leer; (2) leer; (3) leer. Ben wagt vom Dreier zu springen
-47 | Tom (1) / plant (2) / am Samstag Kuchen zu backen (3) | (1) leer; (2) Komma; (3) Punkt. Tom plant, am Samstag Kuchen zu backen. | (1) leer; (2) Komma; (3) leer. Tom plant, am Samstag Kuchen zu backen
+47 | Tom (1) / hofft (2) / am Samstag Kuchen backen zu dürfen (3) | (1) leer; (2) Komma; (3) Punkt. Tom hofft, am Samstag Kuchen backen zu dürfen. | (1) leer; (2) Komma; (3) leer. Tom hofft, am Samstag Kuchen backen zu dürfen
 48 | Um rechtzeitig anzukommen (1) / fährt (2) / Emma (3) / früh los (4) | (1) Komma; (2) leer; (3) leer; (4) Punkt. Um rechtzeitig anzukommen, fährt Emma früh los. | (1) Komma; (2) leer; (3) leer; (4) leer. Um rechtzeitig anzukommen, fährt Emma früh los
 49 | Ayla (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Ayla probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Ayla probiert einen Handstand zu machen
 50 | Ben (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Ben probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Ben probiert einen Handstand zu machen
@@ -162,7 +162,7 @@ Nr. | Satz | Lösung | F7
 55 | Emma (1) / wagt (2) / vom Dreier zu springen (3) | (1) leer; (2) leer; (3) Punkt. Emma wagt vom Dreier zu springen. | (1) leer; (2) leer; (3) leer. Emma wagt vom Dreier zu springen
 56 | Mia (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Mia versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Mia versucht das Fahrrad zu reparieren
 57 | Sara (1) / hofft (2) / das Turnier zu gewinnen (3) | (1) leer; (2) Komma; (3) Punkt. Sara hofft, das Turnier zu gewinnen. | (1) leer; (2) Komma; (3) leer. Sara hofft, das Turnier zu gewinnen
-58 | Mia (1) / plant (2) / am Samstag Kuchen zu backen (3) | (1) leer; (2) Komma; (3) Punkt. Mia plant, am Samstag Kuchen zu backen. | (1) leer; (2) Komma; (3) leer. Mia plant, am Samstag Kuchen zu backen
+58 | Mia (1) / hofft (2) / am Samstag Kuchen backen zu dürfen (3) | (1) leer; (2) Komma; (3) Punkt. Mia hofft, am Samstag Kuchen backen zu dürfen. | (1) leer; (2) Komma; (3) leer. Mia hofft, am Samstag Kuchen backen zu dürfen
 59 | Tom (1) / wagt (2) / vom Dreier zu springen (3) | (1) leer; (2) leer; (3) Punkt. Tom wagt vom Dreier zu springen. | (1) leer; (2) leer; (3) leer. Tom wagt vom Dreier zu springen
 60 | Emma (1) / bittet (2) / die Lehrerin (3) / das Fenster zu öffnen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Emma bittet die Lehrerin, das Fenster zu öffnen. | (1) leer; (2) leer; (3) Komma; (4) leer. Emma bittet die Lehrerin, das Fenster zu öffnen
 61 | Ali (1) / läuft (2) / um den Ball zu holen (3) | (1) leer; (2) Komma; (3) Punkt. Ali läuft, um den Ball zu holen. | (1) leer; (2) Komma; (3) leer. Ali läuft, um den Ball zu holen
@@ -182,7 +182,7 @@ Nr. | Satz | Lösung | F7
   - ✓ Jonas verspricht pünktlich zu kommen. – Nach „versprechen“ darf das Komma fehlen.
   - ✓ Jonas verspricht, pünktlich zu kommen. – Das freiwillige Komma darf auch stehen.
   - ✗ Die Katze scheint, den Vogel zu sehen. – Nach „scheinen“ steht kein Komma.
-  - ✗ Ida plant am Abend zu kochen. – „planen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht.
+  - ✗ Ida hofft am Abend zu gewinnen. – „hoffen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht.
 - Lösung: Jonas verspricht pünktlich zu kommen.; Jonas verspricht, pünktlich zu kommen.
 - Erklärung: Frag beim Verb nach. Nur bei wenigen darfst du wählen.
 - Link: [../?via=tutor#beides-richtig](../?via=tutor#beides-richtig)
@@ -223,7 +223,7 @@ Nr. | Satz | Lösung | F7
 1 | Jonas (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Jonas probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Jonas probiert einen Handstand zu machen
 2 | Oma (1) / will (2) / nichts weiter (3) / außer in Ruhe zu lesen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Oma will nichts weiter, außer in Ruhe zu lesen. | (1) leer; (2) leer; (3) Komma; (4) leer. Oma will nichts weiter, außer in Ruhe zu lesen
 3 | Noah (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Noah probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Noah probiert einen Handstand zu machen
-4 | Ayla (1) / plant (2) / am Samstag Kuchen zu backen (3) | (1) leer; (2) Komma; (3) Punkt. Ayla plant, am Samstag Kuchen zu backen. | (1) leer; (2) Komma; (3) leer. Ayla plant, am Samstag Kuchen zu backen
+4 | Ayla (1) / hofft (2) / am Samstag Kuchen backen zu dürfen (3) | (1) leer; (2) Komma; (3) Punkt. Ayla hofft, am Samstag Kuchen backen zu dürfen. | (1) leer; (2) Komma; (3) leer. Ayla hofft, am Samstag Kuchen backen zu dürfen
 5 | Tom (1) / scheint (2) / das Rätsel zu kennen (3) | (1) leer; (2) leer; (3) Punkt. Tom scheint das Rätsel zu kennen. | (1) leer; (2) leer; (3) leer. Tom scheint das Rätsel zu kennen
 6 | Ali (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Ali versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Ali versucht das Fahrrad zu reparieren
 7 | Der Trainer (1) / rät (2) / der Mannschaft (3) / früher schlafen zu gehen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Der Trainer rät der Mannschaft, früher schlafen zu gehen. | (1) leer; (2) leer; (3) Komma; (4) leer. Der Trainer rät der Mannschaft, früher schlafen zu gehen
@@ -232,11 +232,11 @@ Nr. | Satz | Lösung | F7
 10 | Der Nachbar (1) / scheint (2) / nichts zu hören (3) | (1) leer; (2) leer; (3) Punkt. Der Nachbar scheint nichts zu hören. | (1) leer; (2) leer; (3) leer. Der Nachbar scheint nichts zu hören
 11 | Die Mutter (1) / verbietet (2) / dem Kind (3) / allein zum See zu gehen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Die Mutter verbietet dem Kind, allein zum See zu gehen. | (1) leer; (2) leer; (3) Komma; (4) leer. Die Mutter verbietet dem Kind, allein zum See zu gehen
 12 | Der Hund (1) / scheint (2) / tief zu schlafen (3) | (1) leer; (2) leer; (3) Punkt. Der Hund scheint tief zu schlafen. | (1) leer; (2) leer; (3) leer. Der Hund scheint tief zu schlafen
-13 | Jonas (1) / plant (2) / am Samstag Kuchen zu backen (3) | (1) leer; (2) Komma; (3) Punkt. Jonas plant, am Samstag Kuchen zu backen. | (1) leer; (2) Komma; (3) leer. Jonas plant, am Samstag Kuchen zu backen
+13 | Jonas (1) / hofft (2) / am Samstag Kuchen backen zu dürfen (3) | (1) leer; (2) Komma; (3) Punkt. Jonas hofft, am Samstag Kuchen backen zu dürfen. | (1) leer; (2) Komma; (3) leer. Jonas hofft, am Samstag Kuchen backen zu dürfen
 14 | Emma (1) / scheint (2) / das Rätsel zu kennen (3) | (1) leer; (2) leer; (3) Punkt. Emma scheint das Rätsel zu kennen. | (1) leer; (2) leer; (3) leer. Emma scheint das Rätsel zu kennen
 15 | Ali (1) / verspricht (2) / pünktlich zu kommen (3) | (1) leer; (2) leer; (3) Punkt. Ali verspricht pünktlich zu kommen. | (1) leer; (2) leer; (3) leer. Ali verspricht pünktlich zu kommen
 16 | Der Junge (1) / übt (2) / jeden Tag (3) / um Tuba zu spielen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Der Junge übt jeden Tag, um Tuba zu spielen. | (1) leer; (2) leer; (3) Komma; (4) leer. Der Junge übt jeden Tag, um Tuba zu spielen
-17 | Ali (1) / plant (2) / am Samstag Kuchen zu backen (3) | (1) leer; (2) Komma; (3) Punkt. Ali plant, am Samstag Kuchen zu backen. | (1) leer; (2) Komma; (3) leer. Ali plant, am Samstag Kuchen zu backen
+17 | Ali (1) / hofft (2) / am Samstag Kuchen backen zu dürfen (3) | (1) leer; (2) Komma; (3) Punkt. Ali hofft, am Samstag Kuchen backen zu dürfen. | (1) leer; (2) Komma; (3) leer. Ali hofft, am Samstag Kuchen backen zu dürfen
 18 | Das Regal (1) / droht (2) / gleich umzukippen (3) | (1) leer; (2) leer; (3) Punkt. Das Regal droht gleich umzukippen. | (1) leer; (2) leer; (3) leer. Das Regal droht gleich umzukippen
 19 | Emma (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Emma versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Emma versucht das Fahrrad zu reparieren
 20 | Der Kühlschrank (1) / scheint (2) / vom Urlaub zu träumen (3) | (1) leer; (2) leer; (3) Punkt. Der Kühlschrank scheint vom Urlaub zu träumen. | (1) leer; (2) leer; (3) leer. Der Kühlschrank scheint vom Urlaub zu träumen
@@ -266,7 +266,7 @@ Nr. | Satz | Lösung | F7
 44 | Ayla (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Ayla versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Ayla versucht das Fahrrad zu reparieren
 45 | Der Kaktus (1) / versucht (2) / heimlich Rad zu fahren (3) | (1) leer; (2) leer; (3) Punkt. Der Kaktus versucht heimlich Rad zu fahren. | (1) leer; (2) leer; (3) leer. Der Kaktus versucht heimlich Rad zu fahren
 46 | Ben (1) / wagt (2) / vom Dreier zu springen (3) | (1) leer; (2) leer; (3) Punkt. Ben wagt vom Dreier zu springen. | (1) leer; (2) leer; (3) leer. Ben wagt vom Dreier zu springen
-47 | Tom (1) / plant (2) / am Samstag Kuchen zu backen (3) | (1) leer; (2) Komma; (3) Punkt. Tom plant, am Samstag Kuchen zu backen. | (1) leer; (2) Komma; (3) leer. Tom plant, am Samstag Kuchen zu backen
+47 | Tom (1) / hofft (2) / am Samstag Kuchen backen zu dürfen (3) | (1) leer; (2) Komma; (3) Punkt. Tom hofft, am Samstag Kuchen backen zu dürfen. | (1) leer; (2) Komma; (3) leer. Tom hofft, am Samstag Kuchen backen zu dürfen
 48 | Um rechtzeitig anzukommen (1) / fährt (2) / Emma (3) / früh los (4) | (1) Komma; (2) leer; (3) leer; (4) Punkt. Um rechtzeitig anzukommen, fährt Emma früh los. | (1) Komma; (2) leer; (3) leer; (4) leer. Um rechtzeitig anzukommen, fährt Emma früh los
 49 | Ayla (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Ayla probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Ayla probiert einen Handstand zu machen
 50 | Ben (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Ben probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Ben probiert einen Handstand zu machen
@@ -277,7 +277,7 @@ Nr. | Satz | Lösung | F7
 55 | Emma (1) / wagt (2) / vom Dreier zu springen (3) | (1) leer; (2) leer; (3) Punkt. Emma wagt vom Dreier zu springen. | (1) leer; (2) leer; (3) leer. Emma wagt vom Dreier zu springen
 56 | Mia (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Mia versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Mia versucht das Fahrrad zu reparieren
 57 | Sara (1) / hofft (2) / das Turnier zu gewinnen (3) | (1) leer; (2) Komma; (3) Punkt. Sara hofft, das Turnier zu gewinnen. | (1) leer; (2) Komma; (3) leer. Sara hofft, das Turnier zu gewinnen
-58 | Mia (1) / plant (2) / am Samstag Kuchen zu backen (3) | (1) leer; (2) Komma; (3) Punkt. Mia plant, am Samstag Kuchen zu backen. | (1) leer; (2) Komma; (3) leer. Mia plant, am Samstag Kuchen zu backen
+58 | Mia (1) / hofft (2) / am Samstag Kuchen backen zu dürfen (3) | (1) leer; (2) Komma; (3) Punkt. Mia hofft, am Samstag Kuchen backen zu dürfen. | (1) leer; (2) Komma; (3) leer. Mia hofft, am Samstag Kuchen backen zu dürfen
 59 | Tom (1) / wagt (2) / vom Dreier zu springen (3) | (1) leer; (2) leer; (3) Punkt. Tom wagt vom Dreier zu springen. | (1) leer; (2) leer; (3) leer. Tom wagt vom Dreier zu springen
 60 | Emma (1) / bittet (2) / die Lehrerin (3) / das Fenster zu öffnen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Emma bittet die Lehrerin, das Fenster zu öffnen. | (1) leer; (2) leer; (3) Komma; (4) leer. Emma bittet die Lehrerin, das Fenster zu öffnen
 61 | Ali (1) / läuft (2) / um den Ball zu holen (3) | (1) leer; (2) Komma; (3) Punkt. Ali läuft, um den Ball zu holen. | (1) leer; (2) Komma; (3) leer. Ali läuft, um den Ball zu holen

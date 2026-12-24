@@ -175,13 +175,13 @@ Nr. | Text | Lösung | F1
 
 - Aufgabe: Ordne jedem Ausdruck das Signal zu, das das Wort zum Kern macht.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: vom Warten – Artikel im Wort „vom“; sein Schnarchen – Pronomen; nichts Neues – Mengenwort; lautes Singen – Adjektiv davor
-- Erklärung: Alle vier Signale zeigen auf das Wort dahinter. Darum ist es der Kern und wird großgeschrieben.
+- Lösung: vom Warten – versteckter Artikel; sein Schnarchen – Pronomen; nichts Neues – Mengenwort; lautes Singen – Adjektiv davor; vor Lachen – Präposition
+- Erklärung: Alle Signale zeigen auf das Wort dahinter. Darum ist es der Kern und wird großgeschrieben.
 - Link: [../?via=tutor#signal-zuordnen](../?via=tutor#signal-zuordnen)
 
 ### Aufgabe welche-gross
 
-- Aufgabe: In welchen Sätzen ist das Wort in Klammern richtig geschrieben?
+- Aufgabe: In welchen Sätzen ist das Wort, das in Klammern steht, im Satz richtig geschrieben?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zum Schwimmen gehe ich gern. (Schwimmen) – „Zum“ ist „zu dem“, also ein Signal.
