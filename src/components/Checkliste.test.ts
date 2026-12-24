@@ -66,50 +66,55 @@ test.each([
   [0, ["satzende-leicht", "satzende"]],
   [1, ["ein-alle", "rede-arten", "zs-gefuege", "reihe-wort"]],
   [2, ["grp-alle", "ein-alle", "rede-arten", "zs-gefuege"]],
-])("pruefen bis Kapitel %i: 500 Seeds", (kapitel, plaene) => {
-  const d = props(kapitel, plaene);
-  for (let seed = 1; seed <= 500; seed++) {
-    const task = generate(seed, d);
-    expect(generate(seed, d)).toEqual(task);
-    expect(task.saetze.length).toBe(4);
-    expect(task.maengel.length).toBeGreaterThanOrEqual(1);
-    expect(task.maengel.length).toBeLessThanOrEqual(3);
-    // Jeder Mangel gehört zu einer geprüften Frage; zwei Mängel liegen nie in derselben Lücke
-    for (const m of task.maengel) expect(task.fragen.some((f) => f.id === m.frage)).toBe(true);
-    expect(new Set(task.maengel.map((m) => `${m.satz}.${m.luecke}`)).size).toBe(task.maengel.length);
-    expect(check(task, solution(task))).toBe(true);
-    expect(check(task, wrong(task))).toBe(false);
-    expect(check(task, undefined)).toBe(false);
-    expect(reason(task, solution(task), d)).toBeUndefined();
-    const r = reason(task, wrong(task), d);
-    fertig(r);
-    // Stimmt das Urteil, aber nicht die Stelle: eigene Meldung
-    const a = solution(task);
-    const f = task.fragen.find((x) => task.maengel.some((m) => m.frage === x.id));
-    if (f) {
-      const richtig = task.maengel.filter((m) => m.frage === f.id).map((m) => m.satz);
-      const andere = [1, 2, 3, 4].find((s) => !richtig.includes(s));
-      if (andere) {
-        a[f.id] = { urteil: "nicht-erfuellt", stelle: andere };
-        expect(check(task, a)).toBe(false);
-        fertig(reason(task, a, d));
+])(
+  "pruefen bis Kapitel %i: 500 Seeds",
+  (kapitel, plaene) => {
+    const d = props(kapitel, plaene);
+    for (let seed = 1; seed <= 500; seed++) {
+      const task = generate(seed, d);
+      expect(generate(seed, d)).toEqual(task);
+      expect(task.saetze.length).toBe(4);
+      expect(task.maengel.length).toBeGreaterThanOrEqual(1);
+      expect(task.maengel.length).toBeLessThanOrEqual(3);
+      // Jeder Mangel gehört zu einer geprüften Frage; zwei Mängel liegen nie in derselben Lücke
+      for (const m of task.maengel) expect(task.fragen.some((f) => f.id === m.frage)).toBe(true);
+      expect(new Set(task.maengel.map((m) => `${m.satz}.${m.luecke}`)).size).toBe(task.maengel.length);
+      expect(check(task, solution(task))).toBe(true);
+      expect(check(task, wrong(task))).toBe(false);
+      expect(check(task, undefined)).toBe(false);
+      expect(reason(task, solution(task), d)).toBeUndefined();
+      const r = reason(task, wrong(task), d);
+      fertig(r);
+      // Stimmt das Urteil, aber nicht die Stelle: eigene Meldung
+      const a = solution(task);
+      const f = task.fragen.find((x) => task.maengel.some((m) => m.frage === x.id));
+      if (f) {
+        const richtig = task.maengel.filter((m) => m.frage === f.id).map((m) => m.satz);
+        const andere = [1, 2, 3, 4].find((s) => !richtig.includes(s));
+        if (andere) {
+          a[f.id] = { urteil: "nicht-erfuellt", stelle: andere };
+          expect(check(task, a)).toBe(false);
+          fertig(reason(task, a, d));
+        }
       }
+      // Aus Vorsicht „nicht erfüllt“ bei einer erfüllten Frage ist falsch
+      const g = task.fragen.find((x) => !task.maengel.some((m) => m.frage === x.id));
+      if (g) {
+        const b = solution(task);
+        b[g.id] = { urteil: "nicht-erfuellt", stelle: 1 };
+        expect(check(task, b)).toBe(false);
+        fertig(reason(task, b, d));
+      }
+      const m = mistakes(task, d);
+      expect(m.length).toBe(about.mistakes.length);
+      for (const a of m) if (a) expect(check(task, a)).toBe(false);
+      fertig(describe(task, d, "de").task);
+      fertig(describe(task, d, "de").solution);
+      fertig(show(solution(task), task, d, "de"));
     }
-    // Aus Vorsicht „nicht erfüllt“ bei einer erfüllten Frage ist falsch
-    const g = task.fragen.find((x) => !task.maengel.some((m) => m.frage === x.id));
-    if (g) {
-      const b = solution(task);
-      b[g.id] = { urteil: "nicht-erfuellt", stelle: 1 };
-      expect(check(task, b)).toBe(false);
-      fertig(reason(task, b, d));
-    }
-    const m = mistakes(task, d);
-    expect(m.length).toBe(about.mistakes.length);
-    for (const a of m) if (a) expect(check(task, a)).toBe(false);
-    fertig(describe(task, d, "de").task);
-    fertig(describe(task, d, "de").solution);
-    fertig(show(solution(task), task, d, "de"));
-  }
-  fertig(unanswered(d));
-  expect(about.mistakes.length).toBe(3);
-});
+    fertig(unanswered(d));
+    expect(about.mistakes.length).toBe(3);
+    // 500 Texte zu je vier Sätzen; absurde Sätze werden neu gebaut, das braucht auf dem CI-Rechner über 5 s.
+  },
+  30_000,
+);
