@@ -32,6 +32,7 @@ Kinder lösen schwierige Fälle, indem sie den Bau ansehen: Sie setzen Kommas be
 - Strang-App `deutsch/schreiben`, Format 2, nur Deutsch.
 - Auftrag: lernapps/apps#1493; Regeln des Epics lernapps/apps#488 gehen vor. Der Orchestrator beantwortet fachliche und didaktische Fragen.
 - Branch `work` (Auftrag), auch für den Vorschau-PR.
+- `scope` in `app.yaml` und auf jeder Seite: nötig für die offenen Aufgaben.
 
 ## Notes
 
@@ -190,19 +191,19 @@ Einstieg je Seite eine Aufgabe vor der Regel; Kapitelende mit Rückblick. Keine 
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Kap. 1 Seite Apposition bauen (Musterseite): Komponenten SatzKarten kopieren, SatzbaukastenEinschub mit Apposition, Tests. Zeigt Einstieg, Regel, Übungen.
+- [x] Kap. 1 Seite Apposition bauen (Musterseite): Komponenten SatzKarten kopieren, SatzbaukastenEinschub mit Apposition, Tests. Zeigt Einstieg, Regel, Übungen.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kap. 1: Wiederholung, Erläuterung, enge Apposition/Fehlertext/Checkliste, offene Aufgabe.

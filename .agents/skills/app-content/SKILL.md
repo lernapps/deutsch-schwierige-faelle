@@ -5,59 +5,75 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Strang-App `deutsch/schreiben`, Lernlandkarte, keine Lehrpläne gelesen. Auftrag: lernapps/apps#1493, Regeln des Epics
+lernapps/apps#488 (gehen vor). Maßgeblich für jede Schreibung und jedes Komma: Amtliches Regelwerk 2024 samt
+Wörterverzeichnis. Jede zulässige Variante gilt als richtig. Keine Klassenstufe in Texten, Repo oder README.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Je ein Kapitel. Gebaut ist bisher nur die Seite `src/einschuebe/apposition.yaml`; alles andere ist geplant.
+
+- `komma-apposition` (Kap. `einschuebe`): Ich kann Appositionen und nachgestellte Erläuterungen mit Kommas abtrennen.
+  Seite `apposition` (Übungen `einstieg-satz`, `weglassprobe`, `welche-richtig`, `gemischt`, `zweiter-zaun`).
+  Geplant: Wiederholung Attribut, Erläuterung, enge Apposition und Text prüfen.
+- `komma-infinitiv-partizip` (Kap. `gruppen`, geplant): Ich kann bei Infinitiv- und Partizipgruppen Pflicht- und
+  Kann-Komma unterscheiden.
+- `nominalisierung-grossschreiben` (Kap. `nominalisierung`, geplant): Ich kann nominalisierte Wörter erkennen und
+  großschreiben.
+- `getrennt-und-zusammen` (Kap. `getrennt-zusammen`, geplant): Ich kann entscheiden, ob ich getrennt oder zusammen
+  schreibe.
+- `fremdwoerter-schreiben` (Kap. `fremdwoerter`, geplant): Ich kann Fremdwörter schreiben und nachschlagen.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Kapitel: Wiederholungsseite (`recap: deutsch/<vorwissen>`, nennt das Vorwissen, höchstens zwei Übungen), dann Seiten
+von leicht zu schwer, am Ende `open-task` mit Punkten und Musterlösung. Seite: Abschnitte `einstieg` (Aufgabe vor der
+Regel), `regel` (Text, Bild, Tabelle, Definitionen, Beispiel „Der typische Fehler“), `uebung` (leicht zu schwer).
+Jede Seite hat `scope`.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+„du“, kurze Sätze. KMK-Begriffe (Nomen, Verb, Adjektiv, Satzglied, Attribut). Apposition = Attribut aus Nomen und
+Begleitern hinter seinem Bezugswort, Teil desselben Satzglieds, nie „eigenes Satzglied“. „Einschub“, „Zaun“ (Bild für
+das Komma), „gebeugtes Verb“, „Weglassprobe“. Kein „Pfosten“ im Seitentext. Jedes Fachwort beim ersten Vorkommen
+erklärt, dazu ein `definition`-Block.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Zeichen setzen: `vue-component` `SatzKarten`, `modus: zeichen`, `plaene` aus `src/data/bauplaene.yaml`; Beispiel
+  `apposition.yaml`, `gemischt`. Sätze aus `rahmen.yaml`, `bezuege.yaml`, `erlaeuterungen.yaml`, `nachbarn.yaml`,
+  gebaut in `src/components/SatzbaukastenEinschub.ts` (Fälle stehen ausgeschrieben, der Generator beugt nichts).
+  Meldungen in `meldungen.yaml`.
+- Feste Frage (`single-choice`, `multiple-choice`): verlangt Vergleichen oder Deuten, z. B. `zweiter-zaun` (wie viele
+  Personen?). Gleich viele Optionen, Ablenker aus demselben Satz, richtige Position wechselt, `info` sagt warum.
+- Geplant: `Schreibweise` (antippen, wahl), `Fehlertext`, `Checkliste`, `open-task`.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Eigene SVG (CC0), `src/images/einschub-zaun.svg`: Sätze als Karten, gebeugtes Verb dick umrandet, Einschub
+gestrichelt, Zaun = oranger Doppelstrich mit Komma darunter. `alt` beschreibt das Bild, `caption` erklärt die Zeichen.
+Unten Platz lassen: Die Lizenzmarke liegt rechts unten über dem Bild.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Amtliches Regelwerk 2024, https://www.rechtschreibrat.com/media/dummy_files/rfdr_amtliches-regelwerk_2024.pdf:
+§ 72 (Zusätze, Eigennamen, nachgestellte Erläuterungen), § 73 (Infinitivgruppen), §§ 57-58 (Groß/klein), §§ 33-35
+(getrennt/zusammen), §§ 20-21 und Wörterverzeichnis (Fremdwörter). Jedes Listenwort dort nachschlagen.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten; Kapitel in `src/app.yaml` eintragen.
+2. Baupläne in `bauplaene.yaml`, Wörter und Sätze in `src/data/`; jede Datei muss als Prop genutzt werden.
+3. Übungen nach den Mustern oben; `examples` mit `seed` (Lösung per Test ausrechnen).
+4. `npx vp check --fix`, `npm run build`, `npx vp test run`, `npx --no -- lernapps check`, Screenshots ansehen.
+5. Diese Datei nachführen, committen.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Person mit Apposition am Satzanfang ist auch als Anrede richtig („Frau Demir, unsere Lehrerin kommt“): Rahmen so
+  bauen, dass etwas davor steht.
+- Titel oder Anrede und Name (§ 72 E2) sind eine Einheit: nicht jede Apposition bekommt Kommas, das gehört auf die Seite.
+- Eine Übung, bei der beide Kommas schon dastehen oder das Beispiel wiederholt wird, ist trivial.
+- Marken wie „Einschub“ erst bei richtiger Lösung zeigen.
