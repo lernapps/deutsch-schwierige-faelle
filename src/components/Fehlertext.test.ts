@@ -16,6 +16,7 @@ import rahmen from "../data/rahmen.yaml?raw";
 import gegensaetze from "../data/gegensaetze.yaml?raw";
 import redeverben from "../data/redeverben.yaml?raw";
 import satzpaare from "../data/satzpaare.yaml?raw";
+import schreibfaelle from "../data/schreibfaelle.yaml?raw";
 import konjunktionen from "../data/konjunktionen.yaml?raw";
 import meldungen from "../data/meldungen.yaml?raw";
 import nomen from "../data/nomen.yaml?raw";
@@ -90,4 +91,22 @@ test.each([
     expect(reason(task, solution(task), d)).toBeUndefined();
   }
   expect(about.mistakes.length).toBe(3);
+});
+
+test.each([3])("Quelle schreibung, Kapitel %i: Groß/klein zählt, richtige Stellen erklärt", (kapitel) => {
+  const d = { ...basis, quelle: "schreibung", kapitel, schreibfaelle: parse(schreibfaelle) } as unknown as Props;
+  for (let seed = 1; seed <= 200; seed++) {
+    const task = generate(seed, d);
+    const ort = `#${seed}: ${textVon(task)}`;
+    expect(task.stellen.length, ort).toBeGreaterThanOrEqual(1);
+    expect(check(task, solution(task)), ort).toBe(true);
+    expect(check(task, wrong(task)), ort).toBe(false);
+    fertig(reason(task, wrong(task), d));
+    const s = task.stellen[0]!;
+    const falsch = solution(task).map((a) => (a.wort === s.wort ? { ...a, text: a.text.toUpperCase() } : a));
+    expect(check(task, falsch), ort).toBe(false);
+    fertig(reason(task, falsch, d));
+    const frei = task.woerter.findIndex((w, i) => w.begruendung && !task.stellen.some((x) => x.wort === i));
+    if (frei >= 0) fertig(reason(task, [...solution(task), { wort: frei, text: "x" }], d));
+  }
 });

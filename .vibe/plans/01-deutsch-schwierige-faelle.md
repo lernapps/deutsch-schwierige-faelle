@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: deutsch-schwierige-faelle, first version
@@ -208,7 +208,7 @@ Einstieg je Seite eine Aufgabe vor der Regel; Kapitelende mit Rückblick. Keine 
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, der Rest folgt diesem Muster, nach zwei Korrekturen: die Frage zu den gedankten Personen eindeutig machen; in Einleitung und Regel alltägliche Beispiele, Absurdes nur ab und zu in generierten Übungen.
 - [x] Kap. 1: Wiederholung, Erläuterung, enge Apposition/Fehlertext/Checkliste, offene Aufgabe.
-- [ ] Kap. 2: Infinitiv- und Partizipgruppen mit Pflicht- und Kann-Komma, offene Aufgabe.
+- [x] Kap. 2: Infinitiv- und Partizipgruppen mit Pflicht- und Kann-Komma, offene Aufgabe.
 - [ ] Kap. 3: Schreibweise antippen, Signalwörter, Fallen, Fehlertext mit Groß/klein, offene Aufgabe.
 - [ ] Kap. 4: Verbindungsliste am Wörterverzeichnis geprüft, Schreibweise wahl, Fehlertext, offene Aufgabe.
 - [ ] Kap. 5: Fremdwortliste geprüft, Bausteine, Varianten, Woerterbuchseite, offene Aufgabe.

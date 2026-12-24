@@ -4,9 +4,14 @@
 // E04 nicht hat). check, reason und die Anzeige sind unverändert. Eine „Form“ ist hier das Wort samt Zeichen dahinter.
 import { type Frage, type MangelArt, textMitMaengeln } from "./Checkliste.ts";
 import { type Vorrat } from "./SatzbaukastenZeichen.ts";
+import { zufall } from "./Satzbaukasten.ts";
+import { type Fall } from "./Schreibweise.ts";
 import { type Daten, text } from "./Wortarten.ts";
 
 export interface Props extends Daten, Vorrat {
+  /** E18, Quelle schreibung. */
+  schreibfaelle?: Fall[] | undefined;
+  kapitel?: number | undefined;
   /** Woher der Text kommt: zeichen (E04). */
   quelle: string;
   /** Wie viele Sätze der Text hat (3 bis 5). */
@@ -19,7 +24,14 @@ export interface Props extends Daten, Vorrat {
 }
 /** Ein Wort des Textes mit dem Zeichen dahinter; `satz` zählt ab 1. */
 /** `begruendung` (E18): Meldung, wenn das Kind eine richtige Stelle antippt, die nach einem Fehler aussieht. */
-export type Wort = { text: string; zeichen: string; satz: number; antippbar: boolean; begruendung?: string };
+export type Wort = {
+  text: string;
+  zeichen: string;
+  satz: number;
+  antippbar: boolean;
+  begruendung?: string;
+  warum?: string;
+};
 /** Eine falsche Stelle: das Wort, die richtigen Formen, die Angaben für die Meldung. */
 export type Stelle = { wort: number; richtig: string[]; satz: number; grund: Record<string, string> };
 export interface Task {
@@ -28,11 +40,15 @@ export interface Task {
   stellen: Stelle[];
   /** Platzhalter für die Meldungen, die für den ganzen Text gelten. */
   werte: Record<string, string>;
+  /** E18: Groß- und Kleinschreibung zählt (Quelle schreibung). */
+  genau?: boolean;
 }
 /** Die Antwort: die angetippten Wörter mit der geschriebenen Form. */
 export type Answer = { wort: number; text: string }[];
 
 const norm = (s: string) => s.trim().replace(/\s+/g, " ");
+const gleich = (task: Task, a: string, b: string) =>
+  task.genau ? norm(a) === norm(b) : norm(a).toLowerCase() === norm(b).toLowerCase();
 
 /** E18: Welche richtige Stelle wie ein Fehler aussehen kann. */
 function grundFuer(art: string, darf: string[]): string | undefined {
@@ -76,7 +92,57 @@ function zeichenText(seed: number, d: Props): Task {
   return { auftrag: text(d, "fehlertext.auftrag.zeichen"), woerter, stellen, werte: {} };
 }
 
+// ---------- E18: Quelle schreibung ----------
+/** Vier Sätze mit je einer markierten Schreibung; ein bis drei davon sind falsch. Die Stelle ist ein Wortknopf. */
+function schreibungText(seed: number, d: Props): Task {
+  const z = zufall(seed * 6007 + 29);
+  z.zahl();
+  const alle = (d.schreibfaelle ?? []).filter((f) => f.kapitel === d.kapitel);
+  const faelle: Fall[] = [];
+  while (faelle.length < Math.min(4, alle.length)) {
+    const f = z.wahl(alle.filter((x) => !faelle.includes(x)));
+    faelle.push(f);
+  }
+  const falsch = new Set<number>();
+  const wieviele = 1 + z.ganz(3);
+  while (falsch.size < wieviele) falsch.add(z.ganz(faelle.length));
+  const woerter: Wort[] = [];
+  const stellen: Stelle[] = [];
+  faelle.forEach((f, si) => {
+    const m = /^(.*)\{([^}]+)\}(.*)$/.exec(f.satz);
+    if (!m) throw new Error(`${f.id}: ${f.satz}`);
+    const [, vor, inner, nach] = m as unknown as string[];
+    const [r, ...andere] = (inner ?? "").split("|");
+    const richtig = (r ?? "").split("/");
+    const zeigt = falsch.has(si) ? z.wahl(andere) : z.wahl(richtig);
+    const anfang = (vor ?? "").split(" ").filter(Boolean);
+    const rest = (nach ?? "").split(" ").filter(Boolean);
+    const punkt = /[.!?]$/.exec(rest.at(-1) ?? nach ?? "")?.[0] ?? "";
+    if (rest.length > 0) rest[rest.length - 1] = (rest.at(-1) as string).replace(/[.!?]$/, "");
+    const einzeln = (w: string) =>
+      woerter.push({ text: w, zeichen: "", satz: si + 1, antippbar: true, warum: f.warum });
+    anfang.forEach(einzeln);
+    const direkt = (nach ?? "").startsWith(".") || (nach ?? "").startsWith(",");
+    woerter.push({
+      text: zeigt,
+      zeichen: "",
+      satz: si + 1,
+      antippbar: true,
+      warum: f.warum,
+      ...(falsch.has(si) ? {} : { begruendung: "fehlertext.schreibung.richtig" }),
+    });
+    const stelle = woerter.length - 1;
+    const nachZeichen = direkt ? rest.shift() : undefined;
+    if (nachZeichen !== undefined) (woerter[stelle] as Wort).zeichen = nachZeichen;
+    rest.filter((w) => w !== "").forEach(einzeln);
+    (woerter.at(-1) as Wort).zeichen += punkt;
+    if (falsch.has(si)) stellen.push({ wort: stelle, richtig, satz: si + 1, grund: { warum: f.warum } });
+  });
+  return { auftrag: text(d, "fehlertext.auftrag.schreibung"), woerter, stellen, werte: {}, genau: true };
+}
+
 export function generate(seed: number, d: Props): Task {
+  if (d.quelle === "schreibung") return schreibungText(seed, d);
   if (d.quelle === "zeichen") return zeichenText(seed, d);
   throw new Error(`Fehlertext: unbekannte Quelle ${d.quelle}`);
 }
@@ -86,7 +152,7 @@ export function check(task: Task, answer: Answer | undefined): boolean {
   if (!answer || answer.length !== task.stellen.length) return false;
   return task.stellen.every((s) => {
     const a = answer.find((x) => x.wort === s.wort);
-    return !!a && s.richtig.some((r) => norm(r).toLowerCase() === norm(a.text).toLowerCase());
+    return !!a && s.richtig.some((r) => gleich(task, r, a.text));
   });
 }
 export function solution(task: Task): Answer {
@@ -108,6 +174,7 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     if (!task.stellen.some((s) => s.wort === a.wort)) {
       const w = task.woerter[a.wort];
       return text(props, w?.begruendung ?? "fehlertext.richtig", {
+        warum: w?.warum ?? "",
         ...task.werte,
         satz: String(w?.satz ?? ""),
         wort: w?.text ?? "",
@@ -118,14 +185,14 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     const a = answer.find((x) => x.wort === s.wort);
     if (!a) continue;
     if (!norm(a.text))
-      return text(props, "fehlertext.leer", {
+      return text(props, task.genau ? "fehlertext.schreibung.leer" : "fehlertext.leer", {
         ...task.werte,
         ...s.grund,
         satz: String(s.satz),
         wort: task.woerter[s.wort]?.text ?? "",
       });
-    if (!s.richtig.some((r) => norm(r).toLowerCase() === norm(a.text).toLowerCase()))
-      return text(props, "fehlertext.form", {
+    if (!s.richtig.some((r) => gleich(task, r, a.text)))
+      return text(props, task.genau ? "fehlertext.schreibung.form" : "fehlertext.form", {
         ...task.werte,
         ...s.grund,
         satz: String(s.satz),
@@ -134,7 +201,8 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
       });
   }
   const fehlen = task.stellen.filter((s) => !answer.some((a) => a.wort === s.wort)).length;
-  return text(props, fehlen === 1 ? "fehlertext.fehlt.eine" : "fehlertext.fehlt", {
+  const vor = task.genau ? "fehlertext.schreibung.fehlt" : "fehlertext.fehlt";
+  return text(props, fehlen === 1 ? `${vor}.eine` : vor, {
     ...task.werte,
     anzahl: String(fehlen),
   });
@@ -163,9 +231,10 @@ export function describe(task: Task, props: Props, _lang: string): { task: strin
 }
 export const about = {
   task: "Ein kurzer Text aus Sätzen. Bei ein bis drei Wörtern fehlt das Zeichen dahinter, oder es steht eines zu viel. Das Kind tippt die Wörter an, bei denen etwas nicht stimmt, schreibt zu jedem das Wort mit dem richtigen Zeichen und drückt „Prüfen“.",
-  answer: "Die angetippten Wörter, zu jedem eine geschriebene Form.",
+  answer:
+    "Die angetippten Wörter, zu jedem eine geschriebene Form. Bei der Quelle schreibung zählt auch Groß- und Kleinschreibung.",
   correct:
-    "Richtig, wenn genau die Stellen mit falschem Zeichen angetippt sind und jedes Wort mit dem richtigen Zeichen geschrieben ist (Groß- und Kleinschreibung zählt nicht).",
+    "Richtig, wenn genau die Stellen mit falschem Zeichen angetippt sind und jedes Wort mit dem richtigen Zeichen geschrieben ist (Groß- und Kleinschreibung zählt nur bei Schreibfehlern).",
   mistakes: [
     "Die falsche Stelle gefunden, aber das Wort ohne Änderung abgeschrieben.",
     "Ein Wort angetippt, hinter dem das Zeichen schon richtig steht.",

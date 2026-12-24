@@ -9,18 +9,18 @@ import { computed, nextTick, ref, useId, watch } from "vue";
 import { generate, type Answer } from "./Fehlertext.ts";
 
 const props = defineProps<{
-  /** Woher der Text kommt: zeichen. @verbatim */
+  /** Woher der Text kommt: zeichen oder schreibung. @verbatim */
   quelle: string;
   /** Wie viele Sätze (3 bis 5). */
   saetze?: number;
   /** Die ids der Baupläne, aus denen die Sätze kommen. @verbatim */
-  plaene: string[];
+  plaene?: string[];
   /** Die Fragen der Komma-Checkliste (src/data/checkfragen.yaml). */
-  fragen: { id: string; nr: number; text: string; kapitel: number; hinweis: string }[];
+  fragen?: { id: string; nr: number; text: string; kapitel: number; hinweis: string }[];
   /** Welche Lücken einen Mangel zu welcher Frage bilden (src/data/checkmaengel.yaml). */
-  maengel: { art: string; frage: string; wie: string }[];
+  maengel?: { art: string; frage: string; wie: string }[];
   /** Es werden nur Mängel zu Fragen bis zu diesem Kapitel gebaut. */
-  bisKapitel: number;
+  bisKapitel?: number;
   /** Die Redeverben (src/data/redeverben.yaml). */
   redeverben?: { id: string; er: string; art: string[] }[];
   /** Sinnvolle Satzpaare (src/data/satzpaare.yaml). */
@@ -57,8 +57,8 @@ const props = defineProps<{
   /** Nominalgruppen ohne Komma (src/data/nachbarn.yaml). */
   nachbarn?: { id: string; art: string; vor: string[]; a: string; b: string; nach: string[]; absurd?: boolean }[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */
-  nomen: { id: string; grund: string; genus: string; plural?: string; genSg: string; obl?: string; gruppe: string }[];
-  verben: {
+  nomen?: { id: string; grund: string; genus: string; plural?: string; genSg: string; obl?: string; gruppe: string }[];
+  verben?: {
     id: string;
     inf: string;
     du?: string;
@@ -77,7 +77,7 @@ const props = defineProps<{
     trennbar?: string;
     imperativ?: string;
   }[];
-  adjektive: {
+  adjektive?: {
     id: string;
     grund: string;
     komp: string;
@@ -86,8 +86,8 @@ const props = defineProps<{
     attributiv?: boolean;
     gruppen: string[];
   }[];
-  adverbien: { id: string; wort: string; art: string; komp?: string; sup?: string; verwandt?: boolean }[];
-  praepositionen: {
+  adverbien?: { id: string; wort: string; art: string; komp?: string; sup?: string; verwandt?: boolean }[];
+  praepositionen?: {
     id: string;
     wort: string;
     fall: string;
@@ -95,8 +95,8 @@ const props = defineProps<{
     verschmilzt?: string[];
     plural?: boolean;
   }[];
-  konjunktionen: { id: string; wort: string; art: string; bedeutung: string; meiden?: boolean; braucht?: string }[];
-  bauplaene: {
+  konjunktionen?: { id: string; wort: string; art: string; bedeutung: string; meiden?: boolean; braucht?: string }[];
+  bauplaene?: {
     id: string;
     satzart: string;
     verbstellung: string;
@@ -139,6 +139,10 @@ const props = defineProps<{
       infinitiv?: number;
     }[];
   }[];
+  /** Fälle mit Lücke (src/data/schreibfaelle.yaml), für die Quelle schreibung. */
+  schreibfaelle?: { id: string; kapitel: number; satz: string; warum: string; absurd?: boolean }[];
+  /** Quelle schreibung: Kapitel der Fälle. */
+  kapitel?: number;
   /** Die Texte der App für Kinder (src/data/meldungen.yaml). */
   texte: { id: string; text: string }[];
   /** Die Aufgabennummer, die der Explainer gibt. */
@@ -148,7 +152,7 @@ const props = defineProps<{
 }>();
 const emit = defineEmits<{ answer: [Answer | undefined] }>();
 
-const task = computed(() => generate(props.seed, props));
+const task = computed(() => generate(props.seed, props as never));
 const id = useId();
 const wurzel = ref<HTMLElement | null>(null);
 const t = (key: string, werte: Record<string, string> = {}) =>

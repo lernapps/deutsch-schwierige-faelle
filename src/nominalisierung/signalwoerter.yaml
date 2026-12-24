@@ -1,0 +1,96 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Signalwörter vor dem Wort
+description: "Verben und Adjektive werden groß, wenn sie als Nomen gebraucht werden."
+competencies: [nominalisierung-grossschreiben]
+scope: |
+  Verben und Adjektive, die als Nomen gebraucht werden, schreibt man groß. Signale: Artikel (auch in beim, zum, vom, im),
+  Präposition, Pronomen, Adjektiv davor, Mengenwort wie etwas, nichts, alles, viel. Ohne Signal hilft die Artikelprobe.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Hier sind alle Wörter, die als Nomen gebraucht werden, klein geschrieben. Welche müssten groß sein? Tipp sie an.
+      - type: vue-component
+        id: einstieg-nomi
+        component: Schreibweise
+        props:
+          modus: antippen
+          nominalisierungen: { data: nominalisierungen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [3, 14], seed: 1 }
+          rejected:
+            - { answer: [14, 1], seed: 1 }
+  - type: section
+    id: regel
+    title: Der Kern der Nominalgruppe
+    blocks:
+      - type: text
+        text: |
+          „Das **Rennen** fällt ihm schwer.“ Hier ist „Rennen“ kein Verb mehr, das etwas tut, sondern der **Kern** einer
+          Nominalgruppe: Ein Begleiter („Das“) zeigt darauf. Ein Verb oder Adjektiv, das so als Nomen steht, heißt
+          **Nominalisierung**, und du schreibst es groß.
+      - type: table
+        caption: Welches Wort zeigt auf den Kern?
+        header: ["Signal", "Beispiel"]
+        rows:
+          - ["Artikel, auch beim, zum, vom", "beim Bügeln, zum Lesen"]
+          - ["Pronomen", "dieses Blau, sein Schnarchen"]
+          - ["Adjektiv davor", "lautes Singen"]
+          - ["Mengenwort", "etwas Neues, nichts Schlechtes, alles Gute"]
+          - ["Präposition", "vor Lachen"]
+      - type: definition
+        term: Nominalisierung
+        explanation: Eine Nominalisierung ist ein Verb oder Adjektiv, das als Nomen gebraucht wird und großgeschrieben wird.
+      - type: definition
+        term: Kern
+        explanation: Der Kern ist das wichtigste Wort einer Nominalgruppe. Begleiter und Adjektive gehören zu ihm.
+      - type: note
+        title: Ohne Signalwort
+        blocks:
+          - type: text
+            text: |
+              „Hier ist **Rauchen** verboten.“ Kein Signalwort, aber die Artikelprobe klappt: „Hier ist **das** Rauchen verboten.“
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Beim bügeln hilft Opa gern.“ In „beim“ steckt der Artikel („bei dem“). Richtig ist „Beim **Bügeln**“.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: signale-gemischt
+        component: Schreibweise
+        props:
+          modus: antippen
+          nominalisierungen: { data: nominalisierungen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [3, 14], seed: 1 }
+          rejected:
+            - { answer: [14, 1], seed: 1 }
+      - type: multiple-choice
+        id: welche-gross
+        text: In welchen Sätzen ist das unterstrichene Wort richtig großgeschrieben?
+        options:
+          - text: "Zum Schwimmen gehe ich gern. (Schwimmen)"
+            correct: true
+            info: „Zum“ ist „zu dem“, also ein Signal.
+          - text: "Sie kann gut Schwimmen. (Schwimmen)"
+            correct: false
+            info: Hier ist „schwimmen“ ein Verb nach „kann“.
+          - text: "Er hat viel Gutes getan. (Gutes)"
+            correct: true
+            info: Nach „viel“ steht das Adjektiv als Nomen.
+          - text: "Das Sofa ist sehr Bequem. (Bequem)"
+            correct: false
+            info: „bequem“ beschreibt das Sofa, es ist ein Adjektiv.
+        explanation: Frag, ob das Wort der Kern einer Nominalgruppe ist.

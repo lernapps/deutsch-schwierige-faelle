@@ -1,0 +1,57 @@
+# Schreibfälle (E18): Ein Satz mit genau einer Stelle „{richtig|falsch|…}“, Varianten der richtigen mit „/“. warum: die Probe.
+# kapitel 3: Nominalisierungen (§ 57, § 58), 4: getrennt/zusammen (§§ 33-35), 5: Fremdwörter (Wörterverzeichnis).
+- {
+    id: k3-1,
+    kapitel: 3,
+    satz: "Beim {Bügeln|bügeln} hilft Opa gern.",
+    warum: "Vor „Bügeln“ steht „Beim“: Das Wort wird als Nomen gebraucht.",
+  }
+- {
+    id: k3-2,
+    kapitel: 3,
+    satz: "Lea hat heute etwas {Neues|neues} gelernt.",
+    warum: "Nach „etwas“ steht ein nominalisiertes Adjektiv.",
+  }
+- {
+    id: k3-3,
+    kapitel: 3,
+    satz: "Sein lautes {Schnarchen|schnarchen} weckt alle.",
+    warum: "Das Adjektiv „lautes“ und „Sein“ zeigen auf ein Nomen.",
+  }
+- {
+    id: k3-4,
+    kapitel: 3,
+    satz: "Das {Rennen|rennen} fällt ihm schwer.",
+    warum: "Der Artikel „Das“ zeigt auf ein Nomen.",
+  }
+- {
+    id: k3-5,
+    kapitel: 3,
+    satz: "Ben läuft von allen am {schnellsten|Schnellsten}.",
+    warum: "„am schnellsten“ ist der Superlativ und bleibt klein.",
+  }
+- { id: k3-6, kapitel: 3, satz: "Er beginnt laut zu {singen|Singen}.", warum: "Nach „zu“ bleibt das Verb klein." }
+- {
+    id: k3-7,
+    kapitel: 3,
+    satz: "Zum {Lesen|lesen} braucht Oma eine Brille.",
+    warum: "„Zum“ ist „zu dem“: Das Verb wird zum Nomen.",
+  }
+- {
+    id: k3-8,
+    kapitel: 3,
+    satz: "Die Tante wünscht dir alles {Gute|gute}.",
+    warum: "Nach „alles“ ist das Adjektiv ein Nomen.",
+  }
+- {
+    id: k3-9,
+    kapitel: 3,
+    satz: "Die Kinder versuchen leise zu {lesen|Lesen}.",
+    warum: "Nach „zu“ bleibt das Verb klein.",
+  }
+- {
+    id: k3-10,
+    kapitel: 3,
+    satz: "Tom kann vor {Lachen|lachen} kaum sprechen.",
+    warum: "Nach „vor“ steht das Verb als Nomen.",
+  }

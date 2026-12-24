@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Einen Text prüfen
+description: "Du findest falsche Groß- und Kleinschreibung in Sätzen."
+competencies: [nominalisierung-grossschreiben]
+scope: |
+  Fehlertext zu Groß- und Kleinschreibung bei Nominalisierungen: Verben und Adjektive als Nomen groß, nach „zu“ und beim
+  Superlativ mit „am“ klein.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: single-choice
+        id: probe-waehlen
+        text: "„Das Lange warten nervt.“ Was stimmt hier nicht?"
+        options:
+          - text: "„lange“ muss klein, „Warten“ muss groß sein."
+            correct: true
+            info: „lange“ ist das Adjektiv davor, „Warten“ der Kern.
+          - text: "Alles richtig."
+            correct: false
+            info: „Lange“ ist hier kein Nomen, „warten“ aber schon.
+          - text: "Nur „warten“ muss groß sein."
+            correct: false
+            info: Auch „Lange“ ist falsch geschrieben, weil es nur ein Adjektiv ist.
+        explanation: Such den Kern der Nominalgruppe. Das Adjektiv davor bleibt klein.
+  - type: section
+    id: regel
+    title: Die Proben
+    blocks:
+      - type: text
+        text: |
+          Zum Prüfen stellst du zwei Fragen: Zeigt ein Begleiter oder Adjektiv auf das Wort (dann groß)? Steht es nach „zu“
+          oder ist es „am …sten“ (dann klein)?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: fehlertext-nomen
+        component: Fehlertext
+        props:
+          quelle: schreibung
+          kapitel: 3
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [{ "wort": 4, "text": "Neues" }], seed: 1 }
+          rejected:
+            - { answer: [{ "wort": 4, "text": "neues" }], seed: 1 }
+      - type: open-task
+        id: eigene-nomen
+        task: Schreib drei Sätze mit je einer Nominalisierung, zum Beispiel mit „beim“, „etwas“ und einem Adjektiv davor.
+        points:
+          - { text: "Jedes nominalisierte Wort ist großgeschrieben.", source: /nominalisierung/signalwoerter/#regel }
+          - {
+              text: "Ein Signalwort oder die Artikelprobe zeigt, dass es ein Kern ist.",
+              source: /nominalisierung/signalwoerter/#regel,
+            }
+          - { text: "Verben nach „zu“ sind klein geschrieben.", source: /nominalisierung/fallen/#regel }
+        solution: |
+          Zum Beispiel: „Beim Kochen singt Papa. Sie erzählt etwas Lustiges. Sein lautes Gähnen stört niemanden.“

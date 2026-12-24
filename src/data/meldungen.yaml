@@ -407,3 +407,57 @@
     text: "In Lücke {nr} steht ein anderes Zeichen. Bei der Partizipgruppe geht es nur um das Komma.",
   }
 - { id: sz.pz.zuviel, text: "In Lücke {nr} steht ein Zeichen zu viel." }
+# ---------- E18: Schreibweise ----------
+- { id: nw.auftrag.antippen, text: "Manche Wörter müssten hier großgeschrieben werden. Tipp jedes davon an." }
+- { id: nw.auftrag.wahl, text: "Wähle zu jedem Satz die richtige Schreibung." }
+- { id: nw.unanswered, text: "Tipp zuerst ein Wort an, das groß sein muss." }
+- { id: nw.unanswered.wahl, text: "Wähle zu jedem Satz eine Schreibung." }
+- { id: nw.liste, text: "Der Text" }
+- {
+    id: nw.gross.artikel,
+    text: "„{wort}“ bleibt noch klein. Davor steht der Artikel „{signal}“. Er zeigt auf ein Nomen.",
+  }
+- {
+    id: nw.gross.praep,
+    text: "„{wort}“ bleibt noch klein. Davor steht „{signal}“. Setze im Kopf einen Artikel dahinter: Das Wort wird als Nomen gebraucht.",
+  }
+- { id: nw.gross.pronomen, text: "„{wort}“ bleibt noch klein. „{signal}“ begleitet ein Nomen." }
+- {
+    id: nw.gross.adjektiv,
+    text: "„{wort}“ bleibt noch klein. „{signal}“ ist ein Adjektiv, das sich auf dieses Wort bezieht. Also ist es der Kern.",
+  }
+- { id: nw.gross.menge, text: "„{wort}“ bleibt noch klein. Nach „{signal}“ steht oft ein Adjektiv als Nomen." }
+- {
+    id: nw.gross.probe,
+    text: "„{wort}“ bleibt noch klein. Hier steht kein Signalwort. Mach die Artikelprobe: Kann ich „das“ davor setzen?",
+  }
+- { id: nw.klein.zu, text: "„{wort}“ bleibt klein. Es steht nach „zu“ und ist ein Verb im Infinitiv." }
+- { id: nw.klein.am, text: "„{wort}“ bleibt klein. „am {wort}“ ist der Superlativ, die höchste Stufe." }
+- {
+    id: nw.klein.verb,
+    text: "„{wort}“ bleibt klein. Hier ist es ein Verb oder ein Adjektiv, kein Kern einer Nominalgruppe.",
+  }
+- { id: nw.klein.anderes, text: "„{wort}“ ist kein Wort, das als Nomen gebraucht wird." }
+- { id: nw.wahl, text: "Satz {nr} stimmt noch nicht. {warum}" }
+- { id: nw.gross.ansage, text: "„{wort}“ ist jetzt groß." }
+- { id: nw.klein.ansage, text: "„{wort}“ ist jetzt klein." }
+- { id: nw.wort, text: "„{wort}“, großgeschrieben: {an}" }
+# ---------- E18: Fehlertext, Quelle schreibung ----------
+- {
+    id: fehlertext.auftrag.schreibung,
+    text: "Hier haben sich Schreibfehler versteckt: falsch groß oder klein, falsch getrennt oder falsch geschrieben. Nicht alles, was ungewohnt aussieht, ist falsch. Tippe die falsche Stelle an und schreib sie richtig.",
+  }
+- { id: fehlertext.schreibung.richtig, text: "Satz {satz}: „{wort}“ ist richtig geschrieben. {warum}" }
+- {
+    id: fehlertext.schreibung.form,
+    text: "Satz {satz}: Bei „{wort}“ ist die Stelle richtig, „{antwort}“ aber noch nicht. {warum}",
+  }
+- { id: fehlertext.schreibung.leer, text: "Satz {satz}: Schreib „{wort}“ so, wie es richtig ist, in das Feld." }
+- {
+    id: fehlertext.schreibung.fehlt.eine,
+    text: "Eine Stelle fehlt noch. Lies jeden Satz noch einmal und prüfe die Proben.",
+  }
+- {
+    id: fehlertext.schreibung.fehlt,
+    text: "{anzahl} Stellen fehlen noch. Lies jeden Satz noch einmal und prüfe die Proben.",
+  }
