@@ -34,11 +34,11 @@ selbst auszuführen (zum Beispiel: Bleibt der Satz ohne diese Karte vollständig
 das Zeichen zu nennen.</p>
 <h2>Wo das Kind gerade ist</h2>
 <ul>
-<li>Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. <code>?uebung=delfin</code>. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt <code>uebung=</code> die Aufgabe und <code>abschnitt=</code> ihren Abschnitt.</li>
+<li>Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. <code>?varianten-wahl=12</code>. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt <code>uebung=</code> die Aufgabe und <code>abschnitt=</code> ihren Abschnitt.</li>
 <li>Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.</li>
 <li>Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.</li>
 <li>„Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.</li>
-<li>Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne <code>tutor/</code> und ohne <code>?…</code>, mit der Nummer und <code>via=tutor</code>, z. B. <code>…/fremdwoerter/nachschlagen/?via=tutor#delfin</code>. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. <code>https://</code>). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“</li>
+<li>Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne <code>tutor/</code> und ohne <code>?…</code>, mit der Nummer und <code>via=tutor</code>, z. B. <code>…/fremdwoerter/nachschlagen/?varianten-wahl=12&amp;via=tutor#varianten-wahl</code>. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. <code>https://</code>). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“</li>
 </ul>
 <h2>Besondere Anforderungen</h2>
 <p>Nennt die Adresse dieser Seite <code>bedarf=</code>, gilt jeder Abschnitt, den sie nennt, mehrere durch Komma getrennt. Er geht dem oben Gesagten vor; widersprechen sich zwei, gilt der strengere. Ohne <code>bedarf=</code> gilt keiner.</p>
@@ -57,12 +57,14 @@ das Zeichen zu nennen.</p>
 <li>Aufgabe <code>delfin</code> (unten)</li>
 </ul>
 <h3>Eine Seite im Wörterbuch lesen</h3>
-<p>Ausschnitt aus einem Wörterbuch, Leitwörter: Grafik bis Megafon:</p>
+<p>Nachgebaute Wörterbuchseite. Leitwörter oben: Grafik und Joghurt:</p>
 <ul>
 <li>Eintrag | Was du daraus liest</li>
-<li>Grafik, Graphik | zwei Schreibungen</li>
-<li>Joghurt | eine Schreibung</li>
-<li>Megafon, Megaphon | zwei Schreibungen</li>
+<li>Grafik, die; auch Graphik | zwei Schreibungen</li>
+<li>Gymnasium, das | eine Schreibung</li>
+<li>Hymne, die | eine Schreibung</li>
+<li>Information, die | eine Schreibung, mit t</li>
+<li>Joghurt, der oder das; auch Jogurt | zwei Schreibungen</li>
 </ul>
 <p>Die <strong>Leitwörter</strong> oben auf der Seite nennen das erste und das letzte Wort. Liegt dein Wort dazwischen, bist du
 richtig. Steht hinter einem Wort ein zweites mit Komma, sind <strong>beide</strong> richtig.</p>
@@ -74,36 +76,28 @@ richtig. Steht hinter einem Wort ein zweites mit Komma, sind <strong>beide</stro
 unterstreicht sie oft nicht. Lies deinen Satz selbst noch einmal.</p>
 <h3>Übung</h3>
 <ul>
-<li><p>Aufgabe <code>varianten-paare</code> (unten)</p>
-</li>
 <li><p>Aufgabe <code>nur-eine</code> (unten)</p>
 </li>
 <li><p>Aufgabe <code>leitwoerter</code> (unten)</p>
 </li>
-<li><p>Aufgabe <code>nachschlagen-schritte</code> (unten)</p>
+<li><p>Aufgabe <code>hilfe-faelle</code> (unten)</p>
+</li>
+<li><p>Aufgabe <code>varianten-wahl</code> (unten)</p>
 </li>
 </ul>
 <h3>Aufgabe delfin</h3>
 <ul>
-<li>Aufgabe: Wie viele Schreibungen sind für den Meeressäuger richtig?</li>
+<li>Aufgabe: Welche Schreibung ist falsch?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✗ Nur „Delfin“ – Auch „Delphin“ ist erlaubt.</li>
-<li>✗ Nur „Delphin“ – Auch „Delfin“ ist erlaubt.</li>
-<li>✓ „Delfin“ und „Delphin“ – Das Wörterverzeichnis führt beide.</li>
+<li>✗ Delfin – „Delfin“ ist richtig.</li>
+<li>✗ Delphin – „Delphin“ ist auch richtig.</li>
+<li>✓ Delfihn – Ein h nach dem i hat das Wort nicht.</li>
 </ul>
 </li>
-<li>Lösung: „Delfin“ und „Delphin“</li>
-<li>Erklärung: Bei einigen Fremdwörtern hat sich eine angepasste Schreibung mit f neben der alten mit ph durchgesetzt.</li>
+<li>Lösung: Delfihn</li>
+<li>Erklärung: Bei einigen Fremdwörtern stehen zwei Schreibungen nebeneinander, mit f und mit ph.</li>
 <li>Link: <a href="../?via=tutor#delfin">../?via=tutor#delfin</a></li>
-</ul>
-<h3>Aufgabe varianten-paare</h3>
-<ul>
-<li>Aufgabe: Ordne jedem Wort seine zweite erlaubte Schreibung zu.</li>
-<li>Antwortformat: jedem Eintrag links den passenden rechts zuordnen</li>
-<li>Lösung: Delfin – Delphin; Grafik – Graphik; Fantasie – Phantasie; Saxofon – Saxophon</li>
-<li>Erklärung: Bei diesen Wörtern sind die Schreibungen mit f und ph beide erlaubt.</li>
-<li>Link: <a href="../?via=tutor#varianten-paare">../?via=tutor#varianten-paare</a></li>
 </ul>
 <h3>Aufgabe nur-eine</h3>
 <ul>
@@ -122,26 +116,108 @@ unterstreicht sie oft nicht. Lies deinen Satz selbst noch einmal.</p>
 </ul>
 <h3>Aufgabe leitwoerter</h3>
 <ul>
-<li>Aufgabe: Auf einer Seite stehen die Leitwörter „Grafik“ und „Megafon“. Welches Wort findest du auf dieser Seite?</li>
+<li>Aufgabe: Auf einer Seite stehen die Leitwörter „Grafik“ und „Joghurt“. Welches Wort findest du dort?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✓ Joghurt – J kommt im Alphabet nach G und vor M.</li>
+<li>✓ Hymne – H kommt nach G und vor J.</li>
 <li>✗ Fantasie – F kommt vor G, das Wort steht auf einer früheren Seite.</li>
-<li>✗ Rhythmus – R kommt nach M, das Wort steht auf einer späteren Seite.</li>
+<li>✗ Melodie – M kommt nach J, das Wort steht auf einer späteren Seite.</li>
 </ul>
 </li>
-<li>Lösung: Joghurt</li>
+<li>Lösung: Hymne</li>
 <li>Erklärung: Liegt dein Wort im Alphabet zwischen den Leitwörtern, steht es auf der Seite.</li>
 <li>Link: <a href="../?via=tutor#leitwoerter">../?via=tutor#leitwoerter</a></li>
 </ul>
-<h3>Aufgabe nachschlagen-schritte</h3>
+<h3>Aufgabe hilfe-faelle</h3>
 <ul>
-<li>Aufgabe: Du bist unsicher bei einem Fremdwort. Bring die Schritte in eine sinnvolle Reihenfolge.</li>
-<li>Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)</li>
-<li>Lösung: 1. Ich spreche das Wort und suche fremde Bausteine., 2. Ich suche den Anfang im Alphabet, mit den Leitwörtern., 3. Ich lese den Eintrag und sehe, ob es eine zweite Schreibung gibt., 4. Ich schreibe das Wort in meinen Satz.</li>
-<li>Erklärung: Erst überlegen, dann nachschlagen, dann schreiben.</li>
-<li>Link: <a href="../?via=tutor#nachschlagen-schritte">../?via=tutor#nachschlagen-schritte</a></li>
+<li>Aufgabe: Findet die Rechtschreibhilfe das wahrscheinlich? Ordne zu.</li>
+<li>Antwortformat: jedem Eintrag links den passenden rechts zuordnen</li>
+<li>Lösung: „Rytmus“ – meist unterstrichen: kein bekanntes Wort; „seid gestern“ – oft übersehen: „seid“ gibt es; „Delphin“ – kein Fehler: erlaubte Schreibung</li>
+<li>Erklärung: Die Hilfe kennt Wörter, nicht deinen Satz. Lies selbst noch einmal.</li>
+<li>Link: <a href="../?via=tutor#hilfe-faelle">../?via=tutor#hilfe-faelle</a></li>
 </ul>
+<h3>Aufgabe varianten-wahl</h3>
+<ul>
+<li>Was zu tun ist: Modus antippen: In kurzen Sätzen sind Wörter, die als Nomen gebraucht werden, klein geschrieben; das Kind tippt genau diese an und drückt „Prüfen“. Modus wahl: Zu drei Sätzen wählt es je eine Schreibung.</li>
+<li>Aufgabe: „Wie darfst du die Lücke füllen? Wähle zu jedem Satz. {Text}“</li>
+<li>Antwortformat: Die angetippten Wörter oder je Satz eine Schreibung.</li>
+<li>Was als richtig zählt: Genau die nominalisierten Wörter sind angetippt. Bei der Wahl ist jede im Wörterverzeichnis erlaubte Schreibung richtig.</li>
+<li>Typische Fehler (die Meldung der App passt zu einem davon):<ul>
+<li>F1: Ein nominalisiertes Wort übersehen oder ein Wort angetippt, das klein bleibt.</li>
+</ul>
+</li>
+<li>Link zu Nummer n: <code>../?varianten-wahl=n&amp;via=tutor#varianten-wahl</code></li>
+<li>Aufgaben nach Nummer: die Werte für <code>{…}</code>, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.</li>
+</ul>
+<pre><code>Nr. | Text | Lösung | F1
+1 | Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Graphik“; 2. beides ist richtig; 3. beides ist richtig
+2 | Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delphin“; 2. beides ist richtig; 3. beides ist richtig
+3 | Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Grafik“; 2. beides ist richtig; 3. beides ist richtig
+4 | Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Grafik“; 2. beides ist richtig; 3. beides ist richtig
+5 | Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Fantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+6 | Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delfin“; 2. beides ist richtig; 3. beides ist richtig
+7 | Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Phantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+8 | Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Fantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+9 | Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Fantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+10 | Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Der Kaktus spielt heimlich ___. (nur „Saxofon“ / nur „Saxophon“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Graphik“; 2. beides ist richtig; 3. beides ist richtig
+11 | Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Graphik“; 2. beides ist richtig; 3. beides ist richtig
+12 | Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Grafik“; 2. beides ist richtig; 3. beides ist richtig
+13 | Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Phantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+14 | Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Grafik“; 2. beides ist richtig; 3. beides ist richtig
+15 | Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delphin“; 2. beides ist richtig; 3. beides ist richtig
+16 | Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Grafik“; 2. beides ist richtig; 3. beides ist richtig
+17 | Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delphin“; 2. beides ist richtig; 3. beides ist richtig
+18 | Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delfin“; 2. beides ist richtig; 3. beides ist richtig
+19 | Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Phantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+20 | Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Phantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+21 | Der Kaktus spielt heimlich ___. (nur „Saxofon“ / nur „Saxophon“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Saxofon“; 2. beides ist richtig; 3. beides ist richtig
+22 | Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delfin“; 2. beides ist richtig; 3. beides ist richtig
+23 | Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Der Pinguin ruft ins ___. (nur „Megaphon“ / nur „Megafon“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Fantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+24 | Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delfin“; 2. beides ist richtig; 3. beides ist richtig
+25 | Der Pinguin ruft ins ___. (nur „Megaphon“ / nur „Megafon“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Megaphon“; 2. beides ist richtig; 3. beides ist richtig
+26 | Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Fantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+27 | Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delfin“; 2. beides ist richtig; 3. beides ist richtig
+28 | Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Der Pinguin ruft ins ___. (nur „Megaphon“ / nur „Megafon“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Graphik“; 2. beides ist richtig; 3. beides ist richtig
+29 | Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Graphik“; 2. beides ist richtig; 3. beides ist richtig
+30 | Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Fantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+31 | Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delphin“; 2. beides ist richtig; 3. beides ist richtig
+32 | Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delfin“; 2. beides ist richtig; 3. beides ist richtig
+33 | Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Graphik“; 2. beides ist richtig; 3. beides ist richtig
+34 | Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Graphik“; 2. beides ist richtig; 3. beides ist richtig
+35 | Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Grafik“; 2. beides ist richtig; 3. beides ist richtig
+36 | Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Grafik“; 2. beides ist richtig; 3. beides ist richtig
+37 | Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Der Kaktus spielt heimlich ___. (nur „Saxophon“ / nur „Saxofon“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Graphik“; 2. beides ist richtig; 3. beides ist richtig
+38 | Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delfin“; 2. beides ist richtig; 3. beides ist richtig
+39 | Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Der Pinguin ruft ins ___. (nur „Megaphon“ / nur „Megafon“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delphin“; 2. beides ist richtig; 3. beides ist richtig
+40 | Der Pinguin ruft ins ___. (nur „Megaphon“ / nur „Megafon“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Megaphon“; 2. beides ist richtig; 3. beides ist richtig
+41 | Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Graphik“; 2. beides ist richtig; 3. beides ist richtig
+42 | Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Phantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+43 | Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delphin“; 2. beides ist richtig; 3. beides ist richtig
+44 | Der Kaktus spielt heimlich ___. (nur „Saxofon“ / nur „Saxophon“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Saxofon“; 2. beides ist richtig; 3. beides ist richtig
+45 | Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Der Kaktus spielt heimlich ___. (nur „Saxophon“ / nur „Saxofon“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Grafik“; 2. beides ist richtig; 3. beides ist richtig
+46 | Der Pinguin ruft ins ___. (nur „Megaphon“ / nur „Megafon“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Megaphon“; 2. beides ist richtig; 3. beides ist richtig
+47 | Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Der Pinguin ruft ins ___. (nur „Megafon“ / nur „Megaphon“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delphin“; 2. beides ist richtig; 3. beides ist richtig
+48 | Der Kaktus spielt heimlich ___. (nur „Saxofon“ / nur „Saxophon“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Saxofon“; 2. beides ist richtig; 3. beides ist richtig
+49 | Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Phantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+50 | Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delphin“; 2. beides ist richtig; 3. beides ist richtig
+51 | Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Fantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+52 | Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delphin“; 2. beides ist richtig; 3. beides ist richtig
+53 | Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Der Pinguin ruft ins ___. (nur „Megafon“ / nur „Megaphon“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Phantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+54 | Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Graphik“; 2. beides ist richtig; 3. beides ist richtig
+55 | Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Fantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+56 | Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Der Kaktus spielt heimlich ___. (nur „Saxofon“ / nur „Saxophon“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Grafik“; 2. beides ist richtig; 3. beides ist richtig
+57 | Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Phantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+58 | Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Der Pinguin ruft ins ___. (nur „Megafon“ / nur „Megaphon“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delphin“; 2. beides ist richtig; 3. beides ist richtig
+59 | Der Kaktus spielt heimlich ___. (nur „Saxofon“ / nur „Saxophon“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Saxofon“; 2. beides ist richtig; 3. beides ist richtig
+60 | Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Grafik“; 2. beides ist richtig; 3. beides ist richtig
+61 | Der Pinguin ruft ins ___. (nur „Megafon“ / nur „Megaphon“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Megafon“; 2. beides ist richtig; 3. beides ist richtig
+62 | Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Der Kaktus spielt heimlich ___. (nur „Saxophon“ / nur „Saxofon“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Phantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+63 | Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Delfin“; 2. beides ist richtig; 3. beides ist richtig
+64 | Der Kaktus spielt heimlich ___. (nur „Saxophon“ / nur „Saxofon“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delfin“ / nur „Delphin“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Saxophon“; 2. beides ist richtig; 3. beides ist richtig
+65 | Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Im Aquarium schwimmt ein ___. (nur „Delphin“ / nur „Delfin“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Fantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+66 | Oma liest gern ___. (nur „Phantasiegeschichten“ / nur „Fantasiegeschichten“ / beides ist richtig) Jonas zeichnet eine bunte ___ am Computer. (nur „Grafik“ / nur „Graphik“ / beides ist richtig) Der Pinguin ruft ins ___. (nur „Megafon“ / nur „Megaphon“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Phantasiegeschichten“; 2. beides ist richtig; 3. beides ist richtig
+67 | Jonas zeichnet eine bunte ___ am Computer. (nur „Graphik“ / nur „Grafik“ / beides ist richtig) Oma liest gern ___. (nur „Fantasiegeschichten“ / nur „Phantasiegeschichten“ / beides ist richtig) Der Pinguin ruft ins ___. (nur „Megaphon“ / nur „Megafon“ / beides ist richtig) | 1. beides ist richtig; 2. beides ist richtig; 3. beides ist richtig | 1. nur „Graphik“; 2. beides ist richtig; 3. beides ist richtig
+</code></pre>
 </main>
 </body>
 </html>

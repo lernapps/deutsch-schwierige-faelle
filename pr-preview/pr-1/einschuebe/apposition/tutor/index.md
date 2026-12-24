@@ -92,9 +92,13 @@ Frau Demir ansprechen und ihr sagen, dass eure Lehrerin kommt. Ein Einschub in d
 
 - Aufgabe `welche-richtig` (unten)
 
-- Aufgabe `gemischt` (unten)
-
 - Aufgabe `zweiter-zaun` (unten)
+
+- Aufgabe `weglassen` (unten)
+
+- Aufgabe `selber-fall` (unten)
+
+- Aufgabe `gemischt` (unten)
 
 ### Aufgabe einstieg-satz
 
@@ -213,6 +217,43 @@ Nr. | Satz | Lösung | F7
 - Erklärung: Mitten im Satz braucht die Apposition zwei Kommas, am Satzende nur eins davor.
 - Link: [../?via=tutor#welche-richtig](../?via=tutor#welche-richtig)
 
+### Aufgabe zweiter-zaun
+
+- Aufgabe: In welchem Satz dankt Tom zwei Personen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Tom dankt unserer Trainerin und Nachbarin, Frau Demir. – „unserer Trainerin und Nachbarin“ ist eine Person, Frau Demir. Das „und“ verbindet nur zwei Beschreibungen.
+  - ✗ Tom dankt Frau Demir, unserer Trainerin. – Das Komma macht „unserer Trainerin“ zur Apposition. Frau Demir ist die Trainerin, also eine Person.
+  - ✓ Tom dankt Frau Demir und unserer Trainerin. – Mit „und“ stehen zwei Personen nebeneinander, Frau Demir und die Trainerin.
+  - ✗ Tom dankt unserer Trainerin, Frau Demir. – Hier erklärt der Name die Trainerin. Auch so ist es eine Person.
+- Lösung: Tom dankt Frau Demir und unserer Trainerin.
+- Erklärung: Ein Komma kann den Sinn ändern. Die Apposition nennt dieselbe Person noch einmal, „und“ fügt eine weitere hinzu.
+- Link: [../?via=tutor#zweiter-zaun](../?via=tutor#zweiter-zaun)
+
+### Aufgabe weglassen
+
+- Aufgabe: „Unser Nachbar, ein alter Seemann, erzählt von der Insel.“ Welchen Teil kannst du weglassen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „ein alter Seemann“ – Ohne ihn bleibt „Unser Nachbar erzählt von der Insel.“ vollständig.
+  - ✗ „Unser Nachbar“ – Dann fehlt, wer erzählt. Das ist das Bezugswort.
+  - ✗ „von der Insel“ – Das steht nicht zwischen Zäunen. Es ist kein Einschub.
+- Lösung: „ein alter Seemann“
+- Erklärung: Der Einschub ist der Teil zwischen den Zäunen. Ohne ihn bleibt der Satz vollständig.
+- Link: [../?via=tutor#weglassen](../?via=tutor#weglassen)
+
+### Aufgabe selber-fall
+
+- Aufgabe: Welche Apposition passt? „Ida begrüßt Herrn Sommer, ___, an der Tür.“
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ der neue Trainer – Das ist der erste Fall. „Herrn Sommer“ steht im vierten Fall.
+  - ✓ den neuen Trainer – Wen begrüßt Ida? Herrn Sommer, den neuen Trainer. Gleicher Fall.
+  - ✗ dem neuen Trainer – Das ist der dritte Fall. „begrüßen“ verlangt den vierten.
+- Lösung: den neuen Trainer
+- Erklärung: Die Apposition steht im selben Fall wie ihr Bezugswort.
+- Link: [../?via=tutor#selber-fall](../?via=tutor#selber-fall)
+
 ### Aufgabe gemischt
 
 - Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
@@ -302,16 +343,3 @@ Nr. | Satz | Lösung | F7
 66 | Heute (1) / fragt (2) / die Klasse (3) / Frau Demir (4) / unsere neue Lehrerin (5) / nach dem Weg (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Heute fragt die Klasse Frau Demir, unsere neue Lehrerin, nach dem Weg. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Heute fragt die Klasse Frau Demir, unsere neue Lehrerin, nach dem Weg
 67 | Am Sonntag (1) / schreibt (2) / Jonas (3) / Frau Demir (4) / unserer neuen Lehrerin (5) / eine lange Karte (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Am Sonntag schreibt Jonas Frau Demir, unserer neuen Lehrerin, eine lange Karte. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Am Sonntag schreibt Jonas Frau Demir, unserer neuen Lehrerin, eine lange Karte
 ```
-
-### Aufgabe zweiter-zaun
-
-- Aufgabe: In welchem Satz dankt Tom zwei Personen?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Tom dankt unserer Trainerin und Nachbarin, Frau Demir. – „unserer Trainerin und Nachbarin“ ist eine Person, Frau Demir. Das „und“ verbindet nur zwei Beschreibungen.
-  - ✗ Tom dankt Frau Demir, unserer Trainerin. – Das Komma macht „unserer Trainerin“ zur Apposition. Frau Demir ist die Trainerin, also eine Person.
-  - ✓ Tom dankt Frau Demir und unserer Trainerin. – Mit „und“ stehen zwei Personen nebeneinander, Frau Demir und die Trainerin.
-  - ✗ Tom dankt unserer Trainerin, Frau Demir. – Hier erklärt der Name die Trainerin. Auch so ist es eine Person.
-- Lösung: Tom dankt Frau Demir und unserer Trainerin.
-- Erklärung: Ein Komma kann den Sinn ändern. Die Apposition nennt dieselbe Person noch einmal, „und“ fügt eine weitere hinzu.
-- Link: [../?via=tutor#zweiter-zaun](../?via=tutor#zweiter-zaun)

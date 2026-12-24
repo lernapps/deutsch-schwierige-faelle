@@ -1,6 +1,6 @@
 # Einen Text prüfen
 
-Fehlertext mit Fremdwörtern. Erlaubte Varianten sind keine Fehler.
+Fehlertext mit Fremdwörtern, zum Schluss gemischt mit Getrennt- und Zusammenschreibung. Erlaubte Varianten sind keine Fehler.
 
 ## Gehört nicht dazu
 

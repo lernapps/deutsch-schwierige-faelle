@@ -10,7 +10,7 @@ Fremdwörter sehen in Schreibung oder Aussprache noch fremd aus. Lehnwörter hab
 
 ## Fremde Bausteine
 
-Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -ieren behalten meist ihre Schreibung. Manche Wörter darf man auch eingedeutscht schreiben.
+Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -iv, -ieren behalten meist ihre Schreibung. Manche Wörter darf man auch eingedeutscht schreiben.
 
 ## Varianten und Nachschlagen
 
@@ -19,7 +19,7 @@ Rechtschreibhilfe zeigt Tippfehler an, findet aber nicht jeden Fehler.
 
 ## Einen Text prüfen
 
-Fehlertext mit Fremdwörtern. Erlaubte Varianten sind keine Fehler.
+Fehlertext mit Fremdwörtern, zum Schluss gemischt mit Getrennt- und Zusammenschreibung. Erlaubte Varianten sind keine Fehler.
 
 ## Gehört nicht dazu
 

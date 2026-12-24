@@ -43,7 +43,14 @@
     },
     {
       "path": "gruppen/kannkomma/",
-      "title": "Wann das Komma frei ist",
+      "title": "Komma frei oder gar keines",
+      "competencies": [
+        "komma-infinitiv-partizip"
+      ]
+    },
+    {
+      "path": "gruppen/partizipgruppen/",
+      "title": "Komma bei Partizipgruppen",
       "competencies": [
         "komma-infinitiv-partizip"
       ]
@@ -94,8 +101,15 @@
       ]
     },
     {
-      "path": "getrennt-zusammen/nomen-und-adjektiv/",
-      "title": "Nomen oder Adjektiv und Verb",
+      "path": "getrennt-zusammen/nomen-und-verb/",
+      "title": "Nomen und Verb",
+      "competencies": [
+        "getrennt-und-zusammen"
+      ]
+    },
+    {
+      "path": "getrennt-zusammen/adjektiv-und-verb/",
+      "title": "Adjektiv und Verb",
       "competencies": [
         "getrennt-und-zusammen"
       ]

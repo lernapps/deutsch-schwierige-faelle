@@ -1,8 +1,7 @@
-# Wann das Komma frei ist
+# Komma frei oder gar keines
 
-Liegt keiner der drei Gründe vor, darf vor einer erweiterten Infinitivgruppe ein Komma stehen oder fehlen. Eine
-Partizipgruppe am Satzanfang darf ein Komma haben. Steht sie als Zusatz hinter einem Nomen oder Namen, braucht sie
-Kommas. Ein Komma kann eine Gruppe erst zum Zusatz machen.
+Bei versuchen, versprechen, wagen und probieren darf das Komma vor der Gruppe mit „zu“ stehen oder fehlen. Ebenso,
+wenn nur „zu“ mit dem Verb dasteht. Nach scheinen, brauchen, pflegen und drohen steht kein Komma.
 
 ## Gehört nicht dazu
 

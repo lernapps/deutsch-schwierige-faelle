@@ -10,11 +10,15 @@ Zwei Verben werden getrennt geschrieben („spazieren gehen“). Bei „bleiben�
 bei „kennen lernen“ ist auch Zusammenschreibung richtig. Verbzusätze wie „zurück“, „ab“, „an“ bilden mit dem Verb ein
 Wort: im Infinitiv, mit „zu“ in der Mitte, im Partizip und im Nebensatz.
 
-## Nomen oder Adjektiv und Verb
+## Nomen und Verb
 
-Nomen und Verb schreibt man meist getrennt („Rad fahren“), die Merkwörter „teilnehmen“, „eislaufen“, „leidtun“,
-„stattfinden“ zusammen; „achtgeben/Acht geben“ beides. Adjektiv und Verb: getrennt, wenn sich das Adjektiv steigern oder
-erweitern lässt; zusammen bei neuer Bedeutung („schwerfallen“); beides oft, wenn das Adjektiv das Ergebnis nennt.
+Nomen und Verb schreibt man meist getrennt („Rad fahren“). Die Merkwörter „teilnehmen“, „eislaufen“, „leidtun“,
+„stattfinden“ schreibt man zusammen, „achtgeben/Acht geben“ beides. Als Nomen zusammen („das Radfahren“).
+
+## Adjektiv und Verb
+
+Adjektiv und Verb schreibt man meist getrennt („laut singen“). Zusammen bei neuer Bedeutung („schwerfallen“),
+beides oft, wenn das Adjektiv das Ergebnis nennt („blank putzen/blankputzen“).
 
 ## Einen Text prüfen
 

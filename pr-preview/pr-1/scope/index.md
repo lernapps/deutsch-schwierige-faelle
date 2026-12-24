@@ -20,7 +20,7 @@ Titel oder Anrede und Name bilden eine Einheit ohne Komma („Onkel Paul“, „
 ### Nämlich, vor allem, zum Beispiel
 
 Eine nachgestellte Erläuterung beginnt oft mit „nämlich“, „und zwar“, „vor allem“, „zum Beispiel“, „besonders“ oder
-„insbesondere“. Davor steht ein Komma. Geht der Satz danach weiter, darf ein zweites Komma folgen oder wegbleiben.
+„insbesondere“. Davor steht ein Komma, mitten im Satz auch dahinter.
 
 ### Titel, Namen und Text prüfen
 
@@ -38,16 +38,19 @@ gehört. Keines dieser Verben ist gebeugt.
 
 ### Wann das Komma Pflicht ist
 
-Ein Komma ist bei Infinitivgruppen Pflicht, wenn sie mit „um“, „ohne“, „statt“, „anstatt“, „außer“ oder „als“
-beginnen, wenn sie an einem Nomen hängen oder wenn ein Verweiswort („daran“, „darauf“, „es“, „dazu“) auf sie zeigt.
-Das gilt für erweiterte Gruppen, also für Gruppen mit mehr als „zu“ und dem Verb.
-Steht die Gruppe am Satzanfang, kommt das Komma dahinter. Mitten im Satz braucht sie ein Komma davor und dahinter.
+Jede erweiterte Gruppe mit „zu“, also mit mehr als „zu“ und dem Verb, wird mit Komma abgegrenzt. Sicher erkennst du
+das an um, ohne, statt, anstatt, außer, als, an einem Nomen oder an einem Verweiswort. Ausnahmen folgen auf der
+nächsten Seite. Steht die Gruppe am Satzanfang, kommt das Komma dahinter, mitten im Satz davor und dahinter.
 
-### Wann das Komma frei ist
+### Komma frei oder gar keines
 
-Liegt keiner der drei Gründe vor, darf vor einer erweiterten Infinitivgruppe ein Komma stehen oder fehlen. Eine
-Partizipgruppe am Satzanfang darf ein Komma haben. Steht sie als Zusatz hinter einem Nomen oder Namen, braucht sie
-Kommas. Ein Komma kann eine Gruppe erst zum Zusatz machen.
+Bei versuchen, versprechen, wagen und probieren darf das Komma vor der Gruppe mit „zu“ stehen oder fehlen. Ebenso,
+wenn nur „zu“ mit dem Verb dasteht. Nach scheinen, brauchen, pflegen und drohen steht kein Komma.
+
+### Komma bei Partizipgruppen
+
+Eine Partizipgruppe am Satzanfang darf ein Komma haben. Steht sie als Nachtrag zwischen Name und Verb, braucht sie
+vorn und hinten eines.
 
 ### Einen Text mit Gruppen prüfen
 
@@ -87,11 +90,15 @@ Zwei Verben werden getrennt geschrieben („spazieren gehen“). Bei „bleiben�
 bei „kennen lernen“ ist auch Zusammenschreibung richtig. Verbzusätze wie „zurück“, „ab“, „an“ bilden mit dem Verb ein
 Wort: im Infinitiv, mit „zu“ in der Mitte, im Partizip und im Nebensatz.
 
-### Nomen oder Adjektiv und Verb
+### Nomen und Verb
 
-Nomen und Verb schreibt man meist getrennt („Rad fahren“), die Merkwörter „teilnehmen“, „eislaufen“, „leidtun“,
-„stattfinden“ zusammen; „achtgeben/Acht geben“ beides. Adjektiv und Verb: getrennt, wenn sich das Adjektiv steigern oder
-erweitern lässt; zusammen bei neuer Bedeutung („schwerfallen“); beides oft, wenn das Adjektiv das Ergebnis nennt.
+Nomen und Verb schreibt man meist getrennt („Rad fahren“). Die Merkwörter „teilnehmen“, „eislaufen“, „leidtun“,
+„stattfinden“ schreibt man zusammen, „achtgeben/Acht geben“ beides. Als Nomen zusammen („das Radfahren“).
+
+### Adjektiv und Verb
+
+Adjektiv und Verb schreibt man meist getrennt („laut singen“). Zusammen bei neuer Bedeutung („schwerfallen“),
+beides oft, wenn das Adjektiv das Ergebnis nennt („blank putzen/blankputzen“).
 
 ### Einen Text prüfen
 
@@ -109,7 +116,7 @@ Fremdwörter sehen in Schreibung oder Aussprache noch fremd aus. Lehnwörter hab
 
 ### Fremde Bausteine
 
-Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -ieren behalten meist ihre Schreibung. Manche Wörter darf man auch eingedeutscht schreiben.
+Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -iv, -ieren behalten meist ihre Schreibung. Manche Wörter darf man auch eingedeutscht schreiben.
 
 ### Varianten und Nachschlagen
 
@@ -118,7 +125,7 @@ Rechtschreibhilfe zeigt Tippfehler an, findet aber nicht jeden Fehler.
 
 ### Einen Text prüfen
 
-Fehlertext mit Fremdwörtern. Erlaubte Varianten sind keine Fehler.
+Fehlertext mit Fremdwörtern, zum Schluss gemischt mit Getrennt- und Zusammenschreibung. Erlaubte Varianten sind keine Fehler.
 
 ## Gehört nicht dazu
 
