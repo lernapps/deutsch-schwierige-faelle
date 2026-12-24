@@ -1,0 +1,770 @@
+# Herkunft (E04): Kopie aus lernapps/deutsch-saetze-bauen, Branch work, Commit 1a8d5b0, src/data/bauplaene.yaml; am Ende die Baupläne von E04.
+# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/data/bauplaene.yaml. Ergänzungen dieser App (E02) sind markiert.
+# Baupläne des Satzbaukastens (K-15) für die Wortarten (E01). Jeder Bauplan steht in der Liste, die
+# Satzbaukasten.test.ts mit 1000 Seeds baut. Felder: siehe Typ Bauplan in src/components/Satzbaukasten.ts.
+# Das Prädikat steht bei verbstellung „zweit“ immer hinter dem ersten Glied, bei „end“ am Ende.
+
+# Kapitel 1: ein einfacher Satz mit ein bis drei Nominalgruppen
+- id: nominal
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.3, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+
+# Kapitel 2: Nominalgruppen in allen vier Fällen
+- id: faelle
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [gen], vielleicht: 0.25 }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, genitiv: 0.3, begleiter: [bestimmt, unbestimmt] }
+- id: praep
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [akk, dat, gen] }
+- id: wechsel-wo
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { lage: wo }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
+- id: wechsel-wohin
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { lage: wohin }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
+
+# Kapitel 3: Präsens mit Subjekt in jeder Person, manchmal ein zweites Verb im Infinitiv
+- id: konjugation
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [pronomen, pronomen, nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb], infinitiv: 0.2 }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+
+# Kapitel 4: Adjektive als Attribut, nach „sein“, im Vergleich; Adverbien
+- id: adjektiv-attribut
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], adjektiv: 0.9, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, adjektiv: 0.6, begleiter: [bestimmt, unbestimmt] }
+- id: adjektiv-sein
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { satz: kopula }
+  absurd: 0
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: praedikativ, form: [adjektiv], stufe: [positiv, komparativ, komparativ, superlativ], vergleich: 0.8 }
+- id: adverb
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit, ort, art, kommentar] }
+    - { rolle: subjekt, form: [nominalgruppe], adjektiv: 0.4, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        vielleicht: 0.6,
+        adjektiv: 0.3,
+        begleiter: [bestimmt, unbestimmt],
+      }
+- id: adverb-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], adjektiv: 0.5, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit, ort, art, kommentar] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        vielleicht: 0.6,
+        adjektiv: 0.4,
+        begleiter: [bestimmt, unbestimmt],
+      }
+
+# Kapitel 5: zwei Sätze mit Konjunktion
+- id: einfach
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.5, begleiter: [bestimmt, unbestimmt] }
+- id: meinen
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { satz: dass }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], gruppe: [person] }
+    - { rolle: praedikat, form: [verb] }
+- id: fragen
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { satz: ob }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], gruppe: [person] }
+    - { rolle: praedikat, form: [verb] }
+- id: verbunden-neben
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: nebenordnend, teile: [einfach, einfach] }
+  glieder: []
+- id: verbunden-unter
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: unterordnend, bedeutung: [grund, bedingung, gegensatz, zeit], teile: [einfach, einfach] }
+  glieder: []
+- id: verbunden-dass
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: unterordnend, bedeutung: [inhalt], teile: [meinen, einfach] }
+  glieder: []
+- id: verbunden-ob
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: unterordnend, bedeutung: [inhalt], teile: [fragen, einfach] }
+  glieder: []
+
+# Kapitel 6: Pronomen
+- id: ersatz-teil
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [pronomen], pronomen: personal, bezug: subjekt }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [pronomen], pronomen: personal, fall: akk, bezug: objekt }
+- id: personalpronomen
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: punkt, teile: [einfach-akk, ersatz-teil] }
+  glieder: []
+- id: einfach-akk
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+- id: einfach-ding
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { ids: [suchen, finden, sehen, holen, putzen, malen, tragen, reparieren] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        gruppe: [ding, tier, moebel, papier, pflanze],
+        begleiter: [bestimmt, unbestimmt],
+      }
+- id: demonstrativ-teil
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { ids: [gehoeren, gefallen] }
+  glieder:
+    - { rolle: subjekt, form: [pronomen], pronomen: demonstrativ, bezug: objekt }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [possessiv, bestimmt] }
+- id: demonstrativ
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: punkt, teile: [einfach-ding, demonstrativ-teil] }
+  glieder: []
+- id: begleiter
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [possessiv, demonstrativ, bestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.4, begleiter: [possessiv, bestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [possessiv, demonstrativ, unbestimmt] }
+- id: relativ-nom
+  satzart: aussage
+  verbstellung: end
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [pronomen], pronomen: relativ }
+    - { rolle: adverbiale, form: [adverb], adverbart: [ort, zeit], vielleicht: 0.6 }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.5, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+- id: relativ-ding-teil
+  satzart: aussage
+  verbstellung: end
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [pronomen], pronomen: relativ }
+    - { rolle: adverbiale, form: [adverb], adverbart: [zeit], vielleicht: 0.4 }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [possessiv, bestimmt], gruppe: [person] }
+    - { rolle: praedikat, form: [verb] }
+- id: relativ-akk
+  satzart: aussage
+  verbstellung: end
+  zeitform: praesens
+  glieder:
+    - { rolle: objekt, form: [pronomen], pronomen: relativ, fall: akk }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt, possessiv] }
+    - { rolle: praedikat, form: [verb] }
+- id: relativ
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  relativ: { an: objekt, teil: relativ-nom }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [demonstrativ, bestimmt, possessiv] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [possessiv, bestimmt] }
+- id: relativ-ding
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  relativ: { an: objekt, teil: relativ-ding-teil }
+  verb: { ids: [suchen, finden, sehen, holen, putzen, malen, tragen, reparieren, kaufen] }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [demonstrativ, bestimmt, possessiv] }
+    - { rolle: praedikat, form: [verb] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        gruppe: [ding, tier, papier, pflanze],
+        begleiter: [bestimmt, unbestimmt],
+      }
+- id: relativ-objekt
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  relativ: { an: objekt, teil: relativ-akk }
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [demonstrativ, bestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [possessiv, bestimmt] }
+
+# Kapitel 2 ohne Präpositionen (Frageprobe), Kapitel 3 mit Verben mit Besonderheiten im Präsens
+- id: faelle-ohne
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, genitiv: 0.35, begleiter: [bestimmt, unbestimmt] }
+- id: konjugation-besonders
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb:
+    {
+      ids:
+        [
+          lesen,
+          essen,
+          tragen,
+          waschen,
+          sehen,
+          werfen,
+          fangen,
+          fuettern,
+          streicheln,
+          wandern,
+          laecheln,
+          schlafen,
+          helfen,
+          geben,
+        ],
+    }
+  glieder:
+    - {
+        rolle: subjekt,
+        form: [pronomen, pronomen, nominalgruppe],
+        person: [2, 3, 2, 3, 1],
+        begleiter: [bestimmt, unbestimmt],
+      }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.3, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.7, begleiter: [bestimmt, unbestimmt] }
+
+# Kapitel 5: Grund oder Gegensatz, damit die Stellung des Verbs zwischen weil und denn, obwohl und aber entscheidet
+- id: verbunden-gg-unter
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: unterordnend, bedeutung: [grund, gegensatz], teile: [einfach, einfach] }
+  glieder: []
+- id: verbunden-gg-neben
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verbunden: { art: nebenordnend, bedeutung: [grund, gegensatz], teile: [einfach, einfach] }
+  glieder: []
+
+# Kapitel 3, Seite Person und Numerus: nur Verben ohne Vokalwechsel (der kommt erst auf der Seite danach)
+- id: konjugation-regel
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb:
+    {
+      ids:
+        [
+          putzen,
+          suchen,
+          malen,
+          kaufen,
+          kochen,
+          holen,
+          bauen,
+          reparieren,
+          finden,
+          spielen,
+          lachen,
+          singen,
+          tanzen,
+          traeumen,
+          schwimmen,
+          gehen,
+        ],
+    }
+  glieder:
+    - { rolle: subjekt, form: [pronomen, pronomen, nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb], infinitiv: 0.2 }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.6, begleiter: [bestimmt, unbestimmt] }
+
+# ---------- E02 Sätze bauen ----------
+# Kapitel 2 (Proben): ein Aussagesatz mit drei bis fünf Satzgliedern, oft eines aus mehreren Wörtern.
+# Subjekt im Singular (kein „Kluge Onkel kaufen …“ ohne Artikel). Nach während, wegen, trotz nur Singular: „während der Sommer“ läse ein Kind als Subjekt.
+- id: proben
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - {
+        rolle: adverbiale,
+        form: [adverb, praepositionalgruppe],
+        praep: [gen],
+        numerus: [sg],
+        adverbart: [zeit, ort],
+        vielleicht: 0.6,
+      }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.5, begleiter: [bestimmt, unbestimmt] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        vielleicht: 0.85,
+        begleiter: [bestimmt, unbestimmt],
+        adjektiv: 0.3,
+        genitiv: 0.2,
+      }
+# Kapitel 2, am Ende: längere Satzglieder (Adjektiv, Genitivattribut), die als Ganzes wandern.
+- id: proben-lang
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [gen], numerus: [sg], vielleicht: 0.5 }
+    - {
+        rolle: subjekt,
+        form: [nominalgruppe],
+        begleiter: [bestimmt, unbestimmt],
+        numerus: [sg],
+        adjektiv: 0.6,
+        genitiv: 0.3,
+      }
+    - { rolle: praedikat, form: [verb] }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: dat,
+        vielleicht: 0.4,
+        begleiter: [bestimmt, unbestimmt],
+        adjektiv: 0.5,
+      }
+    - {
+        rolle: objekt,
+        form: [nominalgruppe],
+        fall: akk,
+        begleiter: [bestimmt, unbestimmt],
+        adjektiv: 0.6,
+        genitiv: 0.6,
+      }
+# Kapitel 2, Weglassprobe (auch Kapitel 4): nur Verben, deren Ergänzung wirklich Pflicht ist („Der Opa liest.“ ist
+# vollständig, „Der Opa findet.“ nicht). Dazu freie Angaben der Zeit und des Ortes.
+- id: weglassen-akk
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { ids: [finden, holen, reparieren] }
+  glieder:
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: adverbiale, form: [adverb], adverbart: [ort], vielleicht: 0.5 }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], adjektiv: 0.3 }
+- id: weglassen-dat
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { ids: [gehoeren] }
+  glieder:
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
+- id: weglassen-ort
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb: { ids: [legen, stellen], lage: wohin }
+  glieder:
+    - { rolle: adverbiale, form: [adverb, praepositionalgruppe], praep: [gen], numerus: [sg], adverbart: [zeit] }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: adverbiale, form: [praepositionalgruppe], praep: [wechsel] }
+# Kapitel 2, Erweiterungsprobe: ein Satz ohne Angaben, mit zwei Objekten hinter dem Pfosten.
+- id: erweitern
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.3 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt], adjektiv: 0.3 }
+# Kapitel 1 (Satzarten): ein Aussagesatz, den SatzbaukastenSatzarten.ts in Frage oder Aufforderung umbaut. Nur
+# Verben mit Befehlsform (Feld imperativ).
+- id: satzarten
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  verb:
+    ids:
+      [
+        bringen,
+        geben,
+        zeigen,
+        schenken,
+        holen,
+        suchen,
+        putzen,
+        malen,
+        lesen,
+        essen,
+        finden,
+        werfen,
+        helfen,
+        kaufen,
+        tragen,
+        fuettern,
+        giessen,
+        streicheln,
+        leihen,
+        schicken,
+        waschen,
+        kochen,
+        bauen,
+        reparieren,
+        fangen,
+        winken,
+        lachen,
+        singen,
+        tanzen,
+        spielen,
+        schwimmen,
+        warten,
+      ]
+  glieder:
+    - {
+        rolle: adverbiale,
+        form: [adverb, praepositionalgruppe],
+        praep: [gen],
+        numerus: [sg],
+        adverbart: [zeit],
+        vielleicht: 0.5,
+      }
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt], numerus: [sg], adjektiv: 0.2 }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.4, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, vielleicht: 0.8, begleiter: [bestimmt, unbestimmt] }
+
+# ---------- E04 (lernapps/deutsch-satzzeichen): Baupläne für Satzzeichen ----------
+# `extra.zeichen` steht für SatzbaukastenZeichen.ts: art (reihe, sondern, paare), anzahl (von, bis), stil (plural, ein,
+# bestimmt, adj, adj-plural), konj (und, oder, keine). Das Objekt wird dort durch die gleichrangigen Glieder ersetzt.
+- id: reihe-wort
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra:
+    {
+      zeichen:
+        { art: reihe, anzahl: [2, 5], stil: [plural], konj: [und, oder, keine], orte: [objekt, objekt, subjekt] },
+    }
+- id: reihe-gruppe
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra: { zeichen: { art: reihe, anzahl: [2, 5], stil: [ein, bestimmt, adj], konj: [und, oder, keine] } }
+- id: reihe-sondern
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra: { zeichen: { art: sondern, stil: [ein, plural], formen: [sondern, sondern, aber, doch, jedoch] } }
+# Wörtliche Rede: Die Rede ist ein Satz mit Subjekt, Verb und Objekt (mindestens drei Karten, damit sie in der Mitte
+# geteilt werden kann). `extra.zeichen.stellung`: Stellung des Begleitsatzes.
+- id: rede-vorn
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe, pronomen], person: [1, 2], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra: { zeichen: { art: rede, stellung: [vorn] } }
+- id: rede-hinten
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe, pronomen], person: [1, 2], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra: { zeichen: { art: rede, stellung: [hinten] } }
+- id: rede-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe, pronomen], person: [1, 2], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra: { zeichen: { art: rede, stellung: [mitte] } }
+- id: rede-gemischt
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe, pronomen], person: [1, 2], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra: { zeichen: { art: rede, stellung: [vorn, hinten, mitte] } }
+# Satzschlusszeichen: nur am Satzende liegen Lücken. `satzart`: aussage, entscheidungsfrage, ergaenzungsfrage, aufforderung.
+- id: satzende-leicht
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra: { zeichen: { art: ende, satzart: [aussage, entscheidungsfrage] } }
+- id: satzende
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: dat, vielleicht: 0.3, begleiter: [bestimmt, unbestimmt] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra: { zeichen: { art: ende, satzart: [aussage, entscheidungsfrage, ergaenzungsfrage, aufforderung] } }
+- id: satzende-text
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra:
+    { zeichen: { art: text, anzahl: [2, 4], satzart: [aussage, entscheidungsfrage, ergaenzungsfrage, aufforderung] } }
+# Wörtliche Rede mit allen Satzarten der Rede (Frage, Aufforderung): Fragezeichen und Ausrufezeichen bleiben in der Rede.
+- id: rede-arten
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra:
+    {
+      zeichen:
+        {
+          art: rede,
+          stellung: [vorn, hinten, mitte],
+          satzart: [aussage, entscheidungsfrage, ergaenzungsfrage, aufforderung],
+        },
+    }
+- id: rede-umbau
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  absurd: 0.08
+  glieder:
+    - { rolle: subjekt, form: [nominalgruppe], begleiter: [bestimmt, unbestimmt] }
+    - { rolle: praedikat, form: [verb] }
+    - { rolle: objekt, form: [nominalgruppe], fall: akk, begleiter: [bestimmt, unbestimmt] }
+  extra:
+    {
+      zeichen:
+        {
+          art: rede,
+          umbau: true,
+          stellung: [vorn, hinten, mitte],
+          satzart: [aussage, entscheidungsfrage, ergaenzungsfrage, aufforderung],
+        },
+    }
+# Satzreihe und Satzgefüge (E04): Sätze aus src/data/satzpaare.yaml. `formen`: Verbindung der Teile; `stellung`: Stellung des
+# Nebensatzes; `umbau`: der Satz stand vorher an anderer Stelle.
+- id: zs-satzreihe
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: paare, formen: [ohne, ohne, und, und, aber, denn, einsubjekt] } }
+- id: zs-satzreihe-kurz
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: paare, formen: [ohne, und, aber, denn] } }
+- id: zs-gefuege-hinten
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: paare, formen: [weil, wenn, obwohl], stellung: [hinten] } }
+- id: zs-gefuege-vorn
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: paare, formen: [weil, wenn, obwohl], stellung: [vorn] } }
+- id: zs-gefuege-mitte
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: paare, formen: [weil, wenn, obwohl], stellung: [mitte] } }
+- id: zs-gefuege
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: paare, formen: [weil, wenn, obwohl], stellung: [vorn, hinten, mitte] } }
+- id: zs-dass
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra:
+    { zeichen: { art: paare, formen: [dass, dass, ob], stellung: [vorn, hinten], verben: [glaubt, hofft, sagt, weiß] } }
+- id: zs-umbau
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: paare, formen: [weil, wenn, obwohl], stellung: [vorn, hinten, mitte], umbau: true } }
+
+# E18: Einschübe (SatzbaukastenEinschub.ts). Nur `extra.zeichen` zählt; die übrigen Felder verlangt der Typ.
+- id: ein-apposition
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: einschub, formen: [apposition] } }
+- id: ein-mitgemischt
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: einschub, formen: [apposition, apposition, zwei] } }
+- id: ein-erlaeuterung
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: einschub, formen: [erlaeuterung] } }
+- id: ein-alle
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: einschub, formen: [apposition, erlaeuterung, eng, zwei] } }

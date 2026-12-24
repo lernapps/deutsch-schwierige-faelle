@@ -1,0 +1,214 @@
+# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/data/verben.yaml. Ergänzungen dieser App (E02) sind markiert.
+# Verben des Satzbaukastens (K-15). Felder: id, inf (Infinitiv), du und er (Präsens mit Vokalwechsel, sonst
+# Regel), praesens (alle sechs Formen, nur bei unregelmäßigen Verben), valenz (Ergänzungen außer dem Subjekt:
+# akk, dat, mit ? frei; ort: eine Angabe wo oder wohin ist Pflicht), subjekt (Sachgruppen, die alltagsnah Subjekt sein können), akk und dat (Sachgruppen der
+# Objekte), lage (wo: Verb der Lage, wohin: Verb der Richtung), satz (dass, ob: Verb mit Nebensatz).
+# Trennbare Verben und Verben mit schwankendem Hilfsverb fehlen mit Absicht.
+# E02: imperativ (Befehlsform, du) für Aufforderungssätze; Verben ohne dieses Feld bilden keine Aufforderung.
+# mit Akkusativ
+- { id: putzen, inf: putzen, imperativ: putz, valenz: [akk], subjekt: [person, tier], akk: [ding, moebel] }
+- {
+    id: suchen,
+    inf: suchen,
+    imperativ: such,
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [ding, tier, essen, papier, person],
+  }
+- {
+    id: malen,
+    inf: malen,
+    imperativ: mal,
+    valenz: [akk],
+    subjekt: [person],
+    akk: [tier, ding, pflanze, moebel, person],
+  }
+- {
+    id: kaufen,
+    inf: kaufen,
+    imperativ: kauf,
+    valenz: ["dat?", akk],
+    subjekt: [person],
+    akk: [ding, essen, papier, pflanze],
+    dat: [person],
+  }
+- {
+    id: waschen,
+    inf: waschen,
+    imperativ: wasch,
+    du: wäschst,
+    er: wäscht,
+    valenz: [akk],
+    subjekt: [person],
+    akk: [ding, tier],
+  }
+- {
+    id: tragen,
+    inf: tragen,
+    imperativ: trag,
+    du: trägst,
+    er: trägt,
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [ding, papier, essen],
+  }
+- { id: lesen, inf: lesen, imperativ: lies, du: liest, er: liest, valenz: [akk], subjekt: [person], akk: [papier] }
+- { id: essen, inf: essen, imperativ: iss, du: isst, er: isst, valenz: [akk], subjekt: [person, tier], akk: [essen] }
+- { id: kochen, inf: kochen, imperativ: koch, valenz: [akk], subjekt: [person], akk: [essen] }
+- { id: fuettern, inf: füttern, imperativ: füttere, valenz: [akk], subjekt: [person], akk: [tier] }
+- {
+    id: finden,
+    inf: finden,
+    imperativ: finde,
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [ding, tier, essen, papier, person],
+  }
+- {
+    id: sehen,
+    inf: sehen,
+    du: siehst,
+    er: sieht,
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [tier, ding, person, pflanze],
+  }
+- { id: holen, inf: holen, imperativ: hol, valenz: [akk], subjekt: [person, tier], akk: [ding, essen, papier] }
+- { id: bauen, inf: bauen, imperativ: bau, valenz: [akk], subjekt: [person], akk: [moebel] }
+- { id: reparieren, inf: reparieren, imperativ: repariere, valenz: [akk], subjekt: [person], akk: [ding, moebel] }
+- { id: streicheln, inf: streicheln, imperativ: streichle, valenz: [akk], subjekt: [person], akk: [tier] }
+- {
+    id: fangen,
+    inf: fangen,
+    imperativ: fang,
+    du: fängst,
+    er: fängt,
+    valenz: [akk],
+    subjekt: [person, tier],
+    akk: [ding],
+  }
+- { id: werfen, inf: werfen, imperativ: wirf, du: wirfst, er: wirft, valenz: [akk], subjekt: [person], akk: [ding] }
+- { id: giessen, inf: gießen, imperativ: gieß, valenz: [akk], subjekt: [person], akk: [pflanze] }
+# mit Dativ und Akkusativ
+- {
+    id: schenken,
+    inf: schenken,
+    imperativ: schenk,
+    valenz: [dat, akk],
+    subjekt: [person],
+    akk: [ding, essen, pflanze, papier],
+    dat: [person],
+  }
+- {
+    id: geben,
+    inf: geben,
+    imperativ: gib,
+    du: gibst,
+    er: gibt,
+    valenz: [dat, akk],
+    subjekt: [person],
+    akk: [ding, essen, papier],
+    dat: [person, tier],
+  }
+- {
+    id: zeigen,
+    inf: zeigen,
+    imperativ: zeig,
+    valenz: [dat, akk],
+    subjekt: [person],
+    akk: [ding, tier, papier, pflanze],
+    dat: [person],
+  }
+- {
+    id: bringen,
+    inf: bringen,
+    imperativ: bring,
+    valenz: [dat, akk],
+    subjekt: [person, tier],
+    akk: [ding, essen, papier],
+    dat: [person],
+  }
+- {
+    id: leihen,
+    inf: leihen,
+    imperativ: leih,
+    valenz: [dat, akk],
+    subjekt: [person],
+    akk: [ding, papier],
+    dat: [person],
+  }
+- {
+    id: schicken,
+    inf: schicken,
+    imperativ: schick,
+    valenz: [dat, akk],
+    subjekt: [person],
+    akk: [papier, ding],
+    dat: [person],
+  }
+# mit Dativ
+- {
+    id: helfen,
+    inf: helfen,
+    imperativ: hilf,
+    du: hilfst,
+    er: hilft,
+    valenz: [dat],
+    subjekt: [person, tier],
+    dat: [person, tier],
+  }
+- { id: gehoeren, inf: gehören, valenz: [dat], subjekt: [ding, tier, moebel, papier], dat: [person] }
+- {
+    id: gefallen,
+    inf: gefallen,
+    du: gefällst,
+    er: gefällt,
+    valenz: [dat],
+    subjekt: [ding, tier, pflanze, moebel, papier],
+    dat: [person],
+  }
+- { id: danken, inf: danken, imperativ: danke, valenz: [dat], subjekt: [person], dat: [person] }
+- { id: winken, inf: winken, imperativ: wink, valenz: [dat], subjekt: [person], dat: [person, tier] }
+# ohne Objekt
+- { id: lachen, inf: lachen, imperativ: lach, valenz: [], subjekt: [person] }
+- { id: singen, inf: singen, imperativ: sing, valenz: [], subjekt: [person] }
+- { id: tanzen, inf: tanzen, imperativ: tanz, valenz: [], subjekt: [person] }
+- { id: laecheln, inf: lächeln, valenz: [], subjekt: [person] }
+- { id: wandern, inf: wandern, valenz: [], subjekt: [person] }
+- { id: spielen, inf: spielen, imperativ: spiel, valenz: [], subjekt: [person, tier] }
+- { id: schwimmen, inf: schwimmen, imperativ: schwimm, valenz: [], subjekt: [person, tier] }
+- { id: traeumen, inf: träumen, valenz: [], subjekt: [person, tier] }
+# Lage (wo?) und Richtung (wohin?)
+- {
+    id: schlafen,
+    inf: schlafen,
+    imperativ: schlaf,
+    du: schläfst,
+    er: schläft,
+    valenz: [],
+    subjekt: [person, tier],
+    lage: wo,
+  }
+- { id: warten, inf: warten, imperativ: warte, valenz: [], subjekt: [person, tier], lage: wo }
+- { id: wohnen, inf: wohnen, valenz: [ort], subjekt: [person, tier], lage: wo }
+- { id: liegen, inf: liegen, valenz: [ort], subjekt: [ding, tier, papier, essen], lage: wo }
+- { id: stehen, inf: stehen, valenz: [ort], subjekt: [ding, moebel, pflanze], lage: wo }
+- { id: sitzen, inf: sitzen, valenz: [ort], subjekt: [person, tier], lage: wo }
+- { id: legen, inf: legen, valenz: [akk, ort], subjekt: [person], akk: [ding, essen, papier], lage: wohin }
+- { id: stellen, inf: stellen, valenz: [akk, ort], subjekt: [person], akk: [ding, pflanze], lage: wohin }
+- { id: springen, inf: springen, valenz: [], subjekt: [person, tier], lage: wohin }
+- { id: klettern, inf: klettern, valenz: [], subjekt: [person, tier], lage: wohin }
+- { id: laufen, inf: laufen, du: läufst, er: läuft, valenz: [], subjekt: [person, tier], lage: wohin }
+- { id: gehen, inf: gehen, valenz: [ort], subjekt: [person, tier], lage: wohin }
+# mit Nebensatz (Kapitel Konjunktionen)
+- { id: glauben, inf: glauben, valenz: [], subjekt: [person], satz: dass }
+- { id: hoffen, inf: hoffen, valenz: [], subjekt: [person], satz: dass }
+- { id: sagen, inf: sagen, valenz: [], subjekt: [person], satz: dass }
+- { id: fragen, inf: fragen, valenz: [], subjekt: [person], satz: ob }
+# sein (Adjektiv nach „sein“)
+- id: sein
+  inf: sein
+  praesens: [bin, bist, ist, sind, seid, sind]
+  valenz: []
+  subjekt: [person, tier, ding, essen, pflanze, moebel, papier, ort, wetter]
+  satz: kopula

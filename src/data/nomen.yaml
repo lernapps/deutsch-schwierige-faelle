@@ -1,0 +1,126 @@
+# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/data/nomen.yaml. Ergänzungen dieser App (E02) sind markiert.
+# Nomen des Satzbaukastens (K-15). Felder: id, grund (Nominativ Singular), genus (m, f, n), plural (Nominativ
+# Plural; fehlt: kein Plural, wird im Plural gemieden), genSg (Genitiv Singular; erlaubte Varianten mit | getrennt,
+# die erste ist die Hauptform), obl (n-Deklination: Dativ und Akkusativ Singular), gruppe (Sachgruppe).
+# Jede Form ist am Wörterbuch geprüft (siehe Plan, Notes).
+# Tiere
+- { id: pinguin, grund: Pinguin, genus: m, plural: Pinguine, genSg: Pinguins, gruppe: tier }
+- { id: giraffe, grund: Giraffe, genus: f, plural: Giraffen, genSg: Giraffe, gruppe: tier }
+- { id: kuh, grund: Kuh, genus: f, plural: Kühe, genSg: Kuh, gruppe: tier }
+- { id: igel, grund: Igel, genus: m, plural: Igel, genSg: Igels, gruppe: tier }
+- { id: katze, grund: Katze, genus: f, plural: Katzen, genSg: Katze, gruppe: tier }
+- { id: hund, grund: Hund, genus: m, plural: Hunde, genSg: Hundes|Hunds, gruppe: tier }
+- { id: pferd, grund: Pferd, genus: n, plural: Pferde, genSg: Pferdes|Pferds, gruppe: tier }
+- { id: esel, grund: Esel, genus: m, plural: Esel, genSg: Esels, gruppe: tier }
+- { id: maus, grund: Maus, genus: f, plural: Mäuse, genSg: Maus, gruppe: tier }
+- { id: elefant, grund: Elefant, genus: m, plural: Elefanten, genSg: Elefanten, obl: Elefanten, gruppe: tier }
+- { id: loewe, grund: Löwe, genus: m, plural: Löwen, genSg: Löwen, obl: Löwen, gruppe: tier }
+- { id: krokodil, grund: Krokodil, genus: n, plural: Krokodile, genSg: Krokodils, gruppe: tier }
+- { id: schnecke, grund: Schnecke, genus: f, plural: Schnecken, genSg: Schnecke, gruppe: tier }
+- { id: eule, grund: Eule, genus: f, plural: Eulen, genSg: Eule, gruppe: tier }
+- { id: hamster, grund: Hamster, genus: m, plural: Hamster, genSg: Hamsters, gruppe: tier }
+- { id: frosch, grund: Frosch, genus: m, plural: Frösche, genSg: Frosches|Froschs, gruppe: tier }
+- { id: affe, grund: Affe, genus: m, plural: Affen, genSg: Affen, obl: Affen, gruppe: tier }
+- { id: ziege, grund: Ziege, genus: f, plural: Ziegen, genSg: Ziege, gruppe: tier }
+- { id: kaninchen, grund: Kaninchen, genus: n, plural: Kaninchen, genSg: Kaninchens, gruppe: tier }
+# Personen (keine Namen, keine echten Personen)
+- { id: tante, grund: Tante, genus: f, plural: Tanten, genSg: Tante, gruppe: person }
+- { id: onkel, grund: Onkel, genus: m, plural: Onkel, genSg: Onkels, gruppe: person }
+- { id: oma, grund: Oma, genus: f, plural: Omas, genSg: Oma, gruppe: person }
+- { id: opa, grund: Opa, genus: m, plural: Opas, genSg: Opas, gruppe: person }
+- { id: schwester, grund: Schwester, genus: f, plural: Schwestern, genSg: Schwester, gruppe: person }
+- { id: bruder, grund: Bruder, genus: m, plural: Brüder, genSg: Bruders, gruppe: person }
+- { id: nachbarin, grund: Nachbarin, genus: f, plural: Nachbarinnen, genSg: Nachbarin, gruppe: person }
+- { id: nachbar, grund: Nachbar, genus: m, plural: Nachbarn, genSg: Nachbarn, obl: Nachbarn, gruppe: person }
+- { id: lehrerin, grund: Lehrerin, genus: f, plural: Lehrerinnen, genSg: Lehrerin, gruppe: person }
+- { id: lehrer, grund: Lehrer, genus: m, plural: Lehrer, genSg: Lehrers, gruppe: person }
+- { id: kind, grund: Kind, genus: n, plural: Kinder, genSg: Kindes|Kinds, gruppe: person }
+- { id: maedchen, grund: Mädchen, genus: n, plural: Mädchen, genSg: Mädchens, gruppe: person }
+- { id: freundin, grund: Freundin, genus: f, plural: Freundinnen, genSg: Freundin, gruppe: person }
+- { id: freund, grund: Freund, genus: m, plural: Freunde, genSg: Freundes|Freunds, gruppe: person }
+- { id: baby, grund: Baby, genus: n, plural: Babys, genSg: Babys, gruppe: person }
+# Dinge
+- { id: klavier, grund: Klavier, genus: n, plural: Klaviere, genSg: Klaviers, gruppe: ding }
+- { id: kaktus, grund: Kaktus, genus: m, plural: Kakteen, genSg: Kaktus, gruppe: pflanze }
+- { id: toaster, grund: Toaster, genus: m, plural: Toaster, genSg: Toasters, gruppe: ding }
+- {
+    id: regenschirm,
+    grund: Regenschirm,
+    genus: m,
+    plural: Regenschirme,
+    genSg: Regenschirms|Regenschirmes,
+    gruppe: ding,
+  }
+- { id: muetze, grund: Mütze, genus: f, plural: Mützen, genSg: Mütze, gruppe: ding }
+- { id: buch, grund: Buch, genus: n, plural: Bücher, genSg: Buches|Buchs, gruppe: papier }
+- { id: brief, grund: Brief, genus: m, plural: Briefe, genSg: Briefes|Briefs, gruppe: papier }
+- { id: zeitung, grund: Zeitung, genus: f, plural: Zeitungen, genSg: Zeitung, gruppe: papier }
+- { id: ball, grund: Ball, genus: m, plural: Bälle, genSg: Balles|Balls, gruppe: ding }
+- { id: fahrrad, grund: Fahrrad, genus: n, plural: Fahrräder, genSg: Fahrrades|Fahrrads, gruppe: ding }
+- { id: lampe, grund: Lampe, genus: f, plural: Lampen, genSg: Lampe, gruppe: ding }
+- { id: kiste, grund: Kiste, genus: f, plural: Kisten, genSg: Kiste, gruppe: ding }
+- { id: tasse, grund: Tasse, genus: f, plural: Tassen, genSg: Tasse, gruppe: ding }
+- { id: gitarre, grund: Gitarre, genus: f, plural: Gitarren, genSg: Gitarre, gruppe: ding }
+- { id: schuh, grund: Schuh, genus: m, plural: Schuhe, genSg: Schuhes|Schuhs, gruppe: ding }
+- { id: hut, grund: Hut, genus: m, plural: Hüte, genSg: Hutes|Huts, gruppe: ding }
+- { id: kissen, grund: Kissen, genus: n, plural: Kissen, genSg: Kissens, gruppe: ding }
+- { id: rucksack, grund: Rucksack, genus: m, plural: Rucksäcke, genSg: Rucksackes|Rucksacks, gruppe: ding }
+- { id: bild, grund: Bild, genus: n, plural: Bilder, genSg: Bildes|Bilds, gruppe: ding }
+- { id: wolke, grund: Wolke, genus: f, plural: Wolken, genSg: Wolke, gruppe: wetter }
+# Möbel
+- { id: tisch, grund: Tisch, genus: m, plural: Tische, genSg: Tisches|Tischs, gruppe: moebel }
+- { id: sofa, grund: Sofa, genus: n, plural: Sofas, genSg: Sofas, gruppe: moebel }
+- { id: bett, grund: Bett, genus: n, plural: Betten, genSg: Bettes|Betts, gruppe: moebel }
+- { id: schrank, grund: Schrank, genus: m, plural: Schränke, genSg: Schrankes|Schranks, gruppe: moebel }
+- { id: stuhl, grund: Stuhl, genus: m, plural: Stühle, genSg: Stuhles|Stuhls, gruppe: moebel }
+- { id: regal, grund: Regal, genus: n, plural: Regale, genSg: Regals|Regales, gruppe: moebel }
+- {
+    id: kuehlschrank,
+    grund: Kühlschrank,
+    genus: m,
+    plural: Kühlschränke,
+    genSg: Kühlschrankes|Kühlschranks,
+    gruppe: moebel,
+  }
+- { id: badewanne, grund: Badewanne, genus: f, plural: Badewannen, genSg: Badewanne, gruppe: moebel }
+# Essen
+- { id: banane, grund: Banane, genus: f, plural: Bananen, genSg: Banane, gruppe: essen }
+- { id: apfel, grund: Apfel, genus: m, plural: Äpfel, genSg: Apfels, gruppe: essen }
+- { id: kuchen, grund: Kuchen, genus: m, plural: Kuchen, genSg: Kuchens, gruppe: essen }
+- { id: suppe, grund: Suppe, genus: f, plural: Suppen, genSg: Suppe, gruppe: essen }
+- { id: brot, grund: Brot, genus: n, plural: Brote, genSg: Brotes|Brots, gruppe: essen }
+- { id: tomate, grund: Tomate, genus: f, plural: Tomaten, genSg: Tomate, gruppe: essen }
+- { id: moehre, grund: Möhre, genus: f, plural: Möhren, genSg: Möhre, gruppe: essen }
+- { id: nudel, grund: Nudel, genus: f, plural: Nudeln, genSg: Nudel, gruppe: essen }
+- { id: ei, grund: Ei, genus: n, plural: Eier, genSg: Eies|Eis, gruppe: essen }
+- { id: kakao, grund: Kakao, genus: m, genSg: Kakaos, gruppe: essen }
+# Pflanzen
+- { id: blume, grund: Blume, genus: f, plural: Blumen, genSg: Blume, gruppe: pflanze }
+- { id: baum, grund: Baum, genus: m, plural: Bäume, genSg: Baumes|Baums, gruppe: pflanze }
+- { id: rose, grund: Rose, genus: f, plural: Rosen, genSg: Rose, gruppe: pflanze }
+# Orte
+- { id: garten, grund: Garten, genus: m, plural: Gärten, genSg: Gartens, gruppe: ort }
+- { id: wald, grund: Wald, genus: m, plural: Wälder, genSg: Waldes|Walds, gruppe: ort }
+- { id: park, grund: Park, genus: m, plural: Parks, genSg: Parks, gruppe: ort }
+- { id: kueche, grund: Küche, genus: f, plural: Küchen, genSg: Küche, gruppe: ort }
+- { id: schule, grund: Schule, genus: f, plural: Schulen, genSg: Schule, gruppe: ort }
+- { id: haus, grund: Haus, genus: n, plural: Häuser, genSg: Hauses, gruppe: ort }
+- { id: zimmer, grund: Zimmer, genus: n, plural: Zimmer, genSg: Zimmers, gruppe: ort }
+- { id: keller, grund: Keller, genus: m, plural: Keller, genSg: Kellers, gruppe: ort }
+- { id: wiese, grund: Wiese, genus: f, plural: Wiesen, genSg: Wiese, gruppe: ort }
+- { id: see, grund: See, genus: m, plural: Seen, genSg: Sees, gruppe: ort }
+- { id: zoo, grund: Zoo, genus: m, plural: Zoos, genSg: Zoos, gruppe: ort }
+# Zeit, Wetter, Ereignisse
+- { id: regen, grund: Regen, genus: m, genSg: Regens, gruppe: wetter }
+- { id: gewitter, grund: Gewitter, genus: n, plural: Gewitter, genSg: Gewitters, gruppe: wetter }
+- { id: schnee, grund: Schnee, genus: m, genSg: Schnees, gruppe: wetter }
+- { id: wind, grund: Wind, genus: m, plural: Winde, genSg: Windes|Winds, gruppe: wetter }
+- { id: pause, grund: Pause, genus: f, plural: Pausen, genSg: Pause, gruppe: zeit }
+- { id: spiel, grund: Spiel, genus: n, plural: Spiele, genSg: Spieles|Spiels, gruppe: zeit }
+- { id: konzert, grund: Konzert, genus: n, plural: Konzerte, genSg: Konzertes|Konzerts, gruppe: zeit }
+- { id: woche, grund: Woche, genus: f, plural: Wochen, genSg: Woche, gruppe: zeit }
+- { id: sommer, grund: Sommer, genus: m, plural: Sommer, genSg: Sommers, gruppe: zeit }
+- { id: winter, grund: Winter, genus: m, plural: Winter, genSg: Winters, gruppe: zeit }
+- { id: abend, grund: Abend, genus: m, plural: Abende, genSg: Abends, gruppe: zeit }
+- { id: laerm, grund: Lärm, genus: m, genSg: Lärms|Lärmes, gruppe: wetter }
+- { id: fruehstueck, grund: Frühstück, genus: n, plural: Frühstücke, genSg: Frühstücks, gruppe: zeit }

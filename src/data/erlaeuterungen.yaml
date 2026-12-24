@@ -1,0 +1,63 @@
+# Nachgestellte Erläuterungen (E18, § 72 E4): Komma vor dem Zusatz; dahinter darf es entfallen.
+- {
+    id: obst,
+    vor: ["Mia", "*isst", "gern Obst"],
+    zusatz: ["besonders Erdbeeren", "vor allem Kirschen", "zum Beispiel Birnen"],
+    nach: [],
+  }
+- {
+    id: sport,
+    vor: ["Ben", "*treibt", "viel Sport"],
+    zusatz: ["nämlich Schwimmen und Klettern", "vor allem Fußball", "zum Beispiel Judo"],
+    nach: [],
+  }
+- {
+    id: besuch,
+    vor: ["Wir", "*kommen", "nächste Woche"],
+    zusatz: ["und zwar am Dienstag", "nämlich am Freitag"],
+    nach: [],
+  }
+- {
+    id: tiere,
+    vor: ["Viele Tiere"],
+    zusatz: ["vor allem Igel", "zum Beispiel Bären", "besonders Murmeltiere"],
+    nach: ["*schlafen", "im Winter"],
+  }
+- {
+    id: stadt,
+    vor: ["In der Stadt"],
+    zusatz: ["besonders am Marktplatz", "vor allem am Bahnhof"],
+    nach: ["*ist", "es", "abends", "sehr laut"],
+  }
+- {
+    id: firmen,
+    vor: ["Auf der Messe", "*zeigen", "viele Firmen"],
+    zusatz: ["insbesondere aus Norwegen", "vor allem aus Schweden"],
+    nach: ["ihre Waren"],
+  }
+- {
+    id: lied,
+    vor: ["Alle Kinder"],
+    zusatz: ["auch die schüchternen", "nämlich die aus der ersten Reihe"],
+    nach: ["*singen", "heute", "mit"],
+  }
+- {
+    id: wetter,
+    vor: ["Am Nachmittag"],
+    zusatz: ["und zwar gegen vier Uhr", "so gegen drei Uhr"],
+    nach: ["*zieht", "ein Gewitter", "auf"],
+  }
+- {
+    id: sofa,
+    absurd: true,
+    vor: ["Das Sofa", "*liest", "gern"],
+    zusatz: ["besonders Kochbücher", "zum Beispiel Fahrpläne"],
+    nach: [],
+  }
+- {
+    id: pinguine,
+    absurd: true,
+    vor: ["Die Pinguine"],
+    zusatz: ["vor allem der kleinste", "nämlich die aus Hamburg"],
+    nach: ["*üben", "Tuba", "im Keller"],
+  }

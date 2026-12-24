@@ -1,0 +1,17 @@
+# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/data/konjunktionen.yaml. Ergänzungen dieser App (E02) sind markiert.
+# Konjunktionen des Satzbaukastens (K-15). Felder: id, wort, art (nebenordnend, unterordnend), bedeutung (reihe,
+# alternative, gegensatz, grund, bedingung, zeit, inhalt), meiden (true: der Generator nimmt sie nicht, weil sie im
+# Präsens oder ohne Verneinung nicht passt), braucht (dass, ob: nur nach einem Verb wie „glauben“ oder „fragen“).
+- { id: und, wort: und, art: nebenordnend, bedeutung: reihe }
+- { id: oder, wort: oder, art: nebenordnend, bedeutung: alternative }
+- { id: aber, wort: aber, art: nebenordnend, bedeutung: gegensatz }
+- { id: denn, wort: denn, art: nebenordnend, bedeutung: grund }
+- { id: sondern, wort: sondern, art: nebenordnend, bedeutung: gegensatz, meiden: true }
+- { id: weil, wort: weil, art: unterordnend, bedeutung: grund }
+- { id: dass, wort: dass, art: unterordnend, bedeutung: inhalt, braucht: dass }
+- { id: wenn, wort: wenn, art: unterordnend, bedeutung: bedingung }
+- { id: ob, wort: ob, art: unterordnend, bedeutung: inhalt, braucht: ob }
+- { id: obwohl, wort: obwohl, art: unterordnend, bedeutung: gegensatz }
+- { id: bevor, wort: bevor, art: unterordnend, bedeutung: zeit }
+- { id: als, wort: als, art: unterordnend, bedeutung: zeit, meiden: true }
+- { id: nachdem, wort: nachdem, art: unterordnend, bedeutung: zeit, meiden: true }

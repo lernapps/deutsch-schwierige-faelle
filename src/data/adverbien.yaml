@@ -1,0 +1,19 @@
+# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/data/adverbien.yaml. Ergänzungen dieser App (E02) sind markiert.
+# Adverbien des Satzbaukastens (K-15). Felder: id, wort, art (zeit, ort, art, grund, kommentar: bewertet die Aussage, VGGF Kommentaradverb), komp und sup (nur wenn
+# steigerbar), verwandt (true: es gibt ein verwandtes Adjektiv wie heute/heutig; die Beugeprobe meidet es).
+- { id: heute, wort: heute, art: zeit, verwandt: true }
+- { id: morgen, wort: morgen, art: zeit, verwandt: true }
+- { id: jetzt, wort: jetzt, art: zeit, verwandt: true }
+- { id: bald, wort: bald, art: zeit }
+- { id: oft, wort: oft, art: zeit, komp: öfter, sup: am öftesten }
+- { id: manchmal, wort: manchmal, art: zeit }
+- { id: immer, wort: immer, art: zeit }
+- { id: dort, wort: dort, art: ort }
+- { id: hier, wort: hier, art: ort, verwandt: true }
+- { id: draussen, wort: draußen, art: ort }
+- { id: drinnen, wort: drinnen, art: ort }
+- { id: oben, wort: oben, art: ort, verwandt: true }
+- { id: unten, wort: unten, art: ort, verwandt: true }
+- { id: gern, wort: gern, art: art, komp: lieber, sup: am liebsten }
+- { id: leider, wort: leider, art: kommentar }
+- { id: deshalb, wort: deshalb, art: grund }

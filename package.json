@@ -1,11 +1,21 @@
 {
   "name": "deutsch-schwierige-faelle",
-  "version": "0.0.0",
   "private": true,
-  "lernapps": {
-    "init": true
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev",
+    "build": "vp build --outDir _site",
+    "check": "lernapps check",
+    "prepare": "lernapps hooks"
   },
   "devDependencies": {
-    "@lernapps/tooling": "^0.27.1"
+    "@lernapps/app-templates": "^0.45.6",
+    "@lernapps/tooling": "^0.27.1",
+    "typescript": "6.0.3",
+    "vite-plus": "1.4.0",
+    "vue-tsc": "3.3.11"
+  },
+  "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0"
   }
 }

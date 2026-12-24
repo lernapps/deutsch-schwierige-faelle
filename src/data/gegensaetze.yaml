@@ -1,0 +1,9 @@
+# Gegensätze zwischen zwei Wörtern (E04): „Die Suppe ist heiß, aber lecker.“ Felder: s (Subjekt), v, a, b.
+- { id: suppe, s: die Suppe, v: ist, a: heiß, b: lecker }
+- { id: hut, s: der Hut, v: ist, a: alt, b: schön }
+- { id: weg, s: der Weg, v: ist, a: steil, b: kurz }
+- { id: igel, s: der Igel, v: ist, a: klein, b: mutig }
+- { id: kuchen, s: der Kuchen, v: ist, a: schief, b: süß }
+- { id: buch, s: das Buch, v: ist, a: dick, b: spannend }
+- { id: oma, s: die Oma, v: ist, a: müde, b: fröhlich }
+- { id: zimmer, s: das Zimmer, v: ist, a: eng, b: gemütlich }
