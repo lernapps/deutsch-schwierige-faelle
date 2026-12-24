@@ -13,18 +13,17 @@ Wörterverzeichnis. Jede zulässige Variante gilt als richtig. Keine Klassenstuf
 
 ## Competencies
 
-Je ein Kapitel. Gebaut ist bisher nur die Seite `src/einschuebe/apposition.yaml`; alles andere ist geplant.
+Je ein Kapitel, in dieser Reihenfolge (`src/app.yaml`). Jedes beginnt mit seiner Wiederholungsseite.
 
-- `komma-apposition` (Kap. `einschuebe`): Ich kann Appositionen und nachgestellte Erläuterungen mit Kommas abtrennen.
-  Seite `apposition` (Übungen `einstieg-satz`, `weglassprobe`, `welche-richtig`, `gemischt`, `zweiter-zaun`).
-  Geplant: Wiederholung Attribut, Erläuterung, enge Apposition und Text prüfen.
-- `komma-infinitiv-partizip` (Kap. `gruppen`, geplant): Ich kann bei Infinitiv- und Partizipgruppen Pflicht- und
-  Kann-Komma unterscheiden.
-- `nominalisierung-grossschreiben` (Kap. `nominalisierung`, geplant): Ich kann nominalisierte Wörter erkennen und
-  großschreiben.
-- `getrennt-und-zusammen` (Kap. `getrennt-zusammen`, geplant): Ich kann entscheiden, ob ich getrennt oder zusammen
-  schreibe.
-- `fremdwoerter-schreiben` (Kap. `fremdwoerter`, geplant): Ich kann Fremdwörter schreiben und nachschlagen.
+- `komma-apposition` (`einschuebe`): `attribut` (recap), `apposition`, `erlaeuterung`, `pruefen` (enge Apposition,
+  wachsende Checkliste, Fehlertext Zeichen, offene Aufgabe).
+- `komma-infinitiv-partizip` (`gruppen`): `gruppe-erkennen` (recap), `pflichtkomma`, `kannkomma`, `gruppen-pruefen`.
+- `nominalisierung-grossschreiben` (`nominalisierung`): `artikelprobe` (recap), `signalwoerter`, `fallen`,
+  `nomen-pruefen`.
+- `getrennt-und-zusammen` (`getrennt-zusammen`): `zusammensetzung` (recap), `verb-und-verb`, `nomen-und-adjektiv`,
+  `woerter-pruefen`.
+- `fremdwoerter-schreiben` (`fremdwoerter`): `woerterbuch` und `herkunft` (recap), `bausteine`, `nachschlagen`,
+  `fremd-pruefen`. `erbwort-lehnwort-fremdwort` ist noch nicht live, die Seite verlinkt darum keine andere App.
 
 ## Content structure
 
@@ -48,7 +47,18 @@ erklärt, dazu ein `definition`-Block.
   Meldungen in `meldungen.yaml`.
 - Feste Frage (`single-choice`, `multiple-choice`): verlangt Vergleichen oder Deuten, z. B. `zweiter-zaun` (in welchem Satz
   zwei Personen?). Gleich viele Optionen, Ablenker aus demselben Satz, richtige Position wechselt, `info` sagt warum.
-- Geplant: `Schreibweise` (antippen, wahl), `Fehlertext`, `Checkliste`, `open-task`.
+- Wort- und Schreibfälle: `vue-component` `Schreibweise`. `modus: antippen` (Kapitel 3) nimmt
+  `nominalisierungen.yaml`: `^Wort/signalart/Signal` ist nominalisiert und erscheint klein, `~wort/zu|am|verb` bleibt
+  klein. `modus: wahl` (Kapitel 4, 5) nimmt `schreibfaelle.yaml` mit `kapitel` und wahlweise `teil` (`verb`, `nomen`):
+  `satz` mit genau einer Stelle `{richtig|falsch|falsch}`, erlaubte Varianten mit `/`, immer drei Möglichkeiten.
+  `warum` erscheint in der Meldung und in der Lösung.
+- Text prüfen: `vue-component` `Fehlertext`, `quelle: zeichen` (Kapitel 1, 2; Sätze aus `plaene`, Fragen aus
+  `checkfragen.yaml`, `checkmaengel.yaml`) oder `quelle: schreibung` (Kapitel 3 bis 5; Fälle aus
+  `schreibfaelle.yaml` mit `kapitel`, Groß/klein zählt).
+- `Checkliste` und `ChecklisteAnzeige` (nur Kommakapitel 1 und 2): je Kapitel eine Frage mehr (`bisKapitel`).
+- Kapitelende: `open-task` mit Punkten (jeder mit `source` auf eine Regel der App) und Musterlösung.
+- Gruppen: `gruppen.yaml` und `SatzbaukastenGruppen.ts` (Formen `um`, `nomen`, `verweis`, `frei`, `vorn`,
+  `einschub`).
 
 Beispiele, die eine Regel erklären (Einleitung, Regel, Bild, feste Fragen), sind alltäglich. Absurde Sätze gibt es
 nur ab und zu in generierten Übungen (`absurd: true` in den Daten, `ABSURD` in `SatzbaukastenEinschub.ts`).
@@ -68,7 +78,7 @@ Amtliches Regelwerk 2024, https://www.rechtschreibrat.com/media/dummy_files/rfdr
 ## Adding a chapter or round
 
 1. Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten; Kapitel in `src/app.yaml` eintragen.
-2. Baupläne in `bauplaene.yaml`, Wörter und Sätze in `src/data/`; jede Datei muss als Prop genutzt werden.
+2. Baupläne in `bauplaene.yaml`, Schreibfälle in `schreibfaelle.yaml`, Wörter und Sätze in `src/data/`; jede Datei muss als Prop genutzt werden.
 3. Übungen nach den Mustern oben; `examples` mit `seed` (Lösung per Test ausrechnen).
 4. `npx vp check --fix`, `npm run build`, `npx vp test run`, `npx --no -- lernapps check`, Screenshots ansehen.
 5. Diese Datei nachführen, committen.
@@ -80,3 +90,6 @@ Amtliches Regelwerk 2024, https://www.rechtschreibrat.com/media/dummy_files/rfdr
 - Titel oder Anrede und Name (§ 72 E2) sind eine Einheit: nicht jede Apposition bekommt Kommas, das gehört auf die Seite.
 - Eine Übung, bei der beide Kommas schon dastehen oder das Beispiel wiederholt wird, ist trivial.
 - Marken wie „Einschub“ erst bei richtiger Lösung zeigen.
+- Texte mit Komma in `{ ... }`-Schreibweise in Anführungszeichen setzen, sonst passt die Seite nicht zum Schema.
+- Bei Schreibfehlern gehört der Satzpunkt nicht zur Antwort.
+- Ein Satz mit nominalisiertem Wort beginnt nie mit diesem Wort (am Satzanfang wäre die Antwort geschenkt).
