@@ -1,0 +1,156 @@
+{
+  "format": 1,
+  "strand": "deutsch/schreiben",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "einschuebe/attribut/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/attribut"
+    },
+    {
+      "path": "einschuebe/apposition/",
+      "title": "Ein Einschub zwischen zwei Kommas",
+      "competencies": [
+        "komma-apposition"
+      ]
+    },
+    {
+      "path": "einschuebe/erlaeuterung/",
+      "title": "Nämlich, vor allem, zum Beispiel",
+      "competencies": [
+        "komma-apposition"
+      ]
+    },
+    {
+      "path": "einschuebe/pruefen/",
+      "title": "Titel, Namen und Text prüfen",
+      "competencies": [
+        "komma-apposition"
+      ]
+    },
+    {
+      "path": "gruppen/gruppe-erkennen/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/infinitiv-und-partizipgruppen"
+    },
+    {
+      "path": "gruppen/pflichtkomma/",
+      "title": "Wann das Komma Pflicht ist",
+      "competencies": [
+        "komma-infinitiv-partizip"
+      ]
+    },
+    {
+      "path": "gruppen/kannkomma/",
+      "title": "Komma frei oder gar keines",
+      "competencies": [
+        "komma-infinitiv-partizip"
+      ]
+    },
+    {
+      "path": "gruppen/partizipgruppen/",
+      "title": "Komma bei Partizipgruppen",
+      "competencies": [
+        "komma-infinitiv-partizip"
+      ]
+    },
+    {
+      "path": "gruppen/gruppen-pruefen/",
+      "title": "Einen Text mit Gruppen prüfen",
+      "competencies": [
+        "komma-infinitiv-partizip"
+      ]
+    },
+    {
+      "path": "nominalisierung/artikelprobe/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/grossschreibung"
+    },
+    {
+      "path": "nominalisierung/signalwoerter/",
+      "title": "Signalwörter vor dem Wort",
+      "competencies": [
+        "nominalisierung-grossschreiben"
+      ]
+    },
+    {
+      "path": "nominalisierung/fallen/",
+      "title": "Wo du klein bleibst",
+      "competencies": [
+        "nominalisierung-grossschreiben"
+      ]
+    },
+    {
+      "path": "nominalisierung/nomen-pruefen/",
+      "title": "Einen Text prüfen",
+      "competencies": [
+        "nominalisierung-grossschreiben"
+      ]
+    },
+    {
+      "path": "getrennt-zusammen/zusammensetzung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/zusammensetzung"
+    },
+    {
+      "path": "getrennt-zusammen/verb-und-verb/",
+      "title": "Verb und Verb, Verbzusatz und Verb",
+      "competencies": [
+        "getrennt-und-zusammen"
+      ]
+    },
+    {
+      "path": "getrennt-zusammen/nomen-und-verb/",
+      "title": "Nomen und Verb",
+      "competencies": [
+        "getrennt-und-zusammen"
+      ]
+    },
+    {
+      "path": "getrennt-zusammen/adjektiv-und-verb/",
+      "title": "Adjektiv und Verb",
+      "competencies": [
+        "getrennt-und-zusammen"
+      ]
+    },
+    {
+      "path": "getrennt-zusammen/woerter-pruefen/",
+      "title": "Einen Text prüfen",
+      "competencies": [
+        "getrennt-und-zusammen"
+      ]
+    },
+    {
+      "path": "fremdwoerter/woerterbuch/",
+      "title": "Das brauchst du hier: nachschlagen",
+      "recap": "deutsch/im-woerterbuch-nachschlagen"
+    },
+    {
+      "path": "fremdwoerter/herkunft/",
+      "title": "Das brauchst du hier: Fremdwörter erkennen",
+      "recap": "deutsch/erbwort-lehnwort-fremdwort"
+    },
+    {
+      "path": "fremdwoerter/bausteine/",
+      "title": "Fremde Bausteine",
+      "competencies": [
+        "fremdwoerter-schreiben"
+      ]
+    },
+    {
+      "path": "fremdwoerter/nachschlagen/",
+      "title": "Varianten und Nachschlagen",
+      "competencies": [
+        "fremdwoerter-schreiben"
+      ]
+    },
+    {
+      "path": "fremdwoerter/fremd-pruefen/",
+      "title": "Einen Text prüfen",
+      "competencies": [
+        "fremdwoerter-schreiben"
+      ]
+    }
+  ]
+}
