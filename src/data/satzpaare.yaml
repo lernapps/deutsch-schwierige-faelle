@@ -1,0 +1,75 @@
+# Satzpaare (E04): sinnvolle Sätze für Satzreihe und Satzgefüge. Je Thema: v + rest (Hauptsatz, passt zum Grund), neben
+# (der Grund oder die Bedingung), trotz (Hauptsatz im Gegensatz dazu), zweit (ein zweiter Hauptsatz mit eigenem Subjekt),
+# auch (ein zweites Verb zum selben Subjekt). Das Subjekt des ersten Hauptsatzes wählt der Generator aus den Tieren und
+# Personen der Nomenliste. Höchstens etwa jedes zehnte Thema ist absurd.
+- id: regen
+  v: bleibt
+  rest: im Haus
+  neben: { s: es, v: regnet }
+  trotz: { v: spielt, rest: im Garten }
+  zweit: { s: die Katze, v: schläft, rest: am Ofen }
+  auch: { v: liest, rest: ein Buch }
+- id: dunkel
+  v: sucht
+  rest: die Taschenlampe
+  neben: { s: es, rest: dunkel, v: wird }
+  trotz: { v: liest, rest: ohne Lampe }
+  zweit: { s: die Fledermaus, v: fliegt, rest: durch den Garten }
+  auch: { v: schließt, rest: das Fenster }
+- id: hunger
+  v: kocht
+  rest: eine große Suppe
+  neben: { s: der Magen, v: knurrt }
+  trotz: { v: wartet, rest: mit dem Essen }
+  zweit: { s: die Katze, v: holt, rest: einen Teller }
+  auch: { v: deckt, rest: den Tisch }
+- id: schnee
+  v: holt
+  rest: den Schlitten
+  neben: { s: es, v: schneit }
+  trotz: { v: trägt, rest: kurze Hosen }
+  zweit: { s: der Hund, v: springt, rest: durch den Garten }
+  auch: { v: baut, rest: einen Schneemann }
+- id: wind
+  v: trägt
+  rest: heute eine Mütze
+  neben: { s: der Wind, rest: kalt, v: ist }
+  trotz: { v: geht, rest: ohne Schal los }
+  zweit: { s: die Katze, v: bleibt, rest: am Ofen }
+  auch: { v: trinkt, rest: warmen Tee }
+- id: wecker
+  v: geht
+  rest: früh ins Bett
+  neben: { s: der Wecker, rest: früh, v: klingelt }
+  trotz: { v: liest, rest: bis Mitternacht }
+  zweit: { s: die Fledermaus, v: bleibt, rest: lange wach }
+  auch: { v: putzt, rest: die Zähne }
+- id: besuch
+  v: backt
+  rest: einen Kuchen
+  neben: { s: der Besuch, v: kommt }
+  trotz: { v: kauft, rest: nur Brötchen }
+  zweit: { s: die Katze, v: schmückt, rest: den Tisch }
+  auch: { v: malt, rest: eine Karte }
+- id: sonne
+  v: sucht
+  rest: einen Platz im Schatten
+  neben: { s: die Sonne, rest: heiß, v: scheint }
+  trotz: { v: läuft, rest: um den See }
+  zweit: { s: der Frosch, v: springt, rest: ins Wasser }
+  auch: { v: trinkt, rest: kaltes Wasser }
+- id: konzert
+  v: übt
+  rest: auf der Flöte
+  neben: { s: das Konzert, rest: bald, v: beginnt }
+  trotz: { v: spielt, rest: lieber Ball }
+  zweit: { s: die Maus, v: stellt, rest: die Stühle auf }
+  auch: { v: singt, rest: ein Lied }
+- id: kuehlschrank
+  absurd: true
+  v: trägt
+  rest: heute Ohrenschützer
+  neben: { s: der Kühlschrank, v: singt }
+  trotz: { v: tanzt, rest: in der Küche }
+  zweit: { s: die Socke, v: liest, rest: die Zeitung }
+  auch: { v: kauft, rest: eine Wolke }

@@ -1,0 +1,112 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Varianten und Nachschlagen
+description: "Manche Fremdwörter darf man zweifach schreiben. Das Wörterbuch zeigt es."
+competencies: [fremdwoerter-schreiben]
+scope: |
+  Einige Fremdwörter haben zwei erlaubte Schreibungen (Delfin/Delphin). Im Wörterbuch stehen beide. Eine digitale
+  Rechtschreibhilfe zeigt Tippfehler an, findet aber nicht jeden Fehler.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: single-choice
+        id: delfin
+        text: Welche Schreibung ist falsch?
+        options:
+          - text: "Delfin"
+            correct: false
+            info: „Delfin“ ist richtig.
+          - text: "Delphin"
+            correct: false
+            info: „Delphin“ ist auch richtig.
+          - text: "Delfihn"
+            correct: true
+            info: Ein h nach dem i hat das Wort nicht.
+        explanation: Bei einigen Fremdwörtern stehen zwei Schreibungen nebeneinander, mit f und mit ph.
+  - type: section
+    id: regel
+    title: Eine Seite im Wörterbuch lesen
+    blocks:
+      - type: table
+        caption: "Nachgebaute Wörterbuchseite. Leitwörter oben: Grafik und Joghurt"
+        header: ["Eintrag", "Was du daraus liest"]
+        rows:
+          - ["Grafik, die; auch Graphik", "zwei Schreibungen"]
+          - ["Gymnasium, das", "eine Schreibung"]
+          - ["Hymne, die", "eine Schreibung"]
+          - ["Information, die", "eine Schreibung, mit t"]
+          - ["Joghurt, der oder das", "eine Schreibung, zwei Artikel"]
+      - type: text
+        text: |
+          Auch „Megafon“ und „Megaphon“, „Orthografie“ und „Orthographie“ sind solche Paare.
+
+          Die **Leitwörter** oben auf der Seite nennen das erste und das letzte Wort. Liegt dein Wort dazwischen, bist du
+          richtig. Steht hinter einem Wort ein zweites mit Komma, sind **beide** richtig.
+      - type: definition
+        term: Variante
+        explanation: Eine Variante ist eine zweite erlaubte Schreibung desselben Wortes.
+      - type: note
+        title: Die Rechtschreibhilfe
+        blocks:
+          - type: text
+            text: |
+              Sie unterstreicht Wörter, die sie nicht kennt. Ein echtes, aber falsches Wort wie „seid“ statt „seit“
+              unterstreicht sie oft nicht. Lies deinen Satz selbst noch einmal.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: nur-eine
+        text: Bei welchen Wörtern gibt es nur eine richtige Schreibung?
+        options:
+          - text: Physik
+            correct: true
+            info: „Fysik“ ist falsch.
+          - text: Megafon
+            correct: false
+            info: Auch „Megaphon“ ist richtig.
+          - text: Theater
+            correct: true
+            info: „Teater“ ist falsch.
+          - text: Orthografie
+            correct: false
+            info: Auch „Orthographie“ ist richtig.
+        explanation: Bei vielen Wörtern geht nur ph oder th. Nachschlagen klärt den Einzelfall.
+      - type: single-choice
+        id: leitwoerter
+        text: "Auf einer Seite stehen die Leitwörter „Grafik“ und „Joghurt“. Welches Wort findest du dort?"
+        options:
+          - text: "Harfe"
+            correct: true
+            info: H-a-r kommt nach G und vor J. Es steht in der Tabelle nicht, gehört aber auf diese Seite.
+          - text: "Fantasie"
+            correct: false
+            info: F kommt vor G, das Wort steht auf einer früheren Seite.
+          - text: "Melodie"
+            correct: false
+            info: M kommt nach J, das Wort steht auf einer späteren Seite.
+        explanation: Liegt dein Wort im Alphabet zwischen den Leitwörtern, steht es auf der Seite.
+      - type: matching
+        id: hilfe-faelle
+        text: "Findet die Rechtschreibhilfe das wahrscheinlich? Ordne zu."
+        pairs:
+          - { left: "„Rytmus“", right: "meist unterstrichen: kein bekanntes Wort" }
+          - { left: "„seid gestern“", right: "oft übersehen: „seid“ gibt es" }
+          - { left: "„Delphin“", right: "kein Fehler: erlaubte Schreibung" }
+        explanation: "Die Hilfe kennt Wörter, nicht deinen Satz. Lies selbst noch einmal."
+      - type: vue-component
+        id: varianten-wahl
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 5
+          teil: variante
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "answer": ["beides ist richtig", "nur „Rhythmus“", "nur „Physik“"], "seed": 1 }
+          rejected:
+            - { "answer": ["nur „Delphin“", "nur „Rhythmus“", "nur „Physik“"], "seed": 1 }

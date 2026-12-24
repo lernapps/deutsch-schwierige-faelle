@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wo du klein bleibst
+description: "Nach zu, beim Superlativ mit am und bei gebeugten Verben bleibt das Wort klein."
+competencies: [nominalisierung-grossschreiben]
+scope: |
+  Nach „zu“ steht ein Verb klein („zu singen“). „am schnellsten“ ist der Superlativ und bleibt klein. Ein Verb, das etwas
+  tut, und ein Adjektiv, das ein Nomen beschreibt, bleiben klein.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Vorsicht: Nicht alles, was nach Nomen klingt, wird groß. Tipp nur die Wörter an, die groß sein müssen.
+      - type: vue-component
+        id: einstieg-fallen
+        component: Schreibweise
+        props:
+          modus: antippen
+          nominalisierungen: { data: nominalisierungen }
+          teil: fallen
+          anzahl: 4
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "answer": [2, 20], "seed": 1 }
+          rejected:
+            - { "answer": [20, 1], "seed": 1 }
+  - type: section
+    id: regel
+    title: Drei Fallen
+    blocks:
+      - type: table
+        caption: Wann bleibt das Wort klein?
+        header: ["Falle", "Beispiel", "Warum klein?"]
+        rows:
+          - ["Verb nach „zu“", "Er beginnt zu singen.", "Das Verb im Infinitiv"]
+          - ["„am“ + Superlativ", "Sie läuft am schnellsten.", "Die höchste Stufe eines Adjektivs"]
+          - ["gebeugtes Verb", "Sie singt im Bad.", "Es richtet sich nach dem Subjekt"]
+      - type: definition
+        term: Superlativ
+        explanation: Der Superlativ ist die höchste Stufe eines Adjektivs, wie „am schnellsten“ oder „der schnellste“.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Lea läuft am Schnellsten.“ Das sieht wie „am“ plus Nomen aus, ist aber der Superlativ. Frag „**Wie** läuft
+              sie?“: „am schnellsten“. Also klein.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: falle-zuordnen
+        text: Ordne jedem Wort den Grund für seine Schreibung zu.
+        pairs:
+          - { left: "lachen: „Er beginnt zu lachen.“", right: "klein, Verb nach „zu“" }
+          - { left: "schönsten: „Sie tanzt am schönsten.“", right: "klein, Superlativ" }
+          - { left: "Lachen: „Beim Lachen hüpft er.“", right: "groß, „beim“ zeigt auf den Kern" }
+          - { left: "Essen: „Nach dem Essen lacht er.“", right: "groß, Artikel in „dem“" }
+          - { left: "lacht: „Er lacht sehr laut.“", right: "klein, gebeugtes Verb" }
+        explanation: Zeigt ein Begleiter auf das Wort, ist es ein Kern. Sonst bleibt es klein.
+      - type: single-choice
+        id: welcher-falsch
+        text: Welcher Satz ist falsch geschrieben?
+        options:
+          - text: "Beim Warten wird mir kalt."
+            correct: false
+            info: Richtig. „Beim“ zeigt auf den Kern.
+          - text: "Er versucht, leise zu Sprechen."
+            correct: true
+            info: Nach „zu“ bleibt das Verb klein.
+          - text: "Mein Rad fährt am leisesten."
+            correct: false
+            info: Richtig. Superlativ, klein.
+        explanation: Nach „zu“ und beim Superlativ mit „am“ bleibt das Wort klein.
+      - type: vue-component
+        id: fallen-gemischt
+        component: Schreibweise
+        props:
+          modus: antippen
+          nominalisierungen: { data: nominalisierungen }
+          teil: fallen
+          anzahl: 4
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "answer": [2, 20], "seed": 1 }
+          rejected:
+            - { "answer": [20, 1], "seed": 1 }

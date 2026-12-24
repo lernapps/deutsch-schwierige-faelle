@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: deutsch/schreiben
+title: "Schwierige Fälle: Komma und Rechtschreibung"
+intro: |
+  Manche Sätze machen Ärger: Wo kommt ein Komma hin? Schreibt man ein Wort groß? Ein Wort oder zwei? Du musst nicht
+  raten. Schau dir den **Bau** an: Die Teile eines Satzes liegen als **Karten** nebeneinander, und jede schwierige Stelle
+  ist eine Frage an eine Karte.
+
+  Die Sätze baut die App immer neu. Ab und zu ist einer ein bisschen verrückt.
+  Das ist Absicht: Auch in verrückten Sätzen gelten die Regeln für Komma und Schreibung.
+languages: [de]
+chapters: [einschuebe, gruppen, nominalisierung, getrennt-zusammen, fremdwoerter]
+scope:
+  text: |
+    Die App übt fünf schwierige Fälle am Bau des Satzes: Komma bei Einschüben, Komma bei Infinitiv- und Partizipgruppen,
+    Großschreibung von Nominalisierungen, Getrennt- und Zusammenschreibung und die Schreibung von Fremdwörtern. Grundlage
+    ist das Amtliche Regelwerk der deutschen Rechtschreibung.
+  out:
+    - "Satzschlusszeichen, wörtliche Rede und Komma bei Aufzählungen als eigener Stoff"
+    - "Grammatik ohne Bezug zu Komma oder Schreibung"
+    - "Herkunft von Wörtern"
+tutor:
+  rules: |
+    Nutze das Kartenmodell: Ein Satz besteht aus Karten, ein Komma ist ein Zaun zwischen Karten. Hilf dem Kind, die Probe
+    selbst auszuführen (zum Beispiel: Bleibt der Satz ohne diese Karte vollständig? Erklärt sie die Karte davor?), statt
+    das Zeichen zu nennen.

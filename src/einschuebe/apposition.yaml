@@ -1,0 +1,200 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Einschub zwischen zwei Kommas
+description: "Du erkennst eine Apposition und setzt die Kommas um sie herum."
+competencies: [komma-apposition]
+scope: |
+  Eine Apposition ist eine Nominalgruppe, die ein Nomen davor erklärt und im selben Fall steht („Bello, der Hund unserer
+  Nachbarn, bellt“). Sie ist ein Einschub. In der Mitte des Satzes steht ein Komma davor und eines dahinter, am Satzende
+  nur davor. Ohne die Apposition bleibt der Satz vollständig (Weglassprobe).
+  Titel oder Anrede und Name bilden eine Einheit ohne Komma („Onkel Paul“, „Direktorin Engel“).
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Unten liegt ein Satz als Karten. Die Karte mit dem dicken Rahmen ist das gebeugte Verb.
+          Setz die Kommas und den Punkt, wo du sie für richtig hältst. Probier es erst aus. Danach erklärt die Seite,
+          woran du die Stellen erkennst.
+      - type: vue-component
+        id: einstieg-satz
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [ein-apposition]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          bauplaene: { data: bauplaene }
+          rahmen: { data: rahmen }
+          bezuege: { data: bezuege }
+          erlaeuterungen: { data: erlaeuterungen }
+          nachbarn: { data: nachbarn }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "answer": ["", "", "", ",", "."], "seed": 1 }
+          rejected:
+            - { "answer": ["", "", "", "", "."], "seed": 1 }
+  - type: section
+    id: regel
+    title: Der Einschub hat zwei Zäune
+    blocks:
+      - type: text
+        text: |
+          Du kennst Attribute: Sie erklären ein Nomen genauer („der **freche** Kater“). Auch eine ganze Nominalgruppe,
+          also ein Nomen mit seinen Begleitern, kann das tun: „Bello, **der Hund von nebenan**, bellt laut.“
+          So ein Attribut heißt **Apposition**. Es steht als **Einschub** hinter dem Wort, das es erklärt (dem
+          Bezugswort). Zusammen bilden beide ein Satzglied. Prüfe zwei Dinge:
+
+          - **Wen oder was erklärt die Karte?** Ein Nomen davor, im selben Fall: „Ich sehe Bello, **den** Hund von nebenan.“
+          - **Weglassprobe:** Ohne den Einschub bleibt der Satz vollständig: „Bello bellt laut.“
+
+          Nicht jede Erklärung bekommt Kommas: Titel oder Anrede und Name gehören fest zusammen und bilden eine
+          Einheit: „Onkel Paul kommt.“ „Wir fahren mit Lehrer Schmidt.“
+      - type: figure
+        image: images/einschub-zaun.svg
+        alt: "Der Satz „Bello bellt laut“ als drei Karten. Darunter hängt die Karte „der Hund von nebenan“ mit gestricheltem Rand. Vor und hinter ihr steht ein Zaun mit Komma. Die Beschriftung sagt: Einschub, erklärt „Bello“."
+        caption: Die orangen Doppelstriche sind die Zäune. Wo ein Zaun steht, schreibst du ein Komma.
+        source: eigene Zeichnung
+        licence: CC0-1.0
+      - type: table
+        caption: Wie viele Kommas?
+        header: ["Der Einschub steht", "Beispiel", "Kommas"]
+        rows:
+          - ["in der Mitte", "Frau Demir, unsere Lehrerin, kommt heute.", "davor und dahinter"]
+          - ["am Satzende", "Am Tor wartet Bello, der Hund der Nachbarn.", "nur davor; dahinter steht der Punkt"]
+      - type: definition
+        term: Apposition
+        explanation: Eine Apposition ist ein Attribut aus Nomen und Begleitern. Sie erklärt ein Nomen davor und steht im selben Fall.
+      - type: definition
+        term: Einschub
+        explanation: Ein Einschub ist ein Zusatz im Satz. Er wird mit Kommas abgetrennt, der Satz bleibt ohne ihn vollständig.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Frau Demir, unsere Lehrerin kommt heute.“ Hier fehlt das zweite Komma. So liest man es, als würdest du
+              Frau Demir ansprechen und ihr sagen, dass eure Lehrerin kommt. Ein Einschub in der Mitte braucht **beide** Zäune.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: weglassprobe
+        text: In welchem Satz stimmen alle Kommas?
+        options:
+          - text: "Am Freitag kommt Paul, mein Onkel zum Essen."
+            correct: false
+            info: „mein Onkel“ steht mitten im Satz. Es fehlt das Komma dahinter.
+          - text: "Am Freitag kommt Onkel, Paul, zum Essen."
+            correct: false
+            info: „Onkel Paul“ ist Anrede und Name, eine Einheit ohne Komma.
+          - text: "Am Freitag kommt Paul, mein Onkel, zum Essen."
+            correct: true
+            info: „mein Onkel“ erklärt „Paul“ und steht in der Mitte, also zwei Kommas.
+          - text: "Am Freitag schreibt Jonas Paul, eine Karte."
+            correct: false
+            info: „eine Karte“ erklärt „Paul“ nicht. Wem? Paul. Was? Eine Karte. Kein Komma.
+        explanation: Frag immer, ob die zweite Wortgruppe die erste erklärt. Nur dann steht ein Komma.
+      - type: multiple-choice
+        id: welche-richtig
+        text: Welche Sätze sind richtig geschrieben?
+        options:
+          - text: "Heute zeigt Oma ihren Enkeln den Dom, das Wahrzeichen der Stadt."
+            correct: true
+            info: Die Apposition steht am Satzende. Davor steht ein Komma, dahinter der Punkt.
+          - text: "Im Flur schläft der Kater Moritz, ein dicker Kerl den ganzen Tag."
+            correct: false
+            info: Der Einschub steht in der Mitte. Es fehlt das Komma nach „Kerl“.
+          - text: "Im Garten spielt Mia mit Flocke, ihrem Kaninchen."
+            correct: true
+            info: Am Satzende steht nur vor dem Einschub ein Komma.
+          - text: "Jonas schreibt Frau Demir unserer Lehrerin, eine Karte."
+            correct: false
+            info: „unserer Lehrerin“ erklärt „Frau Demir“. Davor fehlt das Komma.
+          - text: "Heute führt uns Direktorin, Engel, durch die Klinik."
+            correct: false
+            info: Titel und Name sind eine Einheit. Hier steht kein Komma.
+        explanation: Mitten im Satz braucht die Apposition zwei Kommas, am Satzende nur eins davor.
+      - type: single-choice
+        id: zweiter-zaun
+        text: In welchem Satz dankt Tom zwei Personen?
+        options:
+          - text: "Tom dankt unserer Trainerin und Nachbarin, Frau Demir."
+            correct: false
+            info: „unserer Trainerin und Nachbarin“ ist eine Person, Frau Demir. Das „und“ verbindet nur zwei Beschreibungen.
+          - text: "Tom dankt Frau Demir, unserer Trainerin."
+            correct: false
+            info: Das Komma macht „unserer Trainerin“ zur Apposition. Frau Demir ist die Trainerin, also eine Person.
+          - text: "Tom dankt Frau Demir und unserer Trainerin."
+            correct: true
+            info: Mit „und“ stehen zwei Personen nebeneinander, Frau Demir und die Trainerin.
+          - text: "Tom dankt unserer Trainerin, Frau Demir."
+            correct: false
+            info: Hier erklärt der Name die Trainerin. Auch so ist es eine Person.
+        explanation: Ein Komma kann den Sinn ändern. Die Apposition nennt dieselbe Person noch einmal, „und“ fügt eine weitere hinzu.
+      - type: single-choice
+        id: weglassen
+        text: "„Unser Nachbar ein alter Seemann erzählt von der Insel.“ Hier fehlen die Kommas. Welchen Teil kannst du weglassen?"
+        options:
+          - text: "„ein alter Seemann“"
+            correct: true
+            info: Ohne ihn bleibt „Unser Nachbar erzählt von der Insel.“ vollständig.
+          - text: "„Unser Nachbar“"
+            correct: false
+            info: Dann fehlt, wer erzählt. Das ist das Bezugswort.
+          - text: "„von der Insel“"
+            correct: false
+            info: Ohne ihn fehlt, wovon er erzählt. Es ist kein Einschub.
+        explanation: Den Einschub erkennst du daran, dass er das Wort davor erklärt. Ohne ihn bleibt der Satz vollständig.
+      - type: single-choice
+        id: selber-fall
+        text: "Welche Apposition passt? „Ida begrüßt Herrn Sommer, ___, an der Tür.“"
+        options:
+          - text: "der neue Trainer"
+            correct: false
+            info: Das ist der erste Fall. „Herrn Sommer“ steht im vierten Fall.
+          - text: "den neuen Trainer"
+            correct: true
+            info: Wen begrüßt Ida? Herrn Sommer, den neuen Trainer. Gleicher Fall.
+          - text: "dem neuen Trainer"
+            correct: false
+            info: Das ist der dritte Fall. „begrüßen“ verlangt den vierten.
+        explanation: Die Apposition steht im selben Fall wie ihr Bezugswort.
+      - type: vue-component
+        id: gemischt
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [ein-mitgemischt]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          bauplaene: { data: bauplaene }
+          rahmen: { data: rahmen }
+          bezuege: { data: bezuege }
+          erlaeuterungen: { data: erlaeuterungen }
+          nachbarn: { data: nachbarn }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "answer": ["", "", "", ",", "."], "seed": 1 }
+          rejected:
+            - { "answer": ["", "", "", "", "."], "seed": 1 }

@@ -1,0 +1,19 @@
+# Zwei Nominalgruppen nebeneinander ohne Komma (E18). eng: Anrede oder Titel mit Name (§ 72 E2), zwei: zwei Satzglieder.
+- { id: paul, art: eng, vor: ["Am Freitag", "*kommt"], a: "Onkel", b: "Paul", nach: ["zum Essen"] }
+- { id: mia, art: eng, vor: ["In Lübeck", "*wohnt"], a: "Tante", b: "Mia", nach: ["seit Jahren"] }
+- { id: schmidt, art: eng, vor: ["Wir", "*fahren", "mit"], a: "Lehrer", b: "Schmidt", nach: ["in den Zoo"] }
+- { id: engel, art: eng, vor: ["Heute", "*führt", "uns"], a: "Direktorin", b: "Engel", nach: ["durch die Klinik"] }
+- { id: kater, art: eng, vor: ["Am Abend", "*sucht", "Lea"], a: "Kater", b: "Moritz", nach: ["im Schuppen"] }
+- { id: karte, art: zwei, vor: ["Am Sonntag", "*schreibt", "Jonas"], a: "Frau Weber", b: "eine lange Karte", nach: [] }
+- { id: buch, art: zwei, vor: ["Oma", "*liest"], a: "ihrem Enkel", b: "eine Geschichte", nach: ["vor"] }
+- { id: ball, art: zwei, vor: ["Am Nachmittag", "*wirft", "Ben"], a: "dem Hund", b: "einen Ball", nach: ["zu"] }
+- { id: stadt, art: zwei, vor: ["Morgen", "*zeigt", "Lea"], a: "ihrer Tante", b: "die alte Brücke", nach: [] }
+- {
+    id: geschenk,
+    art: zwei,
+    absurd: true,
+    vor: ["Der Pinguin", "*schenkt"],
+    a: "dem Kaktus",
+    b: "einen Wollschal",
+    nach: ["zum Geburtstag"],
+  }

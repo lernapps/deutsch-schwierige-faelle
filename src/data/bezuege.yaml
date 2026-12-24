@@ -1,0 +1,134 @@
+# Bezugswort und Apposition (E18), je im Nominativ, Akkusativ und Dativ. `gruppe` passt zum Rahmen.
+- {
+    id: demir,
+    gruppe: person,
+    nom: Frau Demir,
+    akk: Frau Demir,
+    dat: Frau Demir,
+    appoNom: unsere neue Lehrerin,
+    appoAkk: unsere neue Lehrerin,
+    appoDat: unserer neuen Lehrerin,
+  }
+- {
+    id: yilmaz,
+    gruppe: person,
+    nom: Herr Yilmaz,
+    akk: Herrn Yilmaz,
+    dat: Herrn Yilmaz,
+    appoNom: unser Hausmeister,
+    appoAkk: unseren Hausmeister,
+    appoDat: unserem Hausmeister,
+  }
+- {
+    id: weber,
+    gruppe: person,
+    nom: Frau Weber,
+    akk: Frau Weber,
+    dat: Frau Weber,
+    appoNom: eine begeisterte Gärtnerin,
+    appoAkk: eine begeisterte Gärtnerin,
+    appoDat: einer begeisterten Gärtnerin,
+  }
+- {
+    id: kurt,
+    gruppe: person,
+    nom: Onkel Kurt,
+    akk: Onkel Kurt,
+    dat: Onkel Kurt,
+    appoNom: ein Lokführer aus Kiel,
+    appoAkk: einen Lokführer aus Kiel,
+    appoDat: einem Lokführer aus Kiel,
+  }
+- {
+    id: berger,
+    gruppe: person,
+    nom: Frau Berger,
+    akk: Frau Berger,
+    dat: Frau Berger,
+    appoNom: die Trainerin unserer Mannschaft,
+    appoAkk: die Trainerin unserer Mannschaft,
+    appoDat: der Trainerin unserer Mannschaft,
+  }
+- {
+    id: bello,
+    gruppe: tier,
+    nom: Bello,
+    akk: Bello,
+    dat: Bello,
+    appoNom: der Hund unserer Nachbarn,
+    appoAkk: den Hund unserer Nachbarn,
+    appoDat: dem Hund unserer Nachbarn,
+  }
+- {
+    id: moritz,
+    gruppe: tier,
+    nom: Moritz,
+    akk: Moritz,
+    dat: Moritz,
+    appoNom: ein dicker Kater,
+    appoAkk: einen dicken Kater,
+    appoDat: einem dicken Kater,
+  }
+- {
+    id: hoppel,
+    gruppe: tier,
+    nom: Hoppel,
+    akk: Hoppel,
+    dat: Hoppel,
+    appoNom: das Kaninchen meiner Schwester,
+    appoAkk: das Kaninchen meiner Schwester,
+    appoDat: dem Kaninchen meiner Schwester,
+  }
+- {
+    id: dom,
+    gruppe: ort,
+    nom: der Dom,
+    akk: den Dom,
+    dat: dem Dom,
+    appoNom: das Wahrzeichen der Stadt,
+    appoAkk: das Wahrzeichen der Stadt,
+    appoDat: dem Wahrzeichen der Stadt,
+  }
+- {
+    id: turm,
+    gruppe: ort,
+    nom: der alte Turm,
+    akk: den alten Turm,
+    dat: dem alten Turm,
+    appoNom: ein Treffpunkt für alle,
+    appoAkk: einen Treffpunkt für alle,
+    appoDat: einem Treffpunkt für alle,
+  }
+- {
+    id: kuehlschrank,
+    gruppe: person,
+    absurd: true,
+    nom: der Kühlschrank,
+    akk: den Kühlschrank,
+    dat: dem Kühlschrank,
+    appoNom: ein begabter Sänger,
+    appoAkk: einen begabten Sänger,
+    appoDat: einem begabten Sänger,
+  }
+- {
+    id: kaktus,
+    gruppe: person,
+    absurd: true,
+    nom: der Kaktus,
+    akk: den Kaktus,
+    dat: dem Kaktus,
+    appoNom: ein berühmter Koch,
+    appoAkk: einen berühmten Koch,
+    appoDat: einem berühmten Koch,
+  }
+- {
+    id: giraffe,
+    gruppe: tier,
+    absurd: true,
+    nom: die Giraffe Gertrud,
+    akk: die Giraffe Gertrud,
+    dat: der Giraffe Gertrud,
+    appoNom: eine Meisterin im Bügeln,
+    appoAkk: eine Meisterin im Bügeln,
+    appoDat: einer Meisterin im Bügeln,
+  }

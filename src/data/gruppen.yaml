@@ -1,0 +1,172 @@
+# Infinitiv- und Partizipgruppen (E18, § 72 E3, § 73). form: um | nomen | verweis | verb | frei | bloss | nie (mit „zu“), vorn |
+# einschub (Partizip). Karten mit „*“ sind das gebeugte Verb. um/nomen/verweis/verb/einschub: Komma Pflicht; frei (nur
+# versuchen, versprechen, wagen, probieren) und vorn: freiwillig; nie (scheinen, brauchen, pflegen, drohen): keines. „einschub“ nur dort, wo die Gruppe klar ein Zusatz ist.
+- { id: um-tuba, form: um, vor: ["Der Junge", "*übt", "jeden Tag"], gruppe: "um Tuba zu spielen", nach: [] }
+- { id: um-bus, form: um, vor: ["Lea", "*rennt"], gruppe: "um den Bus zu erwischen", nach: [] }
+- { id: ohne-schirm, form: um, vor: ["Ben", "*geht", "los"], gruppe: "ohne seinen Schirm mitzunehmen", nach: [] }
+- { id: statt-lesen, form: um, vor: ["Mia", "*zockt"], gruppe: "statt ihr Buch zu lesen", nach: [] }
+- { id: anstatt, form: um, vor: ["Tom", "*redet", "lange"], gruppe: "anstatt endlich anzufangen", nach: [] }
+- { id: ausser, form: um, vor: ["Oma", "*macht", "nichts"], gruppe: "außer in Ruhe zu lesen", nach: [] }
+- {
+    id: als,
+    form: um,
+    vor: ["Er", "*hat", "nichts Besseres zu tun"],
+    gruppe: "als den ganzen Tag zu schlafen",
+    nach: [],
+  }
+- { id: um-vorn, form: um, vor: [], gruppe: "Um rechtzeitig anzukommen", nach: ["*fährt", "Jonas", "früh los"] }
+- {
+    id: um-wolke,
+    form: um,
+    absurd: true,
+    vor: ["Die Giraffe", "*steigt", "auf eine Leiter"],
+    gruppe: "um ihre Wolke zu bügeln",
+    nach: [],
+  }
+- { id: n-plan, form: nomen, vor: ["Sara", "*hat", "den Plan"], gruppe: "ein Baumhaus zu bauen", nach: [] }
+- { id: n-angst, form: nomen, vor: ["Ben", "*hat", "Angst"], gruppe: "den Zug zu verpassen", nach: [] }
+- { id: n-idee, form: nomen, vor: ["Lea", "*kommt", "auf die Idee"], gruppe: "die Katze zu baden", nach: [] }
+- { id: n-wunsch, form: nomen, vor: ["Wir", "*haben", "den Wunsch"], gruppe: "das Meer zu sehen", nach: [] }
+- {
+    id: n-mond,
+    form: nomen,
+    absurd: true,
+    vor: ["Der Pinguin", "*hat", "den Plan"],
+    gruppe: "den Mond grün anzumalen",
+    nach: [],
+  }
+- { id: v-daran, form: verweis, vor: ["Tom", "*denkt", "daran"], gruppe: "die Blumen zu gießen", nach: [] }
+- {
+    id: v-darauf,
+    form: verweis,
+    vor: ["Mia", "*freut", "sich", "darauf"],
+    gruppe: "ihre Tante wiederzusehen",
+    nach: [],
+  }
+- { id: v-darum, form: verweis, vor: ["Oma", "*bittet", "ihn", "darum"], gruppe: "leiser zu üben", nach: [] }
+- { id: v-es, form: verweis, vor: ["Ben", "*liebt", "es"], gruppe: "am Sonntag lange zu schlafen", nach: [] }
+- {
+    id: v-dazu,
+    form: verweis,
+    absurd: true,
+    vor: ["Das Sofa", "*neigt", "dazu"],
+    gruppe: "Socken zu verschlucken",
+    nach: [],
+  }
+- { id: f-versucht, form: frei, vor: ["Lea", "*versucht"], gruppe: "das Fahrrad zu reparieren", nach: [] }
+- { id: f-verspricht, form: frei, vor: ["Jonas", "*verspricht"], gruppe: "pünktlich zu kommen", nach: [] }
+- { id: f-hofft, form: verb, vor: ["Sara", "*hofft"], gruppe: "das Turnier zu gewinnen", nach: [] }
+- { id: f-vergisst, form: verb, vor: ["Tom", "*vergisst oft"], gruppe: "sein Heft mitzubringen", nach: [] }
+- { id: f-beschliesst, form: verb, vor: ["Die Klasse", "*beschließt"], gruppe: "einen Ausflug zu machen", nach: [] }
+- {
+    id: f-wolke,
+    form: frei,
+    absurd: true,
+    vor: ["Der Kaktus", "*versucht"],
+    gruppe: "heimlich Rad zu fahren",
+    nach: [],
+  }
+- { id: vo-summend, form: vorn, vor: [], gruppe: "Laut summend", nach: ["*bügelt", "Opa", "die Hemden"] }
+- { id: vo-lauf, form: vorn, vor: [], gruppe: "Vom Lauf erschöpft", nach: ["*setzt", "sich", "Tom", "ins Gras"] }
+- { id: vo-gespannt, form: vorn, vor: [], gruppe: "Ungeduldig wartend", nach: ["*steht", "Mia", "am Fenster"] }
+- { id: vo-pfeifend, form: vorn, vor: [], gruppe: "Fröhlich pfeifend", nach: ["*radelt", "Ben", "zur Schule"] }
+- {
+    id: vo-kaktus,
+    form: vorn,
+    absurd: true,
+    vor: [],
+    gruppe: "Von seinem Erfolg begeistert",
+    nach: ["*tanzt", "der Kaktus", "Tango"],
+  }
+- { id: e-erschoepft, form: einschub, vor: ["Tom"], gruppe: "vom Lauf erschöpft", nach: ["*setzt", "sich", "ins Gras"] }
+- { id: e-summend, form: einschub, vor: ["Opa"], gruppe: "laut vor sich hin summend", nach: ["*bügelt", "die Hemden"] }
+- {
+    id: e-ueberrascht,
+    form: einschub,
+    vor: ["Frau Demir"],
+    gruppe: "sichtlich überrascht",
+    nach: ["*liest", "die Karte"],
+  }
+- { id: e-bepackt, form: einschub, vor: ["Mia"], gruppe: "mit zwei Taschen bepackt", nach: ["*steigt", "in den Zug"] }
+- {
+    id: e-giraffe,
+    form: einschub,
+    absurd: true,
+    vor: ["Die Giraffe"],
+    gruppe: "leise Opern singend",
+    nach: ["*putzt", "ihre Fenster"],
+  }
+- { id: vb-bedauert, form: verb, vor: ["Ali", "*bedauert"], gruppe: "nicht länger bleiben zu können", nach: [] }
+- {
+    id: vb-verbietet,
+    form: verb,
+    vor: ["Die Mutter", "*verbietet", "dem Kind"],
+    gruppe: "allein zum See zu gehen",
+    nach: [],
+  }
+- {
+    id: vb-raet,
+    form: verb,
+    vor: ["Der Trainer", "*rät", "der Mannschaft"],
+    gruppe: "früher schlafen zu gehen",
+    nach: [],
+  }
+- { id: vb-hofft, form: verb, vor: ["Emma", "*hofft"], gruppe: "am Samstag Kuchen backen zu dürfen", nach: [] }
+- { id: vb-bittet, form: verb, vor: ["Noah", "*bittet", "die Lehrerin"], gruppe: "das Fenster zu öffnen", nach: [] }
+- { id: vb-freut, form: verb, vor: ["Ayla", "*freut", "sich"], gruppe: "die neue Klasse kennenzulernen", nach: [] }
+- { id: f-wagt, form: frei, vor: ["Ben", "*wagt"], gruppe: "vom Dreier zu springen", nach: [] }
+- { id: f-probiert, form: frei, vor: ["Mia", "*probiert"], gruppe: "einen Handstand zu machen", nach: [] }
+- { id: p-scheint, form: nie, vor: ["Der Hund", "*scheint", "im Korb"], gruppe: "tief zu schlafen", nach: [] }
+- { id: p-braucht, form: nie, vor: ["Du", "*brauchst", "heute"], gruppe: "nicht zu kochen", nach: [] }
+- { id: p-droht, form: nie, vor: ["Das Regal", "*droht", "im Flur"], gruppe: "gleich umzukippen", nach: [] }
+- { id: p-pflegt, form: nie, vor: ["Opa", "*pflegt", "jeden Tag"], gruppe: "am Abend Zeitung zu lesen", nach: [] }
+- { id: p-raetsel, form: nie, vor: ["Lea", "*scheint", "schon"], gruppe: "das Rätsel zu kennen", nach: [] }
+- { id: p-nachbar, form: nie, vor: ["Der Nachbar", "*scheint", "nun"], gruppe: "nichts zu hören", nach: [] }
+- {
+    id: p-kuehl,
+    form: nie,
+    absurd: true,
+    vor: ["Der Kühlschrank", "*scheint", "nachts"],
+    gruppe: "vom Urlaub zu träumen",
+    nach: [],
+  }
+- { id: um-ball, form: um, vor: ["Jonas", "*läuft"], gruppe: "um den Ball zu holen", nach: [] }
+- { id: um-oma, form: um, vor: ["Emma", "*ruft", "an"], gruppe: "ohne lange zu warten", nach: [] }
+- { id: n-mut, form: nomen, vor: ["Ali", "*hat", "den Mut"], gruppe: "laut vor allen zu singen", nach: [] }
+- { id: v-damit, form: verweis, vor: ["Noah", "*rechnet", "damit"], gruppe: "bald ein Fahrrad zu bekommen", nach: [] }
+- { id: bl-hofft, form: bloss, vor: ["Mia", "*hofft"], gruppe: "zu gewinnen", nach: [] }
+- { id: bl-vergisst, form: bloss, vor: ["Tom", "*vergisst manchmal"], gruppe: "zu frühstücken", nach: [] }
+- { id: bl-beschliesst, form: bloss, vor: ["Die Klasse", "*beschließt"], gruppe: "zu bleiben", nach: [] }
+- { id: bl-lernt, form: bloss, vor: ["Der Hund", "*weigert", "sich"], gruppe: "zu schwimmen", nach: [] }
+- { id: p-scheint-regen, form: nie, vor: ["Der Regen", "*scheint", "nun"], gruppe: "bald aufzuhören", nach: [] }
+- { id: p-pflegt-frueh, form: nie, vor: ["Oma", "*pflegt"], gruppe: "früh aufzustehen", nach: [] }
+- { id: p-braucht-nur, form: nie, vor: ["Du", "*brauchst", "heute"], gruppe: "nur kurz zu warten", nach: [] }
+- { id: p-droht-baum, form: nie, vor: ["Der alte Baum", "*droht", "heute"], gruppe: "im Sturm umzufallen", nach: [] }
+- { id: um-v1, form: um, vor: [], gruppe: "Ohne lange zu überlegen", nach: ["*springt", "Ben", "ins Wasser"] }
+- { id: um-v2, form: um, vor: [], gruppe: "Anstatt Hausaufgaben zu machen", nach: ["*zockt", "Mia", "am Handy"] }
+- { id: n-m1, form: nomen, vor: ["Der Plan"], gruppe: "ein Baumhaus zu bauen", nach: ["*gefällt", "Sara"] }
+- { id: n-m2, form: nomen, vor: ["Die Idee"], gruppe: "die Katze zu baden", nach: ["*findet", "niemand", "gut"] }
+- { id: n-m3, form: nomen, vor: ["Sein Wunsch"], gruppe: "einmal das Meer zu sehen", nach: ["*erfüllt", "sich"] }
+- {
+    id: v-m1,
+    form: verweis,
+    vor: ["Tom", "*denkt", "daran"],
+    gruppe: "die Blumen zu gießen",
+    nach: ["und", "*holt", "Wasser"],
+  }
+- { id: um-v3, form: um, vor: [], gruppe: "Um den Bus zu erreichen", nach: ["*läuft", "Ali", "sehr schnell"] }
+- { id: um-v4, form: um, vor: [], gruppe: "Ohne ein Wort zu sagen", nach: ["*geht", "Emma", "ins Bett"] }
+- { id: um-v5, form: um, vor: [], gruppe: "Statt zu schimpfen", nach: ["*lacht", "Opa", "laut"] }
+- { id: um-v6, form: um, vor: [], gruppe: "Um nicht zu frieren", nach: ["*zieht", "Noah", "zwei Pullover", "an"] }
+- { id: vb-v1, form: verb, vor: [], gruppe: "Den Rasen zu mähen", nach: ["*hat", "Ben", "gestern", "vergessen"] }
+- { id: vb-v2, form: verb, vor: [], gruppe: "Bei dem Regen zu zelten", nach: ["*gefällt", "niemandem"] }
+- { id: n-m4, form: nomen, vor: ["Ihr Angebot"], gruppe: "beim Umzug zu helfen", nach: ["*freut", "alle"] }
+- { id: n-m5, form: nomen, vor: ["Die Angst"], gruppe: "den Zug zu verpassen", nach: ["*treibt", "Lea", "an"] }
+- {
+    id: v-m2,
+    form: verweis,
+    vor: ["Sie", "*freut", "sich", "darauf"],
+    gruppe: "ans Meer zu fahren",
+    nach: ["und", "*packt", "schon"],
+  }
+- { id: um-m1, form: um, vor: ["Ayla", "*läuft"], gruppe: "um den Ball zu holen", nach: ["über", "den ganzen Hof"] }

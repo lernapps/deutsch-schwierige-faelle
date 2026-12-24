@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Komma bei Infinitiv- und Partizipgruppen
+summary: Eine Gruppe mit „zu“ oder mit einem Partizip bekommt manchmal einen Zaun. Ihr Bau entscheidet.
+pages: [gruppe-erkennen, pflichtkomma, kannkomma, partizipgruppen, gruppen-pruefen]

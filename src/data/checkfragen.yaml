@@ -1,0 +1,32 @@
+# Die Komma-Checkliste (K-02): Die vier Fragen aus E04 Satzzeichen (kapitel 0, gelten von Anfang an) und je Komma-Kapitel
+# dieser App eine neue. Felder: id, nr (Nummer in der Liste), kapitel, text (Ja-Nein-Frage), hinweis.
+- id: satzende
+  nr: 1
+  kapitel: 0
+  text: Steht am Ende jedes Satzes das Zeichen, das zu dem passt, was der Satz will?
+  hinweis: Eine Frage endet mit einem Fragezeichen, eine Aussage mit einem Punkt, eine Aufforderung mit einem Ausrufezeichen oder Punkt.
+- id: rede
+  nr: 2
+  kapitel: 0
+  text: Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz?
+  hinweis: Die Rede steht zwischen „ und “. Vorn steht ein Doppelpunkt, hinten ein Komma nach dem schließenden Anführungszeichen, und der Punkt der Rede fällt vor dem Begleitsatz weg.
+- id: aufzaehlung
+  nr: 3
+  kapitel: 0
+  text: Steht zwischen Gleichrangigem ohne „und“ oder „oder“ ein Komma, und steht kein Komma zu viel?
+  hinweis: Mit der „und“-Probe findest du Gleichrangiges. Zwischen Wörtern und Wortgruppen steht vor „und“ und „oder“ kein Komma. Zwischen zwei Hauptsätzen darf eines stehen.
+- id: satz
+  nr: 4
+  kapitel: 0
+  text: Steht zwischen den Teilsätzen ein Komma, wo eines hingehört?
+  hinweis: Ein Teil mit eigenem Subjekt und eigenem gebeugten Verb ist ein Teilsatz. Nebensätze grenzt du mit Komma ab. Zwischen Hauptsätzen steht ein Komma, vor „und“ und „oder“ ist es freiwillig.
+- id: einschub
+  nr: 5
+  kapitel: 1
+  text: Erklärt eine Gruppe ein Wort davor, und kannst du sie weglassen? Steht sie dann zwischen Kommas, auch ohne Partizip und „zu“?
+  hinweis: Ein Einschub mitten im Satz braucht zwei Kommas, am Satzende nur eines davor. Titel oder Anrede und Name bekommen kein Komma.
+- id: gruppe
+  nr: 6
+  kapitel: 2
+  text: Gibt es eine Gruppe mit „zu“ oder mit einem Partizip? Steht das Komma dort richtig?
+  hinweis: Eine erweiterte Gruppe mit „zu“ bekommt ein Komma. Nach „versuchen“ oder „wagen“ ist es freiwillig, nach „scheinen“ oder „brauchen“ steht keines. Ein Partizip als Nachtrag steht zwischen Kommas.

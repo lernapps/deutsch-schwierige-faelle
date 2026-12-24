@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Gruppen mit „zu“ und mit einem Partizip."
+recap: deutsch/infinitiv-und-partizipgruppen
+scope: |
+  Infinitivgruppe: ein Infinitiv mit „zu“ und das, was zu ihm gehört. Partizipgruppe: ein Partizip und das, was zu ihm
+  gehört. Keines dieser Verben ist gebeugt.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann Infinitiv- und Partizipgruppen erkennen und in Sätzen verwenden.
+
+      Eine **Infinitivgruppe** hat ein Verb mit „zu“ („**den Bus zu erwischen**“). Eine **Partizipgruppe** hat ein Partizip
+      wie „summend“ oder „erschöpft“ („**vom Lauf erschöpft**“). Das Verb in der Gruppe ist nicht gebeugt: Es richtet sich
+      nach keinem Subjekt.
+  - type: definition
+    term: Infinitivgruppe
+    explanation: Ein Verb mit „zu“ und alles, was dazu gehört, zum Beispiel „um den Bus zu erwischen“.
+  - type: definition
+    term: Partizipgruppe
+    explanation: Ein Partizip wie „summend“ oder „erschöpft“ und alles, was dazu gehört, zum Beispiel „laut summend“.
+  - type: single-choice
+    id: gruppe-finden
+    text: "„Tom versucht, seinen Schlüssel zu finden.“ Welche Wörter bilden die Infinitivgruppe?"
+    options:
+      - text: versucht, seinen Schlüssel zu finden
+        correct: false
+        info: „versucht“ ist gebeugt, es gehört zum Hauptsatz.
+      - text: zu finden
+        correct: false
+        info: Zum „zu“-Verb gehört auch, was gefunden werden soll.
+      - text: seinen Schlüssel zu finden
+        correct: true
+        info: „zu finden“ ist der Infinitiv mit „zu“, „seinen Schlüssel“ gehört dazu.
+    explanation: Zur Gruppe gehört alles, wonach du vom „zu“-Verb aus fragen kannst, hier „was finden?“.

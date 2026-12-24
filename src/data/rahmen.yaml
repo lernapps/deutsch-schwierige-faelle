@@ -1,0 +1,31 @@
+# Rahmen für Appositionen (E18). `fall`: Fall von Bezugswort und Apposition; „*“ = gebeugtes Verb (Pfosten).
+# Bei Personen steht die Apposition nie am Satzanfang: Sonst wäre der Satz auch als Anrede richtig (§ 72).
+- { id: n-besuch, fall: nom, gruppen: [person], vor: ["Heute", "*kommt"], nach: ["zu Besuch"] }
+- { id: n-plan, fall: nom, gruppen: [person], vor: ["Am Montag", "*erklärt"], nach: ["den neuen Plan"] }
+- { id: n-kuchen, fall: nom, gruppen: [person], vor: ["Am Sonntag", "*backt"], nach: ["einen Kuchen"] }
+- { id: n-koerbchen, fall: nom, gruppen: [tier], vor: ["Den ganzen Tag", "*schläft"], nach: ["im Flur"] }
+- { id: n-bellt, fall: nom, gruppen: [tier], vor: ["Jeden Morgen", "*frisst"], nach: ["eine Schale Futter"] }
+- { id: n-platz, fall: nom, gruppen: [ort], vor: ["Seit vielen Jahren", "*steht"], nach: ["am Marktplatz"] }
+- { id: n-wartet, fall: nom, gruppen: [person, tier], vor: ["Am Tor", "*wartet"], nach: [] }
+- { id: n-winkt, fall: nom, gruppen: [person], vor: ["Vom Balkon", "*winkt", "freundlich"], nach: [] }
+- { id: a-besucht, fall: akk, gruppen: [person], vor: ["Am Samstag", "*besucht", "Mia"], nach: ["in der Stadt"] }
+- { id: a-fragt, fall: akk, gruppen: [person], vor: ["Heute", "*fragt", "die Klasse"], nach: ["nach dem Weg"] }
+- { id: a-streichelt, fall: akk, gruppen: [tier], vor: ["Nach der Schule", "*streichelt", "Ben"], nach: ["im Garten"] }
+- { id: a-zeigt, fall: akk, gruppen: [ort], vor: ["Morgen", "*zeigt", "Oma", "ihren Enkeln"], nach: [] }
+- { id: a-ruft, fall: akk, gruppen: [person, tier], vor: ["Am Abend", "*ruft", "Lea"], nach: [] }
+- {
+    id: d-schreibt,
+    fall: dat,
+    gruppen: [person],
+    vor: ["Am Sonntag", "*schreibt", "Jonas"],
+    nach: ["eine lange Karte"],
+  }
+- {
+    id: d-bringt,
+    fall: dat,
+    gruppen: [person, tier],
+    vor: ["Am Nachmittag", "*bringt", "der Bote"],
+    nach: ["ein kleines Geschenk"],
+  }
+- { id: d-dankt, fall: dat, gruppen: [person], vor: ["Am Ende", "*dankt", "die Klasse"], nach: [] }
+- { id: d-hilft, fall: dat, gruppen: [person, tier], vor: ["Nach dem Essen", "*hilft", "Sara"], nach: [] }

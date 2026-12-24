@@ -1,0 +1,10 @@
+# Redeverben für den Begleitsatz der wörtlichen Rede (E04). Felder: id, er (dritte Person Singular im Präsens),
+# art (Satzarten der Rede, zu denen das Verb passt: aussage, frage, aufforderung).
+- { id: sagen, er: sagt, art: [aussage, frage, aufforderung] }
+- { id: rufen, er: ruft, art: [aussage, frage, aufforderung] }
+- { id: fluestern, er: flüstert, art: [aussage, frage, aufforderung] }
+- { id: antworten, er: antwortet, art: [aussage] }
+- { id: murmeln, er: murmelt, art: [aussage, frage] }
+- { id: erklaeren, er: erklärt, art: [aussage] }
+- { id: fragen, er: fragt, art: [frage] }
+- { id: bitten, er: bittet, art: [aufforderung] }

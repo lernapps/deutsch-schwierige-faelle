@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Das brauchst du hier: Fremdwörter erkennen"
+description: "Kurz wiederholt: woran du ein Fremdwort erkennst."
+recap: deutsch/erbwort-lehnwort-fremdwort
+scope: |
+  Fremdwörter sehen in Schreibung oder Aussprache noch fremd aus. Lehnwörter haben sich angepasst.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann Erbwörter, Lehnwörter und Fremdwörter unterscheiden und Wörter aus anderen Sprachen erkennen.
+
+      Ein **Erbwort** ist schon lange deutsch („Baum“). Ein **Lehnwort** kam aus einer anderen Sprache und hat sich
+      angepasst („Fenster“). Ein **Fremdwort** sieht noch fremd aus, zum Beispiel an ph oder y: „Physik“.
+  - type: single-choice
+    id: welches-fremd
+    text: Welches Wort erkennst du an seiner Schreibung als Fremdwort?
+    options:
+      - text: Baum
+        correct: false
+        info: „Baum“ ist ein Erbwort.
+      - text: Rhythmus
+        correct: true
+        info: rh, y und th zeigen die fremde Herkunft.
+      - text: Fenster
+        correct: false
+        info: „Fenster“ ist ein Lehnwort und sieht heute ganz deutsch aus.
+    explanation: Fremde Bausteine verraten das Fremdwort.

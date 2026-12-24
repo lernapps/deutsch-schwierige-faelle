@@ -1,0 +1,28 @@
+# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/data/praepositionen.yaml. Ergänzungen dieser App (E02) sind markiert.
+# Präpositionen des Satzbaukastens (K-15). Felder: id, wort, fall (akk, dat, gen, wechsel), gruppen (Sachgruppen des
+# Nomens dahinter), verschmilzt (Artikel, mit denen sie meist verschmilzt: im, am, zum, zur, vom, beim, ins; der
+# Generator nimmt dann einen anderen Begleiter), plural (true: nur mit Nomen im Plural, wie „zwischen“).
+- { id: durch, wort: durch, fall: akk, gruppen: [ort] }
+- { id: fuer, wort: für, fall: akk, gruppen: [person, tier] }
+- { id: gegen, wort: gegen, fall: akk, gruppen: [moebel, ding] }
+- { id: ohne, wort: ohne, fall: akk, gruppen: [ding] }
+- { id: um, wort: um, fall: akk, gruppen: [ort, moebel] }
+- { id: aus, wort: aus, fall: dat, gruppen: [ort, moebel] }
+- { id: bei, wort: bei, fall: dat, gruppen: [person], verschmilzt: [dem] }
+- { id: mit, wort: mit, fall: dat, gruppen: [person, tier, ding] }
+- { id: nach, wort: nach, fall: dat, gruppen: [zeit] }
+- { id: seit, wort: seit, fall: dat, gruppen: [zeit] }
+- { id: von, wort: von, fall: dat, gruppen: [person], verschmilzt: [dem] }
+- { id: zu, wort: zu, fall: dat, gruppen: [person], verschmilzt: [dem, der] }
+- { id: wegen, wort: wegen, fall: gen, gruppen: [wetter] }
+- { id: trotz, wort: trotz, fall: gen, gruppen: [wetter] }
+- { id: waehrend, wort: während, fall: gen, gruppen: [zeit] }
+- { id: an, wort: an, fall: wechsel, gruppen: [moebel], verschmilzt: [dem, das] }
+- { id: auf, wort: auf, fall: wechsel, gruppen: [moebel] }
+- { id: hinter, wort: hinter, fall: wechsel, gruppen: [moebel, ort] }
+- { id: in, wort: in, fall: wechsel, gruppen: [ort, moebel], verschmilzt: [dem, das] }
+- { id: neben, wort: neben, fall: wechsel, gruppen: [moebel, ort] }
+- { id: ueber, wort: über, fall: wechsel, gruppen: [moebel] }
+- { id: unter, wort: unter, fall: wechsel, gruppen: [moebel] }
+- { id: vor, wort: vor, fall: wechsel, gruppen: [moebel, ort] }
+- { id: zwischen, wort: zwischen, fall: wechsel, gruppen: [moebel, ding], plural: true }

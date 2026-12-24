@@ -1,0 +1,43 @@
+# Herkunft: Kopie aus lernapps/deutsch-wortarten, Branch work, Commit ba3b727, src/data/adjektive.yaml. Ergänzungen dieser App (E02) sind markiert.
+# Adjektive des Satzbaukastens (K-15). Felder: id, grund (Positiv), komp (Komparativ), sup (Superlativ mit „am“),
+# attr (Stamm vor einer Endung, wenn er sich ändert: hoh-, dunkl-, teur-), attributiv (false: steht nie vor einem
+# Nomen), gruppen (Sachgruppen der Nomen, zu denen es alltagsnah passt). Alle Formen ausgeschrieben und geprüft.
+- { id: gelb, grund: gelb, komp: gelber, sup: am gelbsten, gruppen: [essen, ding, pflanze, moebel] }
+- { id: blau, grund: blau, komp: blauer, sup: am blauesten|am blausten, gruppen: [ding, moebel, papier] }
+- { id: gruen, grund: grün, komp: grüner, sup: am grünsten, gruppen: [ding, pflanze, essen, moebel] }
+- { id: bunt, grund: bunt, komp: bunter, sup: am buntesten, gruppen: [ding, pflanze, papier, moebel] }
+- {
+    id: klein,
+    grund: klein,
+    komp: kleiner,
+    sup: am kleinsten,
+    gruppen: [tier, ding, person, pflanze, moebel, ort, essen],
+  }
+- { id: gross, grund: groß, komp: größer, sup: am größten, gruppen: [tier, ding, person, pflanze, moebel, ort] }
+- { id: alt, grund: alt, komp: älter, sup: am ältesten, gruppen: [tier, ding, person, moebel, papier, pflanze] }
+- { id: jung, grund: jung, komp: jünger, sup: am jüngsten, gruppen: [tier, person] }
+- { id: lang, grund: lang, komp: länger, sup: am längsten, gruppen: [ding, papier, tier] }
+- { id: kurz, grund: kurz, komp: kürzer, sup: am kürzesten, gruppen: [ding, papier, zeit] }
+- { id: warm, grund: warm, komp: wärmer, sup: am wärmsten, gruppen: [essen, ding, wetter] }
+- { id: kalt, grund: kalt, komp: kälter, sup: am kältesten, gruppen: [essen, wetter, ort] }
+- { id: hoch, grund: hoch, komp: höher, sup: am höchsten, attr: hoh, gruppen: [pflanze, moebel] }
+- { id: gut, grund: gut, komp: besser, sup: am besten, gruppen: [person, essen, papier, ding] }
+- { id: schnell, grund: schnell, komp: schneller, sup: am schnellsten, gruppen: [tier, person] }
+- { id: langsam, grund: langsam, komp: langsamer, sup: am langsamsten, gruppen: [tier, person] }
+- { id: laut, grund: laut, komp: lauter, sup: am lautesten, gruppen: [tier, person, ding] }
+- { id: leise, grund: leise, komp: leiser, sup: am leisesten, gruppen: [tier, person, ding] }
+- { id: muede, grund: müde, komp: müder, sup: am müdesten, gruppen: [tier, person] }
+- { id: lustig, grund: lustig, komp: lustiger, sup: am lustigsten, gruppen: [tier, person, papier] }
+- { id: frech, grund: frech, komp: frecher, sup: am frechsten, gruppen: [tier, person] }
+- { id: weich, grund: weich, komp: weicher, sup: am weichsten, gruppen: [ding, moebel, essen] }
+- { id: hart, grund: hart, komp: härter, sup: am härtesten, gruppen: [ding, moebel, essen] }
+- { id: dunkel, grund: dunkel, komp: dunkler, sup: am dunkelsten, attr: dunkl, gruppen: [ort, ding, wetter] }
+- { id: teuer, grund: teuer, komp: teurer, sup: am teuersten, attr: teur, gruppen: [ding, moebel, essen] }
+- { id: schoen, grund: schön, komp: schöner, sup: am schönsten, gruppen: [ding, pflanze, ort, papier, moebel] }
+- { id: suess, grund: süß, komp: süßer, sup: am süßesten, gruppen: [essen, tier] }
+- { id: heiss, grund: heiß, komp: heißer, sup: am heißesten, gruppen: [essen, wetter] }
+- { id: klug, grund: klug, komp: klüger, sup: am klügsten, gruppen: [tier, person] }
+- { id: stark, grund: stark, komp: stärker, sup: am stärksten, gruppen: [tier, person, wetter] }
+- { id: sauber, grund: sauber, komp: sauberer, sup: am saubersten, gruppen: [ding, moebel, ort] }
+- { id: lecker, grund: lecker, komp: leckerer, sup: am leckersten, gruppen: [essen] }
+- { id: viel, grund: viel, komp: mehr, sup: am meisten, attributiv: false, gruppen: [] }

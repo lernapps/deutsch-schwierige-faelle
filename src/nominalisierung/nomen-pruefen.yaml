@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Einen Text prüfen
+description: "Du findest falsche Groß- und Kleinschreibung in Sätzen."
+competencies: [nominalisierung-grossschreiben]
+scope: |
+  Fehlertext zu Groß- und Kleinschreibung bei Nominalisierungen: Verben und Adjektive als Nomen groß, nach „zu“ und beim
+  Superlativ mit „am“ klein.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: single-choice
+        id: probe-waehlen
+        text: "„Das Lange warten nervt.“ Was stimmt hier nicht?"
+        options:
+          - text: "„lange“ muss klein, „Warten“ muss groß sein."
+            correct: true
+            info: „lange“ ist das Adjektiv davor, „Warten“ der Kern.
+          - text: "Alles richtig."
+            correct: false
+            info: „Lange“ ist hier kein Nomen, „warten“ aber schon.
+          - text: "„Lange“ und „warten“ müssen beide groß sein."
+            correct: false
+            info: „lange“ ist nur ein Adjektiv davor und bleibt klein.
+        explanation: Such den Kern der Nominalgruppe. Das Adjektiv davor bleibt klein.
+  - type: section
+    id: regel
+    title: Die Proben
+    blocks:
+      - type: text
+        text: |
+          Geh bei jedem Wort in dieser Reihenfolge vor:
+
+          1. **Falle?** Steht „zu“ davor, oder antwortet „am …sten“ auf die Frage „Wie?“: klein.
+          2. **Signal?** Zeigt ein Begleiter oder ein Adjektiv auf das Wort: groß.
+          3. **Sonst Artikelprobe:** Passt „das“ davor, und der Satz klingt richtig: groß.
+
+          So sieht das aus: „Beim Üben lernt Ida zu jonglieren.“ „üben“: keine Falle, in „beim“ steckt ein Artikel, also
+          groß. „jonglieren“: „zu“ steht davor, also klein.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: fehlertext-nomen
+        component: Fehlertext
+        props:
+          quelle: schreibung
+          kapitel: 3
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "answer": [{ "wort": 3, "text": "Neues" }], "seed": 1 }
+          rejected:
+            - { "answer": [{ "wort": 3, "text": "neues" }], "seed": 1 }
+      - type: matching
+        id: welche-probe
+        text: "Welcher Schritt entscheidet beim genannten Wort?"
+        pairs:
+          - { left: "„tauchen“ in: Ida lernt zu tauchen.", right: "Falle: Verb im Infinitiv" }
+          - { left: "„Turnen“ in: Nach dem Turnen ist Paul müde.", right: "Signal: versteckter Artikel" }
+          - { left: "„Tauchen“ in: Tauchen macht Spaß.", right: "nur die Artikelprobe hilft" }
+          - { left: "„weitesten“ in: Er springt am weitesten.", right: "Falle: Superlativ" }
+        explanation: "Erst die Falle, dann das Signal, zuletzt die Artikelprobe."
+      - type: open-task
+        id: eigene-nomen
+        task: Schreib drei Sätze mit je einer Nominalisierung, zum Beispiel mit „beim“, „etwas“ und einem Adjektiv davor.
+        points:
+          - { text: "Jedes nominalisierte Wort ist großgeschrieben.", source: /nominalisierung/signalwoerter/#regel }
+          - {
+              text: "Ein Signalwort oder die Artikelprobe zeigt, dass es ein Kern ist.",
+              source: /nominalisierung/signalwoerter/#regel,
+            }
+          - { text: "Verben nach „zu“ sind klein geschrieben.", source: /nominalisierung/fallen/#regel }
+        solution: |
+          Zum Beispiel: „Beim Kochen singt Papa. Sie erzählt etwas Lustiges. Sein lautes Gähnen stört niemanden.“

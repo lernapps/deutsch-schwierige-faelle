@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fremdwörter schreiben
+summary: Fremde Bausteine wie ph, th oder y behalten ihre Schreibung. Im Zweifel schlägst du nach.
+pages: [woerterbuch, herkunft, bausteine, nachschlagen, fremd-pruefen]

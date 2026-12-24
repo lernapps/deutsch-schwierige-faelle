@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Großschreibung von Nominalisierungen
+summary: Ein Wort wird groß, wenn es der Kern einer Nominalgruppe ist, egal welche Wortart es sonst hat.
+pages: [artikelprobe, signalwoerter, fallen, nomen-pruefen]

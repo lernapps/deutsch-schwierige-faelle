@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nomen und Verb
+description: "Meist getrennt, ein paar Merkwörter zusammen."
+competencies: [getrennt-und-zusammen]
+scope: |
+  Nomen und Verb schreibt man meist getrennt („Rad fahren“). Die Merkwörter „teilnehmen“, „eislaufen“, „leidtun“,
+  „stattfinden“ schreibt man zusammen, „achtgeben/Acht geben“ beides. Als Nomen zusammen („das Radfahren“).
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Ein Nomen und ein Verb stehen zusammen. Wähle zu jedem Satz die Schreibung.
+      - type: vue-component
+        id: einstieg-nomen
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 4
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+          teil: nomen
+        examples:
+          accepted:
+            - { "answer": ["nur „Angst haben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
+          rejected:
+            - { "answer": ["nur „angsthaben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
+  - type: section
+    id: regel
+    title: Meist getrennt
+    blocks:
+      - type: text
+        text: |
+          **Nomen und Verb** schreibst du meist getrennt, das Nomen bleibt groß: „**Rad** fahren“, „**Klavier** spielen“.
+          Ein paar **Merkwörter** schreibst du zusammen. Wird die ganze Verbindung zum Nomen, schreibst du sie auch
+          zusammen und groß: „**das Radfahren**“, „beim **Klavierspielen**“.
+      - type: table
+        caption: Merkwörter und erlaubte Paare
+        header: ["Immer zusammen", "Beides richtig"]
+        rows:
+          - ["teilnehmen", "achtgeben / Acht geben"]
+          - ["eislaufen", "haltmachen / Halt machen"]
+          - ["leidtun, stattfinden", "maßhalten / Maß halten"]
+      - type: definition
+        term: Merkwort
+        explanation: Ein Merkwort schreibst du zusammen, obwohl ein Nomen darin steckt. Du lernst es auswendig.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Ich gehe radfahren.“ „Rad“ bleibt ein Nomen: „Ich gehe **Rad fahren**.“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: nomen-welche
+        text: "Welche Sätze sind richtig geschrieben?"
+        options:
+          - text: "Sie wird am Lauf teil nehmen."
+            correct: false
+            info: „teilnehmen“ ist ein Merkwort.
+          - text: "Lea spielt sehr gern Klavier."
+            correct: true
+            info: „Klavier“ bleibt ein Nomen.
+          - text: "Er konnte vor Kälte kaum Eis laufen."
+            correct: false
+            info: „eislaufen“ schreibt man zusammen.
+          - text: "Das Skifahren macht Paul Spaß."
+            correct: true
+            info: Als Nomen schreibt man zusammen.
+        explanation: Merkwörter zusammen, Nomen und Verb sonst getrennt, als Nomen wieder zusammen.
+      - type: vue-component
+        id: nomen-wahl
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 4
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+          teil: nomen
+        examples:
+          accepted:
+            - { "answer": ["nur „Angst haben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
+          rejected:
+            - { "answer": ["nur „angsthaben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
+      - type: matching
+        id: nomen-ordnen
+        text: "Wie schreibst du die Verbindung im Satz? Ordne den Grund zu."
+        pairs:
+          - { left: "Ida will am Lauf teilnehmen.", right: "Merkwort: zusammen" }
+          - { left: "Paul kann gut Klavier spielen.", right: "Nomen und Verb: getrennt" }
+          - { left: "Das Klavierspielen macht ihm Spaß.", right: "als Nomen: zusammen" }
+          - { left: "Bei Glatteis soll man achtgeben.", right: "beides erlaubt" }
+        explanation: "Erst nach dem Merkwort fragen, dann nach dem Nomen."
