@@ -47,8 +47,12 @@ export interface Task {
 export type Answer = { wort: number; text: string }[];
 
 const norm = (s: string) => s.trim().replace(/\s+/g, " ");
+const ohneEnde = (s: string) => norm(s).replace(/[.,!?]+$/, "");
 const gleich = (task: Task, a: string, b: string) =>
-  task.genau ? norm(a) === norm(b) : norm(a).toLowerCase() === norm(b).toLowerCase();
+  task.genau ? ohneEnde(a) === ohneEnde(b) : norm(a).toLowerCase() === norm(b).toLowerCase();
+/** Das Wort einer Stelle: bei Zeichen mit dem Zeichen dahinter, bei Schreibfehlern ohne. */
+const form = (task: Task, i: number) =>
+  `${task.woerter[i]?.text ?? ""}${task.genau ? "" : (task.woerter[i]?.zeichen ?? "")}`;
 
 /** E18: Welche richtige Stelle wie ein Fehler aussehen kann. */
 function grundFuer(art: string, darf: string[]): string | undefined {
@@ -162,7 +166,7 @@ export function solution(task: Task): Answer {
 export function wrong(task: Task): Answer {
   return task.stellen.map((s) => ({
     wort: s.wort,
-    text: `${task.woerter[s.wort]?.text ?? ""}${task.woerter[s.wort]?.zeichen ?? ""}`,
+    text: form(task, s.wort),
   }));
 }
 
@@ -222,7 +226,7 @@ export function describe(task: Task, props: Props, _lang: string): { task: strin
       .map((s) =>
         text(props, "fehlertext.loesung", {
           satz: String(s.satz),
-          wort: `${task.woerter[s.wort]?.text ?? ""}${task.woerter[s.wort]?.zeichen ?? ""}`,
+          wort: form(task, s.wort),
           richtig: s.richtig.join(" oder "),
         }),
       )

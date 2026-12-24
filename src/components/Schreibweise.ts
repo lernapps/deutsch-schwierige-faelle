@@ -14,6 +14,8 @@ export interface Fall {
   /** Ein Satz mit genau einer Stelle: „{richtig|falsch|falsch}“, Varianten der richtigen mit „/“. */
   satz: string;
   warum: string;
+  /** Teilthema im Kapitel (etwa verb, nomen). */
+  teil?: string;
   absurd?: boolean;
 }
 export interface Props {
@@ -22,6 +24,8 @@ export interface Props {
   schreibfaelle?: Fall[] | undefined;
   /** Modus wahl: aus welchem Kapitel die Fälle kommen. */
   kapitel?: number | undefined;
+  /** Modus wahl: nur Fälle dieses Teilthemas. */
+  teil?: string | undefined;
   texte: { id: string; text: string }[];
 }
 export interface Wort {
@@ -135,7 +139,7 @@ export function stelleVon(f: Fall, z: ReturnType<typeof zufall>): Stelle {
 function wahl(seed: number, d: Props): Task {
   const z = zufall(seed * 5003 + 11);
   z.zahl();
-  const alle = (d.schreibfaelle ?? []).filter((f) => f.kapitel === d.kapitel);
+  const alle = (d.schreibfaelle ?? []).filter((f) => f.kapitel === d.kapitel && (!d.teil || f.teil === d.teil));
   const gewaehlt: Fall[] = [];
   for (let i = 0; i < 3; i++)
     gewaehlt.push(

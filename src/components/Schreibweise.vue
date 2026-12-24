@@ -10,9 +10,11 @@ const props = defineProps<{
   /** Sätze mit Nominalisierungen (src/data/nominalisierungen.yaml). */
   nominalisierungen?: { id: string; text: string; absurd?: boolean }[];
   /** Fälle mit Lücke (src/data/schreibfaelle.yaml). */
-  schreibfaelle?: { id: string; kapitel: number; satz: string; warum: string; absurd?: boolean }[];
+  schreibfaelle?: { id: string; kapitel: number; satz: string; warum: string; teil?: string; absurd?: boolean }[];
   /** Modus wahl: Kapitel der Fälle. */
   kapitel?: number;
+  /** Modus wahl: nur Fälle dieses Teilthemas, etwa verb oder nomen. @verbatim */
+  teil?: string;
   /** Die Texte der App für Kinder (src/data/meldungen.yaml). */
   texte: { id: string; text: string }[];
   /** Die Aufgabennummer, die der Explainer gibt. */
