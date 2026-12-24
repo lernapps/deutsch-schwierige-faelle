@@ -77,6 +77,14 @@ Wie die Kinder dorthin kommen und welcher Fehler gefangen wird:
 
 Umfang: fünf Kapitel, nur Deutsch. Nicht hier: Satzschluss, wörtliche Rede, Aufzählung, Satzreihe/Satzgefüge (E04, nur in Fehlertexten wiederholt); Bau der Gruppen (E17); Herkunft als Thema (E19); Gedankenstrich/Klammern (nur gezeigt). Datenbereich: generierte Sätze (K-15) mit Appositionen, Erläuterungen, Infinitiv-/Partizipgruppen, Nominalisierungen; kuratierte Listen für Getrennt/zusammen und Fremdwörter, jedes Wort am Wörterverzeichnis geprüft. Keine Klassenstufe in Texten.
 
+Prüfrunden vor dem Veröffentlichen:
+- Fable-Prüfung: Kap. 2 lehrte die Kommaregel von 2006; umgebaut auf § 73 E1 (2024). Kleine Satzvorräte vergrößert,
+  Regelbeispiele aus den Aufgabendaten entfernt, vorhersagbare Muster und unglaubwürdige Ablenker ersetzt.
+- Zweite Fach- und Kinderprüfung der geänderten Seiten: u. a. Jogurt ist seit 2024 gestrichen; Zweiwort-Knöpfe im
+  Fehlertext verrieten die Stelle; alles Muss behoben.
+- Offen: Satzvorräte bleiben endlich; Seite „Pflichtkomma“ hat immer genau ein Komma (Thema der Seite); 7 Tutor-Seiten
+  über 64 kB; Fehlertext ohne Aufgabentabelle für den Tutor; Wiederholungsseiten zeigen den technischen Pfad (Vorlage).
+
 ## Explore
 
 <!--
