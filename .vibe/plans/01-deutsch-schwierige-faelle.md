@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -110,9 +110,10 @@ Umfang: fünf Kapitel, nur Deutsch. Nicht hier: Satzschluss, wörtliche Rede, Au
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja zu allen vier Befunden, genau am Regelwerk. check nimmt Varianten; bei Partizipgruppen nur klare Zusätze plus eine Erklärung 'Das Komma macht die Gruppe zum Zusatz'. Einschub-Modus und Schalter Groß/klein baust du beide; Fehlertext aus Zeitformen/Satzzeichen; K-17 nicht. E17 nicht verlinken, solange nicht live. Weiter mit dem Plan.
 
 ### Answers
 
@@ -140,28 +141,44 @@ Umfang: fünf Kapitel, nur Deutsch. Nicht hier: Satzschluss, wörtliche Rede, Au
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+Kapitel und Seiten (Strang `deutsch/schreiben`; je Seite Einstieg, Regel mit Beispiel, Gegenbeispiel und typischem Fehler, Übungen von leicht zu schwer):
+- `einschuebe`: Wiederholung Attribute (recap) · Apposition · nachgestellte Erläuterung · enge Apposition und Text prüfen (offene Aufgabe).
+- `gruppen`: Wiederholung Gruppe mit infinitem Verb (recap, ohne Link auf E17) · Pflichtkomma · Komma frei, Partizipgruppe, „Das Komma macht die Gruppe zum Zusatz“ · Text prüfen (offene Aufgabe).
+- `nominalisierung`: Wiederholung Artikelprobe (recap) · Signalwörter und Kern · Fallen („am schnellsten“, „zu singen“) · Text prüfen (offene Aufgabe).
+- `getrennt-zusammen`: Wiederholung Zusammensetzung (recap) · Verb+Verb und Verbzusatz · Nomen+Verb und Adjektiv+Verb · Text prüfen (offene Aufgabe).
+- `fremdwoerter`: Wiederholung Fremdwort und Nachschlagen (recap) · fremde Bausteine · zwei Schreibungen und nachschlagen · Text prüfen (offene Aufgabe).
+
+Muster:
+- Zeichen setzen: `SatzKarten` Modus `zeichen`; Sätze generiert; Pflichtkomma nur so richtig, Kann-Komma beides.
+- Groß schreiben: `Schreibweise` Modus `antippen`; Satz generiert, nichts vormarkiert.
+- Schreibung wählen: `Schreibweise` Modus `wahl`; zwei bis drei Stellen, je gleich viele Angebote, gemischt.
+- Fehlertext: ein bis drei Fehler, Wort antippen und schreiben.
+- Liste prüfen: `Checkliste` (K-02).
+- Feste Fragen (single-choice, multiple-choice) als Pflichtübung je Seite; Position der richtigen Option wechselt, ein Test prüft die Verteilung. Ablenker aus demselben Satz.
+- Kapitelende: `open-task` mit Punkten und Musterlösung.
+
+Komponenten: `SatzKarten`, `Satzbaukasten*` (Kopie aus deutsch-satzzeichen@work), neu `SatzbaukastenEinschub.ts` (Baupläne Apposition, Erläuterung, enge Apposition, Infinitiv- und Partizipgruppen, Nominalisierung), Einschub-Karte in der Ansicht erst nach „Prüfen“; `Checkliste` (Kopie, zwei Fragen dazu); `Fehlertext` (Kopie, neu: Groß/klein zählt, Quellen für Schreibung); `Woerterbuchseite` (Kopie aus deutsch-verwandte-woerter-grossschreibung, für Fremdwörter); neu `Schreibweise` und `Schreibfaelle.ts`. Kein K-17.
+Daten: `src/data/*.yaml` (Satzteile, Verbindungen, Fremdwörter, Meldungen). Jedes Wort der Listen am Amtlichen Wörterverzeichnis 2024 geprüft.
+Grenzen: Die App prüft keine eigenen Texte; offene Aufgaben kontrolliert das Kind mit Punkten und Muster.
+Neues Kapitel: Ordner mit chapter.yaml und Seiten, Baupläne und Wörter in `src/data`.
+Einstieg je Seite eine Aufgabe vor der Regel; Kapitelende mit Rückblick. Keine Geschichte als roter Faden (die Sprache ist der Gegenstand).
 
 ## Code
 
@@ -181,12 +198,19 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Kap. 1 Seite Apposition bauen (Musterseite): Komponenten SatzKarten kopieren, SatzbaukastenEinschub mit Apposition, Tests. Zeigt Einstieg, Regel, Übungen.
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kap. 1: Wiederholung, Erläuterung, enge Apposition/Fehlertext/Checkliste, offene Aufgabe.
+- [ ] Kap. 2: Infinitiv- und Partizipgruppen mit Pflicht- und Kann-Komma, offene Aufgabe.
+- [ ] Kap. 3: Schreibweise antippen, Signalwörter, Fallen, Fehlertext mit Groß/klein, offene Aufgabe.
+- [ ] Kap. 4: Verbindungsliste am Wörterverzeichnis geprüft, Schreibweise wahl, Fehlertext, offene Aufgabe.
+- [ ] Kap. 5: Fremdwortliste geprüft, Bausteine, Varianten, Woerterbuchseite, offene Aufgabe.
+- [ ] Vorschau-PR öffnen, zwei Prüfer, Fable-Prüfer, Funde beheben, Checkpoint Veröffentlichen.
+<!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
