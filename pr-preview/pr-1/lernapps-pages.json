@@ -80,6 +80,32 @@
       "competencies": [
         "nominalisierung-grossschreiben"
       ]
+    },
+    {
+      "path": "getrennt-zusammen/zusammensetzung/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/zusammensetzung"
+    },
+    {
+      "path": "getrennt-zusammen/verb-und-verb/",
+      "title": "Verb und Verb, Verbzusatz und Verb",
+      "competencies": [
+        "getrennt-und-zusammen"
+      ]
+    },
+    {
+      "path": "getrennt-zusammen/nomen-und-adjektiv/",
+      "title": "Nomen oder Adjektiv und Verb",
+      "competencies": [
+        "getrennt-und-zusammen"
+      ]
+    },
+    {
+      "path": "getrennt-zusammen/woerter-pruefen/",
+      "title": "Einen Text prüfen",
+      "competencies": [
+        "getrennt-und-zusammen"
+      ]
     }
   ]
 }
