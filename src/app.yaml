@@ -10,7 +10,7 @@ intro: |
   Die Sätze baut die App immer neu. Ab und zu ist einer ein bisschen verrückt.
   Das ist Absicht: Komma und Schreibung hängen am Bau eines Satzes, nicht an seinem Sinn.
 languages: [de]
-chapters: [einschuebe, gruppen, nominalisierung]
+chapters: [einschuebe, gruppen, nominalisierung, getrennt-zusammen]
 scope:
   text: |
     Die App übt fünf schwierige Fälle am Bau des Satzes: Komma bei Einschüben, Komma bei Infinitiv- und Partizipgruppen,

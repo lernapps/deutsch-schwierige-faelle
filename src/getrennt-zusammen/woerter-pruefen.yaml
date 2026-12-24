@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Einen Text prüfen
+description: "Du findest falsche Getrennt- und Zusammenschreibung in Sätzen."
+competencies: [getrennt-und-zusammen]
+scope: |
+  Fehlertext zu Getrennt- und Zusammenschreibung. Erlaubte zweite Schreibungen sind nie Fehler.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: single-choice
+        id: beide-richtig
+        text: Bei welchem Paar sind beide Schreibungen richtig?
+        options:
+          - text: "stattfinden und statt finden"
+            correct: false
+            info: Nur „stattfinden“ ist richtig.
+          - text: "Halt machen und haltmachen"
+            correct: true
+            info: Beide Schreibungen sind erlaubt.
+          - text: "Rad fahren und radfahren"
+            correct: false
+            info: Als Verbindung schreibt man „Rad fahren“.
+        explanation: Bei einigen Verbindungen wie „haltmachen“ lässt das Wörterverzeichnis beides zu.
+  - type: section
+    id: regel
+    title: So prüfst du
+    blocks:
+      - type: text
+        text: |
+          Frage bei jeder Stelle: Sind es zwei Verben (getrennt)? Ist es ein Verbzusatz (zusammen)? Ein Merkwort? Lässt sich
+          das Adjektiv erweitern?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: schritte
+        text: Bring die Prüfschritte in eine sinnvolle Reihenfolge.
+        items:
+          - Ich sehe nach, welche Wortarten aufeinandertreffen.
+          - Bei zwei Verben schreibe ich getrennt, bei einem Verbzusatz zusammen.
+          - Bei Nomen oder Adjektiv prüfe ich Merkwort und Erweiterungsprobe.
+          - Ich entscheide mich und lese den Satz noch einmal.
+        explanation: Zuerst die Wortart, dann die passende Regel, am Ende die Kontrolle.
+      - type: vue-component
+        id: fehlertext-woerter
+        component: Fehlertext
+        props:
+          quelle: schreibung
+          kapitel: 4
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [{ "wort": 8, "text": "kennenlernen" }], seed: 1 }
+          rejected:
+            - { answer: [{ "wort": 8, "text": "Kennenlernen." }], seed: 1 }
+      - type: open-task
+        id: eigene-woerter
+        task: Schreib drei Sätze mit je einer Verbindung, eine mit zwei Verben, eine mit Verbzusatz und eine mit einem Merkwort.
+        points:
+          - { text: "Die zwei Verben sind getrennt geschrieben.", source: /getrennt-zusammen/verb-und-verb/#regel }
+          - {
+              text: "Verbzusatz und Verb sind zusammen, wo sie beieinanderstehen.",
+              source: /getrennt-zusammen/verb-und-verb/#regel,
+            }
+          - { text: "Das Merkwort ist zusammengeschrieben.", source: /getrennt-zusammen/nomen-und-adjektiv/#regel }
+        solution: |
+          Zum Beispiel: „Morgen wollen wir schwimmen gehen. Ich fahre erst spät zurück, weil ich noch mitspielen will. Am Freitag soll
+          das Fest stattfinden.“

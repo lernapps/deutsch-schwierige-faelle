@@ -1,0 +1,94 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Verb und Verb, Verbzusatz und Verb
+description: "Zwei Verben schreibst du getrennt, ein Verbzusatz mit Verb zusammen."
+competencies: [getrennt-und-zusammen]
+scope: |
+  Zwei Verben werden getrennt geschrieben („spazieren gehen“). Bei „bleiben“ und „lassen“ in übertragener Bedeutung und
+  bei „kennen lernen“ ist auch Zusammenschreibung richtig. Verbzusätze wie „zurück“, „ab“, „an“ bilden mit dem Verb ein
+  Wort: im Infinitiv, mit „zu“ in der Mitte, im Partizip und im Nebensatz.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Ein Wort oder zwei? Wähle zu jedem Satz die Schreibung, die du für richtig hältst.
+      - type: vue-component
+        id: einstieg-wahl
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 4
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["zurückzufahren", "Rad fahren", "spazieren gehen"], seed: 1 }
+          rejected:
+            - { answer: ["zurück zu fahren", "Rad fahren", "spazieren gehen"], seed: 1 }
+  - type: section
+    id: regel
+    title: Die Klammer hilft
+    blocks:
+      - type: text
+        text: |
+          Manche Verben trennen sich im Hauptsatz: „Sie **fährt** morgen **zurück**.“ Die beiden Teile bilden eine
+          **Verbklammer**. Stehen sie beieinander, schreibst du sie zusammen: „weil sie **zurückfährt**“, „um
+          **zurückzufahren**“, „sie ist **zurückgefahren**“. Der erste Teil heißt **Verbzusatz**.
+      - type: table
+        caption: Wann getrennt, wann zusammen?
+        header: ["Verbindung", "Schreibung", "Beispiel"]
+        rows:
+          - ["Verb + Verb", "getrennt", "spazieren gehen, lesen üben"]
+          - ["Verbzusatz + Verb", "zusammen", "zurückfahren, zurückgefahren"]
+          - ["kennen + lernen", "beides", "kennenlernen oder kennen lernen"]
+      - type: definition
+        term: Verbzusatz
+        explanation: Ein Verbzusatz wie „zurück“ oder „ab“ gehört zum Verb. Im Hauptsatz rückt er ans Satzende.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Wir wollen spazierengehen.“ Zwei Verben bleiben zwei Wörter: „spazieren gehen“.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: verb-wahl
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 4
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["zurückzufahren", "Rad fahren", "spazieren gehen"], seed: 1 }
+          rejected:
+            - { answer: ["zurück zu fahren", "Rad fahren", "spazieren gehen"], seed: 1 }
+      - type: matching
+        id: form-zuordnen
+        text: Ordne jeder Form von „zurückfahren“ den passenden Satz zu.
+        pairs:
+          - { left: zurückfährt, right: "… weil er morgen ___." }
+          - { left: zurückzufahren, right: "Es ist Zeit, endlich ___." }
+          - { left: zurückgefahren, right: "Sie ist gestern ___." }
+          - { left: fährt, right: "Er ___ morgen zurück." }
+        explanation: Im Nebensatz, im Infinitiv mit „zu“ und im Partizip stehen Zusatz und Verb zusammen. Im Hauptsatz rückt der Zusatz ans Ende.
+      - type: single-choice
+        id: welche-form
+        text: Welche Schreibung ist falsch?
+        options:
+          - text: "Sie hat ihn kennen gelernt."
+            correct: false
+            info: Bei „kennen lernen“ sind beide Schreibungen richtig.
+          - text: "Er will schwimmenlernen."
+            correct: true
+            info: Zwei Verben schreibst du getrennt, also „schwimmen lernen“.
+          - text: "Ich habe mich zurückgezogen."
+            correct: false
+            info: Verbzusatz und Partizip gehören zusammen.
+        explanation: Bei zwei Verben trennst du, beim Verbzusatz verbindest du.

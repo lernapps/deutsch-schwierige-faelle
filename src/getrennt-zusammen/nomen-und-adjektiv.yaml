@@ -1,0 +1,103 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nomen oder Adjektiv und Verb
+description: "Meist getrennt, aber ein paar Merkwörter schreibst du zusammen."
+competencies: [getrennt-und-zusammen]
+scope: |
+  Nomen und Verb schreibt man meist getrennt („Rad fahren“), die Merkwörter „teilnehmen“, „eislaufen“, „leidtun“,
+  „stattfinden“ zusammen; „achtgeben/Acht geben“ beides. Adjektiv und Verb: getrennt, wenn sich das Adjektiv steigern oder
+  erweitern lässt; zusammen bei neuer Bedeutung („schwerfallen“); beides oft, wenn das Adjektiv das Ergebnis nennt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Jetzt sind Nomen und Adjektive dabei. Wähle zu jedem Satz die Schreibung.
+      - type: vue-component
+        id: einstieg-nomen
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 4
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["zurückzufahren", "Rad fahren", "spazieren gehen"], seed: 1 }
+          rejected:
+            - { answer: ["zurück zu fahren", "Rad fahren", "spazieren gehen"], seed: 1 }
+  - type: section
+    id: regel
+    title: Proben und Merkwörter
+    blocks:
+      - type: text
+        text: |
+          Kannst du vor das Nomen „ein“ setzen oder bleibt es ein Ding, schreibst du getrennt: „**Rad** fahren“,
+          „**Klavier** spielen“. Kannst du das Adjektiv **erweitern** („sehr laut“) oder **steigern** („lauter“), schreibst
+          du auch getrennt. Bekommt die Verbindung eine **neue Bedeutung**, schreibst du zusammen: „schwerfallen“ heißt
+          „Mühe machen“.
+      - type: table
+        caption: Die Merkwörter und zwei Erlaubnisse
+        header: ["Zusammen", "Beides"]
+        rows:
+          - ["teilnehmen, eislaufen", "achtgeben, Acht geben"]
+          - ["leidtun, stattfinden", "blank putzen, blankputzen"]
+          - ["schwerfallen", "kaputt machen, kaputtmachen"]
+      - type: definition
+        term: Erweiterungsprobe
+        explanation: Du setzt vor das Adjektiv „sehr“ oder „ganz“. Passt das, schreibst du getrennt.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Ich gehe radfahren.“ „Rad“ bleibt ein Nomen: „Ich gehe **Rad fahren**.“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: nomen-wahl
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 4
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["zurückzufahren", "Rad fahren", "spazieren gehen"], seed: 1 }
+          rejected:
+            - { answer: ["zurück zu fahren", "Rad fahren", "spazieren gehen"], seed: 1 }
+      - type: multiple-choice
+        id: nomen-welche
+        text: Welche Sätze sind richtig geschrieben?
+        options:
+          - text: "Der Hund will den Ball nicht kaputtmachen."
+            correct: true
+            info: Das Adjektiv nennt das Ergebnis, beides ist richtig.
+          - text: "Sie wird am Lauf teil nehmen."
+            correct: false
+            info: „teilnehmen“ ist ein Merkwort.
+          - text: "Lea spielt sehr gern Klavier."
+            correct: true
+            info: „Klavier“ bleibt ein Nomen.
+          - text: "Er konnte vor Kälte kaum Eis laufen."
+            correct: false
+            info: „eislaufen“ schreibt man zusammen.
+        explanation: Merkwörter zusammen, Nomen und Verb sonst getrennt.
+      - type: single-choice
+        id: erweitern
+        text: "„Sie will das Zimmer sehr sauber halten.“ Warum getrennt?"
+        options:
+          - text: Weil „sauber“ ein Nomen ist
+            correct: false
+            info: „sauber“ ist ein Adjektiv.
+          - text: Weil man „sauber“ erweitern kann
+            correct: true
+            info: „sehr sauber“ zeigt, dass es ein eigenes Wort ist.
+          - text: Weil „halten“ ein Merkwort ist
+            correct: false
+            info: „halten“ ist kein Merkwort.
+        explanation: Lässt sich das Adjektiv erweitern, schreibt man getrennt.
