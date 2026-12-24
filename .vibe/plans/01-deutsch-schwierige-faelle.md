@@ -209,7 +209,7 @@ Einstieg je Seite eine Aufgabe vor der Regel; Kapitelende mit Rückblick. Keine 
       Creator: Orchestrator: Ja, der Rest folgt diesem Muster, nach zwei Korrekturen: die Frage zu den gedankten Personen eindeutig machen; in Einleitung und Regel alltägliche Beispiele, Absurdes nur ab und zu in generierten Übungen.
 - [x] Kap. 1: Wiederholung, Erläuterung, enge Apposition/Fehlertext/Checkliste, offene Aufgabe.
 - [x] Kap. 2: Infinitiv- und Partizipgruppen mit Pflicht- und Kann-Komma, offene Aufgabe.
-- [ ] Kap. 3: Schreibweise antippen, Signalwörter, Fallen, Fehlertext mit Groß/klein, offene Aufgabe.
+- [x] Kap. 3: Schreibweise antippen, Signalwörter, Fallen, Fehlertext mit Groß/klein, offene Aufgabe.
 - [ ] Kap. 4: Verbindungsliste am Wörterverzeichnis geprüft, Schreibweise wahl, Fehlertext, offene Aufgabe.
 - [ ] Kap. 5: Fremdwortliste geprüft, Bausteine, Varianten, Woerterbuchseite, offene Aufgabe.
 - [ ] Vorschau-PR öffnen, zwei Prüfer, Fable-Prüfer, Funde beheben, Checkpoint Veröffentlichen.

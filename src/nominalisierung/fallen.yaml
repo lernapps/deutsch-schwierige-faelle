@@ -62,6 +62,15 @@ blocks:
             - { answer: [3, 14], seed: 1 }
           rejected:
             - { answer: [14, 1], seed: 1 }
+      - type: matching
+        id: falle-zuordnen
+        text: Ordne jedem Satz den Grund für die Schreibung zu.
+        pairs:
+          - { left: "Er beginnt zu lachen.", right: klein, weil nach „zu“ }
+          - { left: "Sie tanzt am schönsten.", right: klein, weil Superlativ }
+          - { left: "Beim Lachen hüpft er.", right: groß, weil „beim“ auf den Kern zeigt }
+          - { left: "Er lacht sehr laut.", right: klein, weil gebeugtes Verb }
+        explanation: Zeigt ein Begleiter auf das Wort, ist es ein Kern. Sonst bleibt es klein.
       - type: single-choice
         id: welcher-falsch
         text: Welcher Satz ist falsch geschrieben?

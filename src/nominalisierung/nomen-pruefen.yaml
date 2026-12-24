@@ -36,6 +36,15 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: ordering
+        id: pruefschritte
+        text: In welcher Reihenfolge prüfst du ein Wort wie „schwimmen“ am besten? Bring die Schritte in Ordnung.
+        items:
+          - Ich suche ein Signalwort vor dem Wort, zum Beispiel einen Artikel.
+          - Ohne Signalwort setze ich „das“ davor (Artikelprobe).
+          - Ich prüfe die Fallen, etwa „zu“ davor oder „am“ mit Superlativ.
+          - Ich entscheide groß oder klein.
+        explanation: Erst das Signal, dann die Artikelprobe, dann die Fallen. So übersiehst du nichts.
       - type: vue-component
         id: fehlertext-nomen
         component: Fehlertext

@@ -77,6 +77,15 @@ blocks:
             - { answer: [3, 14], seed: 1 }
           rejected:
             - { answer: [14, 1], seed: 1 }
+      - type: matching
+        id: signal-zuordnen
+        text: Ordne jedem Ausdruck das Signal zu, das das Wort zum Kern macht.
+        pairs:
+          - { left: "vom Warten", right: Artikel im Wort „vom“ }
+          - { left: "sein Schnarchen", right: Pronomen }
+          - { left: "nichts Neues", right: Mengenwort }
+          - { left: "lautes Singen", right: Adjektiv davor }
+        explanation: Alle vier Signale zeigen auf das Wort dahinter. Darum ist es der Kern und wird großgeschrieben.
       - type: multiple-choice
         id: welche-gross
         text: In welchen Sätzen ist das unterstrichene Wort richtig großgeschrieben?
