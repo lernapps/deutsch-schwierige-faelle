@@ -57,120 +57,140 @@
   }
 - {
     id: g1,
+    teil: verb,
     kapitel: 4,
     satz: "Am Sonntag wollen wir {spazieren gehen|spazierengehen|Spazierengehen}.",
     warum: "Zwei Verben schreibt man getrennt.",
   }
 - {
     id: g2,
+    teil: verb,
     kapitel: 4,
     satz: "Lea will heute {lesen üben|lesenüben|Lesenüben}.",
     warum: "Zwei Verben schreibt man getrennt.",
   }
 - {
     id: g3,
+    teil: verb,
     kapitel: 4,
     satz: "Der kleine Bruder muss noch {laufen lernen|laufenlernen|Laufenlernen}.",
     warum: "Zwei Verben schreibt man getrennt.",
   }
 - {
     id: g4,
+    teil: verb,
     kapitel: 4,
     satz: "In der neuen Klasse kann man viele Kinder {kennenlernen/kennen lernen|Kennenlernen|kennen Lernen}.",
     warum: "Bei „kennen lernen“ sind beide Schreibungen richtig.",
   }
 - {
     id: g5,
+    teil: nomen,
     kapitel: 4,
     satz: "Morgen will Ben an dem Rennen {teilnehmen|teil nehmen|Teil nehmen}.",
     warum: "„teilnehmen“ schreibt man zusammen, „teil“ ist hier kein eigenes Nomen mehr.",
   }
 - {
     id: g6,
+    teil: nomen,
     kapitel: 4,
     satz: "Im Winter möchte Mia {eislaufen|Eis laufen|eis laufen}.",
     warum: "„eislaufen“ ist ein Merkwort und wird zusammengeschrieben.",
   }
 - {
     id: g7,
+    teil: nomen,
     kapitel: 4,
     satz: "Es kann einem {leidtun|Leid tun|leid tun}, dass die Feier ausfällt.",
     warum: "„leidtun“ ist ein Merkwort und wird zusammengeschrieben.",
   }
 - {
     id: g8,
+    teil: nomen,
     kapitel: 4,
     satz: "Oma will im Urlaub {Rad fahren|radfahren|Radfahren}.",
     warum: "Nomen und Verb schreibt man meist getrennt: „Rad“ bleibt ein Nomen.",
   }
 - {
     id: g9,
+    teil: nomen,
     kapitel: 4,
     satz: "Tom lernt seit einem Jahr {Klavier spielen|klavierspielen|Klavierspielen}.",
     warum: "Nomen und Verb schreibt man meist getrennt, „Klavier“ bleibt groß.",
   }
 - {
     id: g10,
+    teil: nomen,
     kapitel: 4,
     satz: "Die Nachbarn hören, wie Jonas {sehr laut singt|sehr lautsingt|Sehr laut Singt}.",
     warum: "„sehr laut“ lässt sich erweitern, also getrennt.",
   }
 - {
     id: g11,
+    teil: verb,
     kapitel: 4,
     satz: "Es wird dunkel, jetzt ist es Zeit, mit dem Bus {zurückzufahren|zurück zu fahren|zurückzu fahren}.",
     warum: "Bei „zurückfahren“ steht „zu“ mitten im zusammengeschriebenen Wort.",
   }
 - {
     id: g12,
+    teil: verb,
     kapitel: 4,
     satz: "Nach dem Ausflug ist die Klasse {zurückgefahren|zurück gefahren|Zurück gefahren}.",
     warum: "Verbzusatz und Verb schreibt man im Partizip zusammen.",
   }
 - {
     id: g13,
+    teil: verb,
     kapitel: 4,
     satz: "Lea freut sich, weil die Tante heute {zurückfährt|zurück fährt|Zurück fährt}.",
     warum: "Im Nebensatz schreibt man Verbzusatz und Verb zusammen.",
   }
 - {
     id: g14,
+    teil: nomen,
     kapitel: 4,
     satz: "Der Weg soll dir nicht {schwerfallen|schwer fallen|Schwer fallen}.",
     warum: "„schwerfallen“ heißt „Mühe machen“, eine neue Bedeutung, also zusammen.",
   }
 - {
     id: g15,
+    teil: nomen,
     kapitel: 4,
     satz: "Am Freitag wird das Konzert {stattfinden|statt finden|Statt finden}.",
     warum: "„stattfinden“ ist ein Merkwort und wird zusammengeschrieben.",
   }
 - {
     id: g16,
+    teil: nomen,
     kapitel: 4,
     satz: "Vor der Feier will Opa das Besteck {blank putzen/blankputzen|Blank putzen|blank Putzen}.",
     warum: "Sagt das Adjektiv das Ergebnis, sind beide Schreibungen richtig.",
   }
 - {
     id: g17,
+    teil: nomen,
     kapitel: 4,
     satz: "Bei Glatteis soll jeder gut {achtgeben/Acht geben|acht geben|Achtgeben}.",
     warum: "„achtgeben“ und „Acht geben“ sind beide richtig.",
   }
 - {
     id: g18,
+    teil: nomen,
     kapitel: 4,
     satz: "Der Hund darf den Teppich nicht {kaputt machen/kaputtmachen|Kaputtmachen|kaputt Machen}.",
     warum: "Sagt das Adjektiv das Ergebnis, sind beide Schreibungen richtig.",
   }
 - {
     id: g19,
+    teil: nomen,
     kapitel: 4,
     satz: "Kein Kind soll vor dem Test {Angst haben|angsthaben|Angsthaben}.",
     warum: "Bei „Angst haben“ bleibt „Angst“ ein Nomen.",
   }
 - {
     id: g20,
+    teil: nomen,
     kapitel: 4,
     satz: "Der Kaktus will heimlich {Rad fahren|radfahren|Radfahren}.",
     warum: "Nomen und Verb schreibt man meist getrennt.",
@@ -178,6 +198,7 @@
   }
 - {
     id: g21,
+    teil: verb,
     kapitel: 4,
     satz: "Die Giraffe will morgen auf dem Mond {spazieren gehen|spazierengehen|Spazierengehen}.",
     warum: "Zwei Verben schreibt man getrennt.",

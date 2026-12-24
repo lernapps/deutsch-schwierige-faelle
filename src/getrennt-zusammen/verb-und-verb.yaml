@@ -20,13 +20,14 @@ blocks:
         props:
           modus: wahl
           kapitel: 4
+          teil: verb
           schreibfaelle: { data: schreibfaelle }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["zurückzufahren", "Rad fahren", "spazieren gehen"], seed: 1 }
+            - { answer: ["kennenlernen", "spazieren gehen", "spazieren gehen"], seed: 1 }
           rejected:
-            - { answer: ["zurück zu fahren", "Rad fahren", "spazieren gehen"], seed: 1 }
+            - { answer: ["kennen Lernen", "spazieren gehen", "spazieren gehen"], seed: 1 }
   - type: section
     id: regel
     title: Die Klammer hilft
@@ -62,13 +63,14 @@ blocks:
         props:
           modus: wahl
           kapitel: 4
+          teil: verb
           schreibfaelle: { data: schreibfaelle }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { answer: ["zurückzufahren", "Rad fahren", "spazieren gehen"], seed: 1 }
+            - { answer: ["kennenlernen", "spazieren gehen", "spazieren gehen"], seed: 1 }
           rejected:
-            - { answer: ["zurück zu fahren", "Rad fahren", "spazieren gehen"], seed: 1 }
+            - { answer: ["kennen Lernen", "spazieren gehen", "spazieren gehen"], seed: 1 }
       - type: matching
         id: form-zuordnen
         text: Ordne jeder Form von „zurückfahren“ den passenden Satz zu.
