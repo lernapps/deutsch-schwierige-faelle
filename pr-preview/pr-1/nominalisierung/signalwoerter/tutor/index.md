@@ -263,7 +263,7 @@ Nr. | Text | Lösung | F1
 
 ### Aufgabe welche-gross
 
-- Aufgabe: In welchen Sätzen ist das unterstrichene Wort richtig großgeschrieben?
+- Aufgabe: In welchen Sätzen ist das Wort in Klammern richtig geschrieben?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zum Schwimmen gehe ich gern. (Schwimmen) – „Zum“ ist „zu dem“, also ein Signal.
