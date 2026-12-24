@@ -17,11 +17,12 @@ Je ein Kapitel, in dieser Reihenfolge (`src/app.yaml`). Jedes beginnt mit seiner
 
 - `komma-apposition` (`einschuebe`): `attribut` (recap), `apposition`, `erlaeuterung`, `pruefen` (enge Apposition,
   wachsende Checkliste, Fehlertext Zeichen, offene Aufgabe).
-- `komma-infinitiv-partizip` (`gruppen`): `gruppe-erkennen` (recap), `pflichtkomma`, `kannkomma`, `gruppen-pruefen`.
+- `komma-infinitiv-partizip` (`gruppen`): `gruppe-erkennen` (recap), `pflichtkomma`, `kannkomma`, `partizipgruppen`,
+  `gruppen-pruefen`.
 - `nominalisierung-grossschreiben` (`nominalisierung`): `artikelprobe` (recap), `signalwoerter`, `fallen`,
   `nomen-pruefen`.
-- `getrennt-und-zusammen` (`getrennt-zusammen`): `zusammensetzung` (recap), `verb-und-verb`, `nomen-und-adjektiv`,
-  `woerter-pruefen`.
+- `getrennt-und-zusammen` (`getrennt-zusammen`): `zusammensetzung` (recap), `verb-und-verb`, `nomen-und-verb`,
+  `adjektiv-und-verb`, `woerter-pruefen`.
 - `fremdwoerter-schreiben` (`fremdwoerter`): `woerterbuch` und `herkunft` (recap), `bausteine`, `nachschlagen`,
   `fremd-pruefen`. `erbwort-lehnwort-fremdwort` ist noch nicht live, die Seite verlinkt darum keine andere App.
 
@@ -47,18 +48,20 @@ erklärt, dazu ein `definition`-Block.
   Meldungen in `meldungen.yaml`.
 - Feste Frage (`single-choice`, `multiple-choice`): verlangt Vergleichen oder Deuten, z. B. `zweiter-zaun` (in welchem Satz
   zwei Personen?). Gleich viele Optionen, Ablenker aus demselben Satz, richtige Position wechselt, `info` sagt warum.
-- Wort- und Schreibfälle: `vue-component` `Schreibweise`. `modus: antippen` (Kapitel 3) nimmt
+- Wort- und Schreibfälle: `vue-component` `Schreibweise`. `modus: antippen` (Kapitel 3, `teil: leicht|fallen`, `anzahl`) nimmt
   `nominalisierungen.yaml`: `^Wort/signalart/Signal` ist nominalisiert und erscheint klein, `~wort/zu|am|verb` bleibt
-  klein. `modus: wahl` (Kapitel 4, 5) nimmt `schreibfaelle.yaml` mit `kapitel` und wahlweise `teil` (`verb`, `nomen`):
-  `satz` mit genau einer Stelle `{richtig|falsch|falsch}`, erlaubte Varianten mit `/`, immer drei Möglichkeiten.
+  klein. `modus: wahl` (Kapitel 4, 5) nimmt `schreibfaelle.yaml` mit `kapitel` und wahlweise `teil` (`verb`, `nomen`, `adj`,
+  `variante`): `satz` mit genau einer Stelle `{richtig|falsch}`, erlaubte Varianten mit `/`; angeboten werden immer
+  „nur A“, „nur B“, „beides ist richtig“.
   `warum` erscheint in der Meldung und in der Lösung.
 - Text prüfen: `vue-component` `Fehlertext`, `quelle: zeichen` (Kapitel 1, 2; Sätze aus `plaene`, Fragen aus
   `checkfragen.yaml`, `checkmaengel.yaml`) oder `quelle: schreibung` (Kapitel 3 bis 5; Fälle aus
-  `schreibfaelle.yaml` mit `kapitel`, Groß/klein zählt).
+  `schreibfaelle.yaml` mit `kapitel`, Groß/klein zählt; `kapitel: 0` mischt alle Schreibfälle zum Abschluss).
 - `Checkliste` und `ChecklisteAnzeige` (nur Kommakapitel 1 und 2): je Kapitel eine Frage mehr (`bisKapitel`).
 - Kapitelende: `open-task` mit Punkten (jeder mit `source` auf eine Regel der App) und Musterlösung.
-- Gruppen: `gruppen.yaml` und `SatzbaukastenGruppen.ts` (Formen `um`, `nomen`, `verweis`, `frei`, `vorn`,
-  `einschub`).
+- Gruppen: `gruppen.yaml` und `SatzbaukastenGruppen.ts` (Formen `um`, `nomen`, `verweis`, `verb` = Pflicht,
+  `frei` nur versuchen/versprechen/wagen/probieren, `nie` = scheinen/brauchen/pflegen/drohen, `vorn`, `einschub`).
+- Nachgestellte Erläuterung: `kein: true` in `erlaeuterungen.yaml` ist ein Gegenbeispiel (Plan `erl-misch`).
 
 Beispiele, die eine Regel erklären (Einleitung, Regel, Bild, feste Fragen), sind alltäglich. Absurde Sätze gibt es
 nur ab und zu in generierten Übungen (`absurd: true` in den Daten, `ABSURD` in `SatzbaukastenEinschub.ts`).
@@ -84,6 +87,13 @@ Amtliches Regelwerk 2024, https://www.rechtschreibrat.com/media/dummy_files/rfdr
 5. Diese Datei nachführen, committen.
 
 ## Rules learned from mistakes
+
+- § 73 E1 (2024): jede erweiterte Gruppe mit „zu“ bekommt ein Komma. Die alte Regel „sonst freiwillig“ ist falsch,
+  auch wenn ein Auftrag sie noch nennt.
+- Ein Beispielsatz einer Regel darf nicht wörtlich in den Aufgabendaten stehen.
+- Nicht jede Aufgabe eines Blocks hat ein Komma oder Treffer: Gegenbeispiele mischen, Zahl der Treffer wechseln, die
+  neue Frage der Checkliste nur in etwa jedem zweiten Text verletzen.
+- Keine Ordnen- oder Zuordnen-Aufgaben, die man am Wortlaut löst.
 
 - Person mit Apposition am Satzanfang ist auch als Anrede richtig („Frau Demir, unsere Lehrerin kommt“): Rahmen so
   bauen, dass etwas davor steht.
