@@ -140,7 +140,7 @@ const props = defineProps<{
     }[];
   }[];
   /** Fälle mit Lücke (src/data/schreibfaelle.yaml), für die Quelle schreibung. */
-  schreibfaelle?: { id: string; kapitel: number; satz: string; warum: string; absurd?: boolean }[];
+  schreibfaelle?: { id: string; kapitel: number; satz: string; warum: string; teil?: string; absurd?: boolean }[];
   /** Quelle schreibung: Kapitel der Fälle. */
   kapitel?: number;
   /** Die Texte der App für Kinder (src/data/meldungen.yaml). */
