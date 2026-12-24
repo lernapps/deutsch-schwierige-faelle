@@ -28,6 +28,32 @@
       "competencies": [
         "komma-apposition"
       ]
+    },
+    {
+      "path": "gruppen/gruppe-erkennen/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/infinitiv-und-partizipgruppen"
+    },
+    {
+      "path": "gruppen/pflichtkomma/",
+      "title": "Wann das Komma Pflicht ist",
+      "competencies": [
+        "komma-infinitiv-partizip"
+      ]
+    },
+    {
+      "path": "gruppen/kannkomma/",
+      "title": "Wann das Komma frei ist",
+      "competencies": [
+        "komma-infinitiv-partizip"
+      ]
+    },
+    {
+      "path": "gruppen/gruppen-pruefen/",
+      "title": "Einen Text mit Gruppen prüfen",
+      "competencies": [
+        "komma-infinitiv-partizip"
+      ]
     }
   ]
 }
