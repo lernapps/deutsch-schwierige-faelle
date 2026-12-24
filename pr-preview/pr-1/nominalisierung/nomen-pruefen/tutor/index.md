@@ -60,6 +60,8 @@ oder ist es „am …sten“ (dann klein)?
 
 ### Übung
 
+- Aufgabe `pruefschritte` (unten)
+
 - Aufgabe `fehlertext-nomen` (unten)
 
 - Aufgabe `eigene-nomen` (unten)
@@ -75,6 +77,14 @@ oder ist es „am …sten“ (dann klein)?
 - Lösung: „lange“ muss klein, „Warten“ muss groß sein.
 - Erklärung: Such den Kern der Nominalgruppe. Das Adjektiv davor bleibt klein.
 - Link: [../?via=tutor#probe-waehlen](../?via=tutor#probe-waehlen)
+
+### Aufgabe pruefschritte
+
+- Aufgabe: In welcher Reihenfolge prüfst du ein Wort wie „schwimmen“ am besten? Bring die Schritte in Ordnung.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Ich suche ein Signalwort vor dem Wort, zum Beispiel einen Artikel., 2. Ohne Signalwort setze ich „das“ davor (Artikelprobe)., 3. Ich prüfe die Fallen, etwa „zu“ davor oder „am“ mit Superlativ., 4. Ich entscheide groß oder klein.
+- Erklärung: Erst das Signal, dann die Artikelprobe, dann die Fallen. So übersiehst du nichts.
+- Link: [../?via=tutor#pruefschritte](../?via=tutor#pruefschritte)
 
 ### Aufgabe fehlertext-nomen
 

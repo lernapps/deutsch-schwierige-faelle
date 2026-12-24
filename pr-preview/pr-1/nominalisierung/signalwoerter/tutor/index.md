@@ -85,6 +85,8 @@ Welches Wort zeigt auf den Kern?:
 
 - Aufgabe `signale-gemischt` (unten)
 
+- Aufgabe `signal-zuordnen` (unten)
+
 - Aufgabe `welche-gross` (unten)
 
 ### Aufgabe einstieg-nomi
@@ -250,6 +252,14 @@ Nr. | Text | Lösung | F1
 66 | Sein lautes schnarchen weckt das ganze Haus. Lea läuft von allen am schnellsten. Ben bringt uns nichts schlechtes mit. | schnarchen, schlechtes | schlechtes, lautes
 67 | Jonas will heute schwimmen gehen. Hier ist rauchen verboten. Beim bügeln hilft Opa gern. | rauchen, bügeln | bügeln, will
 ```
+
+### Aufgabe signal-zuordnen
+
+- Aufgabe: Ordne jedem Ausdruck das Signal zu, das das Wort zum Kern macht.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: vom Warten – Artikel im Wort „vom“; sein Schnarchen – Pronomen; nichts Neues – Mengenwort; lautes Singen – Adjektiv davor
+- Erklärung: Alle vier Signale zeigen auf das Wort dahinter. Darum ist es der Kern und wird großgeschrieben.
+- Link: [../?via=tutor#signal-zuordnen](../?via=tutor#signal-zuordnen)
 
 ### Aufgabe welche-gross
 

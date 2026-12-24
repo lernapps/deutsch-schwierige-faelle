@@ -74,6 +74,8 @@ sie?“: „am schnellsten“. Also klein.
 
 - Aufgabe `fallen-gemischt` (unten)
 
+- Aufgabe `falle-zuordnen` (unten)
+
 - Aufgabe `welcher-falsch` (unten)
 
 ### Aufgabe einstieg-fallen
@@ -239,6 +241,14 @@ Nr. | Text | Lösung | F1
 66 | Sein lautes schnarchen weckt das ganze Haus. Lea läuft von allen am schnellsten. Ben bringt uns nichts schlechtes mit. | schnarchen, schlechtes | schlechtes, lautes
 67 | Jonas will heute schwimmen gehen. Hier ist rauchen verboten. Beim bügeln hilft Opa gern. | rauchen, bügeln | bügeln, will
 ```
+
+### Aufgabe falle-zuordnen
+
+- Aufgabe: Ordne jedem Satz den Grund für die Schreibung zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Er beginnt zu lachen. – klein, weil nach „zu“; Sie tanzt am schönsten. – klein, weil Superlativ; Beim Lachen hüpft er. – groß, weil „beim“ auf den Kern zeigt; Er lacht sehr laut. – klein, weil gebeugtes Verb
+- Erklärung: Zeigt ein Begleiter auf das Wort, ist es ein Kern. Sonst bleibt es klein.
+- Link: [../?via=tutor#falle-zuordnen](../?via=tutor#falle-zuordnen)
 
 ### Aufgabe welcher-falsch
 
