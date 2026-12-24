@@ -58,7 +58,7 @@ Hier sind alle Wörter, die als Nomen gebraucht werden, klein geschrieben. Welch
 ### Der Kern der Nominalgruppe
 
 „Das **Rennen** fällt ihm schwer.“ Hier ist „Rennen“ kein Verb mehr, das etwas tut, sondern der **Kern** einer
-Nominalgruppe: Ein Begleiter („Das“) zeigt darauf. Ein Verb oder Adjektiv, das so als Nomen steht, heißt
+Nominalgruppe: Ein Begleiter (ein Wort vor dem Nomen wie „das“ oder „sein“) zeigt darauf. Ein Verb oder Adjektiv, das so als Nomen steht, heißt
 **Nominalisierung**, und du schreibst es groß.
 
 Welches Wort zeigt auf den Kern?:
@@ -68,8 +68,6 @@ Welches Wort zeigt auf den Kern?:
 - Adjektiv davor | lautes Singen
 - Mengenwort | etwas Neues, nichts Schlechtes, alles Gute
 - Präposition | vor Lachen
-
-- **Begleiter**: Ein Begleiter wie „das“, „sein“ oder „dieses“ steht vor einem Nomen und gehört zu ihm.
 
 - **Nominalisierung**: Eine Nominalisierung ist ein Verb oder Adjektiv, das als Nomen gebraucht wird und großgeschrieben wird.
 
