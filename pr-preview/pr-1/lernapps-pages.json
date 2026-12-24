@@ -106,6 +106,37 @@
       "competencies": [
         "getrennt-und-zusammen"
       ]
+    },
+    {
+      "path": "fremdwoerter/woerterbuch/",
+      "title": "Das brauchst du hier: nachschlagen",
+      "recap": "deutsch/im-woerterbuch-nachschlagen"
+    },
+    {
+      "path": "fremdwoerter/herkunft/",
+      "title": "Das brauchst du hier: Fremdwörter erkennen",
+      "recap": "deutsch/erbwort-lehnwort-fremdwort"
+    },
+    {
+      "path": "fremdwoerter/bausteine/",
+      "title": "Fremde Bausteine",
+      "competencies": [
+        "fremdwoerter-schreiben"
+      ]
+    },
+    {
+      "path": "fremdwoerter/nachschlagen/",
+      "title": "Varianten und Nachschlagen",
+      "competencies": [
+        "fremdwoerter-schreiben"
+      ]
+    },
+    {
+      "path": "fremdwoerter/fremd-pruefen/",
+      "title": "Einen Text prüfen",
+      "competencies": [
+        "fremdwoerter-schreiben"
+      ]
     }
   ]
 }
