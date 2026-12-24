@@ -39,8 +39,8 @@ gehört. Keines dieser Verben ist gebeugt.
 ### Wann das Komma Pflicht ist
 
 Jede erweiterte Gruppe mit „zu“, also mit mehr als „zu“ und dem Verb, wird mit Komma abgegrenzt. Sicher erkennst du
-das an um, ohne, statt, anstatt, außer, als, an einem Nomen oder an einem Verweiswort. Ausnahmen folgen auf der
-nächsten Seite. Steht die Gruppe am Satzanfang, kommt das Komma dahinter, mitten im Satz davor und dahinter.
+das an um, ohne, statt, anstatt, außer, als, an einem Nomen oder an einem Verweiswort. Nach scheinen, brauchen,
+pflegen, drohen steht keines; bei versuchen oder bloßem „zu“ mit Verb ist es frei. Steht die Gruppe am Satzanfang, kommt das Komma dahinter, mitten im Satz davor und dahinter.
 
 ### Komma frei oder gar keines
 
