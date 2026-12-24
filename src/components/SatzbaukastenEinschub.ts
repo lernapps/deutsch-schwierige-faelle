@@ -6,6 +6,7 @@
 // Amtliches Regelwerk 2024: Zusätze zu Nomen § 72 E1, Eigennamen mit Titel § 72 E2, nachgestellte Erläuterungen § 72 E4
 // (das schließende Komma darf entfallen).
 import type { Zufall } from "./Satzbaukasten.ts";
+import { GRUPPENFORMEN, type Gruppe, gruppenSatz } from "./SatzbaukastenGruppen.ts";
 import type { ZKarte, ZLuecke, ZSatz } from "./SatzbaukastenZeichen.ts";
 
 /** Ein Rahmen für eine Apposition. Karten mit „*“ vorn sind Pfosten. */
@@ -53,13 +54,14 @@ export interface EinschubVorrat {
   bezuege?: Bezug[] | undefined;
   erlaeuterungen?: Erlaeuterung[] | undefined;
   nachbarn?: Nachbarn[] | undefined;
+  gruppen?: Gruppe[] | undefined;
 }
 
 const gross = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 const ABSURD = 0.15;
 
 /** Ein Eintrag, selten ein absurder. */
-function waehle<T extends { absurd?: boolean }>(z: Zufall, xs: T[]): T {
+export function waehle<T extends { absurd?: boolean }>(z: Zufall, xs: T[]): T {
   const absurd = xs.filter((x) => x.absurd);
   const normal = xs.filter((x) => !x.absurd);
   if (absurd.length > 0 && (normal.length === 0 || z.zahl() < ABSURD)) return z.wahl(absurd);
@@ -72,7 +74,7 @@ interface Roh {
 }
 const roh = (xs: string[]): Roh[] => xs.map((text) => ({ text, rolle: "rest" }));
 
-type Luecke = { muss: string; darf?: string[]; art: string };
+export type Luecke = { muss: string; darf?: string[]; art: string };
 
 /** Baut den `ZSatz`: Karten (Pfosten mit „*“), nach jeder Karte eine Lücke; die letzte trägt den Punkt. */
 export function zsatz(plan: string, karten: Roh[], arten: Map<number, Luecke>, absurd: boolean): ZSatz {
@@ -135,5 +137,6 @@ export function einschubSatz(plan: string, formen: string[], z: Zufall, v: Einsc
   if (form === "apposition") return apposition(plan, z, v);
   if (form === "erlaeuterung") return erlaeuterung(plan, z, v);
   if (form === "eng" || form === "zwei") return ohneKomma(plan, z, v, form);
+  if (GRUPPENFORMEN.includes(form)) return gruppenSatz(plan, z, v.gruppen ?? [], form);
   throw new Error(`Bauplan ${plan}: unbekannte Form ${form}`);
 }

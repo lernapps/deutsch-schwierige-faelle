@@ -25,3 +25,8 @@
   kapitel: 1
   text: Erklärt eine Gruppe ein Wort davor, und kannst du sie weglassen? Steht sie dann zwischen Kommas?
   hinweis: Ein Einschub mitten im Satz braucht zwei Kommas, am Satzende nur eines davor. Titel oder Anrede und Name bekommen kein Komma.
+- id: gruppe
+  nr: 6
+  kapitel: 2
+  text: Gibt es eine Gruppe mit „zu“ oder mit einem Partizip, bei der ein Komma stehen muss? Steht es da?
+  hinweis: Pflicht bei um, ohne, statt, anstatt, außer, als, bei Bezug auf ein Nomen oder ein Wort wie „daran“ und beim nachgestellten Partizip als Zusatz.

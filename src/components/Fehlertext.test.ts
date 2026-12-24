@@ -11,6 +11,7 @@ import checkmaengel from "../data/checkmaengel.yaml?raw";
 import bezuege from "../data/bezuege.yaml?raw";
 import erlaeuterungen from "../data/erlaeuterungen.yaml?raw";
 import nachbarn from "../data/nachbarn.yaml?raw";
+import gruppen from "../data/gruppen.yaml?raw";
 import rahmen from "../data/rahmen.yaml?raw";
 import gegensaetze from "../data/gegensaetze.yaml?raw";
 import redeverben from "../data/redeverben.yaml?raw";
@@ -27,6 +28,7 @@ const basis = {
   bezuege: parse(bezuege),
   erlaeuterungen: parse(erlaeuterungen),
   nachbarn: parse(nachbarn),
+  gruppen: parse(gruppen),
   nomen: parse(nomen),
   verben: parse(verben),
   adjektive: parse(adjektive),
@@ -58,6 +60,7 @@ test.each([
   [["reihe-wort", "reihe-gruppe", "reihe-sondern", "satzende"], 3],
   [["zs-satzreihe", "zs-gefuege", "reihe-wort"], 4],
   [["ein-alle"], 1],
+  [["grp-alle"], 2],
 ])("Quelle zeichen %j: Lösung richtig, typische Fehler falsch, Meldungen fertig", (plaene, kapitel) => {
   const d = props(plaene, kapitel);
   for (let seed = 1; seed <= 300; seed++) {

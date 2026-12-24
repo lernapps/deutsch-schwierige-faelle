@@ -1,0 +1,131 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wann das Komma Pflicht ist
+description: "Drei Gründe, bei denen vor einer Infinitivgruppe ein Komma stehen muss."
+competencies: [komma-infinitiv-partizip]
+scope: |
+  Ein Komma ist bei Infinitivgruppen Pflicht, wenn sie mit „um“, „ohne“, „statt“, „anstatt“, „außer“ oder „als“
+  beginnen, wenn sie an einem Nomen hängen oder wenn ein Verweiswort („daran“, „darauf“, „es“, „dazu“) auf sie zeigt.
+  Steht die Gruppe am Satzanfang, kommt das Komma dahinter. Mitten im Satz braucht sie ein Komma davor und dahinter.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Jeder dieser Sätze hat eine Gruppe mit „zu“. Setz das Komma dort, wo du eines brauchst, und den Punkt ans Ende.
+      - type: vue-component
+        id: einstieg-um
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [inf-pflicht]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          bauplaene: { data: bauplaene }
+          rahmen: { data: rahmen }
+          bezuege: { data: bezuege }
+          erlaeuterungen: { data: erlaeuterungen }
+          nachbarn: { data: nachbarn }
+          gruppen: { data: gruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", ",", "."], seed: 1 }
+          rejected:
+            - { answer: ["", "", "", "."], seed: 1 }
+  - type: section
+    id: regel
+    title: Die drei Gründe
+    blocks:
+      - type: table
+        caption: Wann muss vor der Infinitivgruppe ein Komma stehen?
+        header: ["Grund", "Beispiel"]
+        rows:
+          - ["Sie beginnt mit um, ohne, statt, anstatt, außer, als", "Lea rennt, um den Bus zu erwischen."]
+          - ["Sie hängt an einem Nomen", "Ben hat Angst, den Zug zu verpassen."]
+          - ["Ein Wort zeigt auf sie", "Tom denkt daran, die Blumen zu gießen."]
+      - type: definition
+        term: Verweiswort
+        explanation: Ein Verweiswort wie „daran“, „darauf“, „es“ oder „dazu“ kündigt an, was gleich kommt.
+      - type: text
+        text: |
+          Steht die Gruppe am **Anfang**, kommt das Komma dahinter: „Um rechtzeitig anzukommen, fährt Jonas früh los.“
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Sara hat den Plan ein Baumhaus zu bauen.“ Hier fehlt das Komma vor „ein Baumhaus“. Die Gruppe hängt an
+              dem Nomen „Plan“ und sagt, welcher Plan es ist.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: pflicht-gemischt
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [inf-pflicht]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          bauplaene: { data: bauplaene }
+          rahmen: { data: rahmen }
+          bezuege: { data: bezuege }
+          erlaeuterungen: { data: erlaeuterungen }
+          nachbarn: { data: nachbarn }
+          gruppen: { data: gruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", ",", "."], seed: 1 }
+          rejected:
+            - { answer: ["", "", "", "."], seed: 1 }
+      - type: multiple-choice
+        id: welcher-grund
+        text: In welchen Sätzen muss ein Komma stehen?
+        options:
+          - text: "Mia versucht die Vase zu reparieren."
+            correct: false
+            info: Kein Signalwort, kein Nomen, kein Verweiswort. Das Komma darf stehen, muss aber nicht.
+          - text: "Opa schläft ein ohne die Brille abzusetzen."
+            correct: true
+            info: „ohne“ leitet die Gruppe ein.
+          - text: "Sie hat die Idee eine Zeitung zu gründen."
+            correct: true
+            info: Die Gruppe hängt am Nomen „Idee“.
+          - text: "Jonas hofft seine Schwester zu überraschen."
+            correct: false
+            info: „hofft“ verlangt kein Komma. Es darf stehen.
+        explanation: Pflicht ist das Komma nur bei einem der drei Gründe.
+      - type: single-choice
+        id: grund-nennen
+        text: "„Er freut sich darauf, endlich Ferien zu haben.“ Warum muss hier ein Komma stehen?"
+        options:
+          - text: Weil die Gruppe mit „um“ beginnt
+            correct: false
+            info: Die Gruppe beginnt mit „endlich“, nicht mit „um“.
+          - text: Weil „darauf“ auf die Gruppe zeigt
+            correct: true
+            info: „darauf“ kündigt an, worauf er sich freut.
+          - text: Weil die Gruppe an einem Nomen hängt
+            correct: false
+            info: Vor der Gruppe steht kein Nomen, an dem sie hängt.
+        explanation: Das Verweiswort „darauf“ kündigt die Gruppe an.

@@ -373,3 +373,37 @@
     id: fehlertext.zwei,
     text: "Satz {satz}: Bei „{wort}“ ist nichts falsch. Die nächste Wortgruppe erklärt diese nicht, es sind zwei Satzglieder. Kein Komma.",
   }
+# ---------- E18: Infinitiv- und Partizipgruppen ----------
+- {
+    id: sz.inf-um.fehlt,
+    text: "In Lücke {nr} fehlt ein Komma. Lies die Gruppe: Beginnt sie mit „um“, „ohne“, „statt“, „anstatt“, „außer“ oder „als“? Dann muss ein Komma her.",
+  }
+- {
+    id: sz.inf-nomen.fehlt,
+    text: "In Lücke {nr} fehlt ein Komma. Hängt die Gruppe mit „zu“ an einem Nomen davor, wie bei „den Plan“ oder „Angst“? Dann muss ein Komma her.",
+  }
+- {
+    id: sz.inf-verweis.fehlt,
+    text: "In Lücke {nr} fehlt ein Komma. Zeigt ein Wort wie „daran“, „darauf“ oder „es“ auf die Gruppe? Dann muss ein Komma her.",
+  }
+- {
+    id: sz.inf.anders,
+    text: "In Lücke {nr} steht ein anderes Zeichen. Hier geht es um das Komma vor oder nach der Gruppe mit „zu“.",
+  }
+- {
+    id: sz.inf.zuviel,
+    text: "In Lücke {nr} steht ein Zeichen zu viel. Zwischen „{a}“ und „{b}“ beginnt und endet keine Gruppe mit „zu“.",
+  }
+- {
+    id: sz.pz-einschub.fehlt,
+    text: "In Lücke {nr} fehlt ein Komma. Die Gruppe mit dem Partizip erklärt nachträglich die Person davor. Ein solcher Zusatz steht zwischen zwei Kommas.",
+  }
+- {
+    id: sz.pz-einschub-nach.fehlt,
+    text: "In Lücke {nr} fehlt ein Komma. Die Gruppe ist ein Zusatz und braucht auch hinten einen Zaun. Lies den Satz ohne sie.",
+  }
+- {
+    id: sz.pz.anders,
+    text: "In Lücke {nr} steht ein anderes Zeichen. Bei der Partizipgruppe geht es nur um das Komma.",
+  }
+- { id: sz.pz.zuviel, text: "In Lücke {nr} steht ein Zeichen zu viel." }

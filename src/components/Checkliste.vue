@@ -33,6 +33,8 @@ const props = defineProps<{
   gegensaetze?: { id: string; s: string; v: string; a: string; b: string }[];
   /** Rahmen für Appositionen (src/data/rahmen.yaml). */
   rahmen?: { id: string; fall: string; gruppen: string[]; vor: string[]; nach: string[] }[];
+  /** Infinitiv- und Partizipgruppen (src/data/gruppen.yaml). */
+  gruppen?: { id: string; form: string; vor: string[]; gruppe: string; nach: string[]; absurd?: boolean }[];
   /** Bezugswörter mit Apposition (src/data/bezuege.yaml). */
   bezuege?: {
     id: string;

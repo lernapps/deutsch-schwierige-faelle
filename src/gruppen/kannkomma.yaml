@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wann das Komma frei ist
+description: "Freiwillige Kommas, Partizipgruppen und wie ein Komma eine Gruppe zum Zusatz macht."
+competencies: [komma-infinitiv-partizip]
+scope: |
+  Liegt keiner der drei Gründe vor, darf vor einer erweiterten Infinitivgruppe ein Komma stehen oder fehlen. Eine
+  Partizipgruppe am Satzanfang darf ein Komma haben. Steht sie als Zusatz hinter einem Nomen oder Namen, braucht sie
+  Kommas. Ein Komma kann eine Gruppe erst zum Zusatz machen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Hier gibt es Gruppen mit „zu“ und mit einem Partizip. Setz Kommas nur dort, wo du sie für richtig hältst.
+      - type: vue-component
+        id: einstieg-frei
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [grp-alle]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          bauplaene: { data: bauplaene }
+          rahmen: { data: rahmen }
+          bezuege: { data: bezuege }
+          erlaeuterungen: { data: erlaeuterungen }
+          nachbarn: { data: nachbarn }
+          gruppen: { data: gruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", ",", "."], seed: 1 }
+          rejected:
+            - { answer: ["", "", "", "."], seed: 1 }
+  - type: section
+    id: regel
+    title: Darf oder muss?
+    blocks:
+      - type: text
+        text: |
+          Kein Pflichtgrund? Dann **darfst** du ein Komma setzen oder es weglassen. Beide Sätze sind richtig: „Lea
+          versucht, das Fahrrad zu reparieren.“ und „Lea versucht das Fahrrad zu reparieren.“
+
+          Bei **Partizipgruppen** kommt es auf die Stelle an:
+      - type: table
+        caption: Braucht die Partizipgruppe ein Komma?
+        header: ["Wo steht sie?", "Beispiel", "Komma"]
+        rows:
+          - ["am Satzanfang", "Laut summend bügelt Opa die Hemden.", "darf"]
+          - [
+              "als Zusatz hinter einem Namen",
+              "Opa, laut vor sich hin summend, bügelt die Hemden.",
+              "muss, auf beiden Seiten",
+            ]
+      - type: note
+        title: Das Komma macht die Gruppe zum Zusatz
+        blocks:
+          - type: text
+            text: |
+              „Am Fenster steht Mia gespannt wartend.“ und „Am Fenster steht Mia, gespannt wartend.“ sind beide richtig.
+              Ohne Komma sagt „gespannt wartend“, **wie** Mia dort steht. Mit Komma wird die Gruppe zu einem Nachtrag, den
+              du extra liest, so wie einen Einschub.
+      - type: definition
+        term: Zusatz
+        explanation: Ein Zusatz ist nachgeschoben und nicht fest in den Satz eingebaut. Er wird mit Komma abgetrennt.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Opa, laut vor sich hin summend bügelt die Hemden.“ Hier fehlt das zweite Komma. Ein Zusatz in der Mitte
+              braucht zwei Zäune.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: frei-gemischt
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [grp-alle]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          bauplaene: { data: bauplaene }
+          rahmen: { data: rahmen }
+          bezuege: { data: bezuege }
+          erlaeuterungen: { data: erlaeuterungen }
+          nachbarn: { data: nachbarn }
+          gruppen: { data: gruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["", "", ",", "."], seed: 1 }
+          rejected:
+            - { answer: ["", "", "", "."], seed: 1 }
+      - type: multiple-choice
+        id: beides-richtig
+        text: Welche Sätze sind richtig geschrieben?
+        options:
+          - text: "Jonas verspricht pünktlich zu kommen."
+            correct: true
+            info: Kein Pflichtgrund, das Komma darf fehlen.
+          - text: "Jonas verspricht, pünktlich zu kommen."
+            correct: true
+            info: Das freiwillige Komma darf auch stehen.
+          - text: "Ben rennt um den Bus zu erwischen."
+            correct: false
+            info: Vor „um“ muss ein Komma stehen.
+          - text: "Frau Demir, sichtlich überrascht liest die Karte."
+            correct: false
+            info: Ein Zusatz in der Mitte braucht auch hinten ein Komma.
+        explanation: Ohne Pflichtgrund sind beide Schreibungen richtig. Mit Pflichtgrund nur die mit Komma.
+      - type: single-choice
+        id: muss-oder-darf
+        text: In welchem Satz darf das Komma fehlen?
+        options:
+          - text: "Sie spart, um ein Zelt zu kaufen."
+            correct: false
+            info: „um“ verlangt das Komma.
+          - text: "Er hat keine Lust, aufzuräumen."
+            correct: false
+            info: Die Gruppe hängt am Nomen „Lust“, also Pflicht.
+          - text: "Sie beschloss, morgen früher aufzustehen."
+            correct: true
+            info: Kein Signalwort, kein Nomen, kein Verweiswort.
+        explanation: Prüf die drei Gründe. Trifft keiner zu, darfst du wählen.

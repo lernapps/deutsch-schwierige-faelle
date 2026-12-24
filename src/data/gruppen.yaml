@@ -1,0 +1,98 @@
+# Infinitiv- und Partizipgruppen (E18, § 72 E3, § 73). form: um | nomen | verweis | frei (Infinitivgruppen), vorn |
+# einschub (Partizipgruppen). Karten mit „*“ sind das gebeugte Verb. um/nomen/verweis/einschub: Komma Pflicht;
+# frei und vorn: Komma freiwillig. „einschub“ nur dort, wo die Gruppe klar ein Zusatz ist.
+- { id: um-tuba, form: um, vor: ["Der Junge", "*übt", "jeden Tag"], gruppe: "um Tuba zu spielen", nach: [] }
+- { id: um-bus, form: um, vor: ["Lea", "*rennt"], gruppe: "um den Bus zu erwischen", nach: [] }
+- { id: ohne-schirm, form: um, vor: ["Ben", "*geht", "los"], gruppe: "ohne seinen Schirm mitzunehmen", nach: [] }
+- { id: statt-lesen, form: um, vor: ["Mia", "*zockt"], gruppe: "statt ihr Buch zu lesen", nach: [] }
+- { id: anstatt, form: um, vor: ["Tom", "*redet", "lange"], gruppe: "anstatt endlich anzufangen", nach: [] }
+- { id: ausser, form: um, vor: ["Oma", "*will", "nichts weiter"], gruppe: "außer in Ruhe zu lesen", nach: [] }
+- {
+    id: als,
+    form: um,
+    vor: ["Er", "*hat", "nichts Besseres zu tun"],
+    gruppe: "als den ganzen Tag zu schlafen",
+    nach: [],
+  }
+- { id: um-vorn, form: um, vor: [], gruppe: "Um rechtzeitig anzukommen", nach: ["*fährt", "Jonas", "früh los"] }
+- {
+    id: um-wolke,
+    form: um,
+    absurd: true,
+    vor: ["Die Giraffe", "*steigt", "auf eine Leiter"],
+    gruppe: "um ihre Wolke zu bügeln",
+    nach: [],
+  }
+- { id: n-plan, form: nomen, vor: ["Sara", "*hat", "den Plan"], gruppe: "ein Baumhaus zu bauen", nach: [] }
+- { id: n-angst, form: nomen, vor: ["Ben", "*hat", "Angst"], gruppe: "den Zug zu verpassen", nach: [] }
+- { id: n-idee, form: nomen, vor: ["Lea", "*kommt", "auf die Idee"], gruppe: "die Katze zu baden", nach: [] }
+- { id: n-wunsch, form: nomen, vor: ["Wir", "*haben", "den Wunsch"], gruppe: "das Meer zu sehen", nach: [] }
+- {
+    id: n-mond,
+    form: nomen,
+    absurd: true,
+    vor: ["Der Pinguin", "*hat", "den Plan"],
+    gruppe: "den Mond grün anzumalen",
+    nach: [],
+  }
+- { id: v-daran, form: verweis, vor: ["Tom", "*denkt", "daran"], gruppe: "die Blumen zu gießen", nach: [] }
+- {
+    id: v-darauf,
+    form: verweis,
+    vor: ["Mia", "*freut", "sich", "darauf"],
+    gruppe: "ihre Tante wiederzusehen",
+    nach: [],
+  }
+- { id: v-darum, form: verweis, vor: ["Oma", "*bittet", "ihn", "darum"], gruppe: "leiser zu üben", nach: [] }
+- { id: v-es, form: verweis, vor: ["Ben", "*liebt", "es"], gruppe: "am Sonntag lange zu schlafen", nach: [] }
+- {
+    id: v-dazu,
+    form: verweis,
+    absurd: true,
+    vor: ["Das Sofa", "*neigt", "dazu"],
+    gruppe: "Socken zu verschlucken",
+    nach: [],
+  }
+- { id: f-versucht, form: frei, vor: ["Lea", "*versucht"], gruppe: "das Fahrrad zu reparieren", nach: [] }
+- { id: f-verspricht, form: frei, vor: ["Jonas", "*verspricht"], gruppe: "pünktlich zu kommen", nach: [] }
+- { id: f-hofft, form: frei, vor: ["Sara", "*hofft"], gruppe: "das Turnier zu gewinnen", nach: [] }
+- { id: f-vergisst, form: frei, vor: ["Tom", "*vergisst", "oft"], gruppe: "sein Heft mitzubringen", nach: [] }
+- { id: f-beschliesst, form: frei, vor: ["Die Klasse", "*beschließt"], gruppe: "einen Ausflug zu machen", nach: [] }
+- {
+    id: f-wolke,
+    form: frei,
+    absurd: true,
+    vor: ["Der Kaktus", "*versucht"],
+    gruppe: "heimlich Rad zu fahren",
+    nach: [],
+  }
+- { id: vo-summend, form: vorn, vor: [], gruppe: "Laut summend", nach: ["*bügelt", "Opa", "die Hemden"] }
+- { id: vo-lauf, form: vorn, vor: [], gruppe: "Vom Lauf erschöpft", nach: ["*setzt", "sich", "Tom", "ins Gras"] }
+- { id: vo-gespannt, form: vorn, vor: [], gruppe: "Gespannt wartend", nach: ["*steht", "Mia", "am Fenster"] }
+- { id: vo-pfeifend, form: vorn, vor: [], gruppe: "Fröhlich pfeifend", nach: ["*radelt", "Ben", "zur Schule"] }
+- {
+    id: vo-kaktus,
+    form: vorn,
+    absurd: true,
+    vor: [],
+    gruppe: "Von seinem Erfolg begeistert",
+    nach: ["*tanzt", "der Kaktus", "Tango"],
+  }
+- { id: e-erschoepft, form: einschub, vor: ["Tom"], gruppe: "vom Lauf erschöpft", nach: ["*setzt", "sich", "ins Gras"] }
+- { id: e-summend, form: einschub, vor: ["Opa"], gruppe: "laut vor sich hin summend", nach: ["*bügelt", "die Hemden"] }
+- {
+    id: e-ueberrascht,
+    form: einschub,
+    vor: ["Frau Demir"],
+    gruppe: "sichtlich überrascht",
+    nach: ["*liest", "die Karte"],
+  }
+- { id: e-bepackt, form: einschub, vor: ["Mia"], gruppe: "mit zwei Taschen bepackt", nach: ["*steigt", "in den Zug"] }
+- {
+    id: e-giraffe,
+    form: einschub,
+    absurd: true,
+    vor: ["Die Giraffe"],
+    gruppe: "leise Opern singend",
+    nach: ["*putzt", "ihre Fenster"],
+  }

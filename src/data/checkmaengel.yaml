@@ -19,3 +19,8 @@
 - { art: erl-vor, frage: einschub, wie: weg }
 - { art: eng-mitte, frage: einschub, wie: komma }
 - { art: zwei-mitte, frage: einschub, wie: komma }
+# E18: Infinitiv- und Partizipgruppen
+- { art: inf-um, frage: gruppe, wie: weg }
+- { art: inf-nomen, frage: gruppe, wie: weg }
+- { art: inf-verweis, frage: gruppe, wie: weg }
+- { art: pz-einschub, frage: gruppe, wie: weg }

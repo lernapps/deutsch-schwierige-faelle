@@ -768,3 +768,27 @@
   zeitform: praesens
   glieder: []
   extra: { zeichen: { art: einschub, formen: [apposition, erlaeuterung, eng, zwei] } }
+- id: inf-pflicht
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: einschub, formen: [um, nomen, verweis] } }
+- id: inf-misch
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: einschub, formen: [um, nomen, verweis, frei, frei] } }
+- id: pz
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: einschub, formen: [vorn, einschub] } }
+- id: grp-alle
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: einschub, formen: [um, nomen, verweis, frei, vorn, einschub] } }
