@@ -792,14 +792,37 @@
   extra:
     {
       zeichen:
-        { art: einschub, formen: [um, um, um, nomen, nomen, verweis, verweis, verb, verb, nie, nie, nie, frei, bloss] },
+        {
+          art: einschub,
+          formen:
+            [
+              lage-vorn,
+              lage-vorn,
+              lage-vorn,
+              lage-vorn,
+              lage-vorn,
+              lage-mitte,
+              lage-mitte,
+              lage-mitte,
+              lage-mitte,
+              lage-mitte,
+              lage-ende,
+              lage-ende,
+              nie,
+              nie,
+              nie,
+              nie,
+              frei,
+              bloss,
+            ],
+        },
     }
 - id: inf-einstieg
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
   glieder: []
-  extra: { zeichen: { art: einschub, formen: [um, nomen, nie] } }
+  extra: { zeichen: { art: einschub, formen: [lage-vorn, lage-mitte, nie] } }
 - id: inf-misch
   satzart: aussage
   verbstellung: zweit

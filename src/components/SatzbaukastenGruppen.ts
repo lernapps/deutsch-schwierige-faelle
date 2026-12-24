@@ -17,13 +17,36 @@ export interface Gruppe {
   absurd?: boolean;
 }
 
-export const GRUPPENFORMEN = ["um", "nomen", "verweis", "verb", "frei", "bloss", "nie", "vorn", "einschub"];
+export const GRUPPENFORMEN = [
+  "um",
+  "nomen",
+  "verweis",
+  "verb",
+  "frei",
+  "bloss",
+  "nie",
+  "vorn",
+  "einschub",
+  "lage-vorn",
+  "lage-mitte",
+  "lage-ende",
+];
 
-export function gruppenSatz(plan: string, z: Zufall, gruppen: Gruppe[], form: string): ZSatz {
+/** Pflichtkomma nach der Lage der Gruppe wählen: Sonst steht sie fast immer am Ende und man rät die Stelle. */
+const LAGEN: Record<string, (g: Gruppe) => boolean> = {
+  "lage-vorn": (g) => g.vor.length === 0,
+  "lage-mitte": (g) => g.vor.length > 0 && g.nach.length > 0,
+  "lage-ende": (g) => g.nach.length === 0,
+};
+const PFLICHT = ["um", "nomen", "verweis", "verb"];
+
+export function gruppenSatz(plan: string, z: Zufall, gruppen: Gruppe[], wunsch: string): ZSatz {
+  const lage = LAGEN[wunsch];
   const g = waehle(
     z,
-    gruppen.filter((x) => x.form === form),
+    gruppen.filter((x) => (lage ? PFLICHT.includes(x.form) && lage(x) : x.form === wunsch)),
   );
+  const form = lage ? g.form : wunsch;
   const karten = namen(z, [...g.vor, g.gruppe, ...g.nach]).map((text) => ({ text, rolle: "rest" }));
   const i = g.vor.length;
   const frei = form === "frei" || form === "bloss" || form === "vorn";

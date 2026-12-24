@@ -162,6 +162,6 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": ["", "", ",", ",", "", "", "."], "seed": 1 }
+            - { "answer": [",", ",", "", "", "."], "seed": 1 }
           rejected:
-            - { "answer": ["", "", "", ",", "", "", "."], "seed": 1 }
+            - { "answer": ["", ",", "", "", "."], "seed": 1 }

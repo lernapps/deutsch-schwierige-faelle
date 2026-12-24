@@ -117,16 +117,16 @@
 - { id: f-wagt, form: frei, vor: ["Ben", "*wagt"], gruppe: "vom Dreier zu springen", nach: [] }
 - { id: f-probiert, form: frei, vor: ["Mia", "*probiert"], gruppe: "einen Handstand zu machen", nach: [] }
 - { id: p-scheint, form: nie, vor: ["Der Hund", "*scheint", "im Korb"], gruppe: "tief zu schlafen", nach: [] }
-- { id: p-braucht, form: nie, vor: ["Du", "*brauchst"], gruppe: "heute nicht zu kochen", nach: [] }
+- { id: p-braucht, form: nie, vor: ["Du", "*brauchst", "heute"], gruppe: "nicht zu kochen", nach: [] }
 - { id: p-droht, form: nie, vor: ["Das Regal", "*droht", "im Flur"], gruppe: "gleich umzukippen", nach: [] }
 - { id: p-pflegt, form: nie, vor: ["Opa", "*pflegt", "jeden Tag"], gruppe: "am Abend Zeitung zu lesen", nach: [] }
 - { id: p-raetsel, form: nie, vor: ["Lea", "*scheint", "schon"], gruppe: "das Rätsel zu kennen", nach: [] }
-- { id: p-nachbar, form: nie, vor: ["Der Nachbar", "*scheint"], gruppe: "nichts zu hören", nach: [] }
+- { id: p-nachbar, form: nie, vor: ["Der Nachbar", "*scheint", "nun"], gruppe: "nichts zu hören", nach: [] }
 - {
     id: p-kuehl,
     form: nie,
     absurd: true,
-    vor: ["Der Kühlschrank", "*scheint"],
+    vor: ["Der Kühlschrank", "*scheint", "nachts"],
     gruppe: "vom Urlaub zu träumen",
     nach: [],
   }
@@ -140,7 +140,7 @@
 - { id: bl-lernt, form: bloss, vor: ["Der Hund", "*weigert", "sich"], gruppe: "zu schwimmen", nach: [] }
 - { id: p-scheint-regen, form: nie, vor: ["Der Regen", "*scheint", "nun"], gruppe: "bald aufzuhören", nach: [] }
 - { id: p-pflegt-frueh, form: nie, vor: ["Oma", "*pflegt"], gruppe: "früh aufzustehen", nach: [] }
-- { id: p-braucht-nur, form: nie, vor: ["Du", "*brauchst"], gruppe: "nur kurz zu warten", nach: [] }
+- { id: p-braucht-nur, form: nie, vor: ["Du", "*brauchst", "heute"], gruppe: "nur kurz zu warten", nach: [] }
 - { id: p-droht-baum, form: nie, vor: ["Der alte Baum", "*droht", "heute"], gruppe: "im Sturm umzufallen", nach: [] }
 - { id: um-v1, form: um, vor: [], gruppe: "Ohne lange zu überlegen", nach: ["*springt", "Ben", "ins Wasser"] }
 - { id: um-v2, form: um, vor: [], gruppe: "Anstatt Hausaufgaben zu machen", nach: ["*zockt", "Mia", "am Handy"] }
@@ -154,3 +154,19 @@
     gruppe: "die Blumen zu gießen",
     nach: ["und", "*holt", "Wasser"],
   }
+- { id: um-v3, form: um, vor: [], gruppe: "Um den Bus zu erreichen", nach: ["*läuft", "Ali", "sehr schnell"] }
+- { id: um-v4, form: um, vor: [], gruppe: "Ohne ein Wort zu sagen", nach: ["*geht", "Emma", "ins Bett"] }
+- { id: um-v5, form: um, vor: [], gruppe: "Statt zu schimpfen", nach: ["*lacht", "Opa", "laut"] }
+- { id: um-v6, form: um, vor: [], gruppe: "Um nicht zu frieren", nach: ["*zieht", "Noah", "zwei Pullover", "an"] }
+- { id: vb-v1, form: verb, vor: [], gruppe: "Den Rasen zu mähen", nach: ["*hat", "Ben", "gestern", "vergessen"] }
+- { id: vb-v2, form: verb, vor: [], gruppe: "Bei dem Regen zu zelten", nach: ["*gefällt", "niemandem"] }
+- { id: n-m4, form: nomen, vor: ["Ihr Angebot"], gruppe: "beim Umzug zu helfen", nach: ["*freut", "alle"] }
+- { id: n-m5, form: nomen, vor: ["Die Angst"], gruppe: "den Zug zu verpassen", nach: ["*treibt", "Lea", "an"] }
+- {
+    id: v-m2,
+    form: verweis,
+    vor: ["Sie", "*freut", "sich", "darauf"],
+    gruppe: "ans Meer zu fahren",
+    nach: ["und", "*packt", "schon"],
+  }
+- { id: um-m1, form: um, vor: ["Ayla", "*läuft"], gruppe: "um den Ball zu holen", nach: ["über", "den ganzen Hof"] }
