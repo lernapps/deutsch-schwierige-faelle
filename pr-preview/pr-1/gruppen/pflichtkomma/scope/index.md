@@ -1,8 +1,9 @@
 # Wann das Komma Pflicht ist
 
-Jede erweiterte Gruppe mit „zu“, also mit mehr als „zu“ und dem Verb, wird mit Komma abgegrenzt. Sicher erkennst du
-das an um, ohne, statt, anstatt, außer, als, an einem Nomen oder an einem Verweiswort. Nach scheinen, brauchen,
-pflegen, drohen steht keines; bei versuchen oder bloßem „zu“ mit Verb ist es frei. Steht die Gruppe am Satzanfang, kommt das Komma dahinter, mitten im Satz davor und dahinter.
+Eine erweiterte Gruppe mit „zu“, also mit mehr als „zu“ und dem Verb, bekommt ein Komma, außer nach scheinen,
+brauchen, pflegen, drohen. Sicher erkennst du sie an um, ohne, statt, anstatt, außer, als, an einem Nomen oder an
+einem Verweiswort. Bei versuchen und ähnlichen Verben oder bloßem „zu“ mit Verb ist das Komma frei. Steht die Gruppe
+am Satzanfang, kommt es dahinter, mitten im Satz davor und dahinter.
 
 ## Gehört nicht dazu
 
