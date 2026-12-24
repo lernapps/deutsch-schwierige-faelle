@@ -275,7 +275,7 @@
 # ---------- E04: Fehlertext (Kopie aus lernapps/deutsch-zeitformen, Texte für die Quelle zeichen). Platzhalter: {satz}, {wort}, {antwort}, {anzahl}, {richtig}
 - {
     id: fehlertext.auftrag.zeichen,
-    text: "An ein bis drei Stellen fehlt ein Zeichen, steht eines zu viel oder steht das falsche. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig.",
+    text: "Hier haben sich Zeichenfehler versteckt: Ein Zeichen fehlt, steht zu viel oder ist das falsche. Nicht alles, was ungewohnt aussieht, ist falsch. Tippe das Wort an, hinter dem etwas nicht stimmt, und schreib es richtig.",
   }
 - { id: fehlertext.text, text: Text }
 - { id: fehlertext.angetippt, text: angetippt }
@@ -360,3 +360,16 @@
   text: "In Lücke {nr} steht ein Zeichen zu viel. Zwischen „{a}“ und „{b}“ beginnt kein Einschub und endet keiner."
 - id: sz.frei.anders
   text: "In Lücke {nr} steht ein Zeichen zu viel."
+# ---------- E18: richtige Stellen, die wie Fehler aussehen ----------
+- {
+    id: fehlertext.darf,
+    text: "Satz {satz}: Bei „{wort}“ ist nichts falsch. Hier darf ein Komma stehen, es muss aber nicht. Beides ist richtig.",
+  }
+- {
+    id: fehlertext.einheit,
+    text: "Satz {satz}: Bei „{wort}“ ist nichts falsch. Titel oder Anrede und Name gehören zusammen, dazwischen steht kein Komma.",
+  }
+- {
+    id: fehlertext.zwei,
+    text: "Satz {satz}: Bei „{wort}“ ist nichts falsch. Die nächste Wortgruppe erklärt diese nicht, es sind zwei Satzglieder. Kein Komma.",
+  }

@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Komma bei Einschüben
 summary: Ein Einschub ist eine Karte, die eine andere erklärt. Er bekommt einen Zaun auf jeder Seite.
-pages: [apposition]
+pages: [attribut, apposition, erlaeuterung, pruefen]
