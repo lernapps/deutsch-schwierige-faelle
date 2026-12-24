@@ -68,9 +68,9 @@ nach keinem Subjekt.
 - Aufgabe: „Tom versucht, seinen Schlüssel zu finden.“ Welche Wörter bilden die Infinitivgruppe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ versucht, seinen Schlüssel – „versucht“ ist gebeugt, es gehört zum Hauptsatz.
-  - ✗ Tom versucht – Das sind Subjekt und gebeugtes Verb.
+  - ✗ versucht, seinen Schlüssel zu finden – „versucht“ ist gebeugt, es gehört zum Hauptsatz.
+  - ✗ zu finden – Zum „zu“-Verb gehört auch, was gefunden werden soll.
   - ✓ seinen Schlüssel zu finden – „zu finden“ ist der Infinitiv mit „zu“, „seinen Schlüssel“ gehört dazu.
 - Lösung: seinen Schlüssel zu finden
-- Erklärung: Zur Gruppe gehört alles, was nach dem „zu“-Verb fragt, hier „was finden?“.
+- Erklärung: Zur Gruppe gehört alles, wonach du vom „zu“-Verb aus fragen kannst, hier „was finden?“.
 - Link: [../?via=tutor#gruppe-finden](../?via=tutor#gruppe-finden)

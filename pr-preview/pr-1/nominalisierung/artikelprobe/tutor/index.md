@@ -64,7 +64,7 @@ ist es ein Nomen: **die** Brücke, **das** Fenster.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ rennt – „das rennt“ geht nicht. „rennt“ ist ein gebeugtes Verb.
-  - ✗ blau – „blau“ ist hier ein Adjektiv, es beschreibt ein Nomen.
+  - ✗ sehr – „das sehr“ geht nicht. „sehr“ verstärkt nur ein anderes Wort.
   - ✓ Fahrrad – „das Fahrrad“ klappt, also ein Nomen.
 - Lösung: Fahrrad
 - Erklärung: Mit Artikel wird klar, ob ein Wort als Nomen steht.

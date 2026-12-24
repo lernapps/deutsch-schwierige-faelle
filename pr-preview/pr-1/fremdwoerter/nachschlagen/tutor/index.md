@@ -68,7 +68,7 @@ richtig. Steht hinter einem Wort ein zweites mit Komma, sind **beide** richtig.
 
 **Merke: Die Rechtschreibhilfe**
 
-Sie unterstreicht Wörter, die sie nicht kennt. Ein echtes, aber falsches Wort wie „Tip“ statt „Typ“
+Sie unterstreicht Wörter, die sie nicht kennt. Ein echtes, aber falsches Wort wie „seid“ statt „seit“
 unterstreicht sie oft nicht. Lies deinen Satz selbst noch einmal.
 
 ### Übung
@@ -76,6 +76,8 @@ unterstreicht sie oft nicht. Lies deinen Satz selbst noch einmal.
 - Aufgabe `varianten-paare` (unten)
 
 - Aufgabe `nur-eine` (unten)
+
+- Aufgabe `leitwoerter` (unten)
 
 - Aufgabe `nachschlagen-schritte` (unten)
 
@@ -109,8 +111,20 @@ unterstreicht sie oft nicht. Lies deinen Satz selbst noch einmal.
   - ✓ Theater – „Teater“ ist falsch.
   - ✗ Orthografie – Auch „Orthographie“ ist richtig.
 - Lösung: Physik; Theater
-- Erklärung: Die Schreibung mit ph bleibt oft fest. Nachschlagen klärt den Einzelfall.
+- Erklärung: Bei vielen Wörtern geht nur ph oder th. Nachschlagen klärt den Einzelfall.
 - Link: [../?via=tutor#nur-eine](../?via=tutor#nur-eine)
+
+### Aufgabe leitwoerter
+
+- Aufgabe: Auf einer Seite stehen die Leitwörter „Grafik“ und „Megafon“. Welches Wort findest du auf dieser Seite?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Joghurt – J kommt im Alphabet nach G und vor M.
+  - ✗ Fantasie – F kommt vor G, das Wort steht auf einer früheren Seite.
+  - ✗ Rhythmus – R kommt nach M, das Wort steht auf einer späteren Seite.
+- Lösung: Joghurt
+- Erklärung: Liegt dein Wort im Alphabet zwischen den Leitwörtern, steht es auf der Seite.
+- Link: [../?via=tutor#leitwoerter](../?via=tutor#leitwoerter)
 
 ### Aufgabe nachschlagen-schritte
 

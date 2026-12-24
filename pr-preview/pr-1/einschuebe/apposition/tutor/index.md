@@ -308,6 +308,7 @@ Nr. | Satz | Lösung | F7
 - Aufgabe: In welchem Satz dankt Tom zwei Personen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Tom dankt unserer Trainerin und Nachbarin, Frau Demir. – „unserer Trainerin und Nachbarin“ ist eine Person, Frau Demir. Das „und“ verbindet nur zwei Beschreibungen.
   - ✗ Tom dankt Frau Demir, unserer Trainerin. – Das Komma macht „unserer Trainerin“ zur Apposition. Frau Demir ist die Trainerin, also eine Person.
   - ✓ Tom dankt Frau Demir und unserer Trainerin. – Mit „und“ stehen zwei Personen nebeneinander, Frau Demir und die Trainerin.
   - ✗ Tom dankt unserer Trainerin, Frau Demir. – Hier erklärt der Name die Trainerin. Auch so ist es eine Person.

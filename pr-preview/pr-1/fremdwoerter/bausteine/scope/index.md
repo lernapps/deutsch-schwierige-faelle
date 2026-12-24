@@ -1,6 +1,6 @@
 # Fremde Bausteine
 
-Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -ieren behalten ihre Schreibung.
+Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -ieren behalten meist ihre Schreibung. Manche Wörter darf man auch eingedeutscht schreiben.
 
 ## Gehört nicht dazu
 

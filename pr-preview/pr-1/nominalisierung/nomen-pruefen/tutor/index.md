@@ -55,8 +55,8 @@ Du findest falsche Groß- und Kleinschreibung in Sätzen.
 
 ### Die Proben
 
-Zum Prüfen stellst du zwei Fragen: Zeigt ein Begleiter oder Adjektiv auf das Wort (dann groß)? Steht es nach „zu“
-oder ist es „am …sten“ (dann klein)?
+Zum Prüfen stellst du zwei Fragen: Zeigt ein Begleiter oder Adjektiv auf das Wort (dann groß)? Ist es ein Verb nach „zu“
+oder antwortet „am …sten“ auf die Frage „Wie?“ (dann klein)?
 
 ### Übung
 
@@ -82,8 +82,8 @@ oder ist es „am …sten“ (dann klein)?
 
 - Aufgabe: In welcher Reihenfolge prüfst du ein Wort wie „schwimmen“ am besten? Bring die Schritte in Ordnung.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Ich suche ein Signalwort vor dem Wort, zum Beispiel einen Artikel., 2. Ohne Signalwort setze ich „das“ davor (Artikelprobe)., 3. Ich prüfe die Fallen, etwa „zu“ davor oder „am“ mit Superlativ., 4. Ich entscheide groß oder klein.
-- Erklärung: Erst das Signal, dann die Artikelprobe, dann die Fallen. So übersiehst du nichts.
+- Lösung: 1. Ich prüfe die Fallen, etwa „zu“ vor dem Verb oder „am“ mit Superlativ., 2. Sonst suche ich ein Signalwort vor dem Wort, zum Beispiel einen Artikel., 3. Ohne Signalwort setze ich „das“ davor (Artikelprobe)., 4. Ich entscheide groß oder klein.
+- Erklärung: Erst die Fallen, dann das Signal, dann die Artikelprobe. Sonst hältst du „am“ fälschlich für ein Signal.
 - Link: [../?via=tutor#pruefschritte](../?via=tutor#pruefschritte)
 
 ### Aufgabe fehlertext-nomen

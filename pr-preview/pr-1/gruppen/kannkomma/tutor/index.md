@@ -60,12 +60,15 @@ Hier gibt es Gruppen mit „zu“ und mit einem Partizip. Setz Kommas nur dort, 
 Kein Pflichtgrund? Dann **darfst** du ein Komma setzen oder es weglassen. Beide Sätze sind richtig: „Lea
 versucht, das Fahrrad zu reparieren.“ und „Lea versucht das Fahrrad zu reparieren.“
 
+Eine Ausnahme: Nach **scheinen**, **pflegen**, **brauchen** und **drohen** steht meist **kein** Komma, weil beide
+Verben zusammengehören: „Er scheint zu schlafen.“, „Du brauchst nicht zu gehen.“
+
 Bei **Partizipgruppen** kommt es auf die Stelle an:
 
 Braucht die Partizipgruppe ein Komma?:
 - Wo steht sie? | Beispiel | Komma
 - am Satzanfang | Laut summend bügelt Opa die Hemden. | darf
-- als Zusatz hinter einem Namen | Opa, laut vor sich hin summend, bügelt die Hemden. | muss, auf beiden Seiten
+- als Nachtrag zwischen Name und Verb | Opa, laut vor sich hin summend, bügelt die Hemden. | muss, auf beiden Seiten
 
 **Merke: Das Komma macht die Gruppe zum Zusatz**
 
@@ -223,7 +226,7 @@ Nr. | Satz | Lösung | F7
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sie spart, um ein Zelt zu kaufen. – „um“ verlangt das Komma.
-  - ✗ Er hat keine Lust, aufzuräumen. – Die Gruppe hängt am Nomen „Lust“, also Pflicht.
+  - ✗ Er hat keine Lust, sein Zimmer aufzuräumen. – Die Gruppe hängt am Nomen „Lust“, also Pflicht.
   - ✓ Sie beschloss, morgen früher aufzustehen. – Kein Signalwort, kein Nomen, kein Verweiswort.
 - Lösung: Sie beschloss, morgen früher aufzustehen.
 - Erklärung: Prüf die drei Gründe. Trifft keiner zu, darfst du wählen.

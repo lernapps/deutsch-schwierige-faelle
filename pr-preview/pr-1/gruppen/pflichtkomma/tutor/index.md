@@ -57,6 +57,9 @@ Jeder dieser Sätze hat eine Gruppe mit „zu“. Setz das Komma dort, wo du ein
 
 ### Die drei Gründe
 
+Die Regeln hier gelten für **erweiterte** Gruppen: Zum „zu“-Verb gehört noch etwas, etwa „den Zug zu
+verpassen“. Steht „zu“ mit dem Verb allein („Er hat keine Lust **zu gehen**.“), darfst du wählen.
+
 Wann muss vor der Infinitivgruppe ein Komma stehen?:
 - Grund | Beispiel
 - Sie beginnt mit um, ohne, statt, anstatt, außer, als | Lea rennt, um den Bus zu erwischen.
@@ -143,25 +146,31 @@ Nr. | Satz | Lösung | F7
 
 ```
 Nr. | Satz | Lösung | F7
-1 | Wir (1) / haben (2) / den Wunsch (3) / das Meer zu sehen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Wir haben den Wunsch, das Meer zu sehen. | (1) leer; (2) leer; (3) Komma; (4) leer. Wir haben den Wunsch, das Meer zu sehen
+1 | Ben (1) / liebt (2) / es (3) / am Sonntag lange zu schlafen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ben liebt es, am Sonntag lange zu schlafen. | (1) leer; (2) leer; (3) Komma; (4) leer. Ben liebt es, am Sonntag lange zu schlafen
 2 | Tom (1) / redet (2) / lange (3) / anstatt endlich anzufangen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Tom redet lange, anstatt endlich anzufangen. | (1) leer; (2) leer; (3) Komma; (4) leer. Tom redet lange, anstatt endlich anzufangen
-3 | Um rechtzeitig anzukommen (1) / fährt (2) / Jonas (3) / früh los (4) | (1) Komma; (2) leer; (3) leer; (4) Punkt. Um rechtzeitig anzukommen, fährt Jonas früh los. | (1) Komma; (2) leer; (3) leer; (4) leer. Um rechtzeitig anzukommen, fährt Jonas früh los
-4 | Oma (1) / bittet (2) / ihn (3) / darum (4) / leiser zu üben (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Oma bittet ihn darum, leiser zu üben. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Oma bittet ihn darum, leiser zu üben
-5 | Sara (1) / hat (2) / den Plan (3) / ein Baumhaus zu bauen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Sara hat den Plan, ein Baumhaus zu bauen. | (1) leer; (2) leer; (3) Komma; (4) leer. Sara hat den Plan, ein Baumhaus zu bauen
-6 | Er (1) / hat (2) / nichts Besseres zu tun (3) / als den ganzen Tag zu schlafen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Er hat nichts Besseres zu tun, als den ganzen Tag zu schlafen. | (1) leer; (2) leer; (3) Komma; (4) leer. Er hat nichts Besseres zu tun, als den ganzen Tag zu schlafen
-7 | Ben (1) / liebt (2) / es (3) / am Sonntag lange zu schlafen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ben liebt es, am Sonntag lange zu schlafen. | (1) leer; (2) leer; (3) Komma; (4) leer. Ben liebt es, am Sonntag lange zu schlafen
-8 | Oma (1) / will (2) / nichts weiter (3) / außer in Ruhe zu lesen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Oma will nichts weiter, außer in Ruhe zu lesen. | (1) leer; (2) leer; (3) Komma; (4) leer. Oma will nichts weiter, außer in Ruhe zu lesen
-9 | Tom (1) / denkt (2) / daran (3) / die Blumen zu gießen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Tom denkt daran, die Blumen zu gießen. | (1) leer; (2) leer; (3) Komma; (4) leer. Tom denkt daran, die Blumen zu gießen
-10 | Ben (1) / hat (2) / Angst (3) / den Zug zu verpassen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ben hat Angst, den Zug zu verpassen. | (1) leer; (2) leer; (3) Komma; (4) leer. Ben hat Angst, den Zug zu verpassen
-11 | Der Junge (1) / übt (2) / jeden Tag (3) / um Tuba zu spielen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Der Junge übt jeden Tag, um Tuba zu spielen. | (1) leer; (2) leer; (3) Komma; (4) leer. Der Junge übt jeden Tag, um Tuba zu spielen
-12 | Mia (1) / freut (2) / sich (3) / darauf (4) / ihre Tante wiederzusehen (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Mia freut sich darauf, ihre Tante wiederzusehen. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Mia freut sich darauf, ihre Tante wiederzusehen
-13 | Mia (1) / zockt (2) / statt ihr Buch zu lesen (3) | (1) leer; (2) Komma; (3) Punkt. Mia zockt, statt ihr Buch zu lesen. | (1) leer; (2) Komma; (3) leer. Mia zockt, statt ihr Buch zu lesen
-14 | Lea (1) / kommt (2) / auf die Idee (3) / die Katze zu baden (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Lea kommt auf die Idee, die Katze zu baden. | (1) leer; (2) leer; (3) Komma; (4) leer. Lea kommt auf die Idee, die Katze zu baden
-15 | Das Sofa (1) / neigt (2) / dazu (3) / Socken zu verschlucken (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Das Sofa neigt dazu, Socken zu verschlucken. | (1) leer; (2) leer; (3) Komma; (4) leer. Das Sofa neigt dazu, Socken zu verschlucken
-16 | Die Giraffe (1) / steigt (2) / auf eine Leiter (3) / um ihre Wolke zu bügeln (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Die Giraffe steigt auf eine Leiter, um ihre Wolke zu bügeln. | (1) leer; (2) leer; (3) Komma; (4) leer. Die Giraffe steigt auf eine Leiter, um ihre Wolke zu bügeln
-17 | Ben (1) / geht (2) / los (3) / ohne seinen Schirm mitzunehmen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ben geht los, ohne seinen Schirm mitzunehmen. | (1) leer; (2) leer; (3) Komma; (4) leer. Ben geht los, ohne seinen Schirm mitzunehmen
-18 | Der Pinguin (1) / hat (2) / den Plan (3) / den Mond grün anzumalen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Der Pinguin hat den Plan, den Mond grün anzumalen. | (1) leer; (2) leer; (3) Komma; (4) leer. Der Pinguin hat den Plan, den Mond grün anzumalen
-19 | Lea (1) / rennt (2) / um den Bus zu erwischen (3) | (1) leer; (2) Komma; (3) Punkt. Lea rennt, um den Bus zu erwischen. | (1) leer; (2) Komma; (3) leer. Lea rennt, um den Bus zu erwischen
+3 | Wir (1) / haben (2) / den Wunsch (3) / das Meer zu sehen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Wir haben den Wunsch, das Meer zu sehen. | (1) leer; (2) leer; (3) Komma; (4) leer. Wir haben den Wunsch, das Meer zu sehen
+4 | Tom (1) / vergisst (2) / oft (3) / sein Heft mitzubringen (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Tom vergisst oft sein Heft mitzubringen. | (1) leer; (2) leer; (3) leer; (4) leer. Tom vergisst oft sein Heft mitzubringen
+5 | Tom (1) / denkt (2) / daran (3) / die Blumen zu gießen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Tom denkt daran, die Blumen zu gießen. | (1) leer; (2) leer; (3) Komma; (4) leer. Tom denkt daran, die Blumen zu gießen
+6 | Sara (1) / hofft (2) / das Turnier zu gewinnen (3) | (1) leer; (2) leer; (3) Punkt. Sara hofft das Turnier zu gewinnen. | (1) leer; (2) leer; (3) leer. Sara hofft das Turnier zu gewinnen
+7 | Er (1) / hat (2) / nichts Besseres zu tun (3) / als den ganzen Tag zu schlafen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Er hat nichts Besseres zu tun, als den ganzen Tag zu schlafen. | (1) leer; (2) leer; (3) Komma; (4) leer. Er hat nichts Besseres zu tun, als den ganzen Tag zu schlafen
+8 | Die Klasse (1) / beschließt (2) / einen Ausflug zu machen (3) | (1) leer; (2) leer; (3) Punkt. Die Klasse beschließt einen Ausflug zu machen. | (1) leer; (2) leer; (3) leer. Die Klasse beschließt einen Ausflug zu machen
+9 | Lea (1) / kommt (2) / auf die Idee (3) / die Katze zu baden (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Lea kommt auf die Idee, die Katze zu baden. | (1) leer; (2) leer; (3) Komma; (4) leer. Lea kommt auf die Idee, die Katze zu baden
+10 | Lea (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Lea versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Lea versucht das Fahrrad zu reparieren
+11 | Ben (1) / hat (2) / Angst (3) / den Zug zu verpassen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ben hat Angst, den Zug zu verpassen. | (1) leer; (2) leer; (3) Komma; (4) leer. Ben hat Angst, den Zug zu verpassen
+12 | Sara (1) / hat (2) / den Plan (3) / ein Baumhaus zu bauen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Sara hat den Plan, ein Baumhaus zu bauen. | (1) leer; (2) leer; (3) Komma; (4) leer. Sara hat den Plan, ein Baumhaus zu bauen
+13 | Mia (1) / freut (2) / sich (3) / darauf (4) / ihre Tante wiederzusehen (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Mia freut sich darauf, ihre Tante wiederzusehen. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Mia freut sich darauf, ihre Tante wiederzusehen
+14 | Der Junge (1) / übt (2) / jeden Tag (3) / um Tuba zu spielen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Der Junge übt jeden Tag, um Tuba zu spielen. | (1) leer; (2) leer; (3) Komma; (4) leer. Der Junge übt jeden Tag, um Tuba zu spielen
+15 | Jonas (1) / verspricht (2) / pünktlich zu kommen (3) | (1) leer; (2) leer; (3) Punkt. Jonas verspricht pünktlich zu kommen. | (1) leer; (2) leer; (3) leer. Jonas verspricht pünktlich zu kommen
+16 | Der Kaktus (1) / versucht (2) / heimlich Rad zu fahren (3) | (1) leer; (2) leer; (3) Punkt. Der Kaktus versucht heimlich Rad zu fahren. | (1) leer; (2) leer; (3) leer. Der Kaktus versucht heimlich Rad zu fahren
+17 | Mia (1) / zockt (2) / statt ihr Buch zu lesen (3) | (1) leer; (2) Komma; (3) Punkt. Mia zockt, statt ihr Buch zu lesen. | (1) leer; (2) Komma; (3) leer. Mia zockt, statt ihr Buch zu lesen
+18 | Die Giraffe (1) / steigt (2) / auf eine Leiter (3) / um ihre Wolke zu bügeln (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Die Giraffe steigt auf eine Leiter, um ihre Wolke zu bügeln. | (1) leer; (2) leer; (3) Komma; (4) leer. Die Giraffe steigt auf eine Leiter, um ihre Wolke zu bügeln
+19 | Der Pinguin (1) / hat (2) / den Plan (3) / den Mond grün anzumalen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Der Pinguin hat den Plan, den Mond grün anzumalen. | (1) leer; (2) leer; (3) Komma; (4) leer. Der Pinguin hat den Plan, den Mond grün anzumalen
+20 | Ben (1) / geht (2) / los (3) / ohne seinen Schirm mitzunehmen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ben geht los, ohne seinen Schirm mitzunehmen. | (1) leer; (2) leer; (3) Komma; (4) leer. Ben geht los, ohne seinen Schirm mitzunehmen
+21 | Oma (1) / will (2) / nichts weiter (3) / außer in Ruhe zu lesen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Oma will nichts weiter, außer in Ruhe zu lesen. | (1) leer; (2) leer; (3) Komma; (4) leer. Oma will nichts weiter, außer in Ruhe zu lesen
+22 | Oma (1) / bittet (2) / ihn (3) / darum (4) / leiser zu üben (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Oma bittet ihn darum, leiser zu üben. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Oma bittet ihn darum, leiser zu üben
+23 | Das Sofa (1) / neigt (2) / dazu (3) / Socken zu verschlucken (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Das Sofa neigt dazu, Socken zu verschlucken. | (1) leer; (2) leer; (3) Komma; (4) leer. Das Sofa neigt dazu, Socken zu verschlucken
+24 | Um rechtzeitig anzukommen (1) / fährt (2) / Jonas (3) / früh los (4) | (1) Komma; (2) leer; (3) leer; (4) Punkt. Um rechtzeitig anzukommen, fährt Jonas früh los. | (1) Komma; (2) leer; (3) leer; (4) leer. Um rechtzeitig anzukommen, fährt Jonas früh los
+25 | Lea (1) / rennt (2) / um den Bus zu erwischen (3) | (1) leer; (2) Komma; (3) Punkt. Lea rennt, um den Bus zu erwischen. | (1) leer; (2) Komma; (3) leer. Lea rennt, um den Bus zu erwischen
 ```
 
 ### Aufgabe welcher-grund

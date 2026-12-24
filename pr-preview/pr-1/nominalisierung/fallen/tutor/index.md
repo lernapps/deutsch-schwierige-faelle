@@ -59,7 +59,7 @@ Vorsicht: Nicht alles, was nach Nomen klingt, wird groß. Tipp nur die Wörter a
 
 Wann bleibt das Wort klein?:
 - Falle | Beispiel | Warum klein?
-- nach „zu“ | Er beginnt zu singen. | Das Verb im Infinitiv
+- Verb nach „zu“ | Er beginnt zu singen. | Das Verb im Infinitiv
 - „am“ + Superlativ | Sie läuft am schnellsten. | Die höchste Stufe eines Adjektivs
 - gebeugtes Verb | Sie singt im Bad. | Es richtet sich nach dem Subjekt
 
@@ -91,73 +91,73 @@ sie?“: „am schnellsten“. Also klein.
 
 ```
 Nr. | Text | Lösung | F1
-1 | Lea hat etwas neues gelernt. Sie singt den ganzen Tag im Bad. Vom langen warten wird Mia müde. | neues, warten | warten, hat
-2 | Das rennen fällt ihm schwer. Zum lesen braucht Oma eine Brille. Sie singt den ganzen Tag im Bad. | rennen, lesen | lesen, fällt
-3 | Er beginnt laut zu singen. Lea hat etwas neues gelernt. Ben bringt uns nichts schlechtes mit. | neues, schlechtes | schlechtes, beginnt
-4 | Jeden Abend hört man ein leises summen im Garten. Jonas will heute schwimmen gehen. Lea hat etwas neues gelernt. | summen, neues | neues, hört
-5 | Sein lautes schnarchen weckt das ganze Haus. Hier ist rauchen verboten. Die Kinder versuchen leise zu lesen. | schnarchen, rauchen | rauchen, lautes
-6 | Sein lautes schnarchen weckt das ganze Haus. Er beginnt laut zu singen. Jeden Abend hört man ein leises summen im Garten. | schnarchen, summen | summen, lautes
-7 | Sie singt den ganzen Tag im Bad. Ich mag dieses blau an deiner Tür. Vom langen warten wird Mia müde. | blau, warten | warten, singt
-8 | Hier ist rauchen verboten. Zum lesen braucht Oma eine Brille. Lea läuft von allen am schnellsten. | rauchen, lesen | lesen, ist
-9 | Die Kinder versuchen leise zu lesen. Beim bügeln hilft Opa gern. Das rennen fällt ihm schwer. | bügeln, rennen | rennen, versuchen
-10 | Jonas will heute schwimmen gehen. Das leise opernsingen der Kühlschränke stört die Nachbarn. Beim bügeln hilft Opa gern. | opernsingen, bügeln | bügeln, will
-11 | Die Tante wünscht dir alles gute zum Geburtstag. Sie singt den ganzen Tag im Bad. Vom langen warten wird Mia müde. | gute, warten | warten, wünscht
-12 | Er beginnt laut zu singen. Der Pinguin übt das tubaspielen auf dem Mond. Sein lautes schnarchen weckt das ganze Haus. | tubaspielen, schnarchen | schnarchen, beginnt
-13 | Zum lesen braucht Oma eine Brille. Beim bügeln der Wolke hilft der Giraffe etwas grünes. Er beginnt laut zu singen. | lesen, bügeln, grünes | bügeln, grünes, braucht
-14 | Ben bringt uns nichts schlechtes mit. Lea hat etwas neues gelernt. Jonas will heute schwimmen gehen. | schlechtes, neues | neues, bringt
-15 | Dein Fahrrad ist am schönsten. Zum lesen braucht Oma eine Brille. Beim bügeln hilft Opa gern. | lesen, bügeln | bügeln, ist
-16 | Er beginnt laut zu singen. Zum lesen braucht Oma eine Brille. Die Tante wünscht dir alles gute zum Geburtstag. | lesen, gute | gute, beginnt
-17 | Zum lesen braucht Oma eine Brille. Lea läuft von allen am schnellsten. Die Tante wünscht dir alles gute zum Geburtstag. | lesen, gute | gute, braucht
-18 | Ich mag dieses blau an deiner Tür. Das rennen fällt ihm schwer. Dein Fahrrad ist am schönsten. | blau, rennen | rennen, mag
-19 | Der Hund ist klein und schnell. Sein lautes schnarchen weckt das ganze Haus. Jeden Abend hört man ein leises summen im Garten. | schnarchen, summen | summen, ist
-20 | Beim bügeln hilft Opa gern. Er beginnt laut zu singen. Tom kann vor lachen kaum sprechen. | bügeln, lachen | lachen, hilft
-21 | Beim bügeln hilft Opa gern. Sie singt den ganzen Tag im Bad. Vom langen warten wird Mia müde. | bügeln, warten | warten, hilft
-22 | Hier ist rauchen verboten. Lea läuft von allen am schnellsten. Vom langen warten wird Mia müde. | rauchen, warten | warten, ist
-23 | Tom kann vor lachen kaum sprechen. Lea läuft von allen am schnellsten. Sein lautes schnarchen weckt das ganze Haus. | lachen, schnarchen | schnarchen, kann
-24 | Der Hund ist klein und schnell. Zum lesen braucht Oma eine Brille. Ben bringt uns nichts schlechtes mit. | lesen, schlechtes | schlechtes, ist
-25 | Tom kann vor lachen kaum sprechen. Das leise opernsingen der Kühlschränke stört die Nachbarn. Die Kinder versuchen leise zu lesen. | lachen, opernsingen | opernsingen, kann
-26 | Lea hat etwas neues gelernt. Jonas will heute schwimmen gehen. Tom kann vor lachen kaum sprechen. | neues, lachen | lachen, hat
-27 | Ich mag dieses blau an deiner Tür. Sein lautes schnarchen weckt das ganze Haus. Die Kinder versuchen leise zu lesen. | blau, schnarchen | schnarchen, mag
-28 | Das leise opernsingen der Kühlschränke stört die Nachbarn. Die Kinder versuchen leise zu lesen. Jeden Abend hört man ein leises summen im Garten. | opernsingen, summen | summen, leise
-29 | Er beginnt laut zu singen. Hier ist rauchen verboten. Ich mag dieses blau an deiner Tür. | rauchen, blau | blau, beginnt
-30 | Ich mag dieses blau an deiner Tür. Tom kann vor lachen kaum sprechen. Er beginnt laut zu singen. | blau, lachen | lachen, mag
-31 | Jonas will heute schwimmen gehen. Die Tante wünscht dir alles gute zum Geburtstag. Tom kann vor lachen kaum sprechen. | gute, lachen | lachen, will
-32 | Das rennen fällt ihm schwer. Der Hund ist klein und schnell. Lea hat etwas neues gelernt. | rennen, neues | neues, fällt
-33 | Zum lesen braucht Oma eine Brille. Sie singt den ganzen Tag im Bad. Tom kann vor lachen kaum sprechen. | lesen, lachen | lachen, braucht
-34 | Hier ist rauchen verboten. Vom langen warten wird Mia müde. Die Kinder versuchen leise zu lesen. | rauchen, warten | warten, ist
-35 | Der Hund ist klein und schnell. Ich mag dieses blau an deiner Tür. Vom langen warten wird Mia müde. | blau, warten | warten, ist
-36 | Vom langen warten wird Mia müde. Hier ist rauchen verboten. Er beginnt laut zu singen. | warten, rauchen | rauchen, langen
-37 | Beim bügeln der Wolke hilft der Giraffe etwas grünes. Jeden Abend hört man ein leises summen im Garten. Sie singt den ganzen Tag im Bad. | bügeln, grünes, summen | grünes, summen, der
-38 | Der Pinguin übt das tubaspielen auf dem Mond. Die Kinder versuchen leise zu lesen. Jeden Abend hört man ein leises summen im Garten. | tubaspielen, summen | summen, übt
-39 | Er beginnt laut zu singen. Sein lautes schnarchen weckt das ganze Haus. Hier ist rauchen verboten. | schnarchen, rauchen | rauchen, beginnt
-40 | Lea hat etwas neues gelernt. Jonas will heute schwimmen gehen. Jeden Abend hört man ein leises summen im Garten. | neues, summen | summen, hat
-41 | Tom kann vor lachen kaum sprechen. Lea hat etwas neues gelernt. Sie singt den ganzen Tag im Bad. | lachen, neues | neues, kann
-42 | Der Pinguin übt das tubaspielen auf dem Mond. Lea läuft von allen am schnellsten. Hier ist rauchen verboten. | tubaspielen, rauchen | rauchen, übt
-43 | Ben bringt uns nichts schlechtes mit. Beim bügeln hilft Opa gern. Sie singt den ganzen Tag im Bad. | schlechtes, bügeln | bügeln, bringt
-44 | Hier ist rauchen verboten. Dein Fahrrad ist am schönsten. Beim bügeln der Wolke hilft der Giraffe etwas grünes. | rauchen, bügeln, grünes | bügeln, grünes, ist
-45 | Lea hat etwas neues gelernt. Dein Fahrrad ist am schönsten. Die Tante wünscht dir alles gute zum Geburtstag. | neues, gute | gute, hat
-46 | Die Kinder versuchen leise zu lesen. Der Pinguin übt das tubaspielen auf dem Mond. Die Tante wünscht dir alles gute zum Geburtstag. | tubaspielen, gute | gute, versuchen
-47 | Das leise opernsingen der Kühlschränke stört die Nachbarn. Dein Fahrrad ist am schönsten. Der Pinguin übt das tubaspielen auf dem Mond. | opernsingen, tubaspielen | tubaspielen, leise
-48 | Die Tante wünscht dir alles gute zum Geburtstag. Beim bügeln der Wolke hilft der Giraffe etwas grünes. Der Hund ist klein und schnell. | gute, bügeln, grünes | bügeln, grünes, wünscht
-49 | Vom langen warten wird Mia müde. Zum lesen braucht Oma eine Brille. Jonas will heute schwimmen gehen. | warten, lesen | lesen, langen
-50 | Sein lautes schnarchen weckt das ganze Haus. Dein Fahrrad ist am schönsten. Das rennen fällt ihm schwer. | schnarchen, rennen | rennen, lautes
-51 | Vom langen warten wird Mia müde. Die Kinder versuchen leise zu lesen. Das leise opernsingen der Kühlschränke stört die Nachbarn. | warten, opernsingen | opernsingen, langen
-52 | Beim bügeln hilft Opa gern. Lea läuft von allen am schnellsten. Ben bringt uns nichts schlechtes mit. | bügeln, schlechtes | schlechtes, hilft
-53 | Hier ist rauchen verboten. Jeden Abend hört man ein leises summen im Garten. Dein Fahrrad ist am schönsten. | rauchen, summen | summen, ist
-54 | Tom kann vor lachen kaum sprechen. Dein Fahrrad ist am schönsten. Beim bügeln hilft Opa gern. | lachen, bügeln | bügeln, kann
-55 | Er beginnt laut zu singen. Ben bringt uns nichts schlechtes mit. Sein lautes schnarchen weckt das ganze Haus. | schlechtes, schnarchen | schnarchen, beginnt
-56 | Ich mag dieses blau an deiner Tür. Die Kinder versuchen leise zu lesen. Beim bügeln hilft Opa gern. | blau, bügeln | bügeln, mag
-57 | Jonas will heute schwimmen gehen. Sein lautes schnarchen weckt das ganze Haus. Der Pinguin übt das tubaspielen auf dem Mond. | schnarchen, tubaspielen | tubaspielen, will
-58 | Sein lautes schnarchen weckt das ganze Haus. Tom kann vor lachen kaum sprechen. Der Hund ist klein und schnell. | schnarchen, lachen | lachen, lautes
-59 | Das rennen fällt ihm schwer. Beim bügeln hilft Opa gern. Sie singt den ganzen Tag im Bad. | rennen, bügeln | bügeln, fällt
-60 | Der Pinguin übt das tubaspielen auf dem Mond. Die Kinder versuchen leise zu lesen. Ich mag dieses blau an deiner Tür. | tubaspielen, blau | blau, übt
-61 | Er beginnt laut zu singen. Sein lautes schnarchen weckt das ganze Haus. Ich mag dieses blau an deiner Tür. | schnarchen, blau | blau, beginnt
-62 | Das leise opernsingen der Kühlschränke stört die Nachbarn. Der Hund ist klein und schnell. Die Tante wünscht dir alles gute zum Geburtstag. | opernsingen, gute | gute, leise
-63 | Vom langen warten wird Mia müde. Dein Fahrrad ist am schönsten. Ich mag dieses blau an deiner Tür. | warten, blau | blau, langen
-64 | Jeden Abend hört man ein leises summen im Garten. Sein lautes schnarchen weckt das ganze Haus. Der Hund ist klein und schnell. | summen, schnarchen | schnarchen, hört
-65 | Lea läuft von allen am schnellsten. Jeden Abend hört man ein leises summen im Garten. Das leise opernsingen der Kühlschränke stört die Nachbarn. | summen, opernsingen | opernsingen, läuft
-66 | Sein lautes schnarchen weckt das ganze Haus. Lea läuft von allen am schnellsten. Ben bringt uns nichts schlechtes mit. | schnarchen, schlechtes | schlechtes, lautes
-67 | Jonas will heute schwimmen gehen. Hier ist rauchen verboten. Beim bügeln hilft Opa gern. | rauchen, bügeln | bügeln, will
+1 | Sie singt den ganzen Tag im Bad. Lea hat etwas neues gelernt. Er beginnt laut zu singen. | neues | singt
+2 | Das rennen fällt ihm schwer. Sie singt den ganzen Tag im Bad. Lea läuft von allen am schnellsten. | rennen | fällt
+3 | Das rennen fällt ihm schwer. Dein Fahrrad ist am schönsten. Er beginnt laut zu singen. | rennen | fällt
+4 | Jonas will heute schwimmen gehen. Dein Fahrrad ist am schönsten. Sein lautes schnarchen weckt das ganze Haus. | schnarchen | will
+5 | Der Hund ist klein und schnell. Dein Fahrrad ist am schönsten. Zum lesen braucht Oma eine Brille. | lesen | ist
+6 | Lea läuft von allen am schnellsten. Er beginnt laut zu singen. Ben bringt uns nichts schlechtes mit. | schlechtes | läuft
+7 | Er beginnt laut zu singen. Tom kann vor lachen kaum sprechen. Sie singt den ganzen Tag im Bad. | lachen | beginnt
+8 | Zum lesen braucht Oma eine Brille. Dein Fahrrad ist am schönsten. Lea läuft von allen am schnellsten. | lesen | braucht
+9 | Die Kinder versuchen leise zu lesen. Sie singt den ganzen Tag im Bad. Hier ist rauchen verboten. | rauchen | versuchen
+10 | Jonas will heute schwimmen gehen. Sie singt den ganzen Tag im Bad. Lea hat etwas neues gelernt. | neues | will
+11 | Die Kinder versuchen leise zu lesen. Sie singt den ganzen Tag im Bad. Jeden Abend hört man ein leises summen im Garten. | summen | versuchen
+12 | Lea läuft von allen am schnellsten. Er beginnt laut zu singen. Die Tante wünscht dir alles gute zum Geburtstag. | gute | läuft
+13 | Lea läuft von allen am schnellsten. Er beginnt laut zu singen. Hier ist rauchen verboten. | rauchen | läuft
+14 | Sein lautes schnarchen weckt das ganze Haus. Die Kinder versuchen leise zu lesen. Jonas will heute schwimmen gehen. | schnarchen | lautes
+15 | Die Kinder versuchen leise zu lesen. Zum lesen braucht Oma eine Brille. Sie singt den ganzen Tag im Bad. | lesen | versuchen
+16 | Sie singt den ganzen Tag im Bad. Ich mag dieses blau an deiner Tür. Die Kinder versuchen leise zu lesen. | blau | singt
+17 | Vom langen warten wird Mia müde. Er beginnt laut zu singen. Lea läuft von allen am schnellsten. | warten | langen
+18 | Hier ist rauchen verboten. Lea läuft von allen am schnellsten. Die Kinder versuchen leise zu lesen. | rauchen | ist
+19 | Jonas will heute schwimmen gehen. Die Tante wünscht dir alles gute zum Geburtstag. Der Hund ist klein und schnell. | gute | will
+20 | Dein Fahrrad ist am schönsten. Die Tante wünscht dir alles gute zum Geburtstag. Sie singt den ganzen Tag im Bad. | gute | ist
+21 | Sie singt den ganzen Tag im Bad. Er beginnt laut zu singen. Sein lautes schnarchen weckt das ganze Haus. | schnarchen | singt
+22 | Der Pinguin übt das tubaspielen auf dem Mond. Er beginnt laut zu singen. Dein Fahrrad ist am schönsten. | tubaspielen | übt
+23 | Dein Fahrrad ist am schönsten. Die Tante wünscht dir alles gute zum Geburtstag. Lea läuft von allen am schnellsten. | gute | ist
+24 | Jeden Abend hört man ein leises summen im Garten. Der Hund ist klein und schnell. Lea läuft von allen am schnellsten. | summen | hört
+25 | Die Kinder versuchen leise zu lesen. Beim bügeln hilft Opa gern. Jonas will heute schwimmen gehen. | bügeln | versuchen
+26 | Jonas will heute schwimmen gehen. Dein Fahrrad ist am schönsten. Lea hat etwas neues gelernt. | neues | will
+27 | Die Kinder versuchen leise zu lesen. Zum lesen braucht Oma eine Brille. Lea läuft von allen am schnellsten. | lesen | versuchen
+28 | Jonas will heute schwimmen gehen. Dein Fahrrad ist am schönsten. Hier ist rauchen verboten. | rauchen | will
+29 | Er beginnt laut zu singen. Lea läuft von allen am schnellsten. Beim bügeln der Wolke hilft der Giraffe etwas grünes. | bügeln, grünes | grünes, beginnt
+30 | Lea läuft von allen am schnellsten. Lea hat etwas neues gelernt. Er beginnt laut zu singen. | neues | läuft
+31 | Hier ist rauchen verboten. Lea läuft von allen am schnellsten. Jonas will heute schwimmen gehen. | rauchen | ist
+32 | Das rennen fällt ihm schwer. Der Hund ist klein und schnell. Jonas will heute schwimmen gehen. | rennen | fällt
+33 | Lea läuft von allen am schnellsten. Sie singt den ganzen Tag im Bad. Sein lautes schnarchen weckt das ganze Haus. | schnarchen | läuft
+34 | Das rennen fällt ihm schwer. Die Kinder versuchen leise zu lesen. Sie singt den ganzen Tag im Bad. | rennen | fällt
+35 | Er beginnt laut zu singen. Die Tante wünscht dir alles gute zum Geburtstag. Der Hund ist klein und schnell. | gute | beginnt
+36 | Der Hund ist klein und schnell. Ben bringt uns nichts schlechtes mit. Sie singt den ganzen Tag im Bad. | schlechtes | ist
+37 | Jonas will heute schwimmen gehen. Sie singt den ganzen Tag im Bad. Zum lesen braucht Oma eine Brille. | lesen | will
+38 | Die Kinder versuchen leise zu lesen. Der Hund ist klein und schnell. Beim bügeln hilft Opa gern. | bügeln | versuchen
+39 | Sie singt den ganzen Tag im Bad. Sein lautes schnarchen weckt das ganze Haus. Der Hund ist klein und schnell. | schnarchen | singt
+40 | Jeden Abend hört man ein leises summen im Garten. Der Hund ist klein und schnell. Die Kinder versuchen leise zu lesen. | summen | hört
+41 | Tom kann vor lachen kaum sprechen. Dein Fahrrad ist am schönsten. Sie singt den ganzen Tag im Bad. | lachen | kann
+42 | Beim bügeln hilft Opa gern. Der Hund ist klein und schnell. Er beginnt laut zu singen. | bügeln | hilft
+43 | Lea hat etwas neues gelernt. Er beginnt laut zu singen. Sie singt den ganzen Tag im Bad. | neues | hat
+44 | Beim bügeln hilft Opa gern. Die Kinder versuchen leise zu lesen. Lea läuft von allen am schnellsten. | bügeln | hilft
+45 | Das rennen fällt ihm schwer. Dein Fahrrad ist am schönsten. Die Kinder versuchen leise zu lesen. | rennen | fällt
+46 | Vom langen warten wird Mia müde. Der Hund ist klein und schnell. Dein Fahrrad ist am schönsten. | warten | langen
+47 | Lea läuft von allen am schnellsten. Die Kinder versuchen leise zu lesen. Beim bügeln hilft Opa gern. | bügeln | läuft
+48 | Dein Fahrrad ist am schönsten. Lea läuft von allen am schnellsten. Vom langen warten wird Mia müde. | warten | ist
+49 | Jonas will heute schwimmen gehen. Der Hund ist klein und schnell. Der Pinguin übt das tubaspielen auf dem Mond. | tubaspielen | will
+50 | Jonas will heute schwimmen gehen. Zum lesen braucht Oma eine Brille. Lea läuft von allen am schnellsten. | lesen | will
+51 | Lea hat etwas neues gelernt. Er beginnt laut zu singen. Dein Fahrrad ist am schönsten. | neues | hat
+52 | Sie singt den ganzen Tag im Bad. Die Kinder versuchen leise zu lesen. Ben bringt uns nichts schlechtes mit. | schlechtes | singt
+53 | Die Kinder versuchen leise zu lesen. Lea läuft von allen am schnellsten. Sein lautes schnarchen weckt das ganze Haus. | schnarchen | versuchen
+54 | Hier ist rauchen verboten. Der Hund ist klein und schnell. Lea läuft von allen am schnellsten. | rauchen | ist
+55 | Sie singt den ganzen Tag im Bad. Lea hat etwas neues gelernt. Dein Fahrrad ist am schönsten. | neues | singt
+56 | Er beginnt laut zu singen. Jeden Abend hört man ein leises summen im Garten. Die Kinder versuchen leise zu lesen. | summen | beginnt
+57 | Er beginnt laut zu singen. Zum lesen braucht Oma eine Brille. Die Kinder versuchen leise zu lesen. | lesen | beginnt
+58 | Jonas will heute schwimmen gehen. Beim bügeln hilft Opa gern. Die Kinder versuchen leise zu lesen. | bügeln | will
+59 | Er beginnt laut zu singen. Der Hund ist klein und schnell. Der Pinguin übt das tubaspielen auf dem Mond. | tubaspielen | beginnt
+60 | Sie singt den ganzen Tag im Bad. Tom kann vor lachen kaum sprechen. Jonas will heute schwimmen gehen. | lachen | singt
+61 | Jonas will heute schwimmen gehen. Vom langen warten wird Mia müde. Die Kinder versuchen leise zu lesen. | warten | will
+62 | Er beginnt laut zu singen. Ben bringt uns nichts schlechtes mit. Lea läuft von allen am schnellsten. | schlechtes | beginnt
+63 | Die Kinder versuchen leise zu lesen. Der Hund ist klein und schnell. Jeden Abend hört man ein leises summen im Garten. | summen | versuchen
+64 | Lea läuft von allen am schnellsten. Zum lesen braucht Oma eine Brille. Die Kinder versuchen leise zu lesen. | lesen | läuft
+65 | Lea hat etwas neues gelernt. Er beginnt laut zu singen. Der Hund ist klein und schnell. | neues | hat
+66 | Vom langen warten wird Mia müde. Lea läuft von allen am schnellsten. Dein Fahrrad ist am schönsten. | warten | langen
+67 | Lea läuft von allen am schnellsten. Ich mag dieses blau an deiner Tür. Die Kinder versuchen leise zu lesen. | blau | läuft
 ```
 
 ### Aufgabe fallen-gemischt
@@ -173,80 +173,80 @@ Nr. | Text | Lösung | F1
 
 ```
 Nr. | Text | Lösung | F1
-1 | Lea hat etwas neues gelernt. Sie singt den ganzen Tag im Bad. Vom langen warten wird Mia müde. | neues, warten | warten, hat
-2 | Das rennen fällt ihm schwer. Zum lesen braucht Oma eine Brille. Sie singt den ganzen Tag im Bad. | rennen, lesen | lesen, fällt
-3 | Er beginnt laut zu singen. Lea hat etwas neues gelernt. Ben bringt uns nichts schlechtes mit. | neues, schlechtes | schlechtes, beginnt
-4 | Jeden Abend hört man ein leises summen im Garten. Jonas will heute schwimmen gehen. Lea hat etwas neues gelernt. | summen, neues | neues, hört
-5 | Sein lautes schnarchen weckt das ganze Haus. Hier ist rauchen verboten. Die Kinder versuchen leise zu lesen. | schnarchen, rauchen | rauchen, lautes
-6 | Sein lautes schnarchen weckt das ganze Haus. Er beginnt laut zu singen. Jeden Abend hört man ein leises summen im Garten. | schnarchen, summen | summen, lautes
-7 | Sie singt den ganzen Tag im Bad. Ich mag dieses blau an deiner Tür. Vom langen warten wird Mia müde. | blau, warten | warten, singt
-8 | Hier ist rauchen verboten. Zum lesen braucht Oma eine Brille. Lea läuft von allen am schnellsten. | rauchen, lesen | lesen, ist
-9 | Die Kinder versuchen leise zu lesen. Beim bügeln hilft Opa gern. Das rennen fällt ihm schwer. | bügeln, rennen | rennen, versuchen
-10 | Jonas will heute schwimmen gehen. Das leise opernsingen der Kühlschränke stört die Nachbarn. Beim bügeln hilft Opa gern. | opernsingen, bügeln | bügeln, will
-11 | Die Tante wünscht dir alles gute zum Geburtstag. Sie singt den ganzen Tag im Bad. Vom langen warten wird Mia müde. | gute, warten | warten, wünscht
-12 | Er beginnt laut zu singen. Der Pinguin übt das tubaspielen auf dem Mond. Sein lautes schnarchen weckt das ganze Haus. | tubaspielen, schnarchen | schnarchen, beginnt
-13 | Zum lesen braucht Oma eine Brille. Beim bügeln der Wolke hilft der Giraffe etwas grünes. Er beginnt laut zu singen. | lesen, bügeln, grünes | bügeln, grünes, braucht
-14 | Ben bringt uns nichts schlechtes mit. Lea hat etwas neues gelernt. Jonas will heute schwimmen gehen. | schlechtes, neues | neues, bringt
-15 | Dein Fahrrad ist am schönsten. Zum lesen braucht Oma eine Brille. Beim bügeln hilft Opa gern. | lesen, bügeln | bügeln, ist
-16 | Er beginnt laut zu singen. Zum lesen braucht Oma eine Brille. Die Tante wünscht dir alles gute zum Geburtstag. | lesen, gute | gute, beginnt
-17 | Zum lesen braucht Oma eine Brille. Lea läuft von allen am schnellsten. Die Tante wünscht dir alles gute zum Geburtstag. | lesen, gute | gute, braucht
-18 | Ich mag dieses blau an deiner Tür. Das rennen fällt ihm schwer. Dein Fahrrad ist am schönsten. | blau, rennen | rennen, mag
-19 | Der Hund ist klein und schnell. Sein lautes schnarchen weckt das ganze Haus. Jeden Abend hört man ein leises summen im Garten. | schnarchen, summen | summen, ist
-20 | Beim bügeln hilft Opa gern. Er beginnt laut zu singen. Tom kann vor lachen kaum sprechen. | bügeln, lachen | lachen, hilft
-21 | Beim bügeln hilft Opa gern. Sie singt den ganzen Tag im Bad. Vom langen warten wird Mia müde. | bügeln, warten | warten, hilft
-22 | Hier ist rauchen verboten. Lea läuft von allen am schnellsten. Vom langen warten wird Mia müde. | rauchen, warten | warten, ist
-23 | Tom kann vor lachen kaum sprechen. Lea läuft von allen am schnellsten. Sein lautes schnarchen weckt das ganze Haus. | lachen, schnarchen | schnarchen, kann
-24 | Der Hund ist klein und schnell. Zum lesen braucht Oma eine Brille. Ben bringt uns nichts schlechtes mit. | lesen, schlechtes | schlechtes, ist
-25 | Tom kann vor lachen kaum sprechen. Das leise opernsingen der Kühlschränke stört die Nachbarn. Die Kinder versuchen leise zu lesen. | lachen, opernsingen | opernsingen, kann
-26 | Lea hat etwas neues gelernt. Jonas will heute schwimmen gehen. Tom kann vor lachen kaum sprechen. | neues, lachen | lachen, hat
-27 | Ich mag dieses blau an deiner Tür. Sein lautes schnarchen weckt das ganze Haus. Die Kinder versuchen leise zu lesen. | blau, schnarchen | schnarchen, mag
-28 | Das leise opernsingen der Kühlschränke stört die Nachbarn. Die Kinder versuchen leise zu lesen. Jeden Abend hört man ein leises summen im Garten. | opernsingen, summen | summen, leise
-29 | Er beginnt laut zu singen. Hier ist rauchen verboten. Ich mag dieses blau an deiner Tür. | rauchen, blau | blau, beginnt
-30 | Ich mag dieses blau an deiner Tür. Tom kann vor lachen kaum sprechen. Er beginnt laut zu singen. | blau, lachen | lachen, mag
-31 | Jonas will heute schwimmen gehen. Die Tante wünscht dir alles gute zum Geburtstag. Tom kann vor lachen kaum sprechen. | gute, lachen | lachen, will
-32 | Das rennen fällt ihm schwer. Der Hund ist klein und schnell. Lea hat etwas neues gelernt. | rennen, neues | neues, fällt
-33 | Zum lesen braucht Oma eine Brille. Sie singt den ganzen Tag im Bad. Tom kann vor lachen kaum sprechen. | lesen, lachen | lachen, braucht
-34 | Hier ist rauchen verboten. Vom langen warten wird Mia müde. Die Kinder versuchen leise zu lesen. | rauchen, warten | warten, ist
-35 | Der Hund ist klein und schnell. Ich mag dieses blau an deiner Tür. Vom langen warten wird Mia müde. | blau, warten | warten, ist
-36 | Vom langen warten wird Mia müde. Hier ist rauchen verboten. Er beginnt laut zu singen. | warten, rauchen | rauchen, langen
-37 | Beim bügeln der Wolke hilft der Giraffe etwas grünes. Jeden Abend hört man ein leises summen im Garten. Sie singt den ganzen Tag im Bad. | bügeln, grünes, summen | grünes, summen, der
-38 | Der Pinguin übt das tubaspielen auf dem Mond. Die Kinder versuchen leise zu lesen. Jeden Abend hört man ein leises summen im Garten. | tubaspielen, summen | summen, übt
-39 | Er beginnt laut zu singen. Sein lautes schnarchen weckt das ganze Haus. Hier ist rauchen verboten. | schnarchen, rauchen | rauchen, beginnt
-40 | Lea hat etwas neues gelernt. Jonas will heute schwimmen gehen. Jeden Abend hört man ein leises summen im Garten. | neues, summen | summen, hat
-41 | Tom kann vor lachen kaum sprechen. Lea hat etwas neues gelernt. Sie singt den ganzen Tag im Bad. | lachen, neues | neues, kann
-42 | Der Pinguin übt das tubaspielen auf dem Mond. Lea läuft von allen am schnellsten. Hier ist rauchen verboten. | tubaspielen, rauchen | rauchen, übt
-43 | Ben bringt uns nichts schlechtes mit. Beim bügeln hilft Opa gern. Sie singt den ganzen Tag im Bad. | schlechtes, bügeln | bügeln, bringt
-44 | Hier ist rauchen verboten. Dein Fahrrad ist am schönsten. Beim bügeln der Wolke hilft der Giraffe etwas grünes. | rauchen, bügeln, grünes | bügeln, grünes, ist
-45 | Lea hat etwas neues gelernt. Dein Fahrrad ist am schönsten. Die Tante wünscht dir alles gute zum Geburtstag. | neues, gute | gute, hat
-46 | Die Kinder versuchen leise zu lesen. Der Pinguin übt das tubaspielen auf dem Mond. Die Tante wünscht dir alles gute zum Geburtstag. | tubaspielen, gute | gute, versuchen
-47 | Das leise opernsingen der Kühlschränke stört die Nachbarn. Dein Fahrrad ist am schönsten. Der Pinguin übt das tubaspielen auf dem Mond. | opernsingen, tubaspielen | tubaspielen, leise
-48 | Die Tante wünscht dir alles gute zum Geburtstag. Beim bügeln der Wolke hilft der Giraffe etwas grünes. Der Hund ist klein und schnell. | gute, bügeln, grünes | bügeln, grünes, wünscht
-49 | Vom langen warten wird Mia müde. Zum lesen braucht Oma eine Brille. Jonas will heute schwimmen gehen. | warten, lesen | lesen, langen
-50 | Sein lautes schnarchen weckt das ganze Haus. Dein Fahrrad ist am schönsten. Das rennen fällt ihm schwer. | schnarchen, rennen | rennen, lautes
-51 | Vom langen warten wird Mia müde. Die Kinder versuchen leise zu lesen. Das leise opernsingen der Kühlschränke stört die Nachbarn. | warten, opernsingen | opernsingen, langen
-52 | Beim bügeln hilft Opa gern. Lea läuft von allen am schnellsten. Ben bringt uns nichts schlechtes mit. | bügeln, schlechtes | schlechtes, hilft
-53 | Hier ist rauchen verboten. Jeden Abend hört man ein leises summen im Garten. Dein Fahrrad ist am schönsten. | rauchen, summen | summen, ist
-54 | Tom kann vor lachen kaum sprechen. Dein Fahrrad ist am schönsten. Beim bügeln hilft Opa gern. | lachen, bügeln | bügeln, kann
-55 | Er beginnt laut zu singen. Ben bringt uns nichts schlechtes mit. Sein lautes schnarchen weckt das ganze Haus. | schlechtes, schnarchen | schnarchen, beginnt
-56 | Ich mag dieses blau an deiner Tür. Die Kinder versuchen leise zu lesen. Beim bügeln hilft Opa gern. | blau, bügeln | bügeln, mag
-57 | Jonas will heute schwimmen gehen. Sein lautes schnarchen weckt das ganze Haus. Der Pinguin übt das tubaspielen auf dem Mond. | schnarchen, tubaspielen | tubaspielen, will
-58 | Sein lautes schnarchen weckt das ganze Haus. Tom kann vor lachen kaum sprechen. Der Hund ist klein und schnell. | schnarchen, lachen | lachen, lautes
-59 | Das rennen fällt ihm schwer. Beim bügeln hilft Opa gern. Sie singt den ganzen Tag im Bad. | rennen, bügeln | bügeln, fällt
-60 | Der Pinguin übt das tubaspielen auf dem Mond. Die Kinder versuchen leise zu lesen. Ich mag dieses blau an deiner Tür. | tubaspielen, blau | blau, übt
-61 | Er beginnt laut zu singen. Sein lautes schnarchen weckt das ganze Haus. Ich mag dieses blau an deiner Tür. | schnarchen, blau | blau, beginnt
-62 | Das leise opernsingen der Kühlschränke stört die Nachbarn. Der Hund ist klein und schnell. Die Tante wünscht dir alles gute zum Geburtstag. | opernsingen, gute | gute, leise
-63 | Vom langen warten wird Mia müde. Dein Fahrrad ist am schönsten. Ich mag dieses blau an deiner Tür. | warten, blau | blau, langen
-64 | Jeden Abend hört man ein leises summen im Garten. Sein lautes schnarchen weckt das ganze Haus. Der Hund ist klein und schnell. | summen, schnarchen | schnarchen, hört
-65 | Lea läuft von allen am schnellsten. Jeden Abend hört man ein leises summen im Garten. Das leise opernsingen der Kühlschränke stört die Nachbarn. | summen, opernsingen | opernsingen, läuft
-66 | Sein lautes schnarchen weckt das ganze Haus. Lea läuft von allen am schnellsten. Ben bringt uns nichts schlechtes mit. | schnarchen, schlechtes | schlechtes, lautes
-67 | Jonas will heute schwimmen gehen. Hier ist rauchen verboten. Beim bügeln hilft Opa gern. | rauchen, bügeln | bügeln, will
+1 | Sie singt den ganzen Tag im Bad. Lea hat etwas neues gelernt. Er beginnt laut zu singen. | neues | singt
+2 | Das rennen fällt ihm schwer. Sie singt den ganzen Tag im Bad. Lea läuft von allen am schnellsten. | rennen | fällt
+3 | Das rennen fällt ihm schwer. Dein Fahrrad ist am schönsten. Er beginnt laut zu singen. | rennen | fällt
+4 | Jonas will heute schwimmen gehen. Dein Fahrrad ist am schönsten. Sein lautes schnarchen weckt das ganze Haus. | schnarchen | will
+5 | Der Hund ist klein und schnell. Dein Fahrrad ist am schönsten. Zum lesen braucht Oma eine Brille. | lesen | ist
+6 | Lea läuft von allen am schnellsten. Er beginnt laut zu singen. Ben bringt uns nichts schlechtes mit. | schlechtes | läuft
+7 | Er beginnt laut zu singen. Tom kann vor lachen kaum sprechen. Sie singt den ganzen Tag im Bad. | lachen | beginnt
+8 | Zum lesen braucht Oma eine Brille. Dein Fahrrad ist am schönsten. Lea läuft von allen am schnellsten. | lesen | braucht
+9 | Die Kinder versuchen leise zu lesen. Sie singt den ganzen Tag im Bad. Hier ist rauchen verboten. | rauchen | versuchen
+10 | Jonas will heute schwimmen gehen. Sie singt den ganzen Tag im Bad. Lea hat etwas neues gelernt. | neues | will
+11 | Die Kinder versuchen leise zu lesen. Sie singt den ganzen Tag im Bad. Jeden Abend hört man ein leises summen im Garten. | summen | versuchen
+12 | Lea läuft von allen am schnellsten. Er beginnt laut zu singen. Die Tante wünscht dir alles gute zum Geburtstag. | gute | läuft
+13 | Lea läuft von allen am schnellsten. Er beginnt laut zu singen. Hier ist rauchen verboten. | rauchen | läuft
+14 | Sein lautes schnarchen weckt das ganze Haus. Die Kinder versuchen leise zu lesen. Jonas will heute schwimmen gehen. | schnarchen | lautes
+15 | Die Kinder versuchen leise zu lesen. Zum lesen braucht Oma eine Brille. Sie singt den ganzen Tag im Bad. | lesen | versuchen
+16 | Sie singt den ganzen Tag im Bad. Ich mag dieses blau an deiner Tür. Die Kinder versuchen leise zu lesen. | blau | singt
+17 | Vom langen warten wird Mia müde. Er beginnt laut zu singen. Lea läuft von allen am schnellsten. | warten | langen
+18 | Hier ist rauchen verboten. Lea läuft von allen am schnellsten. Die Kinder versuchen leise zu lesen. | rauchen | ist
+19 | Jonas will heute schwimmen gehen. Die Tante wünscht dir alles gute zum Geburtstag. Der Hund ist klein und schnell. | gute | will
+20 | Dein Fahrrad ist am schönsten. Die Tante wünscht dir alles gute zum Geburtstag. Sie singt den ganzen Tag im Bad. | gute | ist
+21 | Sie singt den ganzen Tag im Bad. Er beginnt laut zu singen. Sein lautes schnarchen weckt das ganze Haus. | schnarchen | singt
+22 | Der Pinguin übt das tubaspielen auf dem Mond. Er beginnt laut zu singen. Dein Fahrrad ist am schönsten. | tubaspielen | übt
+23 | Dein Fahrrad ist am schönsten. Die Tante wünscht dir alles gute zum Geburtstag. Lea läuft von allen am schnellsten. | gute | ist
+24 | Jeden Abend hört man ein leises summen im Garten. Der Hund ist klein und schnell. Lea läuft von allen am schnellsten. | summen | hört
+25 | Die Kinder versuchen leise zu lesen. Beim bügeln hilft Opa gern. Jonas will heute schwimmen gehen. | bügeln | versuchen
+26 | Jonas will heute schwimmen gehen. Dein Fahrrad ist am schönsten. Lea hat etwas neues gelernt. | neues | will
+27 | Die Kinder versuchen leise zu lesen. Zum lesen braucht Oma eine Brille. Lea läuft von allen am schnellsten. | lesen | versuchen
+28 | Jonas will heute schwimmen gehen. Dein Fahrrad ist am schönsten. Hier ist rauchen verboten. | rauchen | will
+29 | Er beginnt laut zu singen. Lea läuft von allen am schnellsten. Beim bügeln der Wolke hilft der Giraffe etwas grünes. | bügeln, grünes | grünes, beginnt
+30 | Lea läuft von allen am schnellsten. Lea hat etwas neues gelernt. Er beginnt laut zu singen. | neues | läuft
+31 | Hier ist rauchen verboten. Lea läuft von allen am schnellsten. Jonas will heute schwimmen gehen. | rauchen | ist
+32 | Das rennen fällt ihm schwer. Der Hund ist klein und schnell. Jonas will heute schwimmen gehen. | rennen | fällt
+33 | Lea läuft von allen am schnellsten. Sie singt den ganzen Tag im Bad. Sein lautes schnarchen weckt das ganze Haus. | schnarchen | läuft
+34 | Das rennen fällt ihm schwer. Die Kinder versuchen leise zu lesen. Sie singt den ganzen Tag im Bad. | rennen | fällt
+35 | Er beginnt laut zu singen. Die Tante wünscht dir alles gute zum Geburtstag. Der Hund ist klein und schnell. | gute | beginnt
+36 | Der Hund ist klein und schnell. Ben bringt uns nichts schlechtes mit. Sie singt den ganzen Tag im Bad. | schlechtes | ist
+37 | Jonas will heute schwimmen gehen. Sie singt den ganzen Tag im Bad. Zum lesen braucht Oma eine Brille. | lesen | will
+38 | Die Kinder versuchen leise zu lesen. Der Hund ist klein und schnell. Beim bügeln hilft Opa gern. | bügeln | versuchen
+39 | Sie singt den ganzen Tag im Bad. Sein lautes schnarchen weckt das ganze Haus. Der Hund ist klein und schnell. | schnarchen | singt
+40 | Jeden Abend hört man ein leises summen im Garten. Der Hund ist klein und schnell. Die Kinder versuchen leise zu lesen. | summen | hört
+41 | Tom kann vor lachen kaum sprechen. Dein Fahrrad ist am schönsten. Sie singt den ganzen Tag im Bad. | lachen | kann
+42 | Beim bügeln hilft Opa gern. Der Hund ist klein und schnell. Er beginnt laut zu singen. | bügeln | hilft
+43 | Lea hat etwas neues gelernt. Er beginnt laut zu singen. Sie singt den ganzen Tag im Bad. | neues | hat
+44 | Beim bügeln hilft Opa gern. Die Kinder versuchen leise zu lesen. Lea läuft von allen am schnellsten. | bügeln | hilft
+45 | Das rennen fällt ihm schwer. Dein Fahrrad ist am schönsten. Die Kinder versuchen leise zu lesen. | rennen | fällt
+46 | Vom langen warten wird Mia müde. Der Hund ist klein und schnell. Dein Fahrrad ist am schönsten. | warten | langen
+47 | Lea läuft von allen am schnellsten. Die Kinder versuchen leise zu lesen. Beim bügeln hilft Opa gern. | bügeln | läuft
+48 | Dein Fahrrad ist am schönsten. Lea läuft von allen am schnellsten. Vom langen warten wird Mia müde. | warten | ist
+49 | Jonas will heute schwimmen gehen. Der Hund ist klein und schnell. Der Pinguin übt das tubaspielen auf dem Mond. | tubaspielen | will
+50 | Jonas will heute schwimmen gehen. Zum lesen braucht Oma eine Brille. Lea läuft von allen am schnellsten. | lesen | will
+51 | Lea hat etwas neues gelernt. Er beginnt laut zu singen. Dein Fahrrad ist am schönsten. | neues | hat
+52 | Sie singt den ganzen Tag im Bad. Die Kinder versuchen leise zu lesen. Ben bringt uns nichts schlechtes mit. | schlechtes | singt
+53 | Die Kinder versuchen leise zu lesen. Lea läuft von allen am schnellsten. Sein lautes schnarchen weckt das ganze Haus. | schnarchen | versuchen
+54 | Hier ist rauchen verboten. Der Hund ist klein und schnell. Lea läuft von allen am schnellsten. | rauchen | ist
+55 | Sie singt den ganzen Tag im Bad. Lea hat etwas neues gelernt. Dein Fahrrad ist am schönsten. | neues | singt
+56 | Er beginnt laut zu singen. Jeden Abend hört man ein leises summen im Garten. Die Kinder versuchen leise zu lesen. | summen | beginnt
+57 | Er beginnt laut zu singen. Zum lesen braucht Oma eine Brille. Die Kinder versuchen leise zu lesen. | lesen | beginnt
+58 | Jonas will heute schwimmen gehen. Beim bügeln hilft Opa gern. Die Kinder versuchen leise zu lesen. | bügeln | will
+59 | Er beginnt laut zu singen. Der Hund ist klein und schnell. Der Pinguin übt das tubaspielen auf dem Mond. | tubaspielen | beginnt
+60 | Sie singt den ganzen Tag im Bad. Tom kann vor lachen kaum sprechen. Jonas will heute schwimmen gehen. | lachen | singt
+61 | Jonas will heute schwimmen gehen. Vom langen warten wird Mia müde. Die Kinder versuchen leise zu lesen. | warten | will
+62 | Er beginnt laut zu singen. Ben bringt uns nichts schlechtes mit. Lea läuft von allen am schnellsten. | schlechtes | beginnt
+63 | Die Kinder versuchen leise zu lesen. Der Hund ist klein und schnell. Jeden Abend hört man ein leises summen im Garten. | summen | versuchen
+64 | Lea läuft von allen am schnellsten. Zum lesen braucht Oma eine Brille. Die Kinder versuchen leise zu lesen. | lesen | läuft
+65 | Lea hat etwas neues gelernt. Er beginnt laut zu singen. Der Hund ist klein und schnell. | neues | hat
+66 | Vom langen warten wird Mia müde. Lea läuft von allen am schnellsten. Dein Fahrrad ist am schönsten. | warten | langen
+67 | Lea läuft von allen am schnellsten. Ich mag dieses blau an deiner Tür. Die Kinder versuchen leise zu lesen. | blau | läuft
 ```
 
 ### Aufgabe falle-zuordnen
 
-- Aufgabe: Ordne jedem Satz den Grund für die Schreibung zu.
+- Aufgabe: Ordne jedem Wort den Grund für seine Schreibung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Er beginnt zu lachen. – klein, weil nach „zu“; Sie tanzt am schönsten. – klein, weil Superlativ; Beim Lachen hüpft er. – groß, weil „beim“ auf den Kern zeigt; Er lacht sehr laut. – klein, weil gebeugtes Verb
+- Lösung: lachen: „Er beginnt zu lachen.“ – klein, Verb nach „zu“; schönsten: „Sie tanzt am schönsten.“ – klein, Superlativ; Lachen: „Beim Lachen hüpft er.“ – groß, „beim“ zeigt auf den Kern; lacht: „Er lacht sehr laut.“ – klein, gebeugtes Verb
 - Erklärung: Zeigt ein Begleiter auf das Wort, ist es ein Kern. Sonst bleibt es klein.
 - Link: [../?via=tutor#falle-zuordnen](../?via=tutor#falle-zuordnen)
 
