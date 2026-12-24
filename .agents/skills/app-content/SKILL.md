@@ -84,7 +84,8 @@ Amtliches Regelwerk 2024, https://www.rechtschreibrat.com/media/dummy_files/rfdr
 2. Baupläne in `bauplaene.yaml`, Schreibfälle in `schreibfaelle.yaml`, Wörter und Sätze in `src/data/`; jede Datei muss als Prop genutzt werden.
 3. Übungen nach den Mustern oben; `examples` mit `seed` (Lösung per Test ausrechnen).
 4. `npx vp check --fix`, `npm run build`, `npx vp test run`, `npx --no -- lernapps check`, Screenshots ansehen.
-5. Diese Datei nachführen, committen.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` (`chapter.yaml`) aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
+6. Diese Datei nachführen, committen.
 
 ## Rules learned from mistakes
 
