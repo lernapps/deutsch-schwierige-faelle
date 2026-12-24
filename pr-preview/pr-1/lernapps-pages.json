@@ -54,6 +54,32 @@
       "competencies": [
         "komma-infinitiv-partizip"
       ]
+    },
+    {
+      "path": "nominalisierung/artikelprobe/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/grossschreibung"
+    },
+    {
+      "path": "nominalisierung/signalwoerter/",
+      "title": "Signalwörter vor dem Wort",
+      "competencies": [
+        "nominalisierung-grossschreiben"
+      ]
+    },
+    {
+      "path": "nominalisierung/fallen/",
+      "title": "Wo du klein bleibst",
+      "competencies": [
+        "nominalisierung-grossschreiben"
+      ]
+    },
+    {
+      "path": "nominalisierung/nomen-pruefen/",
+      "title": "Einen Text prüfen",
+      "competencies": [
+        "nominalisierung-grossschreiben"
+      ]
     }
   ]
 }
