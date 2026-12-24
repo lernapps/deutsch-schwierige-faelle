@@ -2,3 +2,11 @@
 title: Großschreibung von Nominalisierungen
 summary: Ein Wort wird groß, wenn es der Kern einer Nominalgruppe ist, egal welche Wortart es sonst hat.
 pages: [artikelprobe, signalwoerter, fallen, nomen-pruefen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /nominalisierung/signalwoerter/#signale-gemischt
+        - /nominalisierung/signalwoerter/#signale-gemischt
+    - exercises:
+        - /nominalisierung/fallen/#fallen-gemischt
+        - /nominalisierung/fallen/#fallen-gemischt

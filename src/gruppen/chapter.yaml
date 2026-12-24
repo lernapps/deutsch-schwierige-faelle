@@ -2,3 +2,11 @@
 title: Komma bei Infinitiv- und Partizipgruppen
 summary: Eine Gruppe mit „zu“ oder mit einem Partizip bekommt manchmal einen Zaun. Ihr Bau entscheidet.
 pages: [gruppe-erkennen, pflichtkomma, kannkomma, partizipgruppen, gruppen-pruefen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /gruppen/pflichtkomma/#pflicht-gemischt
+        - /gruppen/pflichtkomma/#pflicht-gemischt
+    - exercises:
+        - /gruppen/kannkomma/#frei-gemischt
+        - /gruppen/kannkomma/#frei-gemischt

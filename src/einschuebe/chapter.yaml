@@ -2,3 +2,11 @@
 title: Komma bei Einschüben
 summary: Ein Einschub ist eine Karte, die eine andere erklärt. Er bekommt einen Zaun auf jeder Seite.
 pages: [attribut, apposition, erlaeuterung, pruefen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /einschuebe/apposition/#gemischt
+        - /einschuebe/apposition/#gemischt
+    - exercises:
+        - /einschuebe/erlaeuterung/#erl-gemischt
+        - /einschuebe/erlaeuterung/#erl-gemischt
