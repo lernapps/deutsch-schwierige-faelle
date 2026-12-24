@@ -61,6 +61,18 @@ Gehört zum „zu“-Verb noch etwas, etwa „**ein Eis** zu essen“, ist die G
 Komma. Drei Zeichen zeigen dir sicher, wo eine Gruppe beginnt und dass sie ein Komma braucht. Auch ohne diese
 Zeichen steht das Komma: „Paul hofft**,** früh anzukommen.“ Ausnahmen stehen im Kasten.
 
+Ein Komma braucht auch die erweiterte Gruppe, die nur am Verb hängt: „Paul hofft, das Turnier zu gewinnen.“
+Steht nur „zu“ mit dem Verb da, darfst du wählen: „Paul hofft(,) zu gewinnen.“
+
+Steht die Gruppe am **Anfang**, kommt das Komma dahinter: „Um genug zu schlafen, geht Paul früh ins Bett.“ Steht sie
+**mitten im Satz**, kommen zwei: „Die Lust, ein Eis zu essen, ist groß.“
+
+Drei sichere Zeichen für das Komma:
+- Zeichen | Beispiel
+- Sie beginnt mit um, ohne, statt, anstatt, außer, als | Ida läuft hinaus, um den Hund zu rufen.
+- Sie hängt an einem Nomen | Paul hat Lust, ein Eis zu essen.
+- Ein Wort zeigt auf sie | Nele achtet darauf, die Tür zu schließen.
+
 **Merke: Nicht überall ein Komma**
 
 Schau vor dem Komma auf das Verb und auf die Gruppe (Regelwerk § 73):
@@ -69,26 +81,12 @@ Schau vor dem Komma auf das Verb und auf die Gruppe (Regelwerk § 73):
 - Nur „zu“ mit dem Verb, nicht nach um, ohne, statt: **frei**: „Paul hofft(,) zu siegen.“ (E2)
 - Nach **versuchen, versprechen, wagen, probieren**: **frei**: „Ben wagt(,) vom Turm zu springen.“
 
-Drei sichere Zeichen für das Komma:
-- Zeichen | Beispiel
-- Sie beginnt mit um, ohne, statt, anstatt, außer, als | Ida läuft hinaus, um den Hund zu rufen.
-- Sie hängt an einem Nomen | Paul hat Lust, ein Eis zu essen.
-- Ein Wort zeigt auf sie | Nele achtet darauf, die Tür zu schließen.
-
-Ein Komma braucht auch die erweiterte Gruppe, die nur am Verb hängt: „Paul hofft, das Turnier zu gewinnen.“
-Steht nur „zu“ mit dem Verb da, darfst du wählen: „Paul hofft(,) zu gewinnen.“
-
 - **Verweiswort**: Ein Verweiswort wie „daran“, „darauf“, „es“ oder „dazu“ kündigt an, was gleich kommt.
 
-Steht die Gruppe am **Anfang**, kommt das Komma dahinter: „Um genug zu schlafen, geht Paul früh ins Bett.“ Steht sie
-**mitten im Satz**, kommen zwei: „Die Lust, ein Eis zu essen, ist groß.“
-
-**Beispiel: Der typische Fehler**
+**Beispiel: Zwei typische Fehler**
 
 „Ida hat die Idee einen Drachen zu basteln.“ Hier fehlt das Komma vor „einen Drachen“. Die Gruppe hängt an
 dem Nomen „Idee“ und sagt, welche Idee es ist.
-
-**Beispiel: Noch ein typischer Fehler**
 
 „Ida scheint, tief zu schlafen.“ Nach „scheinen“ steht kein Komma: „Ida scheint tief zu schlafen.“
 
