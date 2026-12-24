@@ -6,6 +6,7 @@ scope: |
   Eine Apposition ist eine Nominalgruppe, die ein Nomen davor erklärt und im selben Fall steht („Bello, der Hund unserer
   Nachbarn, bellt“). Sie ist ein Einschub. In der Mitte des Satzes steht ein Komma davor und eines dahinter, am Satzende
   nur davor. Ohne die Apposition bleibt der Satz vollständig (Weglassprobe).
+  Titel oder Anrede und Name bilden eine Einheit ohne Komma („Onkel Paul“, „Direktorin Engel“).
 blocks:
   - type: section
     id: einstieg
@@ -13,9 +14,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          Unten liegt ein Satz als Karten. Die Karte mit dem dicken Rahmen ist der **Pfosten**, das gebeugte Verb.
-          Setz die Kommas und den Punkt, wo du sie für richtig hältst. Danach erklärt die Seite, woran du die Stellen
-          erkennst.
+          Unten liegt ein Satz als Karten. Die Karte mit dem dicken Rahmen ist das gebeugte Verb.
+          Setz die Kommas und den Punkt, wo du sie für richtig hältst. Probier es erst aus. Danach erklärt die Seite,
+          woran du die Stellen erkennst.
       - type: vue-component
         id: einstieg-satz
         component: SatzKarten
@@ -49,16 +50,20 @@ blocks:
     blocks:
       - type: text
         text: |
-          Manche Karten erklären die Karte davor: „Der Kühlschrank, **ein begabter Sänger**, tritt auf.“ „ein begabter
-          Sänger“ sagt noch einmal, was der Kühlschrank ist. So eine Karte heißt **Apposition**. Sie hängt wie ein
-          **Einschub** neben ihrem Bezugswort. Du findest sie mit zwei Fragen:
+          Du kennst Attribute: Sie erklären ein Nomen genauer („der **freche** Kater“). Auch eine ganze Nominalgruppe,
+          also ein Nomen mit seinen Begleitern, kann das tun: „Der Kühlschrank, **ein begabter Sänger**, tritt auf.“
+          So ein Attribut heißt **Apposition**. Es steht als **Einschub** hinter dem Wort, das es erklärt (dem
+          Bezugswort). Zusammen bilden beide ein Satzglied. Prüfe zwei Dinge:
 
-          - **Wen erklärt die Karte?** Eine Karte davor, im selben Fall: „Ich sehe den Kühlschrank, **einen** begabten Sänger.“
+          - **Wen oder was erklärt die Karte?** Ein Nomen davor, im selben Fall: „Ich sehe den Kühlschrank, **einen** begabten Sänger.“
           - **Weglassprobe:** Ohne den Einschub bleibt der Satz vollständig: „Der Kühlschrank tritt auf.“
+
+          Nicht jede Erklärung bekommt Kommas: Titel oder Anrede und Name gehören fest zusammen und bilden eine
+          Einheit: „Onkel Paul kommt.“ „Wir fahren mit Lehrer Schmidt.“
       - type: figure
         image: images/einschub-zaun.svg
         alt: "Der Satz „Der Kühlschrank tritt auf“ als drei Karten. Darunter hängt die Karte „ein begabter Sänger“ mit gestricheltem Rand. Vor und hinter ihr steht ein Zaun mit Komma. Die Beschriftung sagt: Einschub, erklärt „Der Kühlschrank“."
-        caption: Der Einschub bekommt vorn und hinten einen Zaun. Lässt du ihn weg, steht noch ein ganzer Satz da.
+        caption: Die orangen Doppelstriche sind die Zäune. Wo ein Zaun steht, schreibst du ein Komma.
         source: eigene Zeichnung
         licence: CC0-1.0
       - type: table
@@ -69,7 +74,7 @@ blocks:
           - ["am Satzende", "Am Tor wartet Bello, der Hund der Nachbarn.", "nur davor; dahinter steht der Punkt"]
       - type: definition
         term: Apposition
-        explanation: Eine Apposition ist eine Nominalgruppe, die ein Nomen davor erklärt und im selben Fall steht.
+        explanation: Eine Apposition ist ein Attribut aus Nomen und Begleitern. Sie erklärt ein Nomen davor und steht im selben Fall.
       - type: definition
         term: Einschub
         explanation: Ein Einschub ist ein Zusatz im Satz. Er wird mit Kommas abgetrennt, der Satz bleibt ohne ihn vollständig.
@@ -78,29 +83,29 @@ blocks:
         blocks:
           - type: text
             text: |
-              „Frau Demir, unsere Lehrerin kommt heute.“ Hier fehlt das zweite Komma. So klingt es, als sprichst du
-              Frau Demir an und sagst ihr, dass eure Lehrerin kommt. Ein Einschub in der Mitte braucht **beide** Zäune.
+              „Frau Demir, unsere Lehrerin kommt heute.“ Hier fehlt das zweite Komma. So liest man es, als würdest du
+              Frau Demir ansprechen und ihr sagen, dass eure Lehrerin kommt. Ein Einschub in der Mitte braucht **beide** Zäune.
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: single-choice
         id: weglassprobe
-        text: "„Am Samstag besucht Mia Herrn Yilmaz, unseren Hausmeister, in der Stadt.“ Welche Karte kannst du weglassen, weil sie nur eine andere erklärt?"
+        text: In welchem Satz stimmen alle Kommas?
         options:
-          - text: Herrn Yilmaz
+          - text: "Am Freitag kommt Paul, mein Onkel zum Essen."
             correct: false
-            info: „Herrn Yilmaz“ ist der Besuchte, ein eigenes Satzglied. Nach ihm fragst du mit „Wen?“.
-          - text: in der Stadt
+            info: „mein Onkel“ steht mitten im Satz. Es fehlt das Komma dahinter.
+          - text: "Am Freitag kommt Onkel, Paul, zum Essen."
             correct: false
-            info: Das sagt, wo Mia ihn besucht. Es erklärt kein Nomen davor.
-          - text: unseren Hausmeister
+            info: „Onkel Paul“ ist Anrede und Name, eine Einheit ohne Komma.
+          - text: "Am Freitag kommt Paul, mein Onkel, zum Essen."
             correct: true
-            info: „unseren Hausmeister“ steht wie „Herrn Yilmaz“ im Akkusativ und erklärt, wer er ist.
-          - text: Am Samstag
+            info: „mein Onkel“ erklärt „Paul“ und steht in der Mitte, also zwei Kommas.
+          - text: "Am Freitag schreibt Jonas Paul, eine Karte."
             correct: false
-            info: Das sagt, wann. Es erklärt keine andere Karte.
-        explanation: Die Apposition erklärt ein Nomen davor und steht im selben Fall. Ohne sie bleibt der Satz vollständig.
+            info: „eine Karte“ erklärt „Paul“ nicht. Wem? Paul. Was? Eine Karte. Kein Komma.
+        explanation: Frag immer, ob die zweite Wortgruppe die erste erklärt. Nur dann steht ein Komma.
       - type: multiple-choice
         id: welche-richtig
         text: Welche Sätze sind richtig geschrieben?
@@ -108,16 +113,19 @@ blocks:
           - text: "Heute zeigt Oma ihren Enkeln den Dom, das Wahrzeichen der Stadt."
             correct: true
             info: Die Apposition steht am Satzende. Davor steht ein Komma, dahinter der Punkt.
-          - text: "Der Kater Moritz, ein dicker Kerl schläft im Flur."
+          - text: "Im Flur schläft der Kater Moritz, ein dicker Kerl den ganzen Tag."
             correct: false
             info: Der Einschub steht in der Mitte. Es fehlt das Komma nach „Kerl“.
-          - text: "Am Tor wartet Bello, der Hund unserer Nachbarn."
+          - text: "Im Garten spielt Mia mit Flocke, ihrem Kaninchen."
             correct: true
             info: Am Satzende steht nur vor dem Einschub ein Komma.
           - text: "Jonas schreibt Frau Demir unserer Lehrerin, eine Karte."
             correct: false
             info: „unserer Lehrerin“ erklärt „Frau Demir“. Davor fehlt das Komma.
-        explanation: Zwei Kommas in der Mitte, eines davor am Satzende.
+          - text: "Heute führt uns Direktorin, Engel, durch die Klinik."
+            correct: false
+            info: Titel und Name sind eine Einheit. Hier steht kein Komma.
+        explanation: Mitten im Satz braucht die Apposition zwei Kommas, am Satzende nur eins davor.
       - type: vue-component
         id: gemischt
         component: SatzKarten
@@ -147,15 +155,15 @@ blocks:
             - { answer: ["", "", "", "", "."], seed: 1 }
       - type: single-choice
         id: zweiter-zaun
-        text: "In welchem Satz fehlt ein Komma?"
+        text: "„Tom dankt Frau Demir, unserer Trainerin, und Herrn Yilmaz.“ Wie vielen Personen dankt Tom?"
         options:
-          - text: "Am Sonntag schreibt Jonas Frau Weber eine lange Karte."
-            correct: false
-            info: Hier stehen zwei Satzglieder nebeneinander (Wem? Frau Weber. Was? Eine Karte). Kein Einschub, kein Komma.
-          - text: "Herr Yilmaz, unser Hausmeister repariert die Heizung."
+          - text: zwei
             correct: true
-            info: „unser Hausmeister“ erklärt „Herr Yilmaz“. Nach „Hausmeister“ fehlt der zweite Zaun.
-          - text: "Tom dankt heute Herrn Yilmaz, unserem Hausmeister."
+            info: „unserer Trainerin“ erklärt „Frau Demir“. Die beiden Kommas zeigen das. Dazu kommt Herr Yilmaz.
+          - text: drei
             correct: false
-            info: Der Einschub steht am Ende. Ein Komma davor genügt.
-        explanation: Lies den Satz ohne den Einschub. Der Einschub braucht in der Mitte zwei Kommas.
+            info: Dann wäre die Trainerin eine weitere Person. Das zweite Komma vor „und“ zeigt aber, dass sie Frau Demir erklärt.
+          - text: eine
+            correct: false
+            info: Mit „und“ kommt Herr Yilmaz als weitere Person dazu.
+        explanation: Ohne das zweite Komma („Tom dankt Frau Demir, unserer Trainerin und Herrn Yilmaz.“) wären es drei Personen in einer Aufzählung.

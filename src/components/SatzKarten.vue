@@ -232,6 +232,16 @@ watch(
   },
 );
 
+// E18: Den Einschub benennt die Karte erst, wenn alles stimmt; vorher verriete die Marke die Lösung.
+const einschubZeigen = computed(
+  () =>
+    props.checked &&
+    !!zt.value &&
+    werte.value.every(
+      (w, i) => w === (zt.value?.luecken[i]?.muss ?? "") || (zt.value?.luecken[i]?.darf ?? []).includes(w),
+    ),
+);
+
 const anzeige = (id: number, pos: number) => {
   const e = task.value.einheiten[id];
   return e ? (pos === 0 ? e.gross : e.text) : "";
@@ -344,9 +354,12 @@ const festeGrenze = (i: number) => i === task.value.pfosten || i + 1 === task.va
             <!-- E18: Die Einschub-Karte zeigt sich erst nach „Prüfen“, sonst verrät sie die Lösung. -->
             <span
               class="sk-karte"
-              :class="{ 'sk-pfosten': k.pfosten && !ohneRahmen, 'sk-einschub': checked && k.rolle === 'einschub' }"
-              ><span v-if="checked && k.rolle === 'einschub'" class="sk-marke">{{ t("sk.einschub") }}: </span>{{ k.text
-              }}<span v-if="k.pfosten && !ohneRahmen" class="sk-sr">, {{ t("sk.pfosten") }}</span></span
+              :class="{
+                'sk-pfosten': k.pfosten && !ohneRahmen,
+                'sk-einschub': einschubZeigen && k.rolle === 'einschub',
+              }"
+              ><span v-if="einschubZeigen && k.rolle === 'einschub'" class="sk-marke">{{ t("sk.einschub") }}: </span
+              >{{ k.text }}<span v-if="k.pfosten && !ohneRahmen" class="sk-sr">, {{ t("sk.pfosten") }}</span></span
             >
             <template v-for="(l, i) in zt.luecken" :key="i">
               <button

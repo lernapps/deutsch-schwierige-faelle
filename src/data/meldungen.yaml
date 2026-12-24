@@ -80,7 +80,7 @@
   }
 - {
     id: sk.hilfe.zeichen,
-    text: "Die Karten sind die Satzglieder. Zwischen ihnen und am Ende liegt je eine Lücke mit einer Nummer. Tippe erst eine Lücke an, dann ein Zeichen. Der Pfeil ➜ und der dicke Rahmen zeigen die gewählte Lücke. Die Zeichen gehen erst, wenn eine Lücke gewählt ist.",
+    text: "Jede Karte ist ein Teil des Satzes. Zwischen ihnen und am Ende liegt je eine Lücke mit einer Nummer. Tippe erst eine Lücke an, dann ein Zeichen. Der Pfeil ➜ und der dicke Rahmen zeigen die gewählte Lücke. Die Zeichen gehen erst, wenn eine Lücke gewählt ist.",
   }
 - { id: sk.liste.zeichen, text: Satz als Karten mit Lücken }
 - { id: sk.luecke, text: "Lücke {nr} von {m}, zwischen „{a}“ und „{b}“, {inhalt}" }
@@ -99,7 +99,7 @@
 - { id: sk.zeichen.name.doppelpunkt, text: Doppelpunkt }
 - { id: sk.zeichen.name.auf, text: Anführungszeichen unten }
 - { id: sk.zeichen.name.zu, text: Anführungszeichen oben }
-- { id: sk.zeichen.ansage, text: "Jetzt gilt: {satz}" }
+- { id: sk.zeichen.ansage, text: "Dein Satz: {satz}" }
 - { id: sk.unanswered.zeichen, text: "Du hast noch nichts gesetzt. Tippe eine Lücke an und wähle ein Zeichen." }
 - { id: sz.vorspann.eine, text: "Eine Lücke stimmt noch nicht." }
 - { id: sz.vorspann.mehr, text: "{n} Lücken stimmen noch nicht. Schau zuerst auf Lücke {nr}." }
@@ -142,7 +142,7 @@
 - { id: sz.sondern.anders, text: "Lücke {nr} (vor „{b}“): Dieses Zeichen passt hier nicht. Denk an den Gegensatz." }
 - {
     id: sz.ende.fehlt,
-    text: "Lücke {nr} (nach „{a}“): Probe: Ist der Satz hier zu Ende? Dann frag: Will er etwas mitteilen, etwas wissen oder etwas verlangen? Schau auf das gebeugte Verb und auf das erste Wort.",
+    text: "Lücke {nr} (nach „{a}“): Hier ist der Satz zu Ende. Er teilt etwas mit. Welches Zeichen gehört dahin?",
   }
 - {
     id: sz.ende.anders,
@@ -335,7 +335,7 @@
 - id: sk.einschub
   text: Einschub
 - id: sz.einschub-vor.fehlt
-  text: "In Lücke {nr} fehlt etwas. Frag: Erklärt „{b}“ die Karte „{a}“ genauer? Kannst du „{b}“ weglassen? Dann gehört vor diese Karte ein Zeichen."
+  text: "In Lücke {nr} fehlt etwas. Frag: Erklärt „{b}“ die Karte „{a}“ genauer? Kannst du „{b}“ weglassen? Dann braucht diese Stelle ein Zeichen, das den Einschub abtrennt."
 - id: sz.einschub-nach.fehlt
   text: "In Lücke {nr} fehlt etwas. Ein Einschub in der Mitte hat zwei Zäune, einen davor und einen dahinter. Lass „{a}“ weg: Bleibt der Satz vollständig?"
 - id: sz.einschub-vor.anders
