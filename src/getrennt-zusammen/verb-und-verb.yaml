@@ -39,11 +39,11 @@ blocks:
           **zurückzufahren**“, „sie ist **zurückgefahren**“. Der erste Teil heißt **Verbzusatz**.
       - type: table
         caption: Wann getrennt, wann zusammen?
-        header: ["Verbindung", "Schreibung", "Beispiel"]
+        header: ["Verbindung", "Schreibung und Beispiel"]
         rows:
-          - ["Verb + Verb", "getrennt", "spazieren gehen, lesen üben"]
-          - ["Verbzusatz + Verb", "zusammen", "zurückfahren, zurückgefahren"]
-          - ["kennen + lernen", "beides", "kennenlernen oder kennen lernen"]
+          - ["Verb + Verb", "getrennt: lesen üben"]
+          - ["Zusatz + Verb", "zusammen: zurückfahren"]
+          - ["kennen + lernen", "beides: kennen lernen, kennenlernen"]
       - type: definition
         term: Verbzusatz
         explanation: Ein Verbzusatz wie „zurück“ oder „ab“ gehört zum Verb. Im Hauptsatz rückt er ans Satzende.
