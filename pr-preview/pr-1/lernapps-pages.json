@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "strand": "deutsch/schreiben",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "einschuebe/apposition/",
+      "title": "Ein Einschub zwischen zwei Kommas",
+      "competencies": [
+        "komma-apposition"
+      ]
+    }
+  ]
+}
