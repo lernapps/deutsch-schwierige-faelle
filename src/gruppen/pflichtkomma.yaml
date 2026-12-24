@@ -87,7 +87,7 @@ blocks:
             info: Die Gruppe hängt am Nomen „Idee“.
           - text: "Jonas hofft seine Schwester zu überraschen."
             correct: false
-            info: Die Gruppe ist erweitert, nach „hofft“ muss ein Komma.
+            info: Die Gruppe ist erweitert, nach „hofft“ muss ein Komma (Regelwerk § 73, E1).
           - text: "Mia kauft Mehl um, einen Kuchen zu backen."
             correct: false
             info: Das Komma steht vor „um“, nicht dahinter.

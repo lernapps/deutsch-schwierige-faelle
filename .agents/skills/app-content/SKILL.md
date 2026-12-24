@@ -88,7 +88,7 @@ Amtliches Regelwerk 2024, https://www.rechtschreibrat.com/media/dummy_files/rfdr
 
 ## Rules learned from mistakes
 
-- § 73 E1 (2024): jede erweiterte Gruppe mit „zu“ bekommt ein Komma. Die alte Regel „sonst freiwillig“ ist falsch,
+- § 73 E1 (2024): jede erweiterte Gruppe mit „zu“ bekommt ein Komma; E2: beim bloßen „zu“ mit Verb ist es frei; E4: im mehrteiligen Prädikat steht keines. Rückmeldungen, bei denen ein Kind die alte Kann-Regel erwartet, nennen den Paragrafen. Die alte Regel „sonst freiwillig“ ist falsch,
   auch wenn ein Auftrag sie noch nennt.
 - Ein Beispielsatz einer Regel darf nicht wörtlich in den Aufgabendaten stehen.
 - Nicht jede Aufgabe eines Blocks hat ein Komma oder Treffer: Gegenbeispiele mischen, Zahl der Treffer wechseln, die

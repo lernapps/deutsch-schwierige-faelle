@@ -60,7 +60,7 @@ blocks:
         text: |
           Warum keines? „scheint zu schlafen“ ist **ein** Prädikat aus zwei Verben. Warum frei? Bei „versuchen“ darfst du alles als ein Prädikat
           lesen (kein Komma) oder die Gruppe abtrennen (Komma). Steht nur „zu“ mit dem Verb da („Er hat keine Lust zu gehen.“), darfst du auch wählen, außer
-          bei „um“, „ohne“ und „statt“.
+          bei „um“, „ohne“ und „statt“ (Regelwerk § 73, E2).
       - type: definition
         term: Mehrteiliges Prädikat
         explanation: Zwei Verben bilden zusammen das Prädikat, wie „scheint zu schlafen“. Dazwischen steht kein Komma.
@@ -89,7 +89,7 @@ blocks:
             info: Nach „scheinen“ steht kein Komma.
           - text: "Ida hofft am Abend zu gewinnen."
             correct: false
-            info: „hoffen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht.
+            info: „hoffen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht (Regelwerk § 73, E1).
         explanation: Frag beim Verb nach. Nur bei wenigen darfst du wählen.
       - type: single-choice
         id: muss-oder-darf
@@ -97,7 +97,7 @@ blocks:
         options:
           - text: "Sie beschloss, morgen früher aufzustehen."
             correct: false
-            info: „beschließen“ ist keine Ausnahme. Die Gruppe ist erweitert.
+            info: „beschließen“ ist keine Ausnahme. Die Gruppe ist erweitert (Regelwerk § 73, E1).
           - text: "Er versprach, sein Zimmer aufzuräumen."
             correct: true
             info: „versprechen“ gehört zu den Verben, bei denen du wählen darfst.

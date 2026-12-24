@@ -470,11 +470,11 @@
 - { id: nw.beide, text: "beides ist richtig" }
 - {
     id: sz.inf-verb.fehlt,
-    text: "In Lücke {nr} fehlt ein Komma. Die Gruppe mit „zu“ hat noch mehr Wörter als „zu“ und das Verb: Sie ist erweitert. Dann kommt ein Komma.",
+    text: "In Lücke {nr} fehlt ein Komma. Die Gruppe mit „zu“ hat noch mehr Wörter als „zu“ und das Verb: Sie ist erweitert. Dann kommt ein Komma, auch wenn du früher „darf“ gelernt hast (Regelwerk § 73, E1).",
   }
 - {
     id: sz.inf-nie.zuviel,
-    text: "In Lücke {nr} steht ein Komma zu viel. „scheinen“, „brauchen“, „pflegen“ und „drohen“ bilden mit dem „zu“-Verb ein Prädikat. Dazwischen steht kein Komma.",
+    text: "In Lücke {nr} steht ein Komma zu viel. „scheinen“, „brauchen“, „pflegen“ und „drohen“ bilden mit dem „zu“-Verb ein Prädikat. Dazwischen steht kein Komma (Regelwerk § 73, E4).",
   }
 - {
     id: sz.erl-kein.zuviel,
