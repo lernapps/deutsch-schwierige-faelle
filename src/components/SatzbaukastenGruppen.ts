@@ -30,6 +30,8 @@ export function gruppenSatz(plan: string, z: Zufall, gruppen: Gruppe[], form: st
   const art = form === "vorn" ? "pz-vorn" : form === "einschub" ? "pz-einschub" : `inf-${form}`;
   const l: Luecke = frei ? { muss: "", darf: [","], art } : { muss: form === "nie" ? "" : ",", art };
   const arten = new Map<number, Luecke>();
+  // Alle anderen Lücken: keine Grenze einer Gruppe.
+  for (let k = 0; k < karten.length - 1; k++) arten.set(k, { muss: "", art: "inf" });
   if (i > 0) arten.set(i - 1, l);
   if (g.nach.length > 0) arten.set(i, { ...l, art: i > 0 ? `${art}-nach` : art });
   return zsatz(plan, karten, arten, !!g.absurd);

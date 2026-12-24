@@ -1,11 +1,12 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wann das Komma Pflicht ist
-description: "Jede erweiterte Gruppe mit „zu“ bekommt ein Komma."
+description: "Eine erweiterte Gruppe mit „zu“ bekommt fast immer ein Komma."
 competencies: [komma-infinitiv-partizip]
 scope: |
-  Jede erweiterte Gruppe mit „zu“, also mit mehr als „zu“ und dem Verb, wird mit Komma abgegrenzt. Sicher erkennst du
-  das an um, ohne, statt, anstatt, außer, als, an einem Nomen oder an einem Verweiswort. Nach scheinen, brauchen,
-  pflegen, drohen steht keines; bei versuchen oder bloßem „zu“ mit Verb ist es frei. Steht die Gruppe am Satzanfang, kommt das Komma dahinter, mitten im Satz davor und dahinter.
+  Eine erweiterte Gruppe mit „zu“, also mit mehr als „zu“ und dem Verb, bekommt ein Komma, außer nach scheinen,
+  brauchen, pflegen, drohen. Sicher erkennst du sie an um, ohne, statt, anstatt, außer, als, an einem Nomen oder an
+  einem Verweiswort. Bei versuchen und ähnlichen Verben oder bloßem „zu“ mit Verb ist das Komma frei. Steht die Gruppe
+  am Satzanfang, kommt es dahinter, mitten im Satz davor und dahinter.
 blocks:
   - type: section
     id: einstieg
@@ -20,7 +21,7 @@ blocks:
         props:
           modus: zeichen
           zeichen: [",", "."]
-          plaene: [inf-uebung]
+          plaene: [inf-einstieg]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -39,18 +40,18 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": ["", "", ",", "."], "seed": 1 }
+            - { "answer": [",", ",", "", "", "."], "seed": 1 }
           rejected:
-            - { "answer": ["", "", "", "."], "seed": 1 }
+            - { "answer": ["", ",", "", "", "."], "seed": 1 }
   - type: section
     id: regel
-    title: Erweiterte Gruppe heißt Komma
+    title: "Erweiterte Gruppe: meistens Komma"
     blocks:
       - type: text
         text: |
           Gehört zum „zu“-Verb noch etwas, etwa „**ein Eis** zu essen“, ist die Gruppe **erweitert**. Dann setzt du ein
           Komma. Drei Zeichen zeigen dir sicher, wo eine Gruppe beginnt und dass sie ein Komma braucht. Auch ohne diese
-          Zeichen steht das Komma: „Paul hofft**,** früh anzukommen.“
+          Zeichen steht das Komma: „Paul hofft**,** früh anzukommen.“ Ausnahmen stehen im Kasten.
       - type: note
         title: Nicht überall ein Komma
         blocks:
@@ -58,9 +59,9 @@ blocks:
             text: |
               Schau vor dem Komma auf das Verb und auf die Gruppe (Regelwerk § 73):
 
-              - Nach **scheinen, brauchen, pflegen, drohen** steht **keines**: „Ida scheint tief zu schlafen.“ (E4)
-              - Nur „zu“ mit dem Verb: **frei**: „Paul hofft(,) zu siegen.“ (E2)
-              - Nach **versuchen** und ähnlichen Verben: **frei**. Mehr dazu auf der nächsten Seite.
+              - Nach **scheinen, brauchen, pflegen, drohen** (im Sinn von „gleich passieren“) steht **keines**: „Ida scheint tief zu schlafen.“ (E4)
+              - Nur „zu“ mit dem Verb, nicht nach um, ohne, statt: **frei**: „Paul hofft(,) zu siegen.“ (E2)
+              - Nach **versuchen, versprechen, wagen, probieren**: **frei**: „Ben wagt(,) vom Turm zu springen.“
       - type: table
         caption: Drei sichere Zeichen für das Komma
         header: ["Zeichen", "Beispiel"]
@@ -68,12 +69,17 @@ blocks:
           - ["Sie beginnt mit um, ohne, statt, anstatt, außer, als", "Ida läuft hinaus, um den Hund zu rufen."]
           - ["Sie hängt an einem Nomen", "Paul hat Lust, ein Eis zu essen."]
           - ["Ein Wort zeigt auf sie", "Nele achtet darauf, die Tür zu schließen."]
+      - type: text
+        text: |
+          Ein Komma braucht auch die erweiterte Gruppe, die nur am Verb hängt: „Paul hofft, das Turnier zu gewinnen.“
+          Steht nur „zu“ mit dem Verb da, darfst du wählen: „Paul hofft(,) zu gewinnen.“
       - type: definition
         term: Verweiswort
         explanation: Ein Verweiswort wie „daran“, „darauf“, „es“ oder „dazu“ kündigt an, was gleich kommt.
       - type: text
         text: |
-          Steht die Gruppe am **Anfang**, kommt das Komma dahinter: „Um genug zu schlafen, geht Paul früh ins Bett.“
+          Steht die Gruppe am **Anfang**, kommt das Komma dahinter: „Um genug zu schlafen, geht Paul früh ins Bett.“ Steht sie
+          **mitten im Satz**, kommen zwei: „Die Lust, ein Eis zu essen, ist groß.“
       - type: example
         title: Der typische Fehler
         blocks:
@@ -81,13 +87,19 @@ blocks:
             text: |
               „Ida hat die Idee einen Drachen zu basteln.“ Hier fehlt das Komma vor „einen Drachen“. Die Gruppe hängt an
               dem Nomen „Idee“ und sagt, welche Idee es ist.
+      - type: example
+        title: Noch ein typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Ida scheint, tief zu schlafen.“ Nach „scheinen“ steht kein Komma: „Ida scheint tief zu schlafen.“
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: multiple-choice
         id: welcher-grund
-        text: "In welchen Sätzen steht das Komma richtig?"
+        text: "Welche Sätze sind richtig geschrieben?"
         options:
           - text: "Opa schläft ein, ohne die Brille abzusetzen."
             correct: true
@@ -101,7 +113,16 @@ blocks:
           - text: "Mia kauft Mehl um, einen Kuchen zu backen."
             correct: false
             info: Das Komma steht vor „um“, nicht dahinter.
-        explanation: Das Komma steht vor der ganzen Gruppe.
+          - text: "Der Hund scheint tief zu schlafen."
+            correct: true
+            info: Nach „scheinen“ steht kein Komma (Regelwerk § 73, E4).
+          - text: "Opa pflegt, früh aufzustehen."
+            correct: false
+            info: Nach „pflegen“ steht kein Komma (Regelwerk § 73, E4).
+          - text: "Lea probiert einen Handstand zu machen."
+            correct: true
+            info: Nach „probieren“ darf das Komma fehlen.
+        explanation: Erst auf das Verb schauen, dann auf die Gruppe. Ein Komma steht vor der ganzen Gruppe.
       - type: single-choice
         id: grund-nennen
         text: "„Er freut sich darauf, endlich Ferien zu haben.“ Warum muss hier ein Komma stehen?"
@@ -141,6 +162,6 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": ["", "", ",", "."], "seed": 1 }
+            - { "answer": ["", "", ",", ",", "", "", "."], "seed": 1 }
           rejected:
-            - { "answer": ["", "", "", "."], "seed": 1 }
+            - { "answer": ["", "", "", ",", "", "", "."], "seed": 1 }

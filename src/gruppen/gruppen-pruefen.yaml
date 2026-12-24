@@ -124,9 +124,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": [{ "wort": 27, "text": "können." }], "seed": 1 }
+            - { "answer": [{ "wort": 28, "text": "können." }], "seed": 1 }
           rejected:
-            - { "answer": [{ "wort": 27, "text": "können" }], "seed": 1 }
+            - { "answer": [{ "wort": 28, "text": "können" }], "seed": 1 }
       - type: open-task
         id: eigene-gruppen
         task: |

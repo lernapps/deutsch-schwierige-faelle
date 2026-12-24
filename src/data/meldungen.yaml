@@ -470,13 +470,25 @@
 - { id: nw.beide, text: "beides ist richtig" }
 - {
     id: sz.inf-verb.fehlt,
-    text: "In Lücke {nr} fehlt ein Komma. Die Gruppe mit „zu“ hat noch mehr Wörter als „zu“ und das Verb: Sie ist erweitert. Dann kommt ein Komma, auch wenn du früher „darf“ gelernt hast (Regelwerk § 73, E1).",
+    text: "In Lücke {nr} fehlt ein Komma. Die Gruppe mit „zu“ hat noch mehr Wörter als „zu“ und das Verb: Sie ist erweitert. Dann kommt ein Komma, außer nach „scheinen“, „brauchen“, „pflegen“, „drohen“, auch wenn du früher „darf“ gelernt hast (Regelwerk § 73, E1).",
   }
 - {
     id: sz.inf-nie.zuviel,
-    text: "In Lücke {nr} steht ein Komma zu viel. „scheinen“, „brauchen“, „pflegen“ und „drohen“ bilden mit dem „zu“-Verb ein Prädikat. Dazwischen steht kein Komma (Regelwerk § 73, E4).",
+    text: "In Lücke {nr} steht ein Zeichen zu viel. „scheinen“, „brauchen“, „pflegen“ und „drohen“ (gleich passieren) bilden mit dem „zu“-Verb ein Prädikat. Dazwischen steht nichts (Regelwerk § 73, E4).",
   }
 - {
     id: sz.erl-kein.zuviel,
     text: "In Lücke {nr} steht ein Komma zu viel. Das Signalwort steht hier mitten im Satz. Lies den Satz ohne den Teil: Fehlt etwas, ist es keine nachgestellte Erläuterung.",
+  }
+- {
+    id: sz.inf-frei.zuviel,
+    text: "In Lücke {nr} beginnt die Gruppe mit „zu“. Ein Komma darf stehen, ein anderes Zeichen nicht (Regelwerk § 73).",
+  }
+- {
+    id: sz.inf-bloss.zuviel,
+    text: "In Lücke {nr} beginnt die Gruppe mit „zu“. Ein Komma darf stehen, ein anderes Zeichen nicht (Regelwerk § 73, E2).",
+  }
+- {
+    id: sz.inf.fehlt,
+    text: "In Lücke {nr} fehlt ein Komma. Die Gruppe mit „zu“ ist erweitert: Sie braucht Kommas, mitten im Satz davor und dahinter (Regelwerk § 73, E1).",
   }
