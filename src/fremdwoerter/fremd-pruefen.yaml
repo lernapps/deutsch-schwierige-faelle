@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Einen Text prüfen
+description: "Du findest falsch geschriebene Fremdwörter."
+competencies: [fremdwoerter-schreiben]
+scope: |
+  Fehlertext mit Fremdwörtern. Erlaubte Varianten sind keine Fehler.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: single-choice
+        id: ein-fehler
+        text: In welchem Satz steckt ein Fehler?
+        options:
+          - text: "Der Delphin springt."
+            correct: false
+            info: „Delphin“ ist erlaubt.
+          - text: "Die Apoteke ist offen."
+            correct: true
+            info: „Apotheke“ hat th.
+          - text: "Das Saxofon klingt laut."
+            correct: false
+            info: „Saxofon“ ist erlaubt.
+        explanation: Suche fremde Bausteine und vergleiche mit einem sicheren Wort.
+  - type: section
+    id: regel
+    title: So prüfst du
+    blocks:
+      - type: text
+        text: |
+          Such in jedem Satz das fremde Wort. Sprich es langsam und frag: Welche Bausteine hat es? Gibt es eine zweite
+          erlaubte Schreibung?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: fehlertext-fremd
+        component: Fehlertext
+        props:
+          quelle: schreibung
+          kapitel: 5
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: [{ "wort": 1, "text": "Typ" }], seed: 1 }
+          rejected:
+            - { answer: [{ "wort": 1, "text": "Tüp" }], seed: 1 }
+      - type: vue-component
+        id: pruefen-wahl
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 5
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["Symbol", "Megafon", "Saxofon"], seed: 1 }
+          rejected:
+            - { answer: ["Simbol", "Megafon", "Saxofon"], seed: 1 }
+      - type: open-task
+        id: eigene-fremdwoerter
+        task: Schreib drei Sätze über deine Schule oder dein Hobby mit je einem Fremdwort, das einen fremden Baustein hat.
+        points:
+          - {
+              text: "Jeder Satz enthält ein Fremdwort mit ph, th, rh, y oder einer fremden Endung.",
+              source: /fremdwoerter/bausteine/#regel,
+            }
+          - {
+              text: "Du hast im Wörterbuch nachgeschlagen, wenn du unsicher warst.",
+              source: /fremdwoerter/nachschlagen/#regel,
+            }
+        solution: |
+          Zum Beispiel: „In Physik bauen wir eine Pyramide. Nach der Schule übe ich Saxofon. Am Sonntag gehen wir ins
+          Theater.“

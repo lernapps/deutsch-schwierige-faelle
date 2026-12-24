@@ -183,3 +183,125 @@
     warum: "Zwei Verben schreibt man getrennt.",
     absurd: true,
   }
+- {
+    id: f1,
+    kapitel: 5,
+    satz: "Mia findet im Unterricht das Fach {Physik|Fysik|Phisik} spannend.",
+    warum: "In „Physik“ stehen die fremden Bausteine ph und y, wie in „Philosophie“ und „System“.",
+  }
+- {
+    id: f2,
+    kapitel: 5,
+    satz: "Am Abend gehen wir zusammen ins {Theater|Teater|Theather}.",
+    warum: "„Theater“ hat den fremden Baustein th, wie „Thermometer“.",
+  }
+- {
+    id: f3,
+    kapitel: 5,
+    satz: "Die Band übt einen schwierigen {Rhythmus|Rytmus|Rhytmus}.",
+    warum: "„Rhythmus“ hat rh und th.",
+  }
+- {
+    id: f4,
+    kapitel: 5,
+    satz: "Welcher {Typ|Tüp|Tip} von Fahrrad passt zu dir?",
+    warum: "In „Typ“ klingt y wie ü, wie in „System“.",
+  }
+- {
+    id: f5,
+    kapitel: 5,
+    satz: "Ben misst die Wärme mit dem {Thermometer|Termometer|Thermomether}.",
+    warum: "„Thermometer“ beginnt mit th, wie „Theater“.",
+  }
+- {
+    id: f6,
+    kapitel: 5,
+    satz: "Lea holt sich ein Buch aus der {Bibliothek|Bibliotek|Biblothek}.",
+    warum: "„Bibliothek“ hat den Baustein th, wie „Apotheke“.",
+  }
+- {
+    id: f7,
+    kapitel: 5,
+    satz: "Papa holt die Tabletten aus der {Apotheke|Apoteke|Appotheke}.",
+    warum: "„Apotheke“ hat den Baustein th.",
+  }
+- {
+    id: f8,
+    kapitel: 5,
+    satz: "Im Museum steht das Modell einer {Pyramide|Piramide|Pyramiede}.",
+    warum: "„Pyramide“ hat y, wie „System“.",
+  }
+- {
+    id: f9,
+    kapitel: 5,
+    satz: "Die große Schwester geht jetzt aufs {Gymnasium|Gimnasium|Gymnasiom}.",
+    warum: "„Gymnasium“ hat y, wie „Physik“.",
+  }
+- {
+    id: f10,
+    kapitel: 5,
+    satz: "Die Waage ist das {Symbol|Simbol|Symboll} für Gerechtigkeit.",
+    warum: "„Symbol“ hat y und nur ein l.",
+  }
+- {
+    id: f11,
+    kapitel: 5,
+    satz: "Die Erde ist von der {Atmosphäre|Atmosfäre|Athmosphäre} umgeben.",
+    warum: "„Atmosphäre“ hat ph wie „Alphabet“, aber kein th.",
+  }
+- {
+    id: f12,
+    kapitel: 5,
+    satz: "Der Lehrer erklärt die {Funktion|Funkzion|Funktsion} des Herzens.",
+    warum: "Die Endung -tion spricht man „zion“, man schreibt aber t.",
+  }
+- {
+    id: f13,
+    kapitel: 5,
+    satz: "Die Ärztin lernt an der {Universität|Universitet|Universitäd}.",
+    warum: "Die Endung heißt -tät, wie in „Qualität“.",
+  }
+- {
+    id: f14,
+    kapitel: 5,
+    satz: "Wir wollen morgen ein neues Rezept {probieren|probiren|probiehren}.",
+    warum: "Die fremde Endung heißt -ieren, wie in „marschieren“.",
+  }
+- {
+    id: f15,
+    kapitel: 5,
+    satz: "Die Uhr braucht eine neue {Batterie|Baterie|Batterrie}.",
+    warum: "„Batterie“ hat tt und die Endung -ie.",
+  }
+- {
+    id: f16,
+    kapitel: 5,
+    satz: "Im Aquarium schwimmt ein {Delfin/Delphin|Delvin|Dellfin}.",
+    warum: "Beide Schreibungen „Delfin“ und „Delphin“ sind richtig.",
+  }
+- {
+    id: f17,
+    kapitel: 5,
+    satz: "Jonas zeichnet eine bunte {Grafik/Graphik|Grafick|Grafig} am Computer.",
+    warum: "„Grafik“ und „Graphik“ sind beide richtig.",
+  }
+- {
+    id: f18,
+    kapitel: 5,
+    satz: "Oma liest gern {Fantasiegeschichten/Phantasiegeschichten|Fantasigeschichten|Phantasigeschichten}.",
+    warum: "„Fantasie“ und „Phantasie“ sind beide richtig, auch in Zusammensetzungen.",
+  }
+- {
+    id: f19,
+    kapitel: 5,
+    satz: "Der Pinguin ruft ins {Megafon/Megaphon|Megafohn|Megaphone}.",
+    warum: "„Megafon“ und „Megaphon“ sind beide richtig.",
+    absurd: true,
+  }
+- {
+    id: f20,
+    kapitel: 5,
+    satz: "Der Kaktus spielt heimlich {Saxofon/Saxophon|Saxofohn|Sachsofon}.",
+    warum: "„Saxofon“ und „Saxophon“ sind beide richtig.",
+    absurd: true,
+  }

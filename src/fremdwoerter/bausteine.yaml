@@ -1,0 +1,97 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fremde Bausteine
+description: "ph, th, rh, y und fremde Endungen behalten ihre Schreibung."
+competencies: [fremdwoerter-schreiben]
+scope: |
+  Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -ieren behalten ihre Schreibung.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Wie schreibt man das fremde Wort? Wähle zu jedem Satz die Schreibung.
+      - type: vue-component
+        id: einstieg-fremd
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 5
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["Symbol", "Megafon", "Saxofon"], seed: 1 }
+          rejected:
+            - { answer: ["Simbol", "Megafon", "Saxofon"], seed: 1 }
+  - type: section
+    id: regel
+    title: Die Bausteine
+    blocks:
+      - type: text
+        text: |
+          Fremdwörter sind aus **Bausteinen** gebaut. Ein Baustein schreibt sich in vielen Wörtern gleich. Kennst du ihn
+          aus einem Wort, hilft er dir bei dem nächsten: „ph“ steht in „**Ph**ysik“ und in „**Ph**ilosophie“.
+      - type: table
+        caption: Fremde Bausteine mit Beispielen
+        header: ["Baustein", "Du sprichst", "Beispiele"]
+        rows:
+          - ["ph", "f", "Physik, Alphabet, Atmosphäre"]
+          - ["th", "t", "Theater, Thermometer, Apotheke"]
+          - ["rh", "r", "Rhythmus, Rhabarber"]
+          - ["y", "ü oder i", "Typ, Pyramide, System"]
+          - ["-tion", "zion", "Funktion, Nation"]
+          - ["-ieren", "iern", "marschieren, probieren"]
+      - type: definition
+        term: Baustein
+        explanation: Ein Baustein ist ein Teil eines Wortes, der in vielen Wörtern gleich geschrieben wird.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Rytmus“ lässt das h weg, weil man es nicht hört. Richtig ist „**Rh**y**th**mus“ mit zwei h.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: bausteine-wahl
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 5
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { answer: ["Symbol", "Megafon", "Saxofon"], seed: 1 }
+          rejected:
+            - { answer: ["Simbol", "Megafon", "Saxofon"], seed: 1 }
+      - type: matching
+        id: baustein-partner
+        text: Finde zu jedem Wort einen Partner mit demselben fremden Baustein.
+        pairs:
+          - { left: Physik, right: Alphabet }
+          - { left: Theater, right: Apotheke }
+          - { left: Rhythmus, right: Rhabarber }
+          - { left: Funktion, right: Nation }
+        explanation: ph, th, rh und -tion behalten in jedem Wort ihre Schreibung.
+      - type: multiple-choice
+        id: welche-ph
+        text: Welche Wörter sind richtig geschrieben?
+        options:
+          - text: Thermometer
+            correct: true
+            info: Richtig, mit th am Anfang.
+          - text: Pyramiede
+            correct: false
+            info: „Pyramide“ hat kein ie.
+          - text: Katastrophe
+            correct: true
+            info: Richtig, mit ph.
+          - text: Bibliotek
+            correct: false
+            info: „Bibliothek“ hat th.
+        explanation: Prüf jeden Baustein an einem Wort, das du sicher kennst.

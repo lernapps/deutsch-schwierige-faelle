@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Das brauchst du hier: nachschlagen"
+description: "Kurz wiederholt: ein Wort im Wörterbuch finden."
+recap: deutsch/im-woerterbuch-nachschlagen
+scope: |
+  Im Wörterbuch stehen die Wörter nach dem Alphabet, in der Grundform.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann die Schreibung eines Wortes im Wörterbuch und mit einer digitalen Rechtschreibhilfe nachschlagen.
+
+      Im Wörterbuch stehen die Wörter **nach dem Alphabet** und in der **Grundform**: „Häuser“ findest du unter „Haus“.
+      Entscheidet der erste Buchstabe nicht, zählt der zweite, dann der dritte.
+  - type: ordering
+    id: ordnen
+    text: Bring die Wörter in die Reihenfolge des Wörterbuchs.
+    items: [Symbol, System, Theater, Thermometer, Typ]
+    explanation: Bei gleichem Anfang entscheidet der nächste Buchstabe. „Sym“ steht vor „Sys“, „The-a“ vor „The-r“.

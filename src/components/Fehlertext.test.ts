@@ -93,7 +93,7 @@ test.each([
   expect(about.mistakes.length).toBe(3);
 });
 
-test.each([3, 4])("Quelle schreibung, Kapitel %i: Groß/klein zählt, richtige Stellen erklärt", (kapitel) => {
+test.each([3, 4, 5])("Quelle schreibung, Kapitel %i: Groß/klein zählt, richtige Stellen erklärt", (kapitel) => {
   const d = { ...basis, quelle: "schreibung", kapitel, schreibfaelle: parse(schreibfaelle) } as unknown as Props;
   for (let seed = 1; seed <= 200; seed++) {
     const task = generate(seed, d);

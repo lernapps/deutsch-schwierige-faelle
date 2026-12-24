@@ -31,7 +31,7 @@ test("antippen: Lösung richtig, Vergessen und Falle falsch, Meldungen fertig", 
   }
 });
 
-test.each([4])("wahl, Kapitel %i: eine Schreibung je Satz, gleich viele Angebote", (kapitel) => {
+test.each([4, 5])("wahl, Kapitel %i: eine Schreibung je Satz, gleich viele Angebote", (kapitel) => {
   const d: Props = { ...basis, modus: "wahl", kapitel };
   const anzahl = new Set<number>();
   for (let seed = 1; seed <= 200; seed++) {
