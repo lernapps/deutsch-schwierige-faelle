@@ -45,6 +45,7 @@ export interface Nachbarn {
   a: string;
   b: string;
   nach: string[];
+  absurd?: boolean;
 }
 
 export interface EinschubVorrat {
@@ -119,10 +120,13 @@ export function erlaeuterung(plan: string, z: Zufall, v: EinschubVorrat): ZSatz 
 
 /** Kein Komma zwischen den beiden Nominalgruppen. */
 export function ohneKomma(plan: string, z: Zufall, v: EinschubVorrat, art: string): ZSatz {
-  const n = z.wahl((v.nachbarn ?? []).filter((x) => x.art === art));
+  const n = waehle(
+    z,
+    (v.nachbarn ?? []).filter((x) => x.art === art),
+  );
   const karten = [...roh(n.vor), { text: n.a, rolle: "rest" }, { text: n.b, rolle: "rest" }, ...roh(n.nach)];
   const arten = new Map<number, Luecke>([[n.vor.length, { muss: "", art: `${art}-mitte` }]]);
-  return zsatz(plan, karten, arten, false);
+  return zsatz(plan, karten, arten, !!n.absurd);
 }
 
 /** `formen` des Bauplans: apposition, erlaeuterung, eng, zwei. */

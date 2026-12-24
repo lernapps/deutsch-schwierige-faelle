@@ -46,9 +46,12 @@ erklärt, dazu ein `definition`-Block.
   `apposition.yaml`, `gemischt`. Sätze aus `rahmen.yaml`, `bezuege.yaml`, `erlaeuterungen.yaml`, `nachbarn.yaml`,
   gebaut in `src/components/SatzbaukastenEinschub.ts` (Fälle stehen ausgeschrieben, der Generator beugt nichts).
   Meldungen in `meldungen.yaml`.
-- Feste Frage (`single-choice`, `multiple-choice`): verlangt Vergleichen oder Deuten, z. B. `zweiter-zaun` (wie viele
-  Personen?). Gleich viele Optionen, Ablenker aus demselben Satz, richtige Position wechselt, `info` sagt warum.
+- Feste Frage (`single-choice`, `multiple-choice`): verlangt Vergleichen oder Deuten, z. B. `zweiter-zaun` (in welchem Satz
+  zwei Personen?). Gleich viele Optionen, Ablenker aus demselben Satz, richtige Position wechselt, `info` sagt warum.
 - Geplant: `Schreibweise` (antippen, wahl), `Fehlertext`, `Checkliste`, `open-task`.
+
+Beispiele, die eine Regel erklären (Einleitung, Regel, Bild, feste Fragen), sind alltäglich. Absurde Sätze gibt es
+nur ab und zu in generierten Übungen (`absurd: true` in den Daten, `ABSURD` in `SatzbaukastenEinschub.ts`).
 
 ## Figures
 

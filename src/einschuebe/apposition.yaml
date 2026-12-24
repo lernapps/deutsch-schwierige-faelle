@@ -51,18 +51,18 @@ blocks:
       - type: text
         text: |
           Du kennst Attribute: Sie erklären ein Nomen genauer („der **freche** Kater“). Auch eine ganze Nominalgruppe,
-          also ein Nomen mit seinen Begleitern, kann das tun: „Der Kühlschrank, **ein begabter Sänger**, tritt auf.“
+          also ein Nomen mit seinen Begleitern, kann das tun: „Bello, **der Hund von nebenan**, bellt laut.“
           So ein Attribut heißt **Apposition**. Es steht als **Einschub** hinter dem Wort, das es erklärt (dem
           Bezugswort). Zusammen bilden beide ein Satzglied. Prüfe zwei Dinge:
 
-          - **Wen oder was erklärt die Karte?** Ein Nomen davor, im selben Fall: „Ich sehe den Kühlschrank, **einen** begabten Sänger.“
-          - **Weglassprobe:** Ohne den Einschub bleibt der Satz vollständig: „Der Kühlschrank tritt auf.“
+          - **Wen oder was erklärt die Karte?** Ein Nomen davor, im selben Fall: „Ich sehe Bello, **den** Hund von nebenan.“
+          - **Weglassprobe:** Ohne den Einschub bleibt der Satz vollständig: „Bello bellt laut.“
 
           Nicht jede Erklärung bekommt Kommas: Titel oder Anrede und Name gehören fest zusammen und bilden eine
           Einheit: „Onkel Paul kommt.“ „Wir fahren mit Lehrer Schmidt.“
       - type: figure
         image: images/einschub-zaun.svg
-        alt: "Der Satz „Der Kühlschrank tritt auf“ als drei Karten. Darunter hängt die Karte „ein begabter Sänger“ mit gestricheltem Rand. Vor und hinter ihr steht ein Zaun mit Komma. Die Beschriftung sagt: Einschub, erklärt „Der Kühlschrank“."
+        alt: "Der Satz „Bello bellt laut“ als drei Karten. Darunter hängt die Karte „der Hund von nebenan“ mit gestricheltem Rand. Vor und hinter ihr steht ein Zaun mit Komma. Die Beschriftung sagt: Einschub, erklärt „Bello“."
         caption: Die orangen Doppelstriche sind die Zäune. Wo ein Zaun steht, schreibst du ein Komma.
         source: eigene Zeichnung
         licence: CC0-1.0
@@ -155,15 +155,15 @@ blocks:
             - { answer: ["", "", "", "", "."], seed: 1 }
       - type: single-choice
         id: zweiter-zaun
-        text: "„Tom dankt Frau Demir, unserer Trainerin, und Herrn Yilmaz.“ Wie vielen Personen dankt Tom?"
+        text: In welchem Satz dankt Tom zwei Personen?
         options:
-          - text: zwei
+          - text: "Tom dankt Frau Demir, unserer Trainerin."
+            correct: false
+            info: Das Komma macht „unserer Trainerin“ zur Apposition. Frau Demir ist die Trainerin, also eine Person.
+          - text: "Tom dankt Frau Demir und unserer Trainerin."
             correct: true
-            info: „unserer Trainerin“ erklärt „Frau Demir“. Die beiden Kommas zeigen das. Dazu kommt Herr Yilmaz.
-          - text: drei
+            info: Mit „und“ stehen zwei Personen nebeneinander, Frau Demir und die Trainerin.
+          - text: "Tom dankt unserer Trainerin, Frau Demir."
             correct: false
-            info: Dann wäre die Trainerin eine weitere Person. Das zweite Komma vor „und“ zeigt aber, dass sie Frau Demir erklärt.
-          - text: eine
-            correct: false
-            info: Mit „und“ kommt Herr Yilmaz als weitere Person dazu.
-        explanation: Ohne das zweite Komma („Tom dankt Frau Demir, unserer Trainerin und Herrn Yilmaz.“) wären es drei Personen in einer Aufzählung.
+            info: Hier erklärt der Name die Trainerin. Auch so ist es eine Person.
+        explanation: Ein Komma kann den Sinn ändern. Die Apposition nennt dieselbe Person noch einmal, „und“ fügt eine weitere hinzu.

@@ -204,8 +204,9 @@ Einstieg je Seite eine Aufgabe vor der Regel; Kapitelende mit Rückblick. Keine 
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Ja, der Rest folgt diesem Muster, nach zwei Korrekturen: die Frage zu den gedankten Personen eindeutig machen; in Einleitung und Regel alltägliche Beispiele, Absurdes nur ab und zu in generierten Übungen.
 - [ ] Kap. 1: Wiederholung, Erläuterung, enge Apposition/Fehlertext/Checkliste, offene Aufgabe.
 - [ ] Kap. 2: Infinitiv- und Partizipgruppen mit Pflicht- und Kann-Komma, offene Aufgabe.
 - [ ] Kap. 3: Schreibweise antippen, Signalwörter, Fallen, Fehlertext mit Groß/klein, offene Aufgabe.

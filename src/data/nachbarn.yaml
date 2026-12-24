@@ -11,6 +11,7 @@
 - {
     id: geschenk,
     art: zwei,
+    absurd: true,
     vor: ["Der Pinguin", "*schenkt"],
     a: "dem Kaktus",
     b: "einen Wollschal",

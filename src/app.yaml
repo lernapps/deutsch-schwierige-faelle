@@ -7,8 +7,8 @@ intro: |
   raten. Schau dir den **Bau** an: Die Teile eines Satzes liegen als **Karten** nebeneinander, und jede schwierige Stelle
   ist eine Frage an eine Karte.
 
-  Die Sätze baut die App immer neu. Manche sind ein bisschen verrückt: „Der Kühlschrank, ein begabter Sänger, tritt
-  heute im Zoo auf.“ Das ist Absicht. Komma und Schreibung hängen am Bau eines Satzes, nicht an seinem Sinn.
+  Die Sätze baut die App immer neu. Ab und zu ist einer ein bisschen verrückt.
+  Das ist Absicht: Komma und Schreibung hängen am Bau eines Satzes, nicht an seinem Sinn.
 languages: [de]
 chapters: [einschuebe]
 scope:

@@ -131,7 +131,7 @@ const props = defineProps<{
     absurd?: boolean;
   }[];
   erlaeuterungen?: { id: string; vor: string[]; zusatz: string[]; nach: string[]; absurd?: boolean }[];
-  nachbarn?: { id: string; art: string; vor: string[]; a: string; b: string; nach: string[] }[];
+  nachbarn?: { id: string; art: string; vor: string[]; a: string; b: string; nach: string[]; absurd?: boolean }[];
   /** Die Texte der App für Kinder (src/data/meldungen.yaml). */
   texte: { id: string; text: string }[];
   /** Die Aufgabennummer, die der Explainer gibt. */

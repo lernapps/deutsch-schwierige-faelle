@@ -7,11 +7,11 @@
     <rect x="96" y="100" width="168" height="40" rx="6" stroke-dasharray="6 4"/>
   </g>
   <g fill="#1f2933" text-anchor="middle">
-    <text x="74" y="45">Der Kühlschrank</text>
-    <text x="259" y="45">tritt</text>
-    <text x="326" y="45">auf</text>
-    <text x="180" y="125">ein begabter Sänger</text>
-    <text x="180" y="164" font-size="13">Einschub: erklärt „Der Kühlschrank“</text>
+    <text x="74" y="45">Bello</text>
+    <text x="259" y="45">bellt</text>
+    <text x="326" y="45">laut</text>
+    <text x="180" y="125">der Hund von nebenan</text>
+    <text x="180" y="164" font-size="13">Einschub: erklärt „Bello“</text>
   </g>
   <g stroke="#b4540a" stroke-width="4" fill="none">
     <path d="M150 14 V66"/><path d="M160 14 V66"/>
