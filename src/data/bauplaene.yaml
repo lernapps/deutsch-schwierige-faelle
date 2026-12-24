@@ -784,12 +784,16 @@
   zeitform: praesens
   glieder: []
   extra: { zeichen: { art: einschub, formen: [apposition, erlaeuterung, eng, zwei] } }
-- id: inf-pflicht
+- id: inf-uebung
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
   glieder: []
-  extra: { zeichen: { art: einschub, formen: [um, nomen, verweis, verb] } }
+  extra:
+    {
+      zeichen:
+        { art: einschub, formen: [um, um, um, nomen, nomen, verweis, verweis, verb, verb, nie, nie, nie, frei, bloss] },
+    }
 - id: inf-misch
   satzart: aussage
   verbstellung: zweit

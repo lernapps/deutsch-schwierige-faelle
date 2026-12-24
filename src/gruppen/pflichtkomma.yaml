@@ -4,8 +4,8 @@ description: "Jede erweiterte Gruppe mit „zu“ bekommt ein Komma."
 competencies: [komma-infinitiv-partizip]
 scope: |
   Jede erweiterte Gruppe mit „zu“, also mit mehr als „zu“ und dem Verb, wird mit Komma abgegrenzt. Sicher erkennst du
-  das an um, ohne, statt, anstatt, außer, als, an einem Nomen oder an einem Verweiswort. Ausnahmen folgen auf der
-  nächsten Seite. Steht die Gruppe am Satzanfang, kommt das Komma dahinter, mitten im Satz davor und dahinter.
+  das an um, ohne, statt, anstatt, außer, als, an einem Nomen oder an einem Verweiswort. Nach scheinen, brauchen,
+  pflegen, drohen steht keines; bei versuchen oder bloßem „zu“ mit Verb ist es frei. Steht die Gruppe am Satzanfang, kommt das Komma dahinter, mitten im Satz davor und dahinter.
 blocks:
   - type: section
     id: einstieg
@@ -20,7 +20,7 @@ blocks:
         props:
           modus: zeichen
           zeichen: [",", "."]
-          plaene: [inf-pflicht]
+          plaene: [inf-uebung]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -51,6 +51,16 @@ blocks:
           Gehört zum „zu“-Verb noch etwas, etwa „**ein Eis** zu essen“, ist die Gruppe **erweitert**. Dann setzt du ein
           Komma. Drei Zeichen zeigen dir sicher, wo eine Gruppe beginnt und dass sie ein Komma braucht. Auch ohne diese
           Zeichen steht das Komma: „Paul hofft**,** früh anzukommen.“
+      - type: note
+        title: Nicht überall ein Komma
+        blocks:
+          - type: text
+            text: |
+              Schau vor dem Komma auf das Verb und auf die Gruppe (Regelwerk § 73):
+
+              - Nach **scheinen, brauchen, pflegen, drohen** steht **keines**: „Ida scheint tief zu schlafen.“ (E4)
+              - Nur „zu“ mit dem Verb: **frei**: „Paul hofft(,) zu siegen.“ (E2)
+              - Nach **versuchen** und ähnlichen Verben: **frei**. Mehr dazu auf der nächsten Seite.
       - type: table
         caption: Drei sichere Zeichen für das Komma
         header: ["Zeichen", "Beispiel"]
@@ -112,7 +122,7 @@ blocks:
         props:
           modus: zeichen
           zeichen: [",", "."]
-          plaene: [inf-pflicht]
+          plaene: [inf-uebung]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }

@@ -60,7 +60,7 @@ erklärt, dazu ein `definition`-Block.
 - `Checkliste` und `ChecklisteAnzeige` (nur Kommakapitel 1 und 2): je Kapitel eine Frage mehr (`bisKapitel`).
 - Kapitelende: `open-task` mit Punkten (jeder mit `source` auf eine Regel der App) und Musterlösung.
 - Gruppen: `gruppen.yaml` und `SatzbaukastenGruppen.ts` (Formen `um`, `nomen`, `verweis`, `verb` = Pflicht,
-  `frei` nur versuchen/versprechen/wagen/probieren, `nie` = scheinen/brauchen/pflegen/drohen, `vorn`, `einschub`).
+  `frei` nur versuchen/versprechen/wagen/probieren, `bloss` = nur „zu“ mit Verb, `nie` = scheinen/brauchen/pflegen/drohen; Plan `inf-uebung` mischt auf der Pflichtseite etwa ein Drittel ohne Pflichtkomma, `vorn`, `einschub`).
 - Nachgestellte Erläuterung: `kein: true` in `erlaeuterungen.yaml` ist ein Gegenbeispiel (Plan `erl-misch`).
 
 Beispiele, die eine Regel erklären (Einleitung, Regel, Bild, feste Fragen), sind alltäglich. Absurde Sätze gibt es

@@ -1,4 +1,4 @@
-# Infinitiv- und Partizipgruppen (E18, § 72 E3, § 73). form: um | nomen | verweis | verb | frei | nie (mit „zu“), vorn |
+# Infinitiv- und Partizipgruppen (E18, § 72 E3, § 73). form: um | nomen | verweis | verb | frei | bloss | nie (mit „zu“), vorn |
 # einschub (Partizip). Karten mit „*“ sind das gebeugte Verb. um/nomen/verweis/verb/einschub: Komma Pflicht; frei (nur
 # versuchen, versprechen, wagen, probieren) und vorn: freiwillig; nie (scheinen, brauchen, pflegen, drohen): keines. „einschub“ nur dort, wo die Gruppe klar ein Zusatz ist.
 - { id: um-tuba, form: um, vor: ["Der Junge", "*übt", "jeden Tag"], gruppe: "um Tuba zu spielen", nach: [] }
@@ -134,3 +134,11 @@
 - { id: um-oma, form: um, vor: ["Emma", "*ruft", "an"], gruppe: "ohne lange zu warten", nach: [] }
 - { id: n-mut, form: nomen, vor: ["Ali", "*hat", "den Mut"], gruppe: "laut vor allen zu singen", nach: [] }
 - { id: v-damit, form: verweis, vor: ["Noah", "*rechnet", "damit"], gruppe: "bald ein Fahrrad zu bekommen", nach: [] }
+- { id: bl-hofft, form: bloss, vor: ["Mia", "*hofft"], gruppe: "zu gewinnen", nach: [] }
+- { id: bl-vergisst, form: bloss, vor: ["Tom", "*vergisst", "manchmal"], gruppe: "zu frühstücken", nach: [] }
+- { id: bl-beschliesst, form: bloss, vor: ["Die Klasse", "*beschließt"], gruppe: "zu bleiben", nach: [] }
+- { id: bl-lernt, form: bloss, vor: ["Der Hund", "*weigert", "sich"], gruppe: "zu schwimmen", nach: [] }
+- { id: p-scheint-regen, form: nie, vor: ["Der Regen", "*scheint"], gruppe: "bald aufzuhören", nach: [] }
+- { id: p-pflegt-frueh, form: nie, vor: ["Oma", "*pflegt"], gruppe: "früh aufzustehen", nach: [] }
+- { id: p-braucht-nur, form: nie, vor: ["Du", "*brauchst"], gruppe: "nur kurz zu warten", nach: [] }
+- { id: p-droht-baum, form: nie, vor: ["Der alte Baum", "*droht"], gruppe: "im Sturm umzufallen", nach: [] }
