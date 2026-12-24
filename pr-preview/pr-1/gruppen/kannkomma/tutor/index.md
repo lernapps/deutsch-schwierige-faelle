@@ -68,7 +68,7 @@ Was gilt nach diesem Verb?:
 
 Warum keines? „scheint zu schlafen“ ist **ein** Prädikat aus zwei Verben. Warum frei? Bei „versuchen“ darfst du alles als ein Prädikat
 lesen (kein Komma) oder die Gruppe abtrennen (Komma). Steht nur „zu“ mit dem Verb da („Er hat keine Lust zu gehen.“), darfst du auch wählen, außer
-bei „um“, „ohne“ und „statt“.
+bei „um“, „ohne“ und „statt“ (Regelwerk § 73, E2).
 
 - **Mehrteiliges Prädikat**: Zwei Verben bilden zusammen das Prädikat, wie „scheint zu schlafen“. Dazwischen steht kein Komma.
 
@@ -182,7 +182,7 @@ Nr. | Satz | Lösung | F7
   - ✓ Jonas verspricht pünktlich zu kommen. – Nach „versprechen“ darf das Komma fehlen.
   - ✓ Jonas verspricht, pünktlich zu kommen. – Das freiwillige Komma darf auch stehen.
   - ✗ Die Katze scheint, den Vogel zu sehen. – Nach „scheinen“ steht kein Komma.
-  - ✗ Ida hofft am Abend zu gewinnen. – „hoffen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht.
+  - ✗ Ida hofft am Abend zu gewinnen. – „hoffen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht (Regelwerk § 73, E1).
 - Lösung: Jonas verspricht pünktlich zu kommen.; Jonas verspricht, pünktlich zu kommen.
 - Erklärung: Frag beim Verb nach. Nur bei wenigen darfst du wählen.
 - Link: [../?via=tutor#beides-richtig](../?via=tutor#beides-richtig)
@@ -192,7 +192,7 @@ Nr. | Satz | Lösung | F7
 - Aufgabe: In welchem Satz darf das Komma vor der Gruppe mit „zu“ fehlen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie beschloss, morgen früher aufzustehen. – „beschließen“ ist keine Ausnahme. Die Gruppe ist erweitert.
+  - ✗ Sie beschloss, morgen früher aufzustehen. – „beschließen“ ist keine Ausnahme. Die Gruppe ist erweitert (Regelwerk § 73, E1).
   - ✓ Er versprach, sein Zimmer aufzuräumen. – „versprechen“ gehört zu den Verben, bei denen du wählen darfst.
   - ✗ Sie spart, um ein Zelt zu kaufen. – „um“ verlangt das Komma.
 - Lösung: Er versprach, sein Zimmer aufzuräumen.

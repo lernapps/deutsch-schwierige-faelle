@@ -181,7 +181,7 @@ Nr. | Satz | Lösung | F7
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Opa schläft ein, ohne die Brille abzusetzen. – „ohne“ leitet die Gruppe ein.
   - ✓ Sie hat die Idee, eine Zeitung zu gründen. – Die Gruppe hängt am Nomen „Idee“.
-  - ✗ Jonas hofft seine Schwester zu überraschen. – Die Gruppe ist erweitert, nach „hofft“ muss ein Komma.
+  - ✗ Jonas hofft seine Schwester zu überraschen. – Die Gruppe ist erweitert, nach „hofft“ muss ein Komma (Regelwerk § 73, E1).
   - ✗ Mia kauft Mehl um, einen Kuchen zu backen. – Das Komma steht vor „um“, nicht dahinter.
 - Lösung: Opa schläft ein, ohne die Brille abzusetzen.; Sie hat die Idee, eine Zeitung zu gründen.
 - Erklärung: Das Komma steht vor der ganzen Gruppe.
