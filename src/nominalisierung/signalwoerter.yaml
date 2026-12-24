@@ -88,7 +88,7 @@ blocks:
         explanation: Alle vier Signale zeigen auf das Wort dahinter. Darum ist es der Kern und wird großgeschrieben.
       - type: multiple-choice
         id: welche-gross
-        text: In welchen Sätzen ist das unterstrichene Wort richtig großgeschrieben?
+        text: In welchen Sätzen ist das Wort in Klammern richtig geschrieben?
         options:
           - text: "Zum Schwimmen gehe ich gern. (Schwimmen)"
             correct: true
