@@ -48,17 +48,18 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": [{ "wort": 4, "text": "eislaufen" }], "seed": 1 }
+            - { "answer": [{ "wort": 3, "text": "eislaufen" }], "seed": 1 }
           rejected:
-            - { "answer": [{ "wort": 4, "text": "Eis laufen" }], "seed": 1 }
+            - { "answer": [{ "wort": 3, "text": "Eis laufen" }], "seed": 1 }
       - type: matching
         id: regel-zuordnen
         text: "Welche Regel entscheidet?"
         pairs:
           - { left: "Ida will lesen üben.", right: "zwei Verben: getrennt" }
           - { left: "Paul will morgen zurückfahren.", right: "Verbzusatz: zusammen" }
-          - { left: "Mir wird das Üben schwerfallen.", right: "neue Bedeutung: zusammen" }
-          - { left: "Ben will sehr schnell laufen.", right: "„sehr“ passt: getrennt" }
+          - { left: "Mir wird das Warten schwerfallen.", right: "neue Bedeutung: zusammen" }
+          - { left: "Ben will laut singen.", right: "Adjektiv und Verb ohne neue Bedeutung: getrennt" }
+          - { left: "Oma will am Lauf teilnehmen.", right: "Merkwort: zusammen" }
         explanation: "Zuerst die Wortarten, dann die passende Probe."
       - type: open-task
         id: eigene-woerter

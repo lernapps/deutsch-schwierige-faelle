@@ -445,7 +445,7 @@
 # ---------- E18: Fehlertext, Quelle schreibung ----------
 - {
     id: fehlertext.auftrag.schreibung,
-    text: "Hier haben sich Schreibfehler versteckt: falsch groß oder klein, falsch getrennt oder falsch geschrieben. Nicht alles, was ungewohnt aussieht, ist falsch. Tippe die falsche Stelle an und schreib sie richtig.",
+    text: "Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig.",
   }
 - { id: fehlertext.schreibung.richtig, text: "Satz {satz}: „{wort}“ ist richtig geschrieben. {warum}" }
 - {

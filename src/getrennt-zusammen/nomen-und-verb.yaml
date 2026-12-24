@@ -24,9 +24,9 @@ blocks:
           teil: nomen
         examples:
           accepted:
-            - { "answer": ["beides ist richtig", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
+            - { "answer": ["nur „Angst haben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
           rejected:
-            - { "answer": ["nur „Acht geben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
+            - { "answer": ["nur „angsthaben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
   - type: section
     id: regel
     title: Meist getrennt
@@ -84,9 +84,9 @@ blocks:
           teil: nomen
         examples:
           accepted:
-            - { "answer": ["beides ist richtig", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
+            - { "answer": ["nur „Angst haben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
           rejected:
-            - { "answer": ["nur „Acht geben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
+            - { "answer": ["nur „angsthaben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
       - type: matching
         id: nomen-ordnen
         text: "Wie schreibst du die Verbindung im Satz? Ordne den Grund zu."

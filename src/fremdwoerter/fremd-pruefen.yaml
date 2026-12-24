@@ -47,9 +47,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": [{ "wort": 6, "text": "Thermometer" }], "seed": 1 }
+            - { "answer": [{ "wort": 5, "text": "Thermometer" }], "seed": 1 }
           rejected:
-            - { "answer": [{ "wort": 6, "text": "Termometer" }], "seed": 1 }
+            - { "answer": [{ "wort": 5, "text": "Termometer" }], "seed": 1 }
       - type: vue-component
         id: fehlertext-alles
         component: Fehlertext
@@ -60,9 +60,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": [{ "wort": 3, "text": "lesen üben" }], "seed": 1 }
+            - { "answer": [{ "wort": 2, "text": "lesen üben" }], "seed": 1 }
           rejected:
-            - { "answer": [{ "wort": 3, "text": "lesenüben" }], "seed": 1 }
+            - { "answer": [{ "wort": 2, "text": "lesenüben" }], "seed": 1 }
       - type: open-task
         id: eigene-fremdwoerter
         task: Schreib drei Sätze über deine Schule oder dein Hobby mit je einem Fremdwort, das einen fremden Baustein hat.

@@ -24,9 +24,9 @@ blocks:
           teil: adj
         examples:
           accepted:
-            - { "answer": ["nur „schön schreiben“", "nur „leise reden“", "nur „schwerfallen“"], "seed": 1 }
+            - { "answer": ["nur „schön singen“", "nur „schnell laufen“", "nur „sehr laut singt“"], "seed": 1 }
           rejected:
-            - { "answer": ["nur „schönschreiben“", "nur „leise reden“", "nur „schwerfallen“"], "seed": 1 }
+            - { "answer": ["nur „schönsingen“", "nur „schnell laufen“", "nur „sehr laut singt“"], "seed": 1 }
   - type: section
     id: regel
     title: Drei Proben
@@ -36,11 +36,11 @@ blocks:
           **Adjektiv und Verb** schreibst du meist getrennt: „laut singen“, „schnell laufen“. Prüf in dieser Reihenfolge:
 
           1. **Neue Bedeutung?** Dann zusammen: „schwerfallen“ heißt „Mühe machen“, nicht „schwer hinfallen“.
-          2. **Nennt das Adjektiv das Ergebnis?** Dann ist beides richtig: „blank putzen“ und „blankputzen“.
+          2. **Sagt das Adjektiv, wie etwas danach ist?** Dann ist beides richtig: „blank putzen“ und „blankputzen“.
           3. **Sonst getrennt.** Probier „sehr“ davor: „**sehr** laut singen“. Passt es, bleibt es getrennt.
       - type: definition
         term: Erweiterungsprobe
-        explanation: Setz „sehr“ oder „ganz“ vor das Adjektiv. Passt das in den Satz, schreibst du getrennt.
+        explanation: Setz „sehr“ oder „ganz“ vor das Adjektiv. Passt das und bleibt der Sinn gleich, schreibst du getrennt. Prüf zuerst, ob eine neue Bedeutung vorliegt.
       - type: example
         title: Der typische Fehler
         blocks:
@@ -53,7 +53,7 @@ blocks:
     blocks:
       - type: single-choice
         id: erweitern
-        text: "Setz „sehr“ vor das Adjektiv. In welchem Satz passt es und zeigt: getrennt?"
+        text: "Bei welchem Satz passt „sehr“ vor das Adjektiv und zeigt: getrennt schreiben?"
         options:
           - text: "Die Aufgabe wird ihm ___ (schwer + fallen)."
             correct: false
@@ -77,7 +77,7 @@ blocks:
             info: "„sehr laut lachen“ geht: getrennt."
           - text: "Mir fällt das Lernen schwer."
             correct: true
-            info: Im Hauptsatz steht der Zusatz am Ende, das ist richtig.
+            info: Im Hauptsatz rückt „schwer“ ans Ende, das ist richtig.
           - text: "Du musst die Fenster sehr sauberputzen."
             correct: false
             info: Mit „sehr“ davor schreibt man getrennt.
@@ -93,6 +93,6 @@ blocks:
           teil: adj
         examples:
           accepted:
-            - { "answer": ["nur „schön schreiben“", "nur „leise reden“", "nur „schwerfallen“"], "seed": 1 }
+            - { "answer": ["nur „schön singen“", "nur „schnell laufen“", "nur „sehr laut singt“"], "seed": 1 }
           rejected:
-            - { "answer": ["nur „schönschreiben“", "nur „leise reden“", "nur „schwerfallen“"], "seed": 1 }
+            - { "answer": ["nur „schönsingen“", "nur „schnell laufen“", "nur „sehr laut singt“"], "seed": 1 }

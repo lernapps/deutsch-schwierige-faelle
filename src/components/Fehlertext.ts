@@ -130,7 +130,13 @@ function schreibungText(seed: number, d: Props): Task {
     if (rest.length > 0) rest[rest.length - 1] = (rest.at(-1) as string).replace(/[.!?]$/, "");
     const einzeln = (w: string) =>
       woerter.push({ text: w, zeichen: "", satz: si + 1, antippbar: true, warum: f.warum });
-    anfang.forEach(einzeln);
+    // Auch sonst stehen manchmal zwei Wörter in einem Knopf, sonst verriete er die Stelle.
+    const buendeln = (ws: string[]) => {
+      if (ws.length < 2) return ws;
+      const i = z.ganz(ws.length - 1);
+      return [...ws.slice(0, i), `${ws[i]} ${ws[i + 1]}`, ...ws.slice(i + 2)];
+    };
+    buendeln(anfang).forEach(einzeln);
     const direkt = (nach ?? "").startsWith(".") || (nach ?? "").startsWith(",");
     woerter.push({
       text: zeigt,
@@ -143,7 +149,7 @@ function schreibungText(seed: number, d: Props): Task {
     const stelle = woerter.length - 1;
     const nachZeichen = direkt ? rest.shift() : undefined;
     if (nachZeichen !== undefined) (woerter[stelle] as Wort).zeichen = nachZeichen;
-    rest.filter((w) => w !== "").forEach(einzeln);
+    buendeln(rest.filter((w) => w !== "")).forEach(einzeln);
     (woerter.at(-1) as Wort).zeichen += punkt;
     if (falsch.has(si)) stellen.push({ wort: stelle, richtig, satz: si + 1, grund: { warum: f.warum } });
   });

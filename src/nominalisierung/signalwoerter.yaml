@@ -70,14 +70,15 @@ blocks:
         id: signal-zuordnen
         text: Ordne jedem Ausdruck das Signal zu, das das Wort zum Kern macht.
         pairs:
-          - { left: "vom Warten", right: Artikel im Wort „vom“ }
+          - { left: "vom Warten", right: versteckter Artikel }
           - { left: "sein Schnarchen", right: Pronomen }
           - { left: "nichts Neues", right: Mengenwort }
           - { left: "lautes Singen", right: Adjektiv davor }
-        explanation: Alle vier Signale zeigen auf das Wort dahinter. Darum ist es der Kern und wird großgeschrieben.
+          - { left: "vor Lachen", right: Präposition }
+        explanation: Alle Signale zeigen auf das Wort dahinter. Darum ist es der Kern und wird großgeschrieben.
       - type: multiple-choice
         id: welche-gross
-        text: In welchen Sätzen ist das Wort in Klammern richtig geschrieben?
+        text: In welchen Sätzen ist das Wort, das in Klammern steht, im Satz richtig geschrieben?
         options:
           - text: "Zum Schwimmen gehe ich gern. (Schwimmen)"
             correct: true

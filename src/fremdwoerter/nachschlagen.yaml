@@ -36,9 +36,11 @@ blocks:
           - ["Gymnasium, das", "eine Schreibung"]
           - ["Hymne, die", "eine Schreibung"]
           - ["Information, die", "eine Schreibung, mit t"]
-          - ["Joghurt, der oder das; auch Jogurt", "zwei Schreibungen"]
+          - ["Joghurt, der oder das", "eine Schreibung, zwei Artikel"]
       - type: text
         text: |
+          Auch „Megafon“ und „Megaphon“, „Orthografie“ und „Orthographie“ sind solche Paare.
+
           Die **Leitwörter** oben auf der Seite nennen das erste und das letzte Wort. Liegt dein Wort dazwischen, bist du
           richtig. Steht hinter einem Wort ein zweites mit Komma, sind **beide** richtig.
       - type: definition
@@ -76,9 +78,9 @@ blocks:
         id: leitwoerter
         text: "Auf einer Seite stehen die Leitwörter „Grafik“ und „Joghurt“. Welches Wort findest du dort?"
         options:
-          - text: "Hymne"
+          - text: "Harfe"
             correct: true
-            info: H kommt nach G und vor J.
+            info: H-a-r kommt nach G und vor J. Es steht in der Tabelle nicht, gehört aber auf diese Seite.
           - text: "Fantasie"
             correct: false
             info: F kommt vor G, das Wort steht auf einer früheren Seite.
@@ -105,6 +107,6 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": ["beides ist richtig", "beides ist richtig", "beides ist richtig"], "seed": 1 }
+            - { "answer": ["beides ist richtig", "nur „Rhythmus“", "nur „Physik“"], "seed": 1 }
           rejected:
-            - { "answer": ["nur „Graphik“", "beides ist richtig", "beides ist richtig"], "seed": 1 }
+            - { "answer": ["nur „Delphin“", "nur „Rhythmus“", "nur „Physik“"], "seed": 1 }

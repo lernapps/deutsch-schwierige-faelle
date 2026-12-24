@@ -59,6 +59,7 @@ blocks:
           - { left: "lachen: „Er beginnt zu lachen.“", right: "klein, Verb nach „zu“" }
           - { left: "schönsten: „Sie tanzt am schönsten.“", right: "klein, Superlativ" }
           - { left: "Lachen: „Beim Lachen hüpft er.“", right: "groß, „beim“ zeigt auf den Kern" }
+          - { left: "Essen: „Nach dem Essen lacht er.“", right: "groß, Artikel in „dem“" }
           - { left: "lacht: „Er lacht sehr laut.“", right: "klein, gebeugtes Verb" }
         explanation: Zeigt ein Begleiter auf das Wort, ist es ein Kern. Sonst bleibt es klein.
       - type: single-choice

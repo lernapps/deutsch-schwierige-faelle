@@ -54,12 +54,12 @@ blocks:
         header: ["Verb", "Komma", "Beispiel"]
         rows:
           - ["scheinen, brauchen, pflegen, drohen", "keines", "Er scheint fest zu schlafen."]
-          - ["versuchen, wagen, probieren", "frei", "Ida wagt(,) leise zu widersprechen."]
+          - ["versuchen, versprechen, wagen, probieren", "frei", "Ida wagt(,) leise zu widersprechen."]
           - ["alle anderen", "Pflicht", "Paul hofft, früh anzukommen."]
       - type: text
         text: |
-          Warum keines? „scheint zu schlafen“ ist **ein** Prädikat aus zwei Verben. Warum frei? Bei „versuchen“ kann man
-          beides so lesen. Steht nur „zu“ mit dem Verb da („Er hat keine Lust zu gehen.“), darfst du auch wählen, außer
+          Warum keines? „scheint zu schlafen“ ist **ein** Prädikat aus zwei Verben. Warum frei? Bei „versuchen“ darfst du alles als ein Prädikat
+          lesen (kein Komma) oder die Gruppe abtrennen (Komma). Steht nur „zu“ mit dem Verb da („Er hat keine Lust zu gehen.“), darfst du auch wählen, außer
           bei „um“, „ohne“ und „statt“.
       - type: definition
         term: Mehrteiliges Prädikat
@@ -87,9 +87,9 @@ blocks:
           - text: "Die Katze scheint, den Vogel zu sehen."
             correct: false
             info: Nach „scheinen“ steht kein Komma.
-          - text: "Ida plant am Abend zu kochen."
+          - text: "Ida hofft am Abend zu gewinnen."
             correct: false
-            info: „planen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht.
+            info: „hoffen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht.
         explanation: Frag beim Verb nach. Nur bei wenigen darfst du wählen.
       - type: single-choice
         id: muss-oder-darf

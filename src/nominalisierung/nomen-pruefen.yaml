@@ -20,9 +20,9 @@ blocks:
           - text: "Alles richtig."
             correct: false
             info: „Lange“ ist hier kein Nomen, „warten“ aber schon.
-          - text: "Nur „warten“ muss groß sein."
+          - text: "„Lange“ und „warten“ müssen beide groß sein."
             correct: false
-            info: Auch „Lange“ ist falsch geschrieben, weil es nur ein Adjektiv ist.
+            info: „lange“ ist nur ein Adjektiv davor und bleibt klein.
         explanation: Such den Kern der Nominalgruppe. Das Adjektiv davor bleibt klein.
   - type: section
     id: regel
@@ -52,18 +52,18 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": [{ "wort": 4, "text": "Neues" }], "seed": 1 }
+            - { "answer": [{ "wort": 3, "text": "Neues" }], "seed": 1 }
           rejected:
-            - { "answer": [{ "wort": 4, "text": "neues" }], "seed": 1 }
+            - { "answer": [{ "wort": 3, "text": "neues" }], "seed": 1 }
       - type: matching
         id: welche-probe
-        text: Welcher Schritt entscheidet beim markierten Wort zuerst?
+        text: "Welcher Schritt entscheidet beim genannten Wort?"
         pairs:
-          - { left: "Ida lernt zu **tauchen**.", right: "Falle: „zu“ steht davor" }
-          - { left: "Nach dem **Turnen** ist Paul müde.", right: "Signal: Artikel in „dem“" }
-          - { left: "**Tauchen** macht Spaß.", right: "Artikelprobe: „Das Tauchen“" }
-          - { left: "Er springt am **weitesten**.", right: "Falle: „am“ und die Frage „Wie?“" }
-        explanation: Erst die Falle, dann das Signal, zuletzt die Artikelprobe.
+          - { left: "„tauchen“ in: Ida lernt zu tauchen.", right: "Falle: Verb im Infinitiv" }
+          - { left: "„Turnen“ in: Nach dem Turnen ist Paul müde.", right: "Signal: versteckter Artikel" }
+          - { left: "„Tauchen“ in: Tauchen macht Spaß.", right: "nur die Artikelprobe hilft" }
+          - { left: "„weitesten“ in: Er springt am weitesten.", right: "Falle: Superlativ" }
+        explanation: "Erst die Falle, dann das Signal, zuletzt die Artikelprobe."
       - type: open-task
         id: eigene-nomen
         task: Schreib drei Sätze mit je einer Nominalisierung, zum Beispiel mit „beim“, „etwas“ und einem Adjektiv davor.

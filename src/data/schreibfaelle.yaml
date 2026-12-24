@@ -120,7 +120,7 @@
   }
 - {
     id: g10,
-    teil: nomen,
+    teil: adj,
     kapitel: 4,
     satz: "Die Nachbarn hören, wie Jonas {sehr laut singt|sehr lautsingt}.",
     warum: "„sehr laut“ ist erweitert, also getrennt.",
@@ -206,17 +206,25 @@
   }
 - {
     id: f1,
+    teil: variante,
     kapitel: 5,
     satz: "Mia findet im Unterricht das Fach {Physik|Fysik} spannend.",
     warum: "In „Physik“ stehen die fremden Bausteine ph und y, wie in „Philosophie“ und „System“.",
   }
 - {
     id: f2,
+    teil: variante,
     kapitel: 5,
     satz: "Am Abend gehen wir zusammen ins {Theater|Teater}.",
     warum: "„Theater“ hat den fremden Baustein th, wie „Thermometer“.",
   }
-- { id: f3, kapitel: 5, satz: "Die Band übt einen schwierigen {Rhythmus|Rytmus}.", warum: "„Rhythmus“ hat rh und th." }
+- {
+    id: f3,
+    teil: variante,
+    kapitel: 5,
+    satz: "Die Band übt einen schwierigen {Rhythmus|Rytmus}.",
+    warum: "„Rhythmus“ hat rh und th.",
+  }
 - {
     id: f4,
     kapitel: 5,
@@ -365,7 +373,7 @@
     id: g27,
     teil: adj,
     kapitel: 4,
-    satz: "Lea möchte {schön schreiben|schönschreiben} lernen.",
+    satz: "Lea möchte {schön singen|schönsingen} lernen.",
     warum: "Adjektiv und Verb schreibt man meist getrennt.",
   }
 - {
@@ -432,7 +440,7 @@
     id: g34,
     teil: adj,
     kapitel: 4,
-    satz: "Der Mann will uns nur {schwarzfahren|schwarz fahren} sehen.",
+    satz: "Ben will auf keinen Fall {schwarzfahren|schwarz fahren}.",
     warum: "Neue Bedeutung (ohne Fahrkarte): zusammen.",
   }
 - {

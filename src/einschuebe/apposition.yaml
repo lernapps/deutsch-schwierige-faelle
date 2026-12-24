@@ -145,7 +145,7 @@ blocks:
         explanation: Ein Komma kann den Sinn ändern. Die Apposition nennt dieselbe Person noch einmal, „und“ fügt eine weitere hinzu.
       - type: single-choice
         id: weglassen
-        text: "„Unser Nachbar, ein alter Seemann, erzählt von der Insel.“ Welchen Teil kannst du weglassen?"
+        text: "„Unser Nachbar ein alter Seemann erzählt von der Insel.“ Hier fehlen die Kommas. Welchen Teil kannst du weglassen?"
         options:
           - text: "„ein alter Seemann“"
             correct: true
@@ -155,8 +155,8 @@ blocks:
             info: Dann fehlt, wer erzählt. Das ist das Bezugswort.
           - text: "„von der Insel“"
             correct: false
-            info: Das steht nicht zwischen Zäunen. Es ist kein Einschub.
-        explanation: Der Einschub ist der Teil zwischen den Zäunen. Ohne ihn bleibt der Satz vollständig.
+            info: Ohne ihn fehlt, wovon er erzählt. Es ist kein Einschub.
+        explanation: Den Einschub erkennst du daran, dass er das Wort davor erklärt. Ohne ihn bleibt der Satz vollständig.
       - type: single-choice
         id: selber-fall
         text: "Welche Apposition passt? „Ida begrüßt Herrn Sommer, ___, an der Tür.“"

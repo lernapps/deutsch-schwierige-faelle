@@ -90,10 +90,10 @@ blocks:
             - { "answer": ["nur „Musick“", "beides ist richtig", "nur „Physik“"], "seed": 1 }
       - type: matching
         id: baustein-laut
-        text: "Welchen Baustein brauchst du in der Lücke?"
+        text: "Welcher Baustein fehlt in der Lücke?"
         pairs:
-          - { left: "Ca___arina (du sprichst t)", right: "th" }
-          - { left: "Sym___onie (du sprichst f)", right: "ph" }
-          - { left: "___euma (du sprichst r)", right: "rh" }
-          - { left: "Akti___ität (du sprichst w)", right: "v" }
-        explanation: "Sprich das Wort und erinnere dich an ein Wort mit demselben Baustein."
+          - { left: "Biblio___ek", right: "th" }
+          - { left: "Al___abet", right: "ph" }
+          - { left: "___abarber", right: "Rh" }
+          - { left: "P___ramide", right: "y" }
+        explanation: "Erinnere dich an ein Wort mit demselben Baustein."

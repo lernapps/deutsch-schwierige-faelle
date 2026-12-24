@@ -23,7 +23,7 @@
 - id: einschub
   nr: 5
   kapitel: 1
-  text: Erklärt eine Gruppe ein Wort davor, und kannst du sie weglassen? Steht sie dann zwischen Kommas?
+  text: Erklärt eine Gruppe ein Wort davor, und kannst du sie weglassen? Steht sie dann zwischen Kommas, auch ohne Partizip und „zu“?
   hinweis: Ein Einschub mitten im Satz braucht zwei Kommas, am Satzende nur eines davor. Titel oder Anrede und Name bekommen kein Komma.
 - id: gruppe
   nr: 6

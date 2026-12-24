@@ -111,7 +111,7 @@
     gruppe: "früher schlafen zu gehen",
     nach: [],
   }
-- { id: vb-plant, form: verb, vor: ["Emma", "*plant"], gruppe: "am Samstag Kuchen zu backen", nach: [] }
+- { id: vb-hofft, form: verb, vor: ["Emma", "*hofft"], gruppe: "am Samstag Kuchen backen zu dürfen", nach: [] }
 - { id: vb-bittet, form: verb, vor: ["Noah", "*bittet", "die Lehrerin"], gruppe: "das Fenster zu öffnen", nach: [] }
 - { id: vb-freut, form: verb, vor: ["Ayla", "*freut", "sich"], gruppe: "die neue Klasse kennenzulernen", nach: [] }
 - { id: f-wagt, form: frei, vor: ["Ben", "*wagt"], gruppe: "vom Dreier zu springen", nach: [] }

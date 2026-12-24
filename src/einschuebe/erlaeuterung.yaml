@@ -67,15 +67,15 @@ blocks:
             text: |
               Geht der Satz hinter der Erläuterung weiter, setzt du **zwei** Kommas, wie beim Einschub: „Viele Tiere, vor
               allem Igel, schlafen im Winter.“ Du findest auch Sätze ohne das zweite Komma. Dann liest man den Teil als
-              festen Teil des Satzes. Mit zwei Kommas machst du nie etwas falsch.
+              festen Teil des Satzes. In den Sätzen hier sind zwei Kommas immer richtig.
       - type: note
         title: Probe mit Weglassen
         blocks:
           - type: text
             text: |
               Nicht jedes „vor allem“ braucht ein Komma. Lass den Teil ab dem Signalwort weg. Bleibt ein vollständiger
-              Satz, der dasselbe sagt, nur ungenauer? Dann Komma: „Ida liest gern, **vor allem Krimis**.“ Fehlt etwas?
-              Dann keines: „Das Fest beginnt **vor allem** wegen der Hitze später.“
+              Satz, der dasselbe sagt, nur ungenauer? Dann Komma: „Ida liest gern, **vor allem Krimis**.“ Fehlt etwas Wichtiges oder
+              ändert sich der Sinn? Dann keines: „Paul kümmert sich **vor allem** um den Garten.“
       - type: example
         title: Der typische Fehler
         blocks:
@@ -108,15 +108,15 @@ blocks:
         id: erl-oder-nicht
         text: In welchem Satz gehört ein Komma vor „vor allem“?
         options:
-          - text: "Er denkt vor allem an morgen."
+          - text: "Sie besteht vor allem auf Pünktlichkeit."
             correct: false
-            info: Hier gehört „vor allem“ mitten in den Satz und erklärt nichts nach. Ohne „vor allem an morgen“ fehlt etwas.
+            info: Hier gehört „vor allem“ mitten in den Satz und erklärt nichts nach. Ohne „vor allem auf Pünktlichkeit“ fehlt etwas.
           - text: "Sie mag Tiere vor allem Hunde."
             correct: true
             info: „vor allem Hunde“ erklärt nachträglich, welche Tiere. Davor steht ein Komma.
-          - text: "Heute lernt Tom vor allem Englisch."
+          - text: "Das Buch handelt vor allem von Pferden."
             correct: false
-            info: „vor allem Englisch“ ist hier das, was Tom lernt, kein Nachtrag.
+            info: Ohne „vor allem von Pferden“ fehlt etwas, also kein Nachtrag.
         explanation: Kannst du den Satz schon vor „vor allem“ beenden, und der Rest erklärt ihn nur? Dann steht ein Komma davor.
       - type: vue-component
         id: erl-gemischt
