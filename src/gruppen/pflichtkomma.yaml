@@ -52,6 +52,19 @@ blocks:
           Gehört zum „zu“-Verb noch etwas, etwa „**ein Eis** zu essen“, ist die Gruppe **erweitert**. Dann setzt du ein
           Komma. Drei Zeichen zeigen dir sicher, wo eine Gruppe beginnt und dass sie ein Komma braucht. Auch ohne diese
           Zeichen steht das Komma: „Paul hofft**,** früh anzukommen.“ Ausnahmen stehen im Kasten.
+
+          Ein Komma braucht auch die erweiterte Gruppe, die nur am Verb hängt: „Paul hofft, das Turnier zu gewinnen.“
+          Steht nur „zu“ mit dem Verb da, darfst du wählen: „Paul hofft(,) zu gewinnen.“
+
+          Steht die Gruppe am **Anfang**, kommt das Komma dahinter: „Um genug zu schlafen, geht Paul früh ins Bett.“ Steht sie
+          **mitten im Satz**, kommen zwei: „Die Lust, ein Eis zu essen, ist groß.“
+      - type: table
+        caption: Drei sichere Zeichen für das Komma
+        header: ["Zeichen", "Beispiel"]
+        rows:
+          - ["Sie beginnt mit um, ohne, statt, anstatt, außer, als", "Ida läuft hinaus, um den Hund zu rufen."]
+          - ["Sie hängt an einem Nomen", "Paul hat Lust, ein Eis zu essen."]
+          - ["Ein Wort zeigt auf sie", "Nele achtet darauf, die Tür zu schließen."]
       - type: note
         title: Nicht überall ein Komma
         blocks:
@@ -62,36 +75,17 @@ blocks:
               - Nach **scheinen, brauchen, pflegen, drohen** (im Sinn von „gleich passieren“) steht **keines**: „Ida scheint tief zu schlafen.“ (E4)
               - Nur „zu“ mit dem Verb, nicht nach um, ohne, statt: **frei**: „Paul hofft(,) zu siegen.“ (E2)
               - Nach **versuchen, versprechen, wagen, probieren**: **frei**: „Ben wagt(,) vom Turm zu springen.“
-      - type: table
-        caption: Drei sichere Zeichen für das Komma
-        header: ["Zeichen", "Beispiel"]
-        rows:
-          - ["Sie beginnt mit um, ohne, statt, anstatt, außer, als", "Ida läuft hinaus, um den Hund zu rufen."]
-          - ["Sie hängt an einem Nomen", "Paul hat Lust, ein Eis zu essen."]
-          - ["Ein Wort zeigt auf sie", "Nele achtet darauf, die Tür zu schließen."]
-      - type: text
-        text: |
-          Ein Komma braucht auch die erweiterte Gruppe, die nur am Verb hängt: „Paul hofft, das Turnier zu gewinnen.“
-          Steht nur „zu“ mit dem Verb da, darfst du wählen: „Paul hofft(,) zu gewinnen.“
       - type: definition
         term: Verweiswort
         explanation: Ein Verweiswort wie „daran“, „darauf“, „es“ oder „dazu“ kündigt an, was gleich kommt.
-      - type: text
-        text: |
-          Steht die Gruppe am **Anfang**, kommt das Komma dahinter: „Um genug zu schlafen, geht Paul früh ins Bett.“ Steht sie
-          **mitten im Satz**, kommen zwei: „Die Lust, ein Eis zu essen, ist groß.“
       - type: example
-        title: Der typische Fehler
+        title: Zwei typische Fehler
         blocks:
           - type: text
             text: |
               „Ida hat die Idee einen Drachen zu basteln.“ Hier fehlt das Komma vor „einen Drachen“. Die Gruppe hängt an
               dem Nomen „Idee“ und sagt, welche Idee es ist.
-      - type: example
-        title: Noch ein typischer Fehler
-        blocks:
-          - type: text
-            text: |
+
               „Ida scheint, tief zu schlafen.“ Nach „scheinen“ steht kein Komma: „Ida scheint tief zu schlafen.“
   - type: section
     id: uebung
