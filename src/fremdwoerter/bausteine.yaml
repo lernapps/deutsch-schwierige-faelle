@@ -3,7 +3,7 @@ title: Fremde Bausteine
 description: "ph, th, rh, y und fremde Endungen behalten meist ihre Schreibung."
 competencies: [fremdwoerter-schreiben]
 scope: |
-  Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -ieren behalten meist ihre Schreibung. Manche Wörter darf man auch eingedeutscht schreiben.
+  Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -iv, -ieren behalten meist ihre Schreibung. Manche Wörter darf man auch eingedeutscht schreiben.
 blocks:
   - type: section
     id: einstieg
@@ -22,9 +22,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": ["Funktion", "Gymnasium", "Physik"], "seed": 1 }
+            - { "answer": ["nur „Musik“", "beides ist richtig", "nur „Physik“"], "seed": 1 }
           rejected:
-            - { "answer": ["Funkzion", "Gymnasium", "Physik"], "seed": 1 }
+            - { "answer": ["nur „Musick“", "beides ist richtig", "nur „Physik“"], "seed": 1 }
   - type: section
     id: regel
     title: Die Bausteine
@@ -44,6 +44,7 @@ blocks:
           - ["-tion", "zion", "Funktion, Nation"]
           - ["-ieren", "iern", "marschieren, probieren"]
           - ["-tät, -ie", "tät, ie", "Universität, Batterie"]
+          - ["-ik, -iv", "ik, if", "Musik, aktiv"]
       - type: definition
         term: Baustein
         explanation: Ein Baustein ist ein Teil eines Wortes, der in vielen Wörtern gleich geschrieben wird.
@@ -57,28 +58,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: bausteine-wahl
-        component: Schreibweise
-        props:
-          modus: wahl
-          kapitel: 5
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { "answer": ["Funktion", "Gymnasium", "Physik"], "seed": 1 }
-          rejected:
-            - { "answer": ["Funkzion", "Gymnasium", "Physik"], "seed": 1 }
-      - type: matching
-        id: baustein-partner
-        text: Finde zu jedem Wort einen Partner mit demselben fremden Baustein.
-        pairs:
-          - { left: Physik, right: Alphabet }
-          - { left: Theater, right: Apotheke }
-          - { left: Rhythmus, right: Rhabarber }
-          - { left: Funktion, right: Nation }
-        explanation: Kennst du den Baustein aus einem Wort, hilft er dir bei dem anderen.
       - type: multiple-choice
         id: welche-ph
         text: Welche Wörter sind richtig geschrieben?
@@ -96,3 +75,25 @@ blocks:
             correct: false
             info: „Bibliothek“ hat th.
         explanation: Prüf jeden Baustein an einem Wort, das du sicher kennst.
+      - type: vue-component
+        id: bausteine-wahl
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 5
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "answer": ["nur „Musik“", "beides ist richtig", "nur „Physik“"], "seed": 1 }
+          rejected:
+            - { "answer": ["nur „Musick“", "beides ist richtig", "nur „Physik“"], "seed": 1 }
+      - type: matching
+        id: baustein-laut
+        text: "Welchen Baustein brauchst du in der Lücke?"
+        pairs:
+          - { left: "Ca___arina (du sprichst t)", right: "th" }
+          - { left: "Sym___onie (du sprichst f)", right: "ph" }
+          - { left: "___euma (du sprichst r)", right: "rh" }
+          - { left: "Akti___ität (du sprichst w)", right: "v" }
+        explanation: "Sprich das Wort und erinnere dich an ein Wort mit demselben Baustein."

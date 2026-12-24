@@ -53,7 +53,7 @@ const props = defineProps<{
     absurd?: boolean;
   }[];
   /** Sätze mit nachgestellter Erläuterung (src/data/erlaeuterungen.yaml). */
-  erlaeuterungen?: { id: string; vor: string[]; zusatz: string[]; nach: string[]; absurd?: boolean }[];
+  erlaeuterungen?: { id: string; vor: string[]; zusatz: string[]; nach: string[]; kein?: boolean; absurd?: boolean }[];
   /** Nominalgruppen ohne Komma (src/data/nachbarn.yaml). */
   nachbarn?: { id: string; art: string; vor: string[]; a: string; b: string; nach: string[]; absurd?: boolean }[];
   /** Wortlisten und Baupläne des Satzbaukastens (src/data/). */

@@ -15,6 +15,8 @@ const props = defineProps<{
   kapitel?: number;
   /** Modus wahl: nur Fälle dieses Teilthemas, etwa verb oder nomen. @verbatim */
   teil?: string;
+  /** Wie viele Sätze, Standard 3. */
+  anzahl?: number;
   /** Die Texte der App für Kinder (src/data/meldungen.yaml). */
   texte: { id: string; text: string }[];
   /** Die Aufgabennummer, die der Explainer gibt. */

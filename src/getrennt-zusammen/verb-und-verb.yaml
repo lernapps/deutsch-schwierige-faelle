@@ -25,18 +25,20 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": ["zurückzufahren", "kennenlernen", "spazieren gehen"], "seed": 1 }
+            - { "answer": ["nur „zurückfährt“", "nur „zurückgefahren“", "nur „spazieren gehen“"], "seed": 1 }
           rejected:
-            - { "answer": ["zurück zu fahren", "kennenlernen", "spazieren gehen"], "seed": 1 }
+            - { "answer": ["nur „zurück fährt“", "nur „zurückgefahren“", "nur „spazieren gehen“"], "seed": 1 }
   - type: section
     id: regel
     title: Die Klammer hilft
     blocks:
       - type: text
         text: |
-          Manche Verben trennen sich im Hauptsatz: „Sie **fährt** morgen **zurück**.“ Die beiden Teile bilden eine
-          **Verbklammer**. Gehören Verbzusatz und Verb so zusammen und stehen beieinander, schreibst du ein Wort (der Zusatz ist betont): „weil sie **zurückfährt**“, „um
-          **zurückzufahren**“, „sie ist **zurückgefahren**“. Der erste Teil heißt **Verbzusatz**.
+          **Zwei Verben** schreibst du getrennt: „Ida will **lesen üben**.“
+
+          Manche Verben haben einen **Verbzusatz** wie „zurück“, „ab“ oder „ein“. Im Hauptsatz rückt er ans Ende: „Sie
+          **fährt** morgen **zurück**.“ Die beiden Teile bilden eine **Verbklammer**. Stehen Zusatz und Verb beieinander,
+          schreibst du **ein** Wort: „weil sie **zurückfährt**“, „um **zurückzufahren**“, „sie ist **zurückgefahren**“.
       - type: table
         caption: Wann getrennt, wann zusammen?
         header: ["Verbindung", "Schreibung und Beispiel"]
@@ -59,6 +61,40 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: multiple-choice
+        id: formen
+        text: "Welche Sätze sind richtig geschrieben?"
+        options:
+          - text: "Ida versucht, pünktlich zurückzufahren."
+            correct: true
+            info: "Infinitiv mit „zu“: Zusatz, „zu“ und Verb in einem Wort."
+          - text: "Ida versucht, pünktlich zurück zu fahren."
+            correct: false
+            info: "„zurück“ ist ein Verbzusatz: „zurückzufahren“."
+          - text: "Paul ist gestern zurückgefahren."
+            correct: true
+            info: "Partizip: ein Wort."
+          - text: "Ich glaube, dass Paul morgen zurück fährt."
+            correct: false
+            info: Im Nebensatz stehen Zusatz und Verb zusammen.
+        explanation: Stehen Zusatz und Verb beieinander, schreibst du ein Wort.
+      - type: single-choice
+        id: welche-form
+        text: Welche Schreibung ist falsch?
+        options:
+          - text: "Sie hat ihn kennen gelernt."
+            correct: false
+            info: Bei „kennen lernen“ sind beide Schreibungen richtig.
+          - text: "Er will schwimmenlernen."
+            correct: true
+            info: Zwei Verben schreibst du getrennt, also „schwimmen lernen“.
+          - text: "Er ist in der Schule sitzengeblieben."
+            correct: false
+            info: In dieser Bedeutung (die Klasse wiederholen) sind beide Schreibungen richtig.
+          - text: "Ich habe mich zurückgezogen."
+            correct: false
+            info: Verbzusatz und Partizip gehören zusammen.
+        explanation: Bei zwei Verben trennst du, beim Verbzusatz verbindest du.
       - type: vue-component
         id: verb-wahl
         component: Schreibweise
@@ -70,29 +106,6 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": ["zurückzufahren", "kennenlernen", "spazieren gehen"], "seed": 1 }
+            - { "answer": ["nur „zurückfährt“", "nur „zurückgefahren“", "nur „spazieren gehen“"], "seed": 1 }
           rejected:
-            - { "answer": ["zurück zu fahren", "kennenlernen", "spazieren gehen"], "seed": 1 }
-      - type: matching
-        id: form-zuordnen
-        text: Wo kommt welche Form von „zurückfahren“ vor?
-        pairs:
-          - { left: zurückfährt, right: Nebensatz }
-          - { left: zurückzufahren, right: Infinitiv mit „zu“ }
-          - { left: zurückgefahren, right: Partizip }
-          - { left: fährt … zurück, right: Hauptsatz }
-        explanation: Im Nebensatz, im Infinitiv mit „zu“ und im Partizip stehen Zusatz und Verb zusammen. Im Hauptsatz rückt der Zusatz ans Ende.
-      - type: single-choice
-        id: welche-form
-        text: Welche Schreibung ist falsch?
-        options:
-          - text: "Sie hat ihn kennen gelernt."
-            correct: false
-            info: Bei „kennen lernen“ sind beide Schreibungen richtig.
-          - text: "Er will schwimmenlernen."
-            correct: true
-            info: Zwei Verben schreibst du getrennt, also „schwimmen lernen“.
-          - text: "Ich habe mich zurückgezogen."
-            correct: false
-            info: Verbzusatz und Partizip gehören zusammen.
-        explanation: Bei zwei Verben trennst du, beim Verbzusatz verbindest du.
+            - { "answer": ["nur „zurück fährt“", "nur „zurückgefahren“", "nur „spazieren gehen“"], "seed": 1 }

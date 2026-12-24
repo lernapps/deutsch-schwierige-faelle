@@ -130,7 +130,7 @@ const props = defineProps<{
     appoDat: string;
     absurd?: boolean;
   }[];
-  erlaeuterungen?: { id: string; vor: string[]; zusatz: string[]; nach: string[]; absurd?: boolean }[];
+  erlaeuterungen?: { id: string; vor: string[]; zusatz: string[]; nach: string[]; kein?: boolean; absurd?: boolean }[];
   nachbarn?: { id: string; art: string; vor: string[]; a: string; b: string; nach: string[]; absurd?: boolean }[];
   /** Infinitiv- und Partizipgruppen (src/data/gruppen.yaml). */
   gruppen?: { id: string; form: string; vor: string[]; gruppe: string; nach: string[]; absurd?: boolean }[];

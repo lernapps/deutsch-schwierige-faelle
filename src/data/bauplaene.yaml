@@ -772,6 +772,12 @@
   zeitform: praesens
   glieder: []
   extra: { zeichen: { art: einschub, formen: [erlaeuterung] } }
+- id: ein-erl-misch
+  satzart: aussage
+  verbstellung: zweit
+  zeitform: praesens
+  glieder: []
+  extra: { zeichen: { art: einschub, formen: [erl-misch] } }
 - id: ein-alle
   satzart: aussage
   verbstellung: zweit
@@ -783,13 +789,13 @@
   verbstellung: zweit
   zeitform: praesens
   glieder: []
-  extra: { zeichen: { art: einschub, formen: [um, nomen, verweis] } }
+  extra: { zeichen: { art: einschub, formen: [um, nomen, verweis, verb] } }
 - id: inf-misch
   satzart: aussage
   verbstellung: zweit
   zeitform: praesens
   glieder: []
-  extra: { zeichen: { art: einschub, formen: [um, nomen, verweis, frei, frei] } }
+  extra: { zeichen: { art: einschub, formen: [um, verb, frei, nie, nie] } }
 - id: pz
   satzart: aussage
   verbstellung: zweit
@@ -801,4 +807,4 @@
   verbstellung: zweit
   zeitform: praesens
   glieder: []
-  extra: { zeichen: { art: einschub, formen: [um, nomen, verweis, frei, vorn, einschub] } }
+  extra: { zeichen: { art: einschub, formen: [um, nomen, verweis, verb, frei, nie, vorn, einschub] } }

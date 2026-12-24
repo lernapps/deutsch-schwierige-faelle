@@ -98,11 +98,11 @@ blocks:
             - {
                 "answer":
                   {
-                    "satzende": { "urteil": "erfuellt" },
+                    "satzende": { "urteil": "nicht-erfuellt", "stelle": 3 },
                     "rede": { "urteil": "nicht-erfuellt", "stelle": 2 },
                     "aufzaehlung": { "urteil": "nicht-erfuellt", "stelle": 1 },
                     "satz": { "urteil": "erfuellt" },
-                    "einschub": { "urteil": "nicht-erfuellt", "stelle": 3 },
+                    "einschub": { "urteil": "erfuellt" },
                   },
                 "seed": 1,
               }
@@ -111,10 +111,10 @@ blocks:
                 "answer":
                   {
                     "satzende": { "urteil": "erfuellt" },
-                    "rede": { "urteil": "erfuellt" },
+                    "rede": { "urteil": "nicht-erfuellt", "stelle": 2 },
                     "aufzaehlung": { "urteil": "nicht-erfuellt", "stelle": 1 },
                     "satz": { "urteil": "erfuellt" },
-                    "einschub": { "urteil": "nicht-erfuellt", "stelle": 3 },
+                    "einschub": { "urteil": "erfuellt" },
                   },
                 "seed": 1,
               }
@@ -145,17 +145,9 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - {
-                "answer":
-                  [{ "wort": 4, "text": "Demir," }, { "wort": 16, "text": "Demir," }, { "wort": 31, "text": "Sport," }],
-                "seed": 1,
-              }
+            - { "answer": [{ "wort": 35, "text": "Freitag." }], "seed": 1 }
           rejected:
-            - {
-                "answer":
-                  [{ "wort": 4, "text": "Demir" }, { "wort": 16, "text": "Demir" }, { "wort": 31, "text": "Sport" }],
-                "seed": 1,
-              }
+            - { "answer": [{ "wort": 35, "text": "Freitag" }], "seed": 1 }
       - type: open-task
         id: eigene-saetze
         task: |

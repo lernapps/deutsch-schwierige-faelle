@@ -118,9 +118,12 @@ export function textMitMaengeln(
     if (fragen.length > 1 && zuNeu.length === 0 && versuch < 20) continue;
     const wieviele = 1 + z.ganz(3);
     const maengel: Mangel[] = [];
-    let frei = alle;
+    // Die neue Frage ist nur in etwa jedem zweiten Text verletzt, sonst könnte man „nicht erfüllt“ raten.
+    const mitNeu = fragen.length === 1 || z.zahl() < 0.5;
+    const ohneNeu = alle.filter((m) => m.frage !== neu.id);
+    let frei = mitNeu || ohneNeu.length === 0 ? alle : ohneNeu;
     for (let k = 0; k < wieviele && frei.length > 0; k++) {
-      const vorzug = k === 0 && z.zahl() < 0.8 ? frei.filter((m) => m.frage === neu.id) : [];
+      const vorzug = k === 0 && mitNeu ? frei.filter((m) => m.frage === neu.id) : [];
       // Erst die Frage wählen, dann die Stelle: So überwiegt keine Art von Stellen.
       const wahlFrage = z.wahl([...new Set((vorzug.length > 0 ? vorzug : frei).map((m) => m.frage))]);
       const gewaehlt = z.wahl(frei.filter((m) => m.frage === wahlFrage));

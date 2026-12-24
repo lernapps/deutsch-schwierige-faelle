@@ -14,9 +14,9 @@ blocks:
         id: kein-fehler
         text: In welchem Satz steckt ein Kommafehler?
         options:
-          - text: "Lea hofft, das Turnier zu gewinnen."
+          - text: "Lea versucht das Zelt aufzubauen."
             correct: false
-            info: Das Komma ist freiwillig, also kein Fehler.
+            info: Nach „versuchen“ darf das Komma fehlen.
           - text: "Gespannt wartend steht Mia am Fenster."
             correct: false
             info: Am Satzanfang ist das Komma freiwillig.
@@ -50,7 +50,7 @@ blocks:
         component: Checkliste
         props:
           bisKapitel: 2
-          plaene: [grp-alle, ein-alle, rede-arten, zs-gefuege]
+          plaene: [grp-alle, ein-alle, rede-arten, zs-gefuege, reihe-objekt]
           fragen: { data: checkfragen }
           maengel: { data: checkmaengel }
           nomen: { data: nomen }
@@ -124,29 +124,29 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - {
-                "answer":
-                  [{ "wort": 1, "text": "rennt," }, { "wort": 11, "text": "Idee," }, { "wort": 27, "text": "darauf," }],
-                "seed": 1,
-              }
+            - { "answer": [{ "wort": 26, "text": "können." }], "seed": 1 }
           rejected:
-            - {
-                "answer":
-                  [{ "wort": 1, "text": "rennt" }, { "wort": 11, "text": "Idee" }, { "wort": 27, "text": "darauf" }],
-                "seed": 1,
-              }
+            - { "answer": [{ "wort": 26, "text": "können" }], "seed": 1 }
       - type: open-task
         id: eigene-gruppen
         task: |
-          Schreib drei Sätze: einen mit „um … zu“, einen mit „versuchen … zu“ und einen mit einem Partizip als Zusatz
-          hinter einem Namen.
+          Schreib eine kurze Nachricht an eine Freundin oder einen Freund, vier bis sechs Sätze. Baue ein „um … zu“,
+          ein „versuchen … zu“ und ein Partizip als Nachtrag ein. Prüfe sie danach mit allen sechs Fragen der Checkliste.
         points:
-          - { text: Vor „um“ steht ein Komma., source: /gruppen/pflichtkomma/#regel }
-          - { text: "Du weißt, dass das Komma nach „versuchen“ freiwillig ist.", source: /gruppen/kannkomma/#regel }
           - {
-              text: Die Partizipgruppe hinter dem Namen hat vorn und hinten ein Komma.,
+              text: "Jede erweiterte Gruppe mit „zu“ hat ein Komma, außer nach „scheinen“ oder „brauchen“.",
+              source: /gruppen/pflichtkomma/#regel,
+            }
+          - {
+              text: "Nach „versuchen“ hast du dich bewusst für oder gegen das Komma entschieden.",
               source: /gruppen/kannkomma/#regel,
             }
+          - {
+              text: "Die Partizipgruppe hinter dem Namen hat vorn und hinten ein Komma.",
+              source: /gruppen/partizipgruppen/#regel,
+            }
+          - { text: "Du hast jede der sechs Fragen an deinen Text gestellt.", source: /gruppen/gruppen-pruefen/#regel }
         solution: |
-          Zum Beispiel: „Oma geht in die Küche, um Tee zu kochen. Sie versucht(,) leise zu sein. Tom, vom Spielen erschöpft,
-          gähnt.“ Die Klammer um das Komma heißt: Es darf stehen oder fehlen.
+          Zum Beispiel: „Hallo Ida, ich komme früher, um dir beim Packen zu helfen. Ich versuche(,) pünktlich zu sein. Paul,
+          vom Training erschöpft, bleibt zu Hause. Bringst du Saft, Brot und Obst mit? Bis bald!“ Die Klammer heißt: Das
+          Komma darf stehen oder fehlen.

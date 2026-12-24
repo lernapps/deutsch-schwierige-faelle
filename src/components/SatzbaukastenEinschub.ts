@@ -37,6 +37,8 @@ export interface Erlaeuterung {
   zusatz: string[];
   nach: string[];
   absurd?: boolean;
+  /** Das Signalwort steht mitten im Satz und erklärt nichts nach: kein Komma. */
+  kein?: boolean;
 }
 /** Zwei Nominalgruppen nebeneinander ohne Komma: enge Apposition („Onkel | Paul“) oder zwei Objekte. */
 export interface Nachbarn {
@@ -55,6 +57,14 @@ export interface EinschubVorrat {
   erlaeuterungen?: Erlaeuterung[] | undefined;
   nachbarn?: Nachbarn[] | undefined;
   gruppen?: Gruppe[] | undefined;
+}
+
+const NAMEN = ["Lea", "Ben", "Mia", "Tom", "Jonas", "Sara", "Ali", "Emma", "Noah", "Ayla"];
+/** Tauscht den Vornamen gegen einen anderen, wenn kein Fürwort an ihm hängt: So wird aus wenigen Sätzen viel. */
+export function namen(z: Zufall, texte: string[]): string[] {
+  if (texte.some((x) => /\b(sein|seine|seinen|seinem|ihr|ihre|ihren|ihrem|ihn|er|sie)\b/i.test(x))) return texte;
+  const neu = z.wahl(NAMEN);
+  return texte.map((x) => (NAMEN.includes(x) ? neu : x));
 }
 
 const gross = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
@@ -111,12 +121,21 @@ export function apposition(plan: string, z: Zufall, v: EinschubVorrat): ZSatz {
 }
 
 /** Nachgestellte Erläuterung mit „nämlich“, „vor allem“ …: Komma davor; das schließende darf entfallen. */
-export function erlaeuterung(plan: string, z: Zufall, v: EinschubVorrat): ZSatz {
-  const e = waehle(z, v.erlaeuterungen ?? []);
-  const karten = [...roh(e.vor), { text: z.wahl(e.zusatz), rolle: "einschub" }, ...roh(e.nach)];
+export function erlaeuterung(plan: string, z: Zufall, v: EinschubVorrat, misch = false): ZSatz {
+  const e = waehle(
+    z,
+    (v.erlaeuterungen ?? []).filter((x) => misch || !x.kein),
+  );
+  const texte = namen(z, [...e.vor, z.wahl(e.zusatz), ...e.nach]);
   const i = e.vor.length;
-  const arten = new Map<number, Luecke>([[i - 1, { muss: ",", art: "erl-vor" }]]);
-  if (e.nach.length > 0) arten.set(i, { muss: ",", darf: [""], art: "erl-nach" });
+  const karten = roh(texte);
+  (karten[i] as Roh).rolle = e.kein ? "rest" : "einschub";
+  const arten = new Map<number, Luecke>([
+    [i - 1, e.kein ? { muss: "", art: "erl-kein" } : { muss: ",", art: "erl-vor" }],
+  ]);
+  // Das zweite Komma darf nur fehlen, wenn man den Teil als Satzglied liest (§ 72 E4).
+  if (e.nach.length > 0)
+    arten.set(i, { muss: e.kein ? "" : ",", darf: e.kein ? [] : [""], art: e.kein ? "erl-kein" : "erl-nach" });
   return zsatz(plan, karten, arten, !!e.absurd);
 }
 
@@ -136,6 +155,7 @@ export function einschubSatz(plan: string, formen: string[], z: Zufall, v: Einsc
   const form = z.wahl(formen);
   if (form === "apposition") return apposition(plan, z, v);
   if (form === "erlaeuterung") return erlaeuterung(plan, z, v);
+  if (form === "erl-misch") return erlaeuterung(plan, z, v, true);
   if (form === "eng" || form === "zwei") return ohneKomma(plan, z, v, form);
   if (GRUPPENFORMEN.includes(form)) return gruppenSatz(plan, z, v.gruppen ?? [], form);
   throw new Error(`Bauplan ${plan}: unbekannte Form ${form}`);

@@ -1,12 +1,11 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wann das Komma Pflicht ist
-description: "Drei Gründe, bei denen vor einer Infinitivgruppe ein Komma stehen muss."
+description: "Jede erweiterte Gruppe mit „zu“ bekommt ein Komma."
 competencies: [komma-infinitiv-partizip]
 scope: |
-  Ein Komma ist bei Infinitivgruppen Pflicht, wenn sie mit „um“, „ohne“, „statt“, „anstatt“, „außer“ oder „als“
-  beginnen, wenn sie an einem Nomen hängen oder wenn ein Verweiswort („daran“, „darauf“, „es“, „dazu“) auf sie zeigt.
-  Das gilt für erweiterte Gruppen, also für Gruppen mit mehr als „zu“ und dem Verb.
-  Steht die Gruppe am Satzanfang, kommt das Komma dahinter. Mitten im Satz braucht sie ein Komma davor und dahinter.
+  Jede erweiterte Gruppe mit „zu“, also mit mehr als „zu“ und dem Verb, wird mit Komma abgegrenzt. Sicher erkennst du
+  das an um, ohne, statt, anstatt, außer, als, an einem Nomen oder an einem Verweiswort. Ausnahmen folgen auf der
+  nächsten Seite. Steht die Gruppe am Satzanfang, kommt das Komma dahinter, mitten im Satz davor und dahinter.
 blocks:
   - type: section
     id: einstieg
@@ -45,43 +44,75 @@ blocks:
             - { "answer": ["", "", "", "."], "seed": 1 }
   - type: section
     id: regel
-    title: Die drei Gründe
+    title: Erweiterte Gruppe heißt Komma
     blocks:
       - type: text
         text: |
-          Die Regeln hier gelten für **erweiterte** Gruppen: Zum „zu“-Verb gehört noch etwas, etwa „den Zug zu
-          verpassen“. Steht „zu“ mit dem Verb allein („Er hat keine Lust **zu gehen**.“), darfst du wählen.
+          Gehört zum „zu“-Verb noch etwas, etwa „**ein Eis** zu essen“, ist die Gruppe **erweitert**. Dann setzt du ein
+          Komma. Drei Zeichen zeigen dir sicher, wo eine Gruppe beginnt und dass sie ein Komma braucht. Auch ohne diese
+          Zeichen steht das Komma: „Paul hofft**,** früh anzukommen.“
       - type: table
-        caption: Wann muss vor der Infinitivgruppe ein Komma stehen?
-        header: ["Grund", "Beispiel"]
+        caption: Drei sichere Zeichen für das Komma
+        header: ["Zeichen", "Beispiel"]
         rows:
-          - ["Sie beginnt mit um, ohne, statt, anstatt, außer, als", "Lea rennt, um den Bus zu erwischen."]
-          - ["Sie hängt an einem Nomen", "Ben hat Angst, den Zug zu verpassen."]
-          - ["Ein Wort zeigt auf sie", "Tom denkt daran, die Blumen zu gießen."]
+          - ["Sie beginnt mit um, ohne, statt, anstatt, außer, als", "Ida läuft hinaus, um den Hund zu rufen."]
+          - ["Sie hängt an einem Nomen", "Paul hat Lust, ein Eis zu essen."]
+          - ["Ein Wort zeigt auf sie", "Nele achtet darauf, die Tür zu schließen."]
       - type: definition
         term: Verweiswort
         explanation: Ein Verweiswort wie „daran“, „darauf“, „es“ oder „dazu“ kündigt an, was gleich kommt.
       - type: text
         text: |
-          Steht die Gruppe am **Anfang**, kommt das Komma dahinter: „Um rechtzeitig anzukommen, fährt Jonas früh los.“
+          Steht die Gruppe am **Anfang**, kommt das Komma dahinter: „Um genug zu schlafen, geht Paul früh ins Bett.“
       - type: example
         title: Der typische Fehler
         blocks:
           - type: text
             text: |
-              „Sara hat den Plan ein Baumhaus zu bauen.“ Hier fehlt das Komma vor „ein Baumhaus“. Die Gruppe hängt an
-              dem Nomen „Plan“ und sagt, welcher Plan es ist.
+              „Ida hat die Idee einen Drachen zu basteln.“ Hier fehlt das Komma vor „einen Drachen“. Die Gruppe hängt an
+              dem Nomen „Idee“ und sagt, welche Idee es ist.
   - type: section
     id: uebung
     title: Übung
     blocks:
+      - type: multiple-choice
+        id: welcher-grund
+        text: "In welchen Sätzen steht das Komma richtig?"
+        options:
+          - text: "Opa schläft ein, ohne die Brille abzusetzen."
+            correct: true
+            info: „ohne“ leitet die Gruppe ein.
+          - text: "Sie hat die Idee, eine Zeitung zu gründen."
+            correct: true
+            info: Die Gruppe hängt am Nomen „Idee“.
+          - text: "Jonas hofft seine Schwester zu überraschen."
+            correct: false
+            info: Die Gruppe ist erweitert, nach „hofft“ muss ein Komma.
+          - text: "Mia kauft Mehl um, einen Kuchen zu backen."
+            correct: false
+            info: Das Komma steht vor „um“, nicht dahinter.
+        explanation: Das Komma steht vor der ganzen Gruppe.
+      - type: single-choice
+        id: grund-nennen
+        text: "„Er freut sich darauf, endlich Ferien zu haben.“ Warum muss hier ein Komma stehen?"
+        options:
+          - text: Weil die Gruppe mit „um“ beginnt
+            correct: false
+            info: Die Gruppe beginnt mit „endlich“, nicht mit „um“.
+          - text: Weil „darauf“ auf die Gruppe zeigt
+            correct: true
+            info: „darauf“ kündigt an, worauf er sich freut.
+          - text: Weil die Gruppe an einem Nomen hängt
+            correct: false
+            info: Vor der Gruppe steht kein Nomen, an dem sie hängt.
+        explanation: Das Verweiswort „darauf“ kündigt die Gruppe an.
       - type: vue-component
         id: pflicht-gemischt
         component: SatzKarten
         props:
           modus: zeichen
           zeichen: [",", "."]
-          plaene: [inf-misch]
+          plaene: [inf-pflicht]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -103,34 +134,3 @@ blocks:
             - { "answer": ["", "", ",", "."], "seed": 1 }
           rejected:
             - { "answer": ["", "", "", "."], "seed": 1 }
-      - type: multiple-choice
-        id: welcher-grund
-        text: In welchen Sätzen muss ein Komma stehen?
-        options:
-          - text: "Mia versucht die Vase zu reparieren."
-            correct: false
-            info: Kein Signalwort, kein Nomen, kein Verweiswort. Das Komma darf stehen, muss aber nicht.
-          - text: "Opa schläft ein ohne die Brille abzusetzen."
-            correct: true
-            info: „ohne“ leitet die Gruppe ein.
-          - text: "Sie hat die Idee eine Zeitung zu gründen."
-            correct: true
-            info: Die Gruppe hängt am Nomen „Idee“.
-          - text: "Jonas hofft seine Schwester zu überraschen."
-            correct: false
-            info: „hofft“ verlangt kein Komma. Es darf stehen.
-        explanation: Pflicht ist das Komma nur bei einem der drei Gründe.
-      - type: single-choice
-        id: grund-nennen
-        text: "„Er freut sich darauf, endlich Ferien zu haben.“ Warum muss hier ein Komma stehen?"
-        options:
-          - text: Weil die Gruppe mit „um“ beginnt
-            correct: false
-            info: Die Gruppe beginnt mit „endlich“, nicht mit „um“.
-          - text: Weil „darauf“ auf die Gruppe zeigt
-            correct: true
-            info: „darauf“ kündigt an, worauf er sich freut.
-          - text: Weil die Gruppe an einem Nomen hängt
-            correct: false
-            info: Vor der Gruppe steht kein Nomen, an dem sie hängt.
-        explanation: Das Verweiswort „darauf“ kündigt die Gruppe an.

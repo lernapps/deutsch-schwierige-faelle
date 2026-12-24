@@ -15,7 +15,15 @@ test.each(GRUPPENFORMEN)("Form %s: eigene Lösung richtig, Kann-Komma beides", (
     const sol = solution(task);
     expect(check(task, sol)).toBe(true);
     const kommas = s.luecken.filter((l) => l.muss === "," || l.darf.includes(",")).length;
-    expect(kommas).toBeGreaterThanOrEqual(1);
+    if (form === "nie") {
+      expect(kommas).toBe(0);
+      expect(
+        check(
+          task,
+          sol.map((x, j) => (j === 1 ? "," : x)),
+        ),
+      ).toBe(false);
+    } else expect(kommas).toBeGreaterThanOrEqual(1);
     for (const [i, l] of s.luecken.entries()) {
       if (l.darf.includes(","))
         expect(

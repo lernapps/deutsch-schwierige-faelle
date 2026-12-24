@@ -1,7 +1,7 @@
 # Sätze für Nominalisierungen (E18, § 57, § 58). Ein Wort mit „^“ wird als Nomen gebraucht und groß geschrieben:
 # ^Wort/Signalart/Signalwort. Signalarten: artikel, praep, pronomen, adjektiv, menge, probe (kein Signal). „~wort/art“
 # sieht so aus, bleibt aber klein: zu (nach „zu“), am (Superlativ), verb (gebeugt oder normales Verb/Adjektiv).
-- { id: s1, text: "Beim ^Bügeln/verschmolzen/Beim hilft Opa gern." }
+- { id: s1, text: "Beim ^Kochen/verschmolzen/Beim hilft Opa gern." }
 - { id: s2, text: "Vom langen ^Warten/adjektiv/langen wird Mia müde." }
 - { id: s3, text: "Sein lautes ^Schnarchen/adjektiv/lautes weckt das ganze Haus." }
 - { id: s4, text: "Ich mag dieses ^Blau/pronomen/dieses an deiner Tür." }
@@ -10,9 +10,9 @@
 - { id: s7, text: "Lea hat etwas ^Neues/menge/etwas gelernt." }
 - { id: s8, text: "Ben bringt uns nichts ^Schlechtes/menge/nichts mit." }
 - { id: s9, text: "Die Tante wünscht dir alles ^Gute/menge/alles zum Geburtstag." }
-- { id: s10, text: "Das ^Rennen/artikel/Das fällt ihm schwer." }
+- { id: s10, text: "Das ^Klettern/artikel/Das fällt ihm schwer." }
 - { id: s11, text: "Jeden Abend hört man ein leises ^Summen/adjektiv/leises im Garten." }
-- { id: s12, text: "Hier ist ^Rauchen/probe/- verboten." }
+- { id: s12, text: "Hier ist ^Angeln/probe/- verboten." }
 - { id: s13, text: "Sie ~singt/verb den ganzen Tag im Bad." }
 - { id: s14, text: "Er beginnt laut zu ~singen/zu." }
 - { id: s15, text: "Lea läuft von allen am ~schnellsten/am." }
@@ -20,6 +20,18 @@
 - { id: s17, text: "Die Kinder versuchen leise zu ~lesen/zu." }
 - { id: s18, text: "Jonas will heute ~schwimmen/verb gehen." }
 - { id: s19, text: "Der Hund ist ~klein/verb und ~schnell/verb." }
+- { id: s20, text: "Das ^Tanzen/artikel/Das macht Sara Spaß." }
+- { id: s21, text: "Ben hört ein lautes ^Klopfen/adjektiv/lautes an der Tür." }
+- { id: s22, text: "Ihr ^Lachen/pronomen/Ihr steckt alle an." }
+- { id: s23, text: "Auf dem Flohmarkt gibt es viel ^Schönes/menge/viel." }
+- { id: s24, text: "Noah friert beim ^Warten/verschmolzen/beim auf den Bus." }
+- { id: s25, text: "Emma mag das ^Grün/artikel/das der Wiese." }
+- { id: s26, text: "Heute lernt die Klasse etwas ^Wichtiges/menge/etwas." }
+- { id: s27, text: "Mit ^Schreien/probe/- erreichst du nichts." }
+- { id: s28, text: "Wir ~tanzen/verb heute in der Aula." }
+- { id: s29, text: "Ali fängt an zu ~kochen/zu." }
+- { id: s30, text: "Das Wasser ist am ~kältesten/am." }
+- { id: s31, text: "Die Vögel ~singen/verb sehr ~schön/verb." }
 - {
     id: a1,
     text: "Beim ^Bügeln/verschmolzen/Beim der Wolke hilft der Giraffe etwas ^Grünes/menge/etwas.",

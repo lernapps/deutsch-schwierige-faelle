@@ -3,8 +3,8 @@
 - {
     id: k3-1,
     kapitel: 3,
-    satz: "Beim {Bügeln|bügeln} hilft Opa gern.",
-    warum: "Vor „Bügeln“ steht „Beim“: Das Wort wird als Nomen gebraucht.",
+    satz: "Beim {Kochen|kochen} hilft Opa gern.",
+    warum: "Vor „Kochen“ steht „Beim“: Das Wort wird als Nomen gebraucht.",
   }
 - {
     id: k3-2,
@@ -21,7 +21,7 @@
 - {
     id: k3-4,
     kapitel: 3,
-    satz: "Das {Rennen|rennen} fällt ihm schwer.",
+    satz: "Das {Klettern|klettern} fällt ihm schwer.",
     warum: "Der Artikel „Das“ zeigt auf ein Nomen.",
   }
 - {
@@ -59,140 +59,140 @@
     id: g1,
     teil: verb,
     kapitel: 4,
-    satz: "Am Sonntag wollen wir {spazieren gehen|spazierengehen|spazieren-gehen}.",
+    satz: "Am Sonntag wollen wir {spazieren gehen|spazierengehen}.",
     warum: "Zwei Verben schreibt man getrennt.",
   }
 - {
     id: g2,
     teil: verb,
     kapitel: 4,
-    satz: "Lea will heute {lesen üben|lesenüben|lesen-üben}.",
+    satz: "Lea will heute {lesen üben|lesenüben}.",
     warum: "Zwei Verben schreibt man getrennt.",
   }
 - {
     id: g3,
     teil: verb,
     kapitel: 4,
-    satz: "Der kleine Bruder muss noch {laufen lernen|laufenlernen|laufen-lernen}.",
+    satz: "Der kleine Bruder muss noch {laufen lernen|laufenlernen}.",
     warum: "Zwei Verben schreibt man getrennt.",
   }
 - {
     id: g4,
     teil: verb,
     kapitel: 4,
-    satz: "In der neuen Klasse kann man viele Kinder {kennenlernen/kennen lernen|kennenlern|kennen-lernen}.",
+    satz: "In der neuen Klasse kann man viele Kinder {kennenlernen/kennen lernen|kennenlern}.",
     warum: "Bei „kennen lernen“ sind beide Schreibungen richtig.",
   }
 - {
     id: g5,
     teil: nomen,
     kapitel: 4,
-    satz: "Morgen will Ben an dem Rennen {teilnehmen|teil nehmen|Teil nehmen}.",
+    satz: "Morgen will Ben an dem Rennen {teilnehmen|teil nehmen}.",
     warum: "„teilnehmen“ schreibt man zusammen, „teil“ ist hier kein eigenes Nomen mehr.",
   }
 - {
     id: g6,
     teil: nomen,
     kapitel: 4,
-    satz: "Im Winter möchte Mia {eislaufen|Eis laufen|eis laufen}.",
+    satz: "Im Winter möchte Mia {eislaufen|Eis laufen}.",
     warum: "„eislaufen“ ist ein Merkwort und wird zusammengeschrieben.",
   }
 - {
     id: g7,
     teil: nomen,
     kapitel: 4,
-    satz: "Es kann einem {leidtun|Leid tun|leid tun}, dass die Feier ausfällt.",
+    satz: "Es kann einem {leidtun|Leid tun}, dass die Feier ausfällt.",
     warum: "„leidtun“ ist ein Merkwort und wird zusammengeschrieben.",
   }
 - {
     id: g8,
     teil: nomen,
     kapitel: 4,
-    satz: "Oma will im Urlaub {Rad fahren|radfahren|rad fahren}.",
+    satz: "Oma will im Urlaub {Rad fahren|radfahren}.",
     warum: "Nomen und Verb schreibt man meist getrennt: „Rad“ bleibt ein Nomen.",
   }
 - {
     id: g9,
     teil: nomen,
     kapitel: 4,
-    satz: "Tom lernt seit einem Jahr {Klavier spielen|klavierspielen|klavier spielen}.",
+    satz: "Tom lernt seit einem Jahr {Klavier spielen|klavierspielen}.",
     warum: "Nomen und Verb schreibt man meist getrennt, „Klavier“ bleibt groß.",
   }
 - {
     id: g10,
     teil: nomen,
     kapitel: 4,
-    satz: "Die Nachbarn hören, wie Jonas {sehr laut singt|sehr lautsingt|sehr-laut singt}.",
+    satz: "Die Nachbarn hören, wie Jonas {sehr laut singt|sehr lautsingt}.",
     warum: "„sehr laut“ ist erweitert, also getrennt.",
   }
 - {
     id: g11,
     teil: verb,
     kapitel: 4,
-    satz: "Es wird dunkel, jetzt ist es Zeit, mit dem Bus {zurückzufahren|zurück zu fahren|zurück-zu-fahren}.",
+    satz: "Es wird dunkel, jetzt ist es Zeit, mit dem Bus {zurückzufahren|zurück zu fahren}.",
     warum: "Bei „zurückfahren“ steht „zu“ mitten im zusammengeschriebenen Wort.",
   }
 - {
     id: g12,
     teil: verb,
     kapitel: 4,
-    satz: "Nach dem Ausflug ist die Klasse {zurückgefahren|zurück gefahren|zurück-gefahren}.",
+    satz: "Nach dem Ausflug ist die Klasse {zurückgefahren|zurück gefahren}.",
     warum: "Verbzusatz und Verb schreibt man im Partizip zusammen.",
   }
 - {
     id: g13,
     teil: verb,
     kapitel: 4,
-    satz: "Lea freut sich, weil die Tante heute {zurückfährt|zurück fährt|zurück-fährt}.",
+    satz: "Lea freut sich, weil die Tante heute {zurückfährt|zurück fährt}.",
     warum: "Im Nebensatz schreibt man Verbzusatz und Verb zusammen.",
   }
 - {
     id: g14,
-    teil: nomen,
+    teil: adj,
     kapitel: 4,
-    satz: "Der Weg soll dir nicht {schwerfallen|schwer fallen|schwer-fallen}.",
+    satz: "Der Weg soll dir nicht {schwerfallen|schwer fallen}.",
     warum: "„schwerfallen“ heißt „Mühe machen“, eine neue Bedeutung, also zusammen.",
   }
 - {
     id: g15,
     teil: nomen,
     kapitel: 4,
-    satz: "Am Freitag wird das Konzert {stattfinden|statt finden|statt-finden}.",
+    satz: "Am Freitag wird das Konzert {stattfinden|statt finden}.",
     warum: "„stattfinden“ ist ein Merkwort und wird zusammengeschrieben.",
   }
 - {
     id: g16,
-    teil: nomen,
+    teil: adj,
     kapitel: 4,
-    satz: "Vor der Feier will Opa das Besteck {blank putzen/blankputzen|Blank putzen|blank-putzen}.",
+    satz: "Vor der Feier will Opa das Besteck {blank putzen/blankputzen|Blank putzen}.",
     warum: "Sagt das Adjektiv das Ergebnis, sind beide Schreibungen richtig.",
   }
 - {
     id: g17,
     teil: nomen,
     kapitel: 4,
-    satz: "Bei Glatteis soll jeder {achtgeben/Acht geben|acht geben|Achtgeben}.",
+    satz: "Bei Glatteis soll jeder {achtgeben/Acht geben|acht geben}.",
     warum: "„achtgeben“ und „Acht geben“ sind beide richtig.",
   }
 - {
     id: g18,
-    teil: nomen,
+    teil: adj,
     kapitel: 4,
-    satz: "Der Hund darf den Teppich nicht {kaputt machen/kaputtmachen|Kaputt machen|kaputt-machen}.",
+    satz: "Der Hund darf den Teppich nicht {kaputt machen/kaputtmachen|Kaputt machen}.",
     warum: "Sagt das Adjektiv das Ergebnis, sind beide Schreibungen richtig.",
   }
 - {
     id: g19,
     teil: nomen,
     kapitel: 4,
-    satz: "Kein Kind soll vor dem Test {Angst haben|angsthaben|angst haben}.",
+    satz: "Kein Kind soll vor dem Test {Angst haben|angsthaben}.",
     warum: "Bei „Angst haben“ bleibt „Angst“ ein Nomen.",
   }
 - {
     id: g20,
     teil: nomen,
     kapitel: 4,
-    satz: "Der Kaktus will heimlich {Rad fahren|radfahren|rad fahren}.",
+    satz: "Der Kaktus will heimlich {Rad fahren|radfahren}.",
     warum: "Nomen und Verb schreibt man meist getrennt.",
     absurd: true,
   }
@@ -200,129 +200,129 @@
     id: g21,
     teil: verb,
     kapitel: 4,
-    satz: "Die Giraffe will morgen auf dem Mond {spazieren gehen|spazierengehen|spazieren-gehen}.",
+    satz: "Die Giraffe will morgen auf dem Mond {spazieren gehen|spazierengehen}.",
     warum: "Zwei Verben schreibt man getrennt.",
     absurd: true,
   }
 - {
     id: f1,
     kapitel: 5,
-    satz: "Mia findet im Unterricht das Fach {Physik|Fysik|Phisik} spannend.",
+    satz: "Mia findet im Unterricht das Fach {Physik|Fysik} spannend.",
     warum: "In „Physik“ stehen die fremden Bausteine ph und y, wie in „Philosophie“ und „System“.",
   }
 - {
     id: f2,
     kapitel: 5,
-    satz: "Am Abend gehen wir zusammen ins {Theater|Teater|Theather}.",
+    satz: "Am Abend gehen wir zusammen ins {Theater|Teater}.",
     warum: "„Theater“ hat den fremden Baustein th, wie „Thermometer“.",
   }
-- {
-    id: f3,
-    kapitel: 5,
-    satz: "Die Band übt einen schwierigen {Rhythmus|Rytmus|Rhytmus}.",
-    warum: "„Rhythmus“ hat rh und th.",
-  }
+- { id: f3, kapitel: 5, satz: "Die Band übt einen schwierigen {Rhythmus|Rytmus}.", warum: "„Rhythmus“ hat rh und th." }
 - {
     id: f4,
     kapitel: 5,
-    satz: "Welcher {Typ|Tüp|Tip} von Fahrrad passt zu dir?",
+    satz: "Welcher {Typ|Tüp} von Fahrrad passt zu dir?",
     warum: "In „Typ“ klingt y wie ü, wie in „System“.",
   }
 - {
     id: f5,
     kapitel: 5,
-    satz: "Ben misst die Wärme mit dem {Thermometer|Termometer|Thermomether}.",
+    satz: "Ben misst die Wärme mit dem {Thermometer|Termometer}.",
     warum: "„Thermometer“ beginnt mit th, wie „Theater“.",
   }
 - {
     id: f6,
     kapitel: 5,
-    satz: "Lea holt sich ein Buch aus der {Bibliothek|Bibliotek|Biblothek}.",
+    satz: "Lea holt sich ein Buch aus der {Bibliothek|Bibliotek}.",
     warum: "„Bibliothek“ hat den Baustein th, wie „Apotheke“.",
   }
 - {
     id: f7,
     kapitel: 5,
-    satz: "Papa holt die Tabletten aus der {Apotheke|Apoteke|Appotheke}.",
+    satz: "Papa holt die Tabletten aus der {Apotheke|Apoteke}.",
     warum: "„Apotheke“ hat den Baustein th.",
   }
 - {
     id: f8,
     kapitel: 5,
-    satz: "Im Museum steht das Modell einer {Pyramide|Piramide|Pyramiede}.",
+    satz: "Im Museum steht das Modell einer {Pyramide|Piramide}.",
     warum: "„Pyramide“ hat y, wie „System“.",
   }
 - {
     id: f9,
     kapitel: 5,
-    satz: "Die große Schwester geht jetzt aufs {Gymnasium|Gimnasium|Gymnasiom}.",
+    satz: "Die große Schwester geht jetzt aufs {Gymnasium|Gimnasium}.",
     warum: "„Gymnasium“ hat y, wie „Physik“.",
   }
 - {
     id: f10,
     kapitel: 5,
-    satz: "Die Waage ist das {Symbol|Simbol|Symboll} für Gerechtigkeit.",
+    satz: "Die Waage ist das {Symbol|Simbol} für Gerechtigkeit.",
     warum: "„Symbol“ hat y und nur ein l.",
   }
 - {
     id: f11,
     kapitel: 5,
-    satz: "Die Erde ist von der {Atmosphäre|Atmosfäre|Athmosphäre} umgeben.",
+    satz: "Die Erde ist von der {Atmosphäre|Atmosfäre} umgeben.",
     warum: "„Atmosphäre“ hat ph wie „Alphabet“, aber kein th.",
   }
 - {
     id: f12,
     kapitel: 5,
-    satz: "Der Lehrer erklärt die {Funktion|Funkzion|Funktsion} des Herzens.",
+    satz: "Der Lehrer erklärt die {Funktion|Funkzion} des Herzens.",
     warum: "Die Endung -tion spricht man „zion“, man schreibt aber t.",
   }
 - {
     id: f13,
     kapitel: 5,
-    satz: "Die Ärztin lernt an der {Universität|Universitet|Universitäd}.",
+    satz: "Die Ärztin lernt an der {Universität|Universitet}.",
     warum: "Die Endung heißt -tät, wie in „Qualität“.",
   }
 - {
     id: f14,
     kapitel: 5,
-    satz: "Wir wollen morgen ein neues Rezept {probieren|probiren|probiehren}.",
+    satz: "Wir wollen morgen ein neues Rezept {probieren|probiren}.",
     warum: "Die fremde Endung heißt -ieren, wie in „marschieren“.",
   }
 - {
     id: f15,
     kapitel: 5,
-    satz: "Die Uhr braucht eine neue {Batterie|Baterie|Batterrie}.",
+    satz: "Die Uhr braucht eine neue {Batterie|Batteri}.",
     warum: "„Batterie“ hat tt und die Endung -ie.",
   }
 - {
     id: f16,
+    teil: variante,
     kapitel: 5,
-    satz: "Im Aquarium schwimmt ein {Delfin/Delphin|Delvin|Dellfin}.",
+    satz: "Im Aquarium schwimmt ein {Delfin/Delphin|Delfihn}.",
     warum: "Beide Schreibungen „Delfin“ und „Delphin“ sind richtig.",
   }
 - {
     id: f17,
+    teil: variante,
     kapitel: 5,
-    satz: "Jonas zeichnet eine bunte {Grafik/Graphik|Grafick|Grafig} am Computer.",
+    satz: "Jonas zeichnet eine bunte {Grafik/Graphik|Grafick} am Computer.",
     warum: "„Grafik“ und „Graphik“ sind beide richtig.",
   }
 - {
     id: f18,
+    teil: variante,
     kapitel: 5,
-    satz: "Oma liest gern {Fantasiegeschichten/Phantasiegeschichten|Fantasigeschichten|Phantasigeschichten}.",
+    satz: "Oma liest gern {Fantasiegeschichten/Phantasiegeschichten|Fantasigeschichten}.",
     warum: "„Fantasie“ und „Phantasie“ sind beide richtig, auch in Zusammensetzungen.",
   }
 - {
     id: f19,
+    teil: variante,
     kapitel: 5,
-    satz: "Der Pinguin ruft ins {Megafon/Megaphon|Megafohn|Megaphone}.",
+    satz: "Der Pinguin ruft ins {Megafon/Megaphon|Megafohn}.",
     warum: "„Megafon“ und „Megaphon“ sind beide richtig.",
     absurd: true,
   }
 - {
     id: f20,
+    teil: variante,
     kapitel: 5,
-    satz: "Der Kaktus spielt heimlich {Saxofon/Saxophon|Saxofohn|Sachsofon}.",
+    satz: "Der Kaktus spielt heimlich {Saxofon/Saxophon|Saxofohn}.",
     warum: "„Saxofon“ und „Saxophon“ sind beide richtig.",
     absurd: true,
   }
@@ -330,13 +330,164 @@
     id: g22,
     teil: verb,
     kapitel: 4,
-    satz: "Beim {Spazierengehen|Spazieren gehen|spazieren gehen} sieht Oma viele Vögel.",
+    satz: "Beim {Spazierengehen|Spazieren gehen} sieht Oma viele Vögel.",
     warum: "Nach „beim“ wird die Verbindung zum Nomen: zusammen und groß.",
   }
 - {
     id: g23,
     teil: nomen,
     kapitel: 4,
-    satz: "Das {Radfahren|Rad fahren|Rad Fahren} macht Ben Spaß.",
+    satz: "Das {Radfahren|Rad fahren} macht Ben Spaß.",
     warum: "Nach „das“ wird die Verbindung zum Nomen: zusammen und groß.",
+  }
+- {
+    id: g24,
+    teil: adj,
+    kapitel: 4,
+    satz: "Die Gruppe will heute {laut singen|lautsingen}.",
+    warum: "Adjektiv und Verb schreibt man meist getrennt.",
+  }
+- {
+    id: g25,
+    teil: adj,
+    kapitel: 4,
+    satz: "Ben kann {schnell laufen|schnelllaufen}.",
+    warum: "Adjektiv und Verb schreibt man meist getrennt.",
+  }
+- {
+    id: g26,
+    teil: adj,
+    kapitel: 4,
+    satz: "In der Pause soll man {leise reden|leisereden}.",
+    warum: "Adjektiv und Verb schreibt man meist getrennt.",
+  }
+- {
+    id: g27,
+    teil: adj,
+    kapitel: 4,
+    satz: "Lea möchte {schön schreiben|schönschreiben} lernen.",
+    warum: "Adjektiv und Verb schreibt man meist getrennt.",
+  }
+- {
+    id: f21,
+    kapitel: 5,
+    satz: "Die Klasse ist heute sehr {aktiv|aktif}.",
+    warum: "Die fremde Endung heißt -iv, mit v.",
+  }
+- {
+    id: f22,
+    kapitel: 5,
+    satz: "Am Freitag macht die Band {Musik|Musick}.",
+    warum: "Die fremde Endung heißt -ik, mit k.",
+  }
+- {
+    id: f23,
+    kapitel: 5,
+    satz: "Im Zoo erklärt Mia die {Station|Stazion} der Affen.",
+    warum: "Die Endung -tion spricht man „zion“, man schreibt aber t.",
+  }
+- {
+    id: g28,
+    teil: nomen,
+    kapitel: 4,
+    satz: "Am Sonntag will Ida {Ski fahren|skifahren}.",
+    warum: "Nomen und Verb schreibt man meist getrennt.",
+  }
+- {
+    id: g29,
+    teil: nomen,
+    kapitel: 4,
+    satz: "Paul möchte {Fußball spielen|fußballspielen}.",
+    warum: "Nomen und Verb schreibt man meist getrennt.",
+  }
+- {
+    id: g30,
+    teil: nomen,
+    kapitel: 4,
+    satz: "Die Probe soll um drei Uhr {stattfinden|statt finden}.",
+    warum: "„stattfinden“ ist ein Merkwort.",
+  }
+- {
+    id: g31,
+    teil: adj,
+    kapitel: 4,
+    satz: "Du sollst {deutlich sprechen|deutlichsprechen}.",
+    warum: "„sehr deutlich“ geht, also getrennt.",
+  }
+- {
+    id: g32,
+    teil: adj,
+    kapitel: 4,
+    satz: "Ida will die Suppe {kalt stellen/kaltstellen|Kalt stellen}.",
+    warum: "Das Adjektiv nennt das Ergebnis: beides ist richtig.",
+  }
+- {
+    id: g33,
+    teil: adj,
+    kapitel: 4,
+    satz: "Die Rechnung darf dir nicht {schwerfallen|schwer fallen}.",
+    warum: "„schwerfallen“ heißt Mühe machen: neue Bedeutung, zusammen.",
+  }
+- {
+    id: g34,
+    teil: adj,
+    kapitel: 4,
+    satz: "Der Mann will uns nur {schwarzfahren|schwarz fahren} sehen.",
+    warum: "Neue Bedeutung (ohne Fahrkarte): zusammen.",
+  }
+- {
+    id: g35,
+    teil: verb,
+    kapitel: 4,
+    satz: "Am Abend wollen wir {tanzen gehen|tanzengehen}.",
+    warum: "Zwei Verben schreibt man getrennt.",
+  }
+- {
+    id: g36,
+    teil: verb,
+    kapitel: 4,
+    satz: "Ida muss noch {einkaufen|ein kaufen}.",
+    warum: "„ein“ ist ein Verbzusatz: zusammen.",
+  }
+- {
+    id: g37,
+    teil: verb,
+    kapitel: 4,
+    satz: "Kannst du das Licht {ausschalten|aus schalten}?",
+    warum: "„aus“ ist ein Verbzusatz: zusammen.",
+  }
+- { id: f24, kapitel: 5, satz: "Im Chor singt Ida eine {Melodie|Melodi}.", warum: "Die fremde Endung heißt -ie." }
+- {
+    id: f25,
+    kapitel: 5,
+    satz: "Die Klasse besucht ein {Museum|Muséum}.",
+    warum: "„Museum“ endet auf -um, ohne Zeichen auf dem e.",
+  }
+- { id: f26, kapitel: 5, satz: "Paul misst mit dem {Thermometer|Termometer} Fieber.", warum: "„Thermometer“ hat th." }
+- { id: f27, kapitel: 5, satz: "Für die Suppe braucht Opa {Rhabarber|Rabarber}.", warum: "„Rhabarber“ hat rh." }
+- { id: f28, kapitel: 5, satz: "Mia sucht den Fluss im {Atlas|Athlas}.", warum: "„Atlas“ hat nur t." }
+- { id: f29, kapitel: 5, satz: "Ben will die Zahlen {addieren|addiren}.", warum: "Die fremde Endung heißt -ieren." }
+- {
+    id: f30,
+    kapitel: 5,
+    satz: "Die Lehrerin gibt eine {Information|Informazion}.",
+    warum: "Die Endung -tion spricht man „zion“, man schreibt t.",
+  }
+- {
+    id: f31,
+    kapitel: 5,
+    satz: "Der {Zylinder|Zülinder} des Zauberers ist schwarz.",
+    warum: "Fremdes y, gesprochen wie ü.",
+  }
+- {
+    id: f32,
+    kapitel: 5,
+    satz: "Im Zirkus zeigt ein {Akrobat|Akrobad} einen Salto.",
+    warum: "„Akrobat“ endet auf t, wie „Akrobaten“.",
+  }
+- {
+    id: f33,
+    kapitel: 5,
+    satz: "Ida liest in der Pause die {Zeitschrift über Physik|Zeitschrift über Füsik}.",
+    warum: "„Physik“ hat ph und y.",
   }

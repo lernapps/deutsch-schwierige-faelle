@@ -2,7 +2,7 @@
 - {
     id: obst,
     vor: ["Mia", "*isst", "gern Obst"],
-    zusatz: ["besonders Erdbeeren", "vor allem Kirschen", "zum Beispiel Birnen"],
+    zusatz: ["besonders Birnen", "vor allem Trauben", "zum Beispiel Pflaumen"],
     nach: [],
   }
 - {
@@ -14,7 +14,7 @@
 - {
     id: besuch,
     vor: ["Wir", "*kommen", "nächste Woche"],
-    zusatz: ["und zwar am Dienstag", "nämlich am Freitag"],
+    zusatz: ["und zwar am Freitag", "nämlich am Montag"],
     nach: [],
   }
 - {
@@ -32,7 +32,7 @@
 - {
     id: lied,
     vor: ["Alle Kinder"],
-    zusatz: ["vor allem die Kleinen", "nämlich die aus der ersten Reihe"],
+    zusatz: ["zum Beispiel Lea und Ben", "nämlich die aus der ersten Reihe"],
     nach: ["*singen", "heute", "mit"],
   }
 - {
@@ -55,3 +55,32 @@
     zusatz: ["vor allem der kleinste", "nämlich die aus Hamburg"],
     nach: ["*üben", "Tuba", "im Keller"],
   }
+- {
+    id: hobby,
+    vor: ["Jonas", "*sammelt", "viele Dinge"],
+    zusatz: ["vor allem Muscheln", "zum Beispiel Münzen"],
+    nach: [],
+  }
+- {
+    id: garten,
+    vor: ["Im Garten", "*wachsen", "viele Kräuter"],
+    zusatz: ["zum Beispiel Minze", "nämlich Salbei und Dill"],
+    nach: [],
+  }
+- {
+    id: verein,
+    vor: ["Ali", "*spielt", "im Verein"],
+    zusatz: ["und zwar jeden Samstag", "und zwar als Torwart"],
+    nach: [],
+  }
+- {
+    id: faecher,
+    vor: ["Zwei Fächer"],
+    zusatz: ["nämlich Kunst und Sport", "vor allem Kunst"],
+    nach: ["*liegen", "Emma", "besonders"],
+  }
+- { id: k-morgen, kein: true, vor: ["Er", "*denkt"], zusatz: ["vor allem an morgen"], nach: [] }
+- { id: k-ferien, kein: true, vor: ["Wir", "*freuen", "uns"], zusatz: ["besonders auf die Ferien"], nach: [] }
+- { id: k-wetter, kein: true, vor: ["Das", "*liegt"], zusatz: ["vor allem am Wetter"], nach: [] }
+- { id: k-treppe, kein: true, vor: ["Ihr", "*solltet"], zusatz: ["besonders auf der Treppe"], nach: ["aufpassen"] }
+- { id: k-hund, kein: true, vor: ["Der Hund", "*wartet"], zusatz: ["vor allem auf Futter"], nach: [] }

@@ -29,21 +29,15 @@ blocks:
     blocks:
       - type: text
         text: |
-          Frage bei jeder Stelle: Sind es zwei Verben (getrennt, außer die Verbindung ist ein Nomen)? Ist es ein Verbzusatz (zusammen)? Ein Merkwort? Lässt sich
-          das Adjektiv erweitern?
+          Frag bei jeder Stelle: **Welche Wortarten** treffen sich? Zwei Verben: getrennt. Verbzusatz und Verb: zusammen.
+          Nomen und Verb: Merkwort? Adjektiv und Verb: neue Bedeutung, Ergebnis oder „sehr“-Probe?
+
+          So sieht das aus: „Paul will heute **rad fahren** und **laut singen**.“ „rad fahren“: Nomen und Verb, kein
+          Merkwort, also „**Rad** fahren“. „laut singen“: „sehr laut“ passt, also richtig getrennt.
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: ordering
-        id: schritte
-        text: Bring die Prüfschritte in eine sinnvolle Reihenfolge.
-        items:
-          - Ich sehe nach, welche Wortarten aufeinandertreffen.
-          - Bei zwei Verben schreibe ich getrennt, bei einem Verbzusatz zusammen.
-          - Bei Nomen oder Adjektiv prüfe ich Merkwort und Erweiterungsprobe.
-          - Ich entscheide mich und lese den Satz noch einmal.
-        explanation: Zuerst die Wortart, dann die passende Regel, am Ende die Kontrolle.
       - type: vue-component
         id: fehlertext-woerter
         component: Fehlertext
@@ -54,19 +48,32 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": [{ "wort": 8, "text": "kennenlernen" }], "seed": 1 }
+            - { "answer": [{ "wort": 4, "text": "eislaufen" }], "seed": 1 }
           rejected:
-            - { "answer": [{ "wort": 8, "text": "kennenlern" }], "seed": 1 }
+            - { "answer": [{ "wort": 4, "text": "Eis laufen" }], "seed": 1 }
+      - type: matching
+        id: regel-zuordnen
+        text: "Welche Regel entscheidet?"
+        pairs:
+          - { left: "Ida will lesen üben.", right: "zwei Verben: getrennt" }
+          - { left: "Paul will morgen zurückfahren.", right: "Verbzusatz: zusammen" }
+          - { left: "Mir wird das Üben schwerfallen.", right: "neue Bedeutung: zusammen" }
+          - { left: "Ben will sehr schnell laufen.", right: "„sehr“ passt: getrennt" }
+        explanation: "Zuerst die Wortarten, dann die passende Probe."
       - type: open-task
         id: eigene-woerter
-        task: Schreib drei Sätze mit je einer Verbindung, eine mit zwei Verben, eine mit Verbzusatz und eine mit einem Merkwort.
+        task: Schreib vier Sätze mit je einer Verbindung, eine mit zwei Verben, eine mit Verbzusatz, eine mit Merkwort und eine mit Adjektiv und Verb.
         points:
           - { text: "Die zwei Verben sind getrennt geschrieben.", source: /getrennt-zusammen/verb-und-verb/#regel }
           - {
               text: "Verbzusatz und Verb sind zusammen, wo sie beieinanderstehen.",
               source: /getrennt-zusammen/verb-und-verb/#regel,
             }
-          - { text: "Das Merkwort ist zusammengeschrieben.", source: /getrennt-zusammen/nomen-und-adjektiv/#regel }
+          - {
+              text: "Beim Adjektiv hast du „sehr“ ausprobiert oder die neue Bedeutung geprüft.",
+              source: /getrennt-zusammen/adjektiv-und-verb/#regel,
+            }
+          - { text: "Das Merkwort ist zusammengeschrieben.", source: /getrennt-zusammen/nomen-und-verb/#regel }
         solution: |
           Zum Beispiel: „Morgen wollen wir schwimmen gehen. Ich fahre erst spät zurück, weil ich noch mitspielen will. Am Freitag soll
-          das Fest stattfinden.“
+          das Fest stattfinden. Die Gruppe will laut singen.“

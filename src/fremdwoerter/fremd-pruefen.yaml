@@ -3,7 +3,7 @@ title: Einen Text prüfen
 description: "Du findest falsch geschriebene Fremdwörter."
 competencies: [fremdwoerter-schreiben]
 scope: |
-  Fehlertext mit Fremdwörtern. Erlaubte Varianten sind keine Fehler.
+  Fehlertext mit Fremdwörtern, zum Schluss gemischt mit Getrennt- und Zusammenschreibung. Erlaubte Varianten sind keine Fehler.
 blocks:
   - type: section
     id: einstieg
@@ -29,8 +29,10 @@ blocks:
     blocks:
       - type: text
         text: |
-          Such in jedem Satz das fremde Wort. Sprich es langsam und frag: Welche Bausteine hat es? Gibt es eine zweite
-          erlaubte Schreibung?
+          Such in jedem Satz das fremde Wort. Sprich es langsam und frag: Welche Bausteine hat es? Kennst du sie aus
+          einem sicheren Wort? Gibt es eine zweite erlaubte Schreibung?
+
+          So sieht das aus: „Die Apoteke hat neue Saxofone.“ „Apoteke“: Sprich den Baustein nach: „Apotheke“ hat th wie „Theater“. Fehler. „Saxofone“: „Saxofon“ und „Saxophon“ sind erlaubt. Kein Fehler.
   - type: section
     id: uebung
     title: Übung
@@ -45,22 +47,22 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": [{ "wort": 5, "text": "Rhythmus" }], "seed": 1 }
+            - { "answer": [{ "wort": 6, "text": "Thermometer" }], "seed": 1 }
           rejected:
-            - { "answer": [{ "wort": 5, "text": "Rytmus" }], "seed": 1 }
+            - { "answer": [{ "wort": 6, "text": "Termometer" }], "seed": 1 }
       - type: vue-component
-        id: pruefen-wahl
-        component: Schreibweise
+        id: fehlertext-alles
+        component: Fehlertext
         props:
-          modus: wahl
-          kapitel: 5
+          quelle: schreibung
+          kapitel: 0
           schreibfaelle: { data: schreibfaelle }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": ["Funktion", "Gymnasium", "Physik"], "seed": 1 }
+            - { "answer": [{ "wort": 3, "text": "lesen üben" }], "seed": 1 }
           rejected:
-            - { "answer": ["Funkzion", "Gymnasium", "Physik"], "seed": 1 }
+            - { "answer": [{ "wort": 3, "text": "lesenüben" }], "seed": 1 }
       - type: open-task
         id: eigene-fremdwoerter
         task: Schreib drei Sätze über deine Schule oder dein Hobby mit je einem Fremdwort, das einen fremden Baustein hat.

@@ -30,21 +30,18 @@ blocks:
     blocks:
       - type: text
         text: |
-          Zum Prüfen stellst du zwei Fragen: Zeigt ein Begleiter oder Adjektiv auf das Wort (dann groß)? Ist es ein Verb nach „zu“
-          oder antwortet „am …sten“ auf die Frage „Wie?“ (dann klein)?
+          Geh bei jedem Wort in dieser Reihenfolge vor:
+
+          1. **Falle?** Steht „zu“ davor, oder antwortet „am …sten“ auf die Frage „Wie?“: klein.
+          2. **Signal?** Zeigt ein Begleiter oder ein Adjektiv auf das Wort: groß.
+          3. **Sonst Artikelprobe:** Passt „das“ davor, und der Satz klingt richtig: groß.
+
+          So sieht das aus: „Beim Üben lernt Ida zu jonglieren.“ „üben“: keine Falle, in „beim“ steckt ein Artikel, also
+          groß. „jonglieren“: „zu“ steht davor, also klein.
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: ordering
-        id: pruefschritte
-        text: In welcher Reihenfolge prüfst du ein Wort wie „schwimmen“ am besten? Bring die Schritte in Ordnung.
-        items:
-          - Ich prüfe die Fallen, etwa „zu“ vor dem Verb oder „am“ mit Superlativ.
-          - Sonst suche ich ein Signalwort vor dem Wort, zum Beispiel einen Artikel.
-          - Ohne Signalwort setze ich „das“ davor (Artikelprobe).
-          - Ich entscheide groß oder klein.
-        explanation: Erst die Fallen, dann das Signal, dann die Artikelprobe. Sonst hältst du „am“ fälschlich für ein Signal.
       - type: vue-component
         id: fehlertext-nomen
         component: Fehlertext
@@ -58,6 +55,15 @@ blocks:
             - { "answer": [{ "wort": 4, "text": "Neues" }], "seed": 1 }
           rejected:
             - { "answer": [{ "wort": 4, "text": "neues" }], "seed": 1 }
+      - type: matching
+        id: welche-probe
+        text: Welcher Schritt entscheidet beim markierten Wort zuerst?
+        pairs:
+          - { left: "Ida lernt zu **tauchen**.", right: "Falle: „zu“ steht davor" }
+          - { left: "Nach dem **Turnen** ist Paul müde.", right: "Signal: Artikel in „dem“" }
+          - { left: "**Tauchen** macht Spaß.", right: "Artikelprobe: „Das Tauchen“" }
+          - { left: "Er springt am **weitesten**.", right: "Falle: „am“ und die Frage „Wie?“" }
+        explanation: Erst die Falle, dann das Signal, zuletzt die Artikelprobe.
       - type: open-task
         id: eigene-nomen
         task: Schreib drei Sätze mit je einer Nominalisierung, zum Beispiel mit „beim“, „etwas“ und einem Adjektiv davor.

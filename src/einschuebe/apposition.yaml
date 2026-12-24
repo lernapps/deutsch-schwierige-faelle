@@ -126,6 +126,51 @@ blocks:
             correct: false
             info: Titel und Name sind eine Einheit. Hier steht kein Komma.
         explanation: Mitten im Satz braucht die Apposition zwei Kommas, am Satzende nur eins davor.
+      - type: single-choice
+        id: zweiter-zaun
+        text: In welchem Satz dankt Tom zwei Personen?
+        options:
+          - text: "Tom dankt unserer Trainerin und Nachbarin, Frau Demir."
+            correct: false
+            info: „unserer Trainerin und Nachbarin“ ist eine Person, Frau Demir. Das „und“ verbindet nur zwei Beschreibungen.
+          - text: "Tom dankt Frau Demir, unserer Trainerin."
+            correct: false
+            info: Das Komma macht „unserer Trainerin“ zur Apposition. Frau Demir ist die Trainerin, also eine Person.
+          - text: "Tom dankt Frau Demir und unserer Trainerin."
+            correct: true
+            info: Mit „und“ stehen zwei Personen nebeneinander, Frau Demir und die Trainerin.
+          - text: "Tom dankt unserer Trainerin, Frau Demir."
+            correct: false
+            info: Hier erklärt der Name die Trainerin. Auch so ist es eine Person.
+        explanation: Ein Komma kann den Sinn ändern. Die Apposition nennt dieselbe Person noch einmal, „und“ fügt eine weitere hinzu.
+      - type: single-choice
+        id: weglassen
+        text: "„Unser Nachbar, ein alter Seemann, erzählt von der Insel.“ Welchen Teil kannst du weglassen?"
+        options:
+          - text: "„ein alter Seemann“"
+            correct: true
+            info: Ohne ihn bleibt „Unser Nachbar erzählt von der Insel.“ vollständig.
+          - text: "„Unser Nachbar“"
+            correct: false
+            info: Dann fehlt, wer erzählt. Das ist das Bezugswort.
+          - text: "„von der Insel“"
+            correct: false
+            info: Das steht nicht zwischen Zäunen. Es ist kein Einschub.
+        explanation: Der Einschub ist der Teil zwischen den Zäunen. Ohne ihn bleibt der Satz vollständig.
+      - type: single-choice
+        id: selber-fall
+        text: "Welche Apposition passt? „Ida begrüßt Herrn Sommer, ___, an der Tür.“"
+        options:
+          - text: "der neue Trainer"
+            correct: false
+            info: Das ist der erste Fall. „Herrn Sommer“ steht im vierten Fall.
+          - text: "den neuen Trainer"
+            correct: true
+            info: Wen begrüßt Ida? Herrn Sommer, den neuen Trainer. Gleicher Fall.
+          - text: "dem neuen Trainer"
+            correct: false
+            info: Das ist der dritte Fall. „begrüßen“ verlangt den vierten.
+        explanation: Die Apposition steht im selben Fall wie ihr Bezugswort.
       - type: vue-component
         id: gemischt
         component: SatzKarten
@@ -153,20 +198,3 @@ blocks:
             - { "answer": ["", "", "", ",", "."], "seed": 1 }
           rejected:
             - { "answer": ["", "", "", "", "."], "seed": 1 }
-      - type: single-choice
-        id: zweiter-zaun
-        text: In welchem Satz dankt Tom zwei Personen?
-        options:
-          - text: "Tom dankt unserer Trainerin und Nachbarin, Frau Demir."
-            correct: false
-            info: „unserer Trainerin und Nachbarin“ ist eine Person, Frau Demir. Das „und“ verbindet nur zwei Beschreibungen.
-          - text: "Tom dankt Frau Demir, unserer Trainerin."
-            correct: false
-            info: Das Komma macht „unserer Trainerin“ zur Apposition. Frau Demir ist die Trainerin, also eine Person.
-          - text: "Tom dankt Frau Demir und unserer Trainerin."
-            correct: true
-            info: Mit „und“ stehen zwei Personen nebeneinander, Frau Demir und die Trainerin.
-          - text: "Tom dankt unserer Trainerin, Frau Demir."
-            correct: false
-            info: Hier erklärt der Name die Trainerin. Auch so ist es eine Person.
-        explanation: Ein Komma kann den Sinn ändern. Die Apposition nennt dieselbe Person noch einmal, „und“ fügt eine weitere hinzu.

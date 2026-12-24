@@ -12,29 +12,31 @@ blocks:
     blocks:
       - type: single-choice
         id: delfin
-        text: Wie viele Schreibungen sind für den Meeressäuger richtig?
+        text: Welche Schreibung ist falsch?
         options:
-          - text: "Nur „Delfin“"
+          - text: "Delfin"
             correct: false
-            info: Auch „Delphin“ ist erlaubt.
-          - text: "Nur „Delphin“"
+            info: „Delfin“ ist richtig.
+          - text: "Delphin"
             correct: false
-            info: Auch „Delfin“ ist erlaubt.
-          - text: "„Delfin“ und „Delphin“"
+            info: „Delphin“ ist auch richtig.
+          - text: "Delfihn"
             correct: true
-            info: Das Wörterverzeichnis führt beide.
-        explanation: Bei einigen Fremdwörtern hat sich eine angepasste Schreibung mit f neben der alten mit ph durchgesetzt.
+            info: Ein h nach dem i hat das Wort nicht.
+        explanation: Bei einigen Fremdwörtern stehen zwei Schreibungen nebeneinander, mit f und mit ph.
   - type: section
     id: regel
     title: Eine Seite im Wörterbuch lesen
     blocks:
       - type: table
-        caption: "Ausschnitt aus einem Wörterbuch, Leitwörter: Grafik bis Megafon"
+        caption: "Nachgebaute Wörterbuchseite. Leitwörter oben: Grafik und Joghurt"
         header: ["Eintrag", "Was du daraus liest"]
         rows:
-          - ["Grafik, Graphik", "zwei Schreibungen"]
-          - ["Joghurt", "eine Schreibung"]
-          - ["Megafon, Megaphon", "zwei Schreibungen"]
+          - ["Grafik, die; auch Graphik", "zwei Schreibungen"]
+          - ["Gymnasium, das", "eine Schreibung"]
+          - ["Hymne, die", "eine Schreibung"]
+          - ["Information, die", "eine Schreibung, mit t"]
+          - ["Joghurt, der oder das; auch Jogurt", "zwei Schreibungen"]
       - type: text
         text: |
           Die **Leitwörter** oben auf der Seite nennen das erste und das letzte Wort. Liegt dein Wort dazwischen, bist du
@@ -53,16 +55,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: matching
-        id: varianten-paare
-        text: Ordne jedem Wort seine zweite erlaubte Schreibung zu.
-        pairs:
-          - { left: Delfin, right: Delphin }
-          - { left: Grafik, right: Graphik }
-          - { left: Fantasie, right: Phantasie }
-          - { left: Saxofon, right: Saxophon }
-        distractors: [Fysik, Apoteke]
-        explanation: Bei diesen Wörtern sind die Schreibungen mit f und ph beide erlaubt.
       - type: multiple-choice
         id: nur-eine
         text: Bei welchen Wörtern gibt es nur eine richtige Schreibung?
@@ -82,24 +74,37 @@ blocks:
         explanation: Bei vielen Wörtern geht nur ph oder th. Nachschlagen klärt den Einzelfall.
       - type: single-choice
         id: leitwoerter
-        text: "Auf einer Seite stehen die Leitwörter „Grafik“ und „Megafon“. Welches Wort findest du auf dieser Seite?"
+        text: "Auf einer Seite stehen die Leitwörter „Grafik“ und „Joghurt“. Welches Wort findest du dort?"
         options:
-          - text: Joghurt
+          - text: "Hymne"
             correct: true
-            info: J kommt im Alphabet nach G und vor M.
-          - text: Fantasie
+            info: H kommt nach G und vor J.
+          - text: "Fantasie"
             correct: false
             info: F kommt vor G, das Wort steht auf einer früheren Seite.
-          - text: Rhythmus
+          - text: "Melodie"
             correct: false
-            info: R kommt nach M, das Wort steht auf einer späteren Seite.
+            info: M kommt nach J, das Wort steht auf einer späteren Seite.
         explanation: Liegt dein Wort im Alphabet zwischen den Leitwörtern, steht es auf der Seite.
-      - type: ordering
-        id: nachschlagen-schritte
-        text: Du bist unsicher bei einem Fremdwort. Bring die Schritte in eine sinnvolle Reihenfolge.
-        items:
-          - Ich spreche das Wort und suche fremde Bausteine.
-          - Ich suche den Anfang im Alphabet, mit den Leitwörtern.
-          - Ich lese den Eintrag und sehe, ob es eine zweite Schreibung gibt.
-          - Ich schreibe das Wort in meinen Satz.
-        explanation: Erst überlegen, dann nachschlagen, dann schreiben.
+      - type: matching
+        id: hilfe-faelle
+        text: "Findet die Rechtschreibhilfe das wahrscheinlich? Ordne zu."
+        pairs:
+          - { left: "„Rytmus“", right: "meist unterstrichen: kein bekanntes Wort" }
+          - { left: "„seid gestern“", right: "oft übersehen: „seid“ gibt es" }
+          - { left: "„Delphin“", right: "kein Fehler: erlaubte Schreibung" }
+        explanation: "Die Hilfe kennt Wörter, nicht deinen Satz. Lies selbst noch einmal."
+      - type: vue-component
+        id: varianten-wahl
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 5
+          teil: variante
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "answer": ["beides ist richtig", "beides ist richtig", "beides ist richtig"], "seed": 1 }
+          rejected:
+            - { "answer": ["nur „Graphik“", "beides ist richtig", "beides ist richtig"], "seed": 1 }

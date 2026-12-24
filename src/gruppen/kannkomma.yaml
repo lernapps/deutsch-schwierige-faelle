@@ -1,11 +1,10 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Wann das Komma frei ist
-description: "Freiwillige Kommas, Partizipgruppen und wie ein Komma eine Gruppe zum Zusatz macht."
+title: Komma frei oder gar keines
+description: "Bei manchen Verben darfst du wählen, bei anderen steht kein Komma."
 competencies: [komma-infinitiv-partizip]
 scope: |
-  Liegt keiner der drei Gründe vor, darf vor einer erweiterten Infinitivgruppe ein Komma stehen oder fehlen. Eine
-  Partizipgruppe am Satzanfang darf ein Komma haben. Steht sie als Zusatz hinter einem Nomen oder Namen, braucht sie
-  Kommas. Ein Komma kann eine Gruppe erst zum Zusatz machen.
+  Bei versuchen, versprechen, wagen und probieren darf das Komma vor der Gruppe mit „zu“ stehen oder fehlen. Ebenso,
+  wenn nur „zu“ mit dem Verb dasteht. Nach scheinen, brauchen, pflegen und drohen steht kein Komma.
 blocks:
   - type: section
     id: einstieg
@@ -13,14 +12,14 @@ blocks:
     blocks:
       - type: text
         text: |
-          Hier gibt es Gruppen mit „zu“ und mit einem Partizip. Setz Kommas nur dort, wo du sie für richtig hältst.
+          Nicht jeder Satz braucht ein Komma. Entscheide bei jedem: Komma oder keines? Setz den Punkt ans Ende.
       - type: vue-component
         id: einstieg-frei
         component: SatzKarten
         props:
           modus: zeichen
           zeichen: [",", "."]
-          plaene: [grp-alle]
+          plaene: [inf-misch]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -39,61 +38,80 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": ["", "", ",", "."], "seed": 1 }
+            - { "answer": ["", "", "."], "seed": 1 }
           rejected:
-            - { "answer": ["", "", "", "."], "seed": 1 }
+            - { "answer": ["", "", ""], "seed": 1 }
   - type: section
     id: regel
-    title: Darf oder muss?
+    title: Muss, darf oder nie
     blocks:
       - type: text
         text: |
-          Kein Pflichtgrund? Dann **darfst** du ein Komma setzen oder es weglassen. Beide Sätze sind richtig: „Lea
-          versucht, das Fahrrad zu reparieren.“ und „Lea versucht das Fahrrad zu reparieren.“
-
-          Eine Ausnahme: Nach **scheinen**, **pflegen**, **brauchen** und **drohen** steht meist **kein** Komma, weil beide
-          Verben zusammengehören: „Er scheint zu schlafen.“, „Du brauchst nicht zu gehen.“
-
-          Bei **Partizipgruppen** kommt es auf die Stelle an:
+          Die Grundregel bleibt: Eine **erweiterte** Gruppe mit „zu“ bekommt ein Komma. Es gibt zwei Ausnahmen. Frag
+          zuerst: Welches Verb steht vor der Gruppe?
       - type: table
-        caption: Braucht die Partizipgruppe ein Komma?
-        header: ["Wo steht sie?", "Beispiel", "Komma"]
+        caption: Was gilt nach diesem Verb?
+        header: ["Verb", "Komma", "Beispiel"]
         rows:
-          - ["am Satzanfang", "Laut summend bügelt Opa die Hemden.", "darf"]
-          - [
-              "als Nachtrag zwischen Name und Verb",
-              "Opa, laut vor sich hin summend, bügelt die Hemden.",
-              "muss, auf beiden Seiten",
-            ]
-      - type: note
-        title: Das Komma macht die Gruppe zum Zusatz
-        blocks:
-          - type: text
-            text: |
-              „Am Fenster steht Mia gespannt wartend.“ und „Am Fenster steht Mia, gespannt wartend.“ sind beide richtig.
-              Ohne Komma sagt „gespannt wartend“, **wie** Mia dort steht. Mit Komma wird die Gruppe zu einem Nachtrag, den
-              du extra liest, so wie einen Einschub.
+          - ["scheinen, brauchen, pflegen, drohen", "keines", "Er scheint fest zu schlafen."]
+          - ["versuchen, wagen, probieren", "frei", "Ida wagt(,) leise zu widersprechen."]
+          - ["alle anderen", "Pflicht", "Paul hofft, früh anzukommen."]
+      - type: text
+        text: |
+          Warum keines? „scheint zu schlafen“ ist **ein** Prädikat aus zwei Verben. Warum frei? Bei „versuchen“ kann man
+          beides so lesen. Steht nur „zu“ mit dem Verb da („Er hat keine Lust zu gehen.“), darfst du auch wählen, außer
+          bei „um“, „ohne“ und „statt“.
       - type: definition
-        term: Zusatz
-        explanation: Ein Zusatz ist nachgeschoben und nicht fest in den Satz eingebaut. Er wird mit Komma abgetrennt.
+        term: Mehrteiliges Prädikat
+        explanation: Zwei Verben bilden zusammen das Prädikat, wie „scheint zu schlafen“. Dazwischen steht kein Komma.
       - type: example
         title: Der typische Fehler
         blocks:
           - type: text
             text: |
-              „Opa, laut vor sich hin summend bügelt die Hemden.“ Hier fehlt das zweite Komma. Ein Zusatz in der Mitte
-              braucht zwei Zäune.
+              „Du brauchst, nicht zu warten.“ Nach „brauchen“ steht kein Komma: „Du brauchst nicht zu warten.“
   - type: section
     id: uebung
     title: Übung
     blocks:
+      - type: multiple-choice
+        id: beides-richtig
+        text: "Welche Sätze sind richtig geschrieben?"
+        options:
+          - text: "Jonas verspricht pünktlich zu kommen."
+            correct: true
+            info: Nach „versprechen“ darf das Komma fehlen.
+          - text: "Jonas verspricht, pünktlich zu kommen."
+            correct: true
+            info: Das freiwillige Komma darf auch stehen.
+          - text: "Die Katze scheint, den Vogel zu sehen."
+            correct: false
+            info: Nach „scheinen“ steht kein Komma.
+          - text: "Ida plant am Abend zu kochen."
+            correct: false
+            info: „planen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht.
+        explanation: Frag beim Verb nach. Nur bei wenigen darfst du wählen.
+      - type: single-choice
+        id: muss-oder-darf
+        text: "In welchem Satz darf das Komma vor der Gruppe mit „zu“ fehlen?"
+        options:
+          - text: "Sie beschloss, morgen früher aufzustehen."
+            correct: false
+            info: „beschließen“ ist keine Ausnahme. Die Gruppe ist erweitert.
+          - text: "Er versprach, sein Zimmer aufzuräumen."
+            correct: true
+            info: „versprechen“ gehört zu den Verben, bei denen du wählen darfst.
+          - text: "Sie spart, um ein Zelt zu kaufen."
+            correct: false
+            info: „um“ verlangt das Komma.
+        explanation: Prüf das Verb davor und das erste Wort der Gruppe.
       - type: vue-component
         id: frei-gemischt
         component: SatzKarten
         props:
           modus: zeichen
           zeichen: [",", "."]
-          plaene: [grp-alle]
+          plaene: [inf-misch]
           nomen: { data: nomen }
           verben: { data: verben }
           adjektive: { data: adjektive }
@@ -112,37 +130,6 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": ["", "", ",", "."], "seed": 1 }
+            - { "answer": ["", "", "."], "seed": 1 }
           rejected:
-            - { "answer": ["", "", "", "."], "seed": 1 }
-      - type: multiple-choice
-        id: beides-richtig
-        text: Welche Sätze sind richtig geschrieben?
-        options:
-          - text: "Jonas verspricht pünktlich zu kommen."
-            correct: true
-            info: Kein Pflichtgrund, das Komma darf fehlen.
-          - text: "Jonas verspricht, pünktlich zu kommen."
-            correct: true
-            info: Das freiwillige Komma darf auch stehen.
-          - text: "Ben rennt um den Bus zu erwischen."
-            correct: false
-            info: Vor „um“ muss ein Komma stehen.
-          - text: "Frau Demir, sichtlich überrascht liest die Karte."
-            correct: false
-            info: Ein Zusatz in der Mitte braucht auch hinten ein Komma.
-        explanation: Ohne Pflichtgrund sind beide Schreibungen richtig. Mit Pflichtgrund nur die mit Komma.
-      - type: single-choice
-        id: muss-oder-darf
-        text: In welchem Satz darf das Komma fehlen?
-        options:
-          - text: "Sie spart, um ein Zelt zu kaufen."
-            correct: false
-            info: „um“ verlangt das Komma.
-          - text: "Er hat keine Lust, sein Zimmer aufzuräumen."
-            correct: false
-            info: Die Gruppe hängt am Nomen „Lust“, also Pflicht.
-          - text: "Sie beschloss, morgen früher aufzustehen."
-            correct: true
-            info: Kein Signalwort, kein Nomen, kein Verweiswort.
-        explanation: Prüf die drei Gründe. Trifft keiner zu, darfst du wählen.
+            - { "answer": ["", "", ""], "seed": 1 }

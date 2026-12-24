@@ -18,13 +18,14 @@ blocks:
         component: Schreibweise
         props:
           modus: antippen
+          teil: leicht
           nominalisierungen: { data: nominalisierungen }
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": [1, 8], "seed": 1 }
+            - { "answer": [8, 15], "seed": 1 }
           rejected:
-            - { "answer": [8, 2], "seed": 1 }
+            - { "answer": [15, 2], "seed": 1 }
   - type: section
     id: regel
     title: Der Kern der Nominalgruppe
@@ -65,18 +66,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: signale-gemischt
-        component: Schreibweise
-        props:
-          modus: antippen
-          nominalisierungen: { data: nominalisierungen }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { "answer": [1, 8], "seed": 1 }
-          rejected:
-            - { "answer": [8, 2], "seed": 1 }
       - type: matching
         id: signal-zuordnen
         text: Ordne jedem Ausdruck das Signal zu, das das Wort zum Kern macht.
@@ -99,7 +88,20 @@ blocks:
           - text: "Er hat viel Gutes getan. (Gutes)"
             correct: true
             info: Nach „viel“ steht das Adjektiv als Nomen.
-          - text: "Das Sofa ist sehr Bequem. (Bequem)"
+          - text: "Ali hat ein Neues Rad. (Neues)"
             correct: false
-            info: „bequem“ beschreibt das Sofa, es ist ein Adjektiv.
+            info: „neu“ beschreibt nur „Rad“. Der Kern ist „Rad“, das Adjektiv bleibt klein.
         explanation: Frag, ob das Wort der Kern einer Nominalgruppe ist.
+      - type: vue-component
+        id: signale-gemischt
+        component: Schreibweise
+        props:
+          modus: antippen
+          anzahl: 4
+          nominalisierungen: { data: nominalisierungen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "answer": [2, 20], "seed": 1 }
+          rejected:
+            - { "answer": [20, 1], "seed": 1 }

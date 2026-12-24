@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Adjektiv und Verb
+description: "Getrennt, zusammen oder beides: Drei Proben helfen."
+competencies: [getrennt-und-zusammen]
+scope: |
+  Adjektiv und Verb schreibt man meist getrennt („laut singen“). Zusammen bei neuer Bedeutung („schwerfallen“),
+  beides oft, wenn das Adjektiv das Ergebnis nennt („blank putzen/blankputzen“).
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Jetzt steht ein Adjektiv beim Verb. Wähle zu jedem Satz die Schreibung.
+      - type: vue-component
+        id: einstieg-adj
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 4
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+          teil: adj
+        examples:
+          accepted:
+            - { "answer": ["nur „schön schreiben“", "nur „leise reden“", "nur „schwerfallen“"], "seed": 1 }
+          rejected:
+            - { "answer": ["nur „schönschreiben“", "nur „leise reden“", "nur „schwerfallen“"], "seed": 1 }
+  - type: section
+    id: regel
+    title: Drei Proben
+    blocks:
+      - type: text
+        text: |
+          **Adjektiv und Verb** schreibst du meist getrennt: „laut singen“, „schnell laufen“. Prüf in dieser Reihenfolge:
+
+          1. **Neue Bedeutung?** Dann zusammen: „schwerfallen“ heißt „Mühe machen“, nicht „schwer hinfallen“.
+          2. **Nennt das Adjektiv das Ergebnis?** Dann ist beides richtig: „blank putzen“ und „blankputzen“.
+          3. **Sonst getrennt.** Probier „sehr“ davor: „**sehr** laut singen“. Passt es, bleibt es getrennt.
+      - type: definition
+        term: Erweiterungsprobe
+        explanation: Setz „sehr“ oder „ganz“ vor das Adjektiv. Passt das in den Satz, schreibst du getrennt.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Ben will lautsingen.“ „sehr laut singen“ geht. Also getrennt: „laut singen“.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: erweitern
+        text: "Setz „sehr“ vor das Adjektiv. In welchem Satz passt es und zeigt: getrennt?"
+        options:
+          - text: "Die Aufgabe wird ihm ___ (schwer + fallen)."
+            correct: false
+            info: "Hier heißt es „Mühe machen“: neue Bedeutung, zusammen."
+          - text: "Opa will ___ (langsam + gehen)."
+            correct: true
+            info: "„sehr langsam gehen“ passt: getrennt."
+          - text: "Er will heute ___ (krank + feiern)."
+            correct: false
+            info: "„krankfeiern“ hat eine neue Bedeutung: zu Hause bleiben, ohne krank zu sein."
+        explanation: Passt „sehr“ und bleibt der Sinn, schreibst du getrennt.
+      - type: multiple-choice
+        id: adj-welche
+        text: "Welche Sätze sind richtig geschrieben?"
+        options:
+          - text: "Der Hund will den Ball nicht kaputtmachen."
+            correct: true
+            info: Das Adjektiv nennt das Ergebnis, beides ist richtig.
+          - text: "Die Gruppe will lautlachen."
+            correct: false
+            info: "„sehr laut lachen“ geht: getrennt."
+          - text: "Mir fällt das Lernen schwer."
+            correct: true
+            info: Im Hauptsatz steht der Zusatz am Ende, das ist richtig.
+          - text: "Du musst die Fenster sehr sauberputzen."
+            correct: false
+            info: Mit „sehr“ davor schreibt man getrennt.
+        explanation: Neue Bedeutung zusammen, Ergebnis beides, sonst getrennt.
+      - type: vue-component
+        id: adj-wahl
+        component: Schreibweise
+        props:
+          modus: wahl
+          kapitel: 4
+          schreibfaelle: { data: schreibfaelle }
+          texte: { data: meldungen }
+          teil: adj
+        examples:
+          accepted:
+            - { "answer": ["nur „schön schreiben“", "nur „leise reden“", "nur „schwerfallen“"], "seed": 1 }
+          rejected:
+            - { "answer": ["nur „schönschreiben“", "nur „leise reden“", "nur „schwerfallen“"], "seed": 1 }

@@ -409,7 +409,7 @@
 - { id: sz.pz.zuviel, text: "In Lücke {nr} steht ein Zeichen zu viel." }
 # ---------- E18: Schreibweise ----------
 - { id: nw.auftrag.antippen, text: "Manche Wörter müssten hier großgeschrieben werden. Tipp jedes davon an." }
-- { id: nw.auftrag.wahl, text: "Wähle zu jedem Satz die richtige Schreibung." }
+- { id: nw.auftrag.wahl, text: "Wie darfst du die Lücke füllen? Wähle zu jedem Satz." }
 - { id: nw.unanswered, text: "Tipp zuerst ein Wort an, das groß sein muss." }
 - { id: nw.unanswered.wahl, text: "Wähle zu jedem Satz eine Schreibung." }
 - { id: nw.liste, text: "Der Text" }
@@ -466,3 +466,17 @@
     text: "„{wort}“ bleibt noch klein. In „{signal}“ steckt ein Artikel, wie in „bei dem“ oder „zu dem“. Er zeigt auf ein Nomen.",
   }
 - { id: fehlertext.schreibung.feld, text: "„{wort}“ (Satz {satz}) richtig geschrieben" }
+- { id: nw.nur, text: "nur „{wort}“" }
+- { id: nw.beide, text: "beides ist richtig" }
+- {
+    id: sz.inf-verb.fehlt,
+    text: "In Lücke {nr} fehlt ein Komma. Die Gruppe mit „zu“ hat noch mehr Wörter als „zu“ und das Verb: Sie ist erweitert. Dann kommt ein Komma.",
+  }
+- {
+    id: sz.inf-nie.zuviel,
+    text: "In Lücke {nr} steht ein Komma zu viel. „scheinen“, „brauchen“, „pflegen“ und „drohen“ bilden mit dem „zu“-Verb ein Prädikat. Dazwischen steht kein Komma.",
+  }
+- {
+    id: sz.erl-kein.zuviel,
+    text: "In Lücke {nr} steht ein Komma zu viel. Das Signalwort steht hier mitten im Satz. Lies den Satz ohne den Teil: Fehlt etwas, ist es keine nachgestellte Erläuterung.",
+  }

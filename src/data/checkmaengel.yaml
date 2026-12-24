@@ -23,4 +23,6 @@
 - { art: inf-um, frage: gruppe, wie: weg }
 - { art: inf-nomen, frage: gruppe, wie: weg }
 - { art: inf-verweis, frage: gruppe, wie: weg }
+- { art: inf-verb, frage: gruppe, wie: weg }
+- { art: inf-nie, frage: gruppe, wie: komma }
 - { art: pz-einschub, frage: gruppe, wie: weg }

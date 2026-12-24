@@ -78,7 +78,9 @@ function zeichenText(seed: number, d: Props): Task {
         const letztes = wi === teile.length - 1;
         // E18: Wo mehr als ein Zeichen (oder keins) richtig ist, steht mal das eine, mal das andere.
         const erlaubt =
-          l && !mangel && l.darf.length > 0 ? [l.muss, ...l.darf][(seed + si + li) % (l.darf.length + 1)] : undefined;
+          l && !mangel && l.art !== "erl-nach" && l.darf.length > 0
+            ? [l.muss, ...l.darf][(seed + si + li) % (l.darf.length + 1)]
+            : undefined;
         const zeichen = letztes && l ? (mangel ? mangel.wert : (erlaubt ?? l.muss)) : "";
         const begruendung = !letztes || !l || mangel ? undefined : grundFuer(l.art, l.darf);
         woerter.push({ text: w, zeichen, satz: si + 1, antippbar: true, ...(begruendung ? { begruendung } : {}) });
@@ -101,7 +103,8 @@ function zeichenText(seed: number, d: Props): Task {
 function schreibungText(seed: number, d: Props): Task {
   const z = zufall(seed * 6007 + 29);
   z.zahl();
-  const alle = (d.schreibfaelle ?? []).filter((f) => f.kapitel === d.kapitel);
+  // kapitel 0: alle Fälle gemischt (Abschluss).
+  const alle = (d.schreibfaelle ?? []).filter((f) => !d.kapitel || f.kapitel === d.kapitel);
   const faelle: Fall[] = [];
   const k = absurdeStelle(seed, 4);
   while (faelle.length < Math.min(4, alle.length)) {

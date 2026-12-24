@@ -1,0 +1,133 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Komma bei Partizipgruppen
+description: "Am Satzanfang darfst du wählen, ein Nachtrag braucht zwei Kommas."
+competencies: [komma-infinitiv-partizip]
+scope: |
+  Eine Partizipgruppe am Satzanfang darf ein Komma haben. Steht sie als Nachtrag zwischen Name und Verb, braucht sie
+  vorn und hinten eines.
+blocks:
+  - type: section
+    id: einstieg
+    title: Probier es aus
+    blocks:
+      - type: text
+        text: |
+          Ein **Partizip** ist eine Verbform wie „summend“ oder „erschöpft“. Setz die Kommas, die du für richtig hältst.
+      - type: vue-component
+        id: einstieg-pz
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [pz]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          bauplaene: { data: bauplaene }
+          rahmen: { data: rahmen }
+          bezuege: { data: bezuege }
+          erlaeuterungen: { data: erlaeuterungen }
+          nachbarn: { data: nachbarn }
+          gruppen: { data: gruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "answer": ["", "", "", "."], "seed": 1 }
+          rejected:
+            - { "answer": ["", "", "", ""], "seed": 1 }
+  - type: section
+    id: regel
+    title: Die Stelle entscheidet
+    blocks:
+      - type: table
+        caption: Braucht die Partizipgruppe ein Komma?
+        header: ["Wo steht sie?", "Beispiel", "Komma"]
+        rows:
+          - ["am Satzanfang", "Leise pfeifend(,) kehrt Ida den Hof.", "darf"]
+          - ["Nachtrag nach dem Namen", "Ida, leise pfeifend, kehrt den Hof.", "muss, zweimal"]
+      - type: note
+        title: Das Komma macht die Gruppe zum Nachtrag
+        blocks:
+          - type: text
+            text: |
+              „Am Tor wartet Paul müde lächelnd.“ und „Am Tor wartet Paul, müde lächelnd.“ sind beide richtig. Ohne Komma
+              sagt die Gruppe, **wie** Paul wartet. Mit Komma liest du sie als Nachtrag extra.
+      - type: definition
+        term: Zusatz
+        explanation: Ein Zusatz ist nachgeschoben und nicht fest in den Satz eingebaut. Er wird mit Komma abgetrennt.
+      - type: example
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Ida, leise pfeifend kehrt den Hof.“ Hier fehlt das zweite Komma. Ein Nachtrag in der Mitte braucht zwei
+              Zäune.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: nachtrag-finden
+        text: "In welchem Satz ist die Gruppe ein Nachtrag, der extra gelesen wird?"
+        options:
+          - text: "Der Hund liegt zufrieden schnaufend im Korb."
+            correct: false
+            info: Ohne Komma sagt die Gruppe, wie er liegt.
+          - text: "Der Hund liegt im Korb, zufrieden schnaufend."
+            correct: true
+            info: Das Komma trennt die Gruppe als Nachtrag ab.
+          - text: "Zufrieden schnaufend legt sich der Hund hin."
+            correct: false
+            info: Am Satzanfang steht kein Nachtrag. Ein Komma wäre hier nur erlaubt.
+        explanation: Ein Nachtrag steht nachgeschoben und mit Komma abgetrennt.
+      - type: multiple-choice
+        id: pz-welche
+        text: "Welche Sätze sind richtig geschrieben?"
+        options:
+          - text: "Vom Rennen erschöpft, setzt sich Ali."
+            correct: true
+            info: Am Satzanfang darf das Komma stehen.
+          - text: "Vom Rennen erschöpft setzt sich Ali."
+            correct: true
+            info: Am Satzanfang darf es auch fehlen.
+          - text: "Ali, vom Rennen erschöpft setzt sich."
+            correct: false
+            info: Ein Nachtrag braucht auch hinten ein Komma.
+          - text: "Ali vom Rennen erschöpft, setzt sich."
+            correct: false
+            info: Vor dem Nachtrag fehlt das Komma.
+        explanation: Am Anfang darfst du wählen, als Nachtrag stehen zwei Kommas.
+      - type: vue-component
+        id: pz-gemischt
+        component: SatzKarten
+        props:
+          modus: zeichen
+          zeichen: [",", "."]
+          plaene: [pz]
+          nomen: { data: nomen }
+          verben: { data: verben }
+          adjektive: { data: adjektive }
+          adverbien: { data: adverbien }
+          praepositionen: { data: praepositionen }
+          konjunktionen: { data: konjunktionen }
+          satzpaare: { data: satzpaare }
+          gegensaetze: { data: gegensaetze }
+          redeverben: { data: redeverben }
+          bauplaene: { data: bauplaene }
+          rahmen: { data: rahmen }
+          bezuege: { data: bezuege }
+          erlaeuterungen: { data: erlaeuterungen }
+          nachbarn: { data: nachbarn }
+          gruppen: { data: gruppen }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "answer": ["", "", "", "."], "seed": 1 }
+          rejected:
+            - { "answer": ["", "", "", ""], "seed": 1 }

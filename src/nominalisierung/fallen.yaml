@@ -20,12 +20,13 @@ blocks:
           modus: antippen
           nominalisierungen: { data: nominalisierungen }
           teil: fallen
+          anzahl: 4
           texte: { data: meldungen }
         examples:
           accepted:
-            - { "answer": [10], "seed": 1 }
+            - { "answer": [2, 20], "seed": 1 }
           rejected:
-            - { "answer": [1], "seed": 1 }
+            - { "answer": [20, 1], "seed": 1 }
   - type: section
     id: regel
     title: Drei Fallen
@@ -51,19 +52,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: vue-component
-        id: fallen-gemischt
-        component: Schreibweise
-        props:
-          modus: antippen
-          nominalisierungen: { data: nominalisierungen }
-          teil: fallen
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { "answer": [10], "seed": 1 }
-          rejected:
-            - { "answer": [1], "seed": 1 }
       - type: matching
         id: falle-zuordnen
         text: Ordne jedem Wort den Grund für seine Schreibung zu.
@@ -87,3 +75,17 @@ blocks:
             correct: false
             info: Richtig. Superlativ, klein.
         explanation: Nach „zu“ und beim Superlativ mit „am“ bleibt das Wort klein.
+      - type: vue-component
+        id: fallen-gemischt
+        component: Schreibweise
+        props:
+          modus: antippen
+          nominalisierungen: { data: nominalisierungen }
+          teil: fallen
+          anzahl: 4
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - { "answer": [2, 20], "seed": 1 }
+          rejected:
+            - { "answer": [20, 1], "seed": 1 }

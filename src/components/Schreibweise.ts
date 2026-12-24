@@ -24,8 +24,10 @@ export interface Props {
   schreibfaelle?: Fall[] | undefined;
   /** Modus wahl: aus welchem Kapitel die Fälle kommen. */
   kapitel?: number | undefined;
-  /** Modus wahl: nur Fälle dieses Teilthemas. */
+  /** Nur Fälle dieses Teilthemas (wahl: verb, nomen; antippen: leicht, fallen). */
   teil?: string | undefined;
+  /** Wie viele Sätze, Standard 3. */
+  anzahl?: number | undefined;
   texte: { id: string; text: string }[];
 }
 export interface Wort {
@@ -107,41 +109,47 @@ export function zerlege(n: Nomi, satz: number): Wort[] {
   });
 }
 
-/** Zwei Sätze: einer mit Nominalisierung, einer zum Vergleich (oft eine Falle). */
+/**
+ * Sätze mit Nominalisierung (^) und Sätze zum Vergleich (~). Wie viele von welchen, wechselt, damit man die Zahl der
+ * Treffer nicht raten kann. teil „leicht“: nur Signale vor dem Wort; „fallen“: mehr Vergleichssätze.
+ */
 function antippen(seed: number, d: Props): Task {
   const z = zufall(seed * 4001 + 3);
   z.zahl();
   const alle = d.nominalisierungen ?? [];
-  const mit = alle.filter((n) => n.text.includes("^"));
-  const fallen = alle.filter((n) => n.text.includes("~"));
-  const k = absurdeStelle(seed, 3);
-  const a = waehle(z, mit, k === 0);
-  const b = waehle(
-    z,
-    fallen.filter((n) => n.id !== a.id),
-    k === 1,
-  );
-  // teil „fallen“: zwei Fallensätze, sonst zwei mit Nominalisierung.
-  const c = waehle(
-    z,
-    (d.teil === "fallen" ? fallen : mit).filter((n) => n.id !== a.id && n.id !== b.id),
-    k === 2,
-  );
-  const drei = mische(z, [a, b, c]);
-  return { modus: "antippen", woerter: drei.flatMap((n, i) => zerlege(n, i + 1)), stellen: [] };
+  const leicht = /\/(artikel|pronomen|adjektiv)\//;
+  const mit = alle.filter((n) => n.text.includes("^") && (d.teil !== "leicht" || leicht.test(n.text)));
+  const vergleich = alle.filter((n) => !n.text.includes("^"));
+  const anzahl = d.anzahl ?? 3;
+  const hoechstens = d.teil === "fallen" ? Math.max(1, anzahl - 2) : Math.max(1, anzahl - 1);
+  const treffer = 1 + z.ganz(hoechstens);
+  const k = absurdeStelle(seed, anzahl);
+  const gewaehlt: Nomi[] = [];
+  for (let i = 0; i < anzahl; i++) {
+    const pool = (i < treffer ? mit : vergleich).filter((n) => !gewaehlt.includes(n));
+    gewaehlt.push(waehle(z, pool, i === k));
+  }
+  return { modus: "antippen", woerter: mische(z, gewaehlt).flatMap((n, i) => zerlege(n, i + 1)), stellen: [] };
 }
 
-export function stelleVon(f: Fall, z: ReturnType<typeof zufall>): Stelle {
+/**
+ * Die Angebote: „nur A“, „nur B“, „beides“. Gibt es zwei erlaubte Schreibungen (mit „/“), ist „beides“ richtig, sonst
+ * die eine. So wird nie eine richtige Schreibung als falsch gewertet.
+ */
+export function stelleVon(f: Fall, z: ReturnType<typeof zufall>, d: Pick<Props, "texte">): Stelle {
   const m = /^(.*)\{([^}]+)\}(.*)$/.exec(f.satz);
   if (!m) throw new Error(`${f.id}: ${f.satz}`);
   const [, vor, inner, nach] = m as unknown as string[];
   const [richtige, ...falsche] = (inner ?? "").split("|");
   const richtig = (richtige ?? "").split("/");
+  const paar = richtig.length > 1 ? richtig : [richtig[0] ?? "", falsche[0] ?? ""];
+  const nur = (wort: string) => t(d, "nw.nur", { wort });
+  const beide = t(d, "nw.beide");
   return {
     vor: vor ?? "",
     nach: nach ?? "",
-    optionen: mische(z, [richtig[0] ?? "", ...falsche]),
-    richtig,
+    optionen: [...mische(z, paar).map(nur), beide],
+    richtig: [richtig.length > 1 ? beide : nur(richtig[0] ?? "")],
     warum: f.warum,
   };
 }
@@ -150,9 +158,10 @@ function wahl(seed: number, d: Props): Task {
   const z = zufall(seed * 5003 + 11);
   z.zahl();
   const alle = (d.schreibfaelle ?? []).filter((f) => f.kapitel === d.kapitel && (!d.teil || f.teil === d.teil));
+  const anzahl = d.anzahl ?? 3;
   const gewaehlt: Fall[] = [];
-  const k = absurdeStelle(seed, 3);
-  for (let i = 0; i < 3; i++)
+  const k = absurdeStelle(seed, anzahl);
+  for (let i = 0; i < anzahl; i++)
     gewaehlt.push(
       waehle(
         z,
@@ -160,7 +169,7 @@ function wahl(seed: number, d: Props): Task {
         i === k,
       ),
     );
-  return { modus: "wahl", woerter: [], stellen: gewaehlt.map((f) => stelleVon(f, z)) };
+  return { modus: "wahl", woerter: [], stellen: gewaehlt.map((f) => stelleVon(f, z, d)) };
 }
 
 export function generate(seed: number, d: Props): Task {
