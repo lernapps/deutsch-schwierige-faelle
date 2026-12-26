@@ -66,9 +66,9 @@ blocks:
           - text: Der Hund liegt im Korb, zufrieden schnaufend.
             correct: true
             info: Das Komma trennt die Gruppe als Nachtrag ab.
-          - text: Zufrieden schnaufend legt sich der Hund hin.
+          - text: Wenn er müde ist, liegt der Hund zufrieden schnaufend da.
             correct: false
-            info: Am Satzanfang steht kein Nachtrag. Ein Komma wäre hier nur erlaubt.
+            info: Das Komma trennt den Nebensatz ab. Die Gruppe selbst steht fest im Satz.
         explanation: Ein Nachtrag steht nachgeschoben und mit Komma abgetrennt.
       - type: multiple-choice
         id: pz-welche

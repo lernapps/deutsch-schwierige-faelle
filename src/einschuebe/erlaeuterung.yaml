@@ -35,7 +35,7 @@ blocks:
             info: Die Stelle allein entscheidet nicht. Es kommt darauf an, ob der Satz davor fertig ist.
           - text: In B wurde das Komma vergessen, vor „vor allem“ steht nämlich immer eines.
             correct: false
-            info: "„Achte.“ allein ist nicht gemeint: „auf die Socken“ gehört fest zum Satz."
+            info: "„auf die Socken“ gehört fest zu „achte“, es ist nichts Nachgeschobenes."
         explanation: Ein Komma steht, wenn der Teil ab „vor allem“ nur nachgeschoben ist.
   - type: section
     id: regel

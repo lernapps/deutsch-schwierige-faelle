@@ -34,8 +34,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Oben ist nur bei einem Paar beides erlaubt. Frag bei jeder Stelle zuerst, **welche Wortarten** sich treffen. Zwei Verben: getrennt.
-          Verbzusatz und Verb: zusammen. Nomen und Verb: meist getrennt, außer bei Merkwörtern. Adjektiv und Verb: neue Bedeutung, Ergebnis
+          Oben ist nur bei einem Paar beides erlaubt. Frag bei jeder Stelle zuerst, **welche Wortarten** sich treffen. Zwei Verben: getrennt, außer bei übertragener Bedeutung wie „sitzenbleiben“, da geht beides. Verbzusatz und Verb: zusammen. Nomen und Verb: meist getrennt, außer bei Merkwörtern. Adjektiv und Verb: neue Bedeutung, Ergebnis
           oder „sehr“-Probe? In „Paul will heute rad fahren.“ treffen sich Nomen und Verb, „Rad fahren“ ist kein Merkwort: also „**Rad**
           fahren“.
 
@@ -67,18 +66,18 @@ blocks:
               seed: 1
       - type: single-choice
         id: zuerst-sinn
-        text: Bei welcher Verbindung musst du zuerst nach der Bedeutung fragen?
+        text: In welchem Satz darfst du die zwei Verben auch zusammenschreiben?
         options:
-          - text: „lesen“ und „üben“
+          - text: „Wir wollen im Bus sitzen bleiben.“
             correct: false
-            info: "Zwei Verben: Die Schreibung steht ohne Bedeutungsfrage fest."
-          - text: „Rad“ und „fahren“
+            info: "Hier bleibt man wirklich sitzen: getrennt."
+          - text: „Ida will heute noch lesen üben.“
             correct: false
-            info: "Nomen und Verb: Hier fragst du, ob es ein Merkwort ist."
-          - text: „schwer“ und „fallen“
+            info: "Keine übertragene Bedeutung: getrennt."
+          - text: „Niemand soll in der Schule sitzen bleiben.“
             correct: true
-            info: "Adjektiv und Verb: Eine neue Bedeutung entscheidet."
-        explanation: Nur bei Adjektiv und Verb ändert die Bedeutung die Schreibung so.
+            info: "Hier heißt es „nicht versetzt werden“: auch „sitzenbleiben“ ist richtig."
+        explanation: Bei „bleiben“ und „lassen“ erlaubt eine übertragene Bedeutung beide Schreibungen.
       - type: open-task
         id: eigene-woerter
         task: |
@@ -89,19 +88,19 @@ blocks:
             text: |
               **Mias Änderungen am Aushang (ausgedacht):**
 
-              - „Wir wollen Rad fahren.“ Mia schreibt: „radfahren“.
-              - „Danach wollen wir spazierengehen.“ Mia schreibt: „spazieren gehen“.
-              - „An der Station wird haltgemacht. Alle sollen haltmachen.“ Mia schreibt: „Halt machen“.
-              - „Der Lauf wird vielen schwerfallen.“ Mia schreibt: „schwer fallen“.
+              - „Im Winter wollen wir Ski fahren.“ Mia schreibt: „skifahren“.
+              - „Danach wollen wir tanzengehen.“ Mia schreibt: „tanzen gehen“.
+              - „Alle sollen auf dem Eis Acht geben.“ Mia schreibt: „achtgeben“.
+              - „Die ersten Runden werden dir leichtfallen.“ Mia schreibt: „leicht fallen“.
         points:
-          - text: "„Rad fahren“ war richtig: Nomen und Verb schreibt man getrennt, „radfahren“ ist falsch."
+          - text: "„Ski fahren“ war richtig: Nomen und Verb schreibt man getrennt, „skifahren“ ist falsch."
             source: /getrennt-zusammen/nomen-und-verb/#regel
-          - text: "„spazieren gehen“ ist richtig verbessert: Zwei Verben schreibt man getrennt."
+          - text: "„tanzen gehen“ ist richtig verbessert: Zwei Verben schreibt man getrennt."
             source: /getrennt-zusammen/verb-und-verb/#regel
-          - text: "Bei „haltmachen“ war die Änderung nicht nötig: „haltmachen“ und „Halt machen“ sind beide richtig."
+          - text: "Bei „Acht geben“ war die Änderung nicht nötig: „Acht geben“ und „achtgeben“ sind beide richtig."
             source: /getrennt-zusammen/nomen-und-verb/#regel
-          - text: "„schwerfallen“ war richtig: Es heißt „Mühe machen“, eine neue Bedeutung, darum ein Wort."
+          - text: "„leichtfallen“ war richtig: Es heißt „keine Mühe machen“, eine neue Bedeutung, darum ein Wort."
             source: /getrennt-zusammen/adjektiv-und-verb/#regel
         solution: |
-          „Mia, ‚Rad fahren‘ bleibt getrennt, Nomen und Verb. ‚spazieren gehen‘ hast du richtig verbessert, das sind zwei Verben.
-          ‚haltmachen‘ hättest du lassen können, beides ist erlaubt. ‚schwerfallen‘ war richtig, denn hier heißt es ‚Mühe machen‘.“
+          „Mia, ‚Ski fahren‘ bleibt getrennt, Nomen und Verb. ‚tanzen gehen‘ hast du richtig verbessert, das sind zwei Verben.
+          ‚Acht geben‘ hättest du lassen können, beides ist erlaubt. ‚leichtfallen‘ war richtig, denn hier heißt es ‚keine Mühe machen‘.“

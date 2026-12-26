@@ -47,8 +47,7 @@ blocks:
       - type: text
         text: |
           In Satz C bilden zwei Verben zusammen **ein** Prädikat, wie „hat gelacht“. Man nennt das **mehrteiliges Prädikat**, und dazwischen
-          steht kein Komma: nach „scheinen“, „brauchen“, „pflegen“ und „drohen“ (im Sinn von „gleich passieren“). Bei „versuchen“,
-          „versprechen“, „wagen“ und „probieren“ kannst du es so lesen wie in C (kein Komma) oder die Gruppe als eigenen Teil abtrennen
+          steht kein Komma: nach „scheinen“, „brauchen“, „pflegen“ und „drohen“ (im Sinn von „gleich passieren“). Bei Verben wie „versuchen“, „versprechen“, „wagen“, „probieren“ oder „erlauben“ kannst du es so lesen wie in C (kein Komma) oder die Gruppe als eigenen Teil abtrennen
           (Komma). Beides ist richtig, darum steht in B keines und könnte doch eines stehen. In A bleibt die Grundregel: Nach „hoffen“ und
           allen anderen Verben bekommt die erweiterte Gruppe ein Komma. Steht nur „zu“ mit dem Verb da („Er hat keine Lust zu gehen.“),
           darfst du auch wählen, außer bei „um“, „ohne“ und „statt“.
@@ -74,7 +73,7 @@ blocks:
           - text: Die Katze scheint, den Vogel zu sehen.
             correct: false
             info: Nach „scheinen“ steht kein Komma.
-          - text: Ida hofft am Abend zu gewinnen.
+          - text: Ida hofft das Rennen zu gewinnen.
             correct: false
             info: „hoffen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht (Regelwerk § 73, E1).
         explanation: Frag beim Verb nach. Nur bei wenigen darfst du wählen.
@@ -105,7 +104,7 @@ blocks:
           - text: Keiner, denn nach „wagen“ darf nie eines stehen.
             correct: false
             info: "Ein Komma darf dort stehen: „Ich wage, vom Turm zu springen.“"
-        explanation: Nur nach wenigen Verben darfst du wählen.
+        explanation: Ob du wählen darfst, hängt vom Verb davor ab.
       - type: vue-component
         id: frei-gemischt
         component: SatzKarten

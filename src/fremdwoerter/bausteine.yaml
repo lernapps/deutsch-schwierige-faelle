@@ -29,9 +29,9 @@ blocks:
           - text: Sie haben alle ein langes „e“ in der Mitte.
             correct: false
             info: Die Länge hörst du, und „e“ klingt in jedem anders.
-          - text: Sie beginnen alle mit dem Buchstaben „T“.
+          - text: Sie haben alle ein „h“, das den Vokal lang macht.
             correct: false
-            info: „Apotheke“ beginnt mit „A“.
+            info: Das „h“ gehört hier zum „t“ und macht nichts lang.
         explanation: Der gemeinsame Teil ist eine Schreibung, die man nicht hört.
   - type: section
     id: regel

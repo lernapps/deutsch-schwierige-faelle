@@ -92,21 +92,19 @@ blocks:
         material:
           - type: text
             text: |
-              **Plakat-Entwurf (ausgedacht):** „Schulfest! Die Band spielt heißen Rytmus, die Tanzgruppe ruft durchs Megaphon, und am Stand
-              gibt es Rhabarberbowle.“
+              **Plakat-Entwurf (ausgedacht):** „Schulfest! Die Band spielt Saxophon, die Bibliotek zeigt alte Bücher, und am Stand gibt es Tomatenketchup.“
 
-              **Die Rechtschreibhilfe unterstreicht:** „Rytmus“, „Megaphon“, „Rhabarberbowle“.
+              **Die Rechtschreibhilfe unterstreicht:** „Saxophon“, „Bibliotek“, „Tomatenketchup“.
         points:
-          - text: "„Rytmus“ ist falsch: Es heißt „Rhythmus“, mit rh und th."
+          - text: "„Bibliotek“ ist falsch: Es heißt „Bibliothek“, mit th."
             source: /fremdwoerter/bausteine/#regel
-          - text: "„Megaphon“ ist richtig: Es ist eine erlaubte zweite Schreibung von „Megafon“."
+          - text: "„Saxophon“ ist richtig: Es ist eine erlaubte zweite Schreibung von „Saxofon“."
             source: /fremdwoerter/nachschlagen/#regel
-          - text: "„Rhabarberbowle“ ist richtig: „Rhabarber“ hat rh, die Hilfe irrt sich hier."
+          - text: "„Tomatenketchup“ ist richtig: „Tomaten“ und „Ketchup“ stimmen, die Hilfe irrt sich hier."
             source: /fremdwoerter/bausteine/#regel
           - text: Ich prüfe jedes markierte Wort selbst im Wörterbuch, bei zusammengesetzten die Teile, und übernehme
               nicht einfach den Vorschlag der Hilfe.
             source: /fremdwoerter/nachschlagen/#regel
         solution: |
-          „Jonas, ändere nur ‚Rytmus‘ in ‚Rhythmus‘, da fehlen rh und th. ‚Megaphon‘ darfst du lassen, ‚Megafon‘ und ‚Megaphon‘ sind
-          beide richtig. ‚Rhabarberbowle‘ stimmt auch: Ich habe ‚Rhabarber‘ und ‚Bowle‘ im Wörterbuch nachgeschlagen. Die Hilfe kennt das
+          „Jonas, ändere nur ‚Bibliotek‘ in ‚Bibliothek‘, da fehlt das h. ‚Saxophon‘ darfst du lassen, ‚Saxofon‘ und ‚Saxophon‘ sind beide richtig. ‚Tomatenketchup‘ stimmt auch: Ich habe ‚Tomate‘ und ‚Ketchup‘ im Wörterbuch nachgeschlagen. Die Hilfe kennt das
           zusammengesetzte Wort wohl nur nicht.“

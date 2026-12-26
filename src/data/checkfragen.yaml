@@ -23,10 +23,10 @@
 - id: einschub
   nr: 5
   kapitel: 1
-  text: Erklärt eine Gruppe ein Wort davor, und kannst du sie weglassen? Steht sie dann zwischen Kommas, auch ohne Partizip und „zu“?
+  text: Ist eine Gruppe nachgeschoben, die ein Wort davor noch einmal benennt oder nachträglich erklärt, und bleibt der Satz ohne sie vollständig? Steht sie dann zwischen Kommas?
   hinweis: Ein Einschub mitten im Satz braucht zwei Kommas, am Satzende nur eines davor. Titel oder Anrede und Name bekommen kein Komma.
 - id: gruppe
   nr: 6
   kapitel: 2
   text: Gibt es eine Gruppe mit „zu“ oder mit einem Partizip? Steht das Komma dort richtig?
-  hinweis: Eine erweiterte Gruppe mit „zu“ bekommt ein Komma. Nach „versuchen“ oder „wagen“ ist es freiwillig, nach „scheinen“ oder „brauchen“ steht keines. Ein Partizip als Nachtrag steht zwischen Kommas.
+  hinweis: Eine erweiterte Gruppe mit „zu“ bekommt ein Komma. Nach Verben wie „versuchen“ oder „wagen“ ist es freiwillig, nach „scheinen“ oder „brauchen“ steht keines. Ein Partizip als Nachtrag steht zwischen Kommas.

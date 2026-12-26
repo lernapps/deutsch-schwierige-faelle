@@ -36,7 +36,7 @@ blocks:
       - type: text
         text: |
           Im Satz oben muss man zwei Wörter verschieden behandeln: „lange“ beschreibt nur, „Warten“ ist der Kern. Geh bei jedem Wort so
-          vor: Zuerst die **Falle** (steht „zu“ davor, oder antwortet „am …sten“ auf „Wie?“, bleibt es klein). Dann das **Signal** (zeigt ein
+          vor: Zuerst die **Falle** (steht „zu“ vor einem Verb, oder antwortet „am …sten“ auf „Wie?“, bleibt es klein). Dann das **Signal** (zeigt ein
           Begleiter oder ein Adjektiv darauf, wird es groß). Und zuletzt die **Artikelprobe**. In „Beim Üben lernt Ida zu jonglieren.“ ist
           „Üben“ keine Falle, in „beim“ steckt ein Artikel, also groß; vor „jonglieren“ steht „zu“, also klein.
 

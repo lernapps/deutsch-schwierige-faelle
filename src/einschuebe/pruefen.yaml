@@ -27,7 +27,7 @@ blocks:
               **B:** „Unsere Direktorin, Frau Engel, begrüßt die Gäste.“
       - type: single-choice
         id: nur-b
-        text: Warum steht in B ein Komma und in A nicht?
+        text: Warum stehen in B Kommas und in A nicht?
         options:
           - text: Ohne den Namen geht A nicht mehr, B bleibt auch ohne ihn vollständig.
             correct: true

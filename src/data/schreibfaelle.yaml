@@ -30,7 +30,7 @@
     satz: "Ben läuft von allen am {schnellsten|Schnellsten}.",
     warum: "„am schnellsten“ ist der Superlativ und bleibt klein.",
   }
-- { id: k3-6, kapitel: 3, satz: "Er beginnt laut zu {singen|Singen}.", warum: "Nach „zu“ bleibt das Verb klein." }
+- { id: k3-6, kapitel: 3, satz: "Er beginnt, laut zu {singen|Singen}.", warum: "Nach „zu“ bleibt das Verb klein." }
 - {
     id: k3-7,
     kapitel: 3,
@@ -433,7 +433,7 @@
     id: g33,
     teil: adj,
     kapitel: 4,
-    satz: "Die Rechnung darf dir nicht {schwerfallen|schwer fallen}.",
+    satz: "Das Rechnen darf dir nicht {schwerfallen|schwer fallen}.",
     warum: "„schwerfallen“ heißt Mühe machen: neue Bedeutung, zusammen.",
   }
 - {
@@ -496,6 +496,6 @@
 - {
     id: f33,
     kapitel: 5,
-    satz: "Ida liest in der Pause die {Zeitschrift über Physik|Zeitschrift über Füsik}.",
+    satz: "Ida liest in der Pause eine Zeitschrift über {Physik|Füsik}.",
     warum: "„Physik“ hat ph und y.",
   }

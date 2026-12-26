@@ -5,7 +5,7 @@ competencies:
   - komma-apposition
 scope: |
   Eine Apposition ist eine Nominalgruppe, die ein Nomen davor erklärt und im selben Fall steht („Bello, der Hund unserer
-  Nachbarn, bellt“). Sie ist ein Einschub. In der Mitte des Satzes steht ein Komma davor und eines dahinter, am Satzende
+  Nachbarn, bellt“). Sie ist ein Einschub, außer als Titel oder Anrede vor dem Namen. In der Mitte des Satzes steht ein Komma davor und eines dahinter, am Satzende
   nur davor. Ohne die Apposition bleibt der Satz vollständig (Weglassprobe).
   Titel oder Anrede und Name bilden eine Einheit ohne Komma („Onkel Paul“, „Direktorin Engel“).
 blocks:
@@ -52,7 +52,7 @@ blocks:
           folgt („Am Tor wartet Bello, der Hund der Nachbarn.“). Fehlt mitten im Satz das zweite Komma, liest man etwas anderes: „Frau Demir,
           unsere Lehrerin kommt“ klingt, als sprächest du Frau Demir an.
 
-          **Merke: Erklärt die Gruppe das Wort davor und kannst du sie weglassen, setz Kommas um sie.**
+          **Merke: Nennt eine nachgeschobene Nomengruppe das Nomen davor im selben Fall noch einmal, setz Kommas um sie.**
       - type: figure
         image: images/einschub-zaun.svg
         alt:

@@ -60,7 +60,7 @@ blocks:
     blocks:
       - type: single-choice
         id: erweitern
-        text: "Bei welchem Satz passt „sehr“ vor das Adjektiv und zeigt: getrennt schreiben?"
+        text: "In welchem Satz schreibst du getrennt?"
         options:
           - text: Die Aufgabe wird ihm ___ (schwer + fallen).
             correct: false
