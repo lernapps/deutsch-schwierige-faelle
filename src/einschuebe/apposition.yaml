@@ -12,7 +12,7 @@ blocks:
   - type: text
     text: |
       Eben hast du gesehen: Ein Attribut gehört zu seinem Nomen. Jetzt steht eine ganze Gruppe hinter dem Nomen. Das brauchst du, wenn du
-      in einer Nachricht sagst, wer kommt. Denn ein Komma entscheidet, ob von einer Person die Rede ist oder von zweien.
+      in einer Nachricht sagst, wer kommt. Denn ein Komma entscheidet, ob von zwei Personen die Rede ist oder von dreien.
   - type: section
     id: einstieg
     title: Zwei Nachrichten, fast gleich
@@ -22,23 +22,23 @@ blocks:
         blocks:
           - type: text
             text: |
-              **Nachricht A:** „Morgen kommt Frau Demir, unsere Trainerin, mit den Trikots.“
+              **Nachricht A:** „Morgen kommen Frau Demir, unsere Trainerin, und Paul.“
 
-              **Nachricht B:** „Morgen kommen Frau Demir und unsere Trainerin mit den Trikots.“
+              **Nachricht B:** „Morgen kommen Frau Demir, unsere Trainerin und Paul.“
       - type: single-choice
         id: zweiter-zaun
-        text: Was ist in Nachricht B anders als in Nachricht A?
+        text: In welcher Nachricht kommen drei Personen?
         options:
-          - text: „unsere Trainerin“ meint in B eine zweite Person, in A meint sie Frau Demir.
+          - text: "In A: Dort stehen mehr Kommas, also auch mehr Personen."
+            correct: false
+            info: Das zweite Komma in A schließt nur „unsere Trainerin“ ein. Sie ist Frau Demir.
+          - text: "In B: Dort ist „unsere Trainerin“ eine eigene Person."
             correct: true
-            info: "A: „kommt“, eine Person. B: „kommen“, zwei Personen."
-          - text: „unsere Trainerin“ meint in A eine zweite Person, in B meint sie Frau Demir.
+            info: "Ohne das zweite Komma wird aufgezählt: Frau Demir, die Trainerin und Paul."
+          - text: "In beiden: Die Wörter sind gleich, also auch die Personen."
             correct: false
-            info: "Schau auf „kommt“ und „kommen“: In A kommt nur eine Person."
-          - text: In beiden Nachrichten sind es zwei Personen, B hat nur die Kommas vergessen.
-            correct: false
-            info: "In B steht „und“: Das verbindet zwei Personen. Dafür braucht es kein Komma."
-        explanation: In A nennt die Gruppe dieselbe Person ein zweites Mal. In B fügt „und“ eine weitere hinzu.
+            info: Die Wörter sind gleich, aber ein Komma ändert, wer mit wem gemeint ist.
+        explanation: In A erklärt die Gruppe zwischen den Kommas Frau Demir. In B ist sie ein Glied einer Aufzählung.
   - type: section
     id: regel
     title: Die Gruppe, die nur noch einmal erklärt
@@ -47,10 +47,9 @@ blocks:
         text: |
           In Nachricht A sagt „unsere Trainerin“ noch einmal, wer Frau Demir ist. So eine Gruppe aus Nomen und Begleitern, die ein Nomen davor
           erklärt, heißt **Apposition**. Sie steht im selben Fall wie dieses Nomen, ihr Bezugswort: „Ich sehe Bello, **den** Hund von nebenan.“
-          Weil sie nur nachgeschoben ist, bleibt der Satz ohne sie vollständig: „Morgen kommt Frau Demir mit den Trikots.“ Man nennt sie
+          Weil sie nur nachgeschoben ist, bleibt der Satz ohne sie vollständig: „Morgen kommen Frau Demir und Paul.“ Man nennt sie
           darum einen **Einschub** und grenzt sie mit Kommas ab: mitten im Satz davor und dahinter, am Satzende nur davor, weil dort der Punkt
-          folgt („Am Tor wartet Bello, der Hund der Nachbarn.“). Fehlt mitten im Satz das zweite Komma, liest man etwas anderes: „Frau Demir,
-          unsere Lehrerin kommt“ klingt, als sprächest du Frau Demir an.
+          folgt („Am Tor wartet Bello, der Hund der Nachbarn.“). Fehlt mitten im Satz das zweite Komma, liest man etwas anderes: „Frau Demir, unsere Trainerin kommt“ klingt, als sprächest du Frau Demir an.
 
           **Merke: Nennt eine nachgeschobene Nomengruppe das Nomen davor im selben Fall noch einmal, setz Kommas um sie.**
       - type: figure

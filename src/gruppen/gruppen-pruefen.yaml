@@ -51,7 +51,7 @@ blocks:
             data: meldungen
         nojs: |
           Die Komma-Checkliste hat sechs Fragen. Die sechste ist neu: Gibt es eine Gruppe mit „zu“ oder mit einem
-          Partizip, bei der ein Komma stehen muss? Steht es da?
+          Partizip, Steht das Komma dort richtig?
   - type: section
     id: uebung
     title: Prüfen und antworten
@@ -194,9 +194,9 @@ blocks:
       - type: open-task
         id: eigene-gruppen
         task: |
-          Lea hat Sam diese Nachricht geschickt. Schreib Sam die Nachricht richtig auf, mit allen Kommas, die nötig sind. Der Satz
-          „Ich versprach meinem Trainer oft zu üben.“ ist auch ohne Komma richtig, kann aber zweierlei heißen: Schreib beide Fassungen mit Komma auf und sag, was sie bedeuten.
-          Sam fragt außerdem, ob in „Du brauchst nicht zu warten.“ ein Komma fehlt. Antworte ihm.
+          Lea bittet dich, ihre Nachricht an Sam zu prüfen. Schreib Lea: die Nachricht mit allen nötigen Kommas und warum du sie setzt. Der Satz „Ich
+          versprach meinem Trainer oft zu üben.“ ist auch ohne Komma richtig, kann aber zweierlei heißen: Schreib beide Fassungen mit Komma
+          auf und sag, was sie bedeuten. Lea ist außerdem unsicher, ob in „Du brauchst nicht zu warten.“ ein Komma fehlt. Antworte ihr.
         material:
           - type: text
             text: |
@@ -209,13 +209,16 @@ blocks:
               „vom Training erschöpft“ hat davor und dahinter ein Komma, weil die Gruppe als Einschub zwischen „Paul“
               und „bleibt“ steht.
             source: /gruppen/partizipgruppen/#regel
-          - text: "„… meinem Trainer, oft zu üben“ heißt: Ich will oft üben. „… meinem Trainer oft, zu üben“ heißt: Ich habe es oft versprochen. Pflicht ist dieses Komma nicht, es legt aber den Sinn fest."
-            source: /gruppen/pflichtkomma/#regel
+          - text: "„… meinem Trainer, oft zu üben“ heißt: Ich will oft üben. „… meinem Trainer oft, zu üben“ heißt: Ich
+              habe es oft versprochen. Pflicht ist dieses Komma nicht, es legt aber den Sinn fest."
+            source: /gruppen/kannkomma/#regel
           - text: "In „Du brauchst nicht zu warten.“ fehlt nichts: Nach „brauchen“ steht kein Komma."
             source: /gruppen/kannkomma/#regel
         solution: |
           „Hallo Sam! Ich versprach meinem Trainer, oft zu üben. Heute muss ich früher gehen, um den Bus zu bekommen. Paul, vom Training
           erschöpft, bleibt noch da. Du brauchst nicht zu warten.“
 
-          Sam, das Komma im zweiten Satz ist frei. So, wie es oben steht, heißt er: Ich will oft üben. Mit „Ich versprach meinem Trainer oft, zu üben.“ hätte ich es dagegen schon oft
-          versprochen. Und beim letzten Satz fehlt kein Komma, denn nach „brauchen“ steht keines.
+          Lea, vor „um den Bus zu bekommen“ steht ein Komma, weil die Gruppe mit „um“ beginnt. „vom Training erschöpft“ steht als Einschub
+          zwischen „Paul“ und „bleibt“, also zwei Kommas. Das Komma im zweiten Satz ist frei: So, wie es oben steht, heißt er „Ich will oft
+          üben“. Mit „Ich versprach meinem Trainer oft, zu üben.“ hättest du es schon oft versprochen. Beim letzten Satz fehlt keines, denn
+          nach „brauchen“ steht kein Komma.

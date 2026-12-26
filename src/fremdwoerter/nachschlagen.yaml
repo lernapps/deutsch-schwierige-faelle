@@ -13,7 +13,7 @@ blocks:
       als Fehler anstreichst, schlägst du nach.
   - type: section
     id: einstieg
-    title: Zwei Schreibungen, eine zu viel
+    title: Zweimal richtig, einmal falsch
     blocks:
       - type: single-choice
         id: delfin

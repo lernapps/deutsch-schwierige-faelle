@@ -27,8 +27,7 @@ blocks:
               **C:** „Jonas scheint früh da zu sein.“
       - type: single-choice
         id: scheint
-        text: In welchem Satz gehören das erste Verb und „zu sein“ so eng zusammen, dass Jonas gar nichts „tut“ als
-          „da sein“?
+        text: "In welchem Satz tut Jonas nichts Eigenes: Es sieht nur so aus, als sei er früh da?"
         options:
           - text: In Satz A
             correct: false

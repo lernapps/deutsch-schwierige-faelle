@@ -9,7 +9,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Zuletzt treffen Adjektiv und Verb aufeinander. Hier entscheidet der Sinn: Dieselben zwei Wörter können in einer Nachricht zwei
+      Zuletzt treffen Adjektiv und Verb aufeinander. Schreibst du einer Freundin, dass dir etwas schwerfällt, entscheidet der Sinn: Dieselben zwei Wörter können in einer Nachricht zwei
       oder eines sein.
   - type: section
     id: einstieg
@@ -62,7 +62,7 @@ blocks:
     blocks:
       - type: single-choice
         id: erweitern
-        text: "In welchem Satz schreibst du getrennt?"
+        text: In welchem Satz schreibst du getrennt?
         options:
           - text: Die Aufgabe wird ihm ___ (schwer + fallen).
             correct: false

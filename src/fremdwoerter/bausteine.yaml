@@ -8,8 +8,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      Auf einem Plakat fürs Schulfest steht schnell „Rytmus“. Wer die fremden Bausteine kennt, muss nicht jedes Wort einzeln
-      auswendig lernen.
+      Fremdwörter erkennst du an ihrer Schreibung, und genau die macht Ärger: Auf einem Plakat fürs Schulfest steht schnell „Rytmus“. Wer die
+      fremden Bausteine kennt, muss nicht jedes Wort einzeln auswendig lernen.
   - type: section
     id: einstieg
     title: Was man nicht hört
@@ -42,6 +42,8 @@ blocks:
           „th“ ist ein **Baustein**: ein Teil, der in vielen Wörtern gleich geschrieben wird. Fremdwörter behalten solche Bausteine oft
           aus ihrer Herkunftssprache, auch wenn man sie anders spricht. Deshalb hilft ein Wort, das du sicher kennst, beim nächsten: „ph“ in
           „**Ph**ysik“ steht auch in „**Ph**ilosophie“.
+
+          Ein paar Wörter darf man auch angepasst schreiben, etwa „Delfin“. Das klärt die nächste Seite.
 
           **Merke: Kennst du einen Baustein aus einem Wort, hilft er dir beim nächsten.**
       - type: table

@@ -56,7 +56,9 @@ blocks:
         term: Enge Apposition
         explanation: Bei einer engen Apposition bilden Titel oder Anrede und Name eine Einheit, ohne Komma.
       - type: text
-        text: "Für einen ganzen Text nimmst du die Komma-Checkliste. Sie fragt zuerst nach Zeichen, die du schon kennst: am Satzende, bei wörtlicher Rede, in Aufzählungen und zwischen Teilsätzen. Neu ist die Frage nach dem Einschub. Unter „Woran erkenne ich das?“ steht zu jeder Frage ein Hinweis."
+        text: "Für einen ganzen Text nimmst du die Komma-Checkliste. Sie fragt zuerst nach Zeichen, die du schon kennst:
+          am Satzende, bei wörtlicher Rede, in Aufzählungen und zwischen Teilsätzen. Neu ist die Frage nach dem Einschub.
+          Unter „Woran erkenne ich das?“ steht zu jeder Frage ein Hinweis."
       - type: vue-component
         id: checkliste-liste
         component: ChecklisteAnzeige
@@ -223,19 +225,19 @@ blocks:
         id: eigene-saetze
         task: |
           Tom aus der Theater-AG will diese Ankündigung aushängen. Er hat alle Kommas vergessen. Schreib ihm zurück: den Text mit
-          Kommas. Erkläre ihm außerdem, warum du bei „unsere neue Leiterin“, bei „Herr Sommer“ und an den beiden Stellen mit „vor allem“ und
+          Kommas. Erkläre ihm außerdem, warum du bei „unsere neue Leiterin“, bei „Hausmeister Sommer“ und an den beiden Stellen mit „vor allem“ und
           „und zwar“ so entschieden hast.
         material:
           - type: text
             text: |
-              **Toms Ankündigung (ausgedacht):** „Am Freitag spielt Frau Demir unsere neue Leiterin selbst mit. Den Räuber spielt Herr Sommer.
+              **Toms Ankündigung (ausgedacht):** „Am Freitag spielt Frau Demir unsere neue Leiterin selbst mit. Den Räuber spielt Hausmeister Sommer.
               Ihr dürft Freunde mitbringen vor allem Geschwister. Bitte achtet vor allem auf die Uhrzeit. Nach dem Stück gibt es Kuchen und zwar
               im Musikraum.“
         points:
           - text: Um „unsere neue Leiterin“ stehen zwei Kommas, weil die Gruppe Frau Demir erklärt und mitten im Satz
               steht.
             source: /einschuebe/apposition/#regel
-          - text: „Herr Sommer“ bleibt ohne Komma, weil Anrede und Name eine Einheit sind.
+          - text: „Hausmeister Sommer“ bleibt ohne Komma, weil Titel und Name eine Einheit sind.
             source: /einschuebe/pruefen/#regel
           - text: Vor „vor allem Geschwister“ steht ein Komma, weil der Satz schon davor fertig ist. Vor „vor allem auf
               die Uhrzeit“ steht keines, denn ohne diesen Teil fehlt etwas.
@@ -243,9 +245,9 @@ blocks:
           - text: Vor „und zwar im Musikraum“ steht ein Komma, weil die Gruppe nur genauer erklärt.
             source: /einschuebe/erlaeuterung/#regel
         solution: |
-          „Am Freitag spielt Frau Demir, unsere neue Leiterin, selbst mit. Den Räuber spielt Herr Sommer. Ihr dürft Freunde
+          „Am Freitag spielt Frau Demir, unsere neue Leiterin, selbst mit. Den Räuber spielt Hausmeister Sommer. Ihr dürft Freunde
           mitbringen, vor allem Geschwister. Bitte achtet vor allem auf die Uhrzeit. Nach dem Stück gibt es Kuchen, und zwar im Musikraum.“
 
-          Tom, die Kommas um „unsere neue Leiterin“ stehen, weil das nur noch einmal Frau Demir erklärt. „Herr Sommer“ ist Anrede und Name,
+          Tom, die Kommas um „unsere neue Leiterin“ stehen, weil das nur noch einmal Frau Demir erklärt, und sie steht mitten im Satz, also zwei. „Hausmeister Sommer“ ist Titel und Name,
           also ohne Komma. „vor allem Geschwister“ ist nachgeschoben, der Satz war vorher schon fertig. „vor allem auf die Uhrzeit“ gehört
           fest zum Satz. „und zwar im Musikraum“ erklärt nur genauer, wo es Kuchen gibt.

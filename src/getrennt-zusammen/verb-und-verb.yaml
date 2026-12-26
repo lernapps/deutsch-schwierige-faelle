@@ -10,8 +10,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du weißt, wie aus zwei Nomen ein Wort wird. Bei Verben stellt sich die Frage beim Verabreden: Schreibst du „spazieren gehen“ oder
-      „spazierengehen“?
+      Du weißt, wie aus zwei Nomen ein Wort wird. Bei Verben stellt sich die Frage beim Verabreden: Schreibst du „spazieren gehen“ oder „spazierengehen“, „zurück fahren“ oder „zurückfahren“?
   - type: section
     id: einstieg
     title: Mal getrennt, mal in einem Stück

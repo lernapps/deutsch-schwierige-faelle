@@ -12,29 +12,29 @@ blocks:
       Probe.
   - type: section
     id: einstieg
-    title: Manchmal zählt beides
+    title: Die falsche Probe
     blocks:
       - type: single-choice
         id: beide-richtig
-        text: Bei welchem Paar sind beide Schreibungen richtig?
+        text: Mia prüft „Rad fahren“ mit „sehr“ und sucht „laut singen“ unter den Merkwörtern. Was ist schiefgegangen?
         options:
-          - text: stattfinden und statt finden
-            correct: false
-            info: Nur „stattfinden“ ist richtig.
-          - text: Halt machen und haltmachen
+          - text: Sie hat die Proben vertauscht, jede passt zu anderen Wortarten.
             correct: true
-            info: Beide Schreibungen sind erlaubt.
-          - text: Rad fahren und radfahren
+            info: „sehr“ gehört zu Adjektiv und Verb, Merkwörter zu Nomen und Verb.
+          - text: Die Proben passen, sie hat nur beide zu schnell durchgeführt.
             correct: false
-            info: Als Verbindung schreibt man „Rad fahren“.
-        explanation: Bei einigen Verbindungen wie „haltmachen“ lässt das Wörterverzeichnis beides zu.
+            info: "„sehr Rad fahren“ sagt nichts: „Rad“ ist kein Adjektiv."
+          - text: Für beide Verbindungen braucht man nur die Liste der Merkwörter.
+            correct: false
+            info: „laut“ ist ein Adjektiv. Dafür gibt es die „sehr“-Probe.
+        explanation: Welche Probe passt, hängt von den Wortarten ab.
   - type: section
     id: regel
     title: Zuerst die Wortarten
     blocks:
       - type: text
         text: |
-          Oben ist nur bei einem Paar beides erlaubt. Frag bei jeder Stelle zuerst, **welche Wortarten** sich treffen. Zwei Verben: getrennt, außer bei „kennen lernen“ und bei übertragener Bedeutung wie „sitzenbleiben“, da geht beides. Verbzusatz und Verb: zusammen. Nomen und Verb: meist getrennt, außer bei Merkwörtern. Adjektiv und Verb: neue Bedeutung, Ergebnis
+          Mia hat jedes Mal die Probe für eine andere Art genommen. Frag bei jeder Stelle zuerst, **welche Wortarten** sich treffen. Zwei Verben: getrennt, außer bei „kennen lernen“ und bei übertragener Bedeutung wie „sitzenbleiben“, da geht beides. Verbzusatz und Verb: zusammen. Nomen und Verb: meist getrennt, außer bei Merkwörtern. Adjektiv und Verb: neue Bedeutung, Ergebnis
           oder „sehr“-Probe? In „Paul will heute rad fahren.“ treffen sich Nomen und Verb, „Rad fahren“ ist kein Merkwort: also „**Rad**
           fahren“.
 
