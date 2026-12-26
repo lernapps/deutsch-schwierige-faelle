@@ -167,7 +167,7 @@ Figur `einschub-zaun.svg` bleibt auf der Apposition-Seite.
       changed entry. Else skip this task.
 - [x] Fill the retrospective.
 - [x] (skipped: Auftrag: nie auf main pushen; der Plan kommt mit dem Folge-PR auf main) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] (skipped: entry unchanged) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
