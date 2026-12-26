@@ -88,7 +88,7 @@ darfst du auch wählen, außer bei „um“, „ohne“ und „statt“.
 
 ### Aufgabe scheint
 
-- Aufgabe: In welchem Satz gehören das erste Verb und „zu sein“ so eng zusammen, dass Jonas gar nichts „tut“ als „da sein“?
+- Aufgabe: In welchem Satz tut Jonas nichts Eigenes: Es sieht nur so aus, als sei er früh da?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ In Satz A – Jonas tut hier etwas Eigenes: Er hofft. Worauf? Früh da zu sein.

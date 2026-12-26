@@ -66,11 +66,13 @@ Schwimmbad aufschreibst, was beim Schwimmen verboten ist.
 
 In B ist „Schwimmen“ kein Verb mehr, das sagt, was jemand tut, sondern der **Kern** einer Nominalgruppe, also eines Nomens mit allem, was zu ihm gehört: Ein **Begleiter** (ein Wort
 vor dem Nomen wie „das“ oder „sein“) zeigt darauf. Ein Verb oder Adjektiv, das so gebraucht wird, heißt **Nominalisierung**, und du
-schreibst es groß. Signale sind: der Artikel, auch versteckt in „beim“, „zum“ oder „vom“ („beim Bügeln“), ein Pronomen („sein
+schreibst es groß. Signale sind: der Artikel, auch versteckt in „beim“, „zum“, „vom“ oder „am“ („beim Bügeln“), ein Pronomen („sein
 Schnarchen“), ein Adjektiv davor („lautes Singen“), ein Mengenwort („etwas Neues“, „alles Gute“) oder eine Präposition („vor
-Lachen“). Fehlt jedes Signal, hilft die Artikelprobe: „Hier ist **Angeln** verboten.“ Du kannst sagen: „Hier ist **das** Angeln verboten.“
+Lachen“). Fehlt jedes Signal, hilft die Artikelprobe: „Hier ist **Grillen** verboten.“ Du kannst sagen: „Hier ist **das** Grillen verboten.“
 
-**Merke: Gehört ein Begleiter zu einem Verb oder Adjektiv und folgt kein Nomen, das er begleitet, wird das Wort großgeschrieben.**
+„zu“ vor einem Verb und „am …sten“ sind Sonderfälle, sie kommen auf der nächsten Seite.
+
+**Merke: Zeigt ein Begleiter auf das Verb oder Adjektiv selbst und nicht auf ein Nomen dahinter, schreibst du es groß.**
 
 - **Nominalisierung**: Eine Nominalisierung ist ein Verb oder Adjektiv, das als Nomen gebraucht wird und großgeschrieben wird.
 
@@ -110,7 +112,7 @@ Lachen“). Fehlt jedes Signal, hilft die Artikelprobe: „Hier ist **Angeln** v
 
 ### Aufgabe welche-gross
 
-- Aufgabe: In welchen Sätzen ist das Wort, das in Klammern steht, im Satz richtig geschrieben?
+- Aufgabe: In welchen Sätzen ist das Wort in Klammern richtig geschrieben?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zum Schwimmen gehe ich gern. (Schwimmen) – „Zum“ ist „zu dem“, also ein Signal.

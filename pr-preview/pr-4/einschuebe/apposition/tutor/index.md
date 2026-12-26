@@ -50,15 +50,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 Du erkennst eine Apposition und setzt die Kommas um sie herum.
 
 Eben hast du gesehen: Ein Attribut gehört zu seinem Nomen. Jetzt steht eine ganze Gruppe hinter dem Nomen. Das brauchst du, wenn du
-in einer Nachricht sagst, wer kommt. Denn ein Komma entscheidet, ob von einer Person die Rede ist oder von zweien.
+in einer Nachricht sagst, wer kommt. Denn ein Komma entscheidet, ob von zwei Personen die Rede ist oder von dreien.
 
 ### Zwei Nachrichten, fast gleich
 
 **Beispiel: Aus dem Gruppenchat (ausgedacht)**
 
-**Nachricht A:** „Morgen kommt Frau Demir, unsere Trainerin, mit den Trikots.“
+**Nachricht A:** „Morgen kommen Frau Demir, unsere Trainerin, und Paul.“
 
-**Nachricht B:** „Morgen kommen Frau Demir und unsere Trainerin mit den Trikots.“
+**Nachricht B:** „Morgen kommen Frau Demir, unsere Trainerin und Paul.“
 
 - Aufgabe `zweiter-zaun` (unten)
 
@@ -66,10 +66,9 @@ in einer Nachricht sagst, wer kommt. Denn ein Komma entscheidet, ob von einer Pe
 
 In Nachricht A sagt „unsere Trainerin“ noch einmal, wer Frau Demir ist. So eine Gruppe aus Nomen und Begleitern, die ein Nomen davor
 erklärt, heißt **Apposition**. Sie steht im selben Fall wie dieses Nomen, ihr Bezugswort: „Ich sehe Bello, **den** Hund von nebenan.“
-Weil sie nur nachgeschoben ist, bleibt der Satz ohne sie vollständig: „Morgen kommt Frau Demir mit den Trikots.“ Man nennt sie
+Weil sie nur nachgeschoben ist, bleibt der Satz ohne sie vollständig: „Morgen kommen Frau Demir und Paul.“ Man nennt sie
 darum einen **Einschub** und grenzt sie mit Kommas ab: mitten im Satz davor und dahinter, am Satzende nur davor, weil dort der Punkt
-folgt („Am Tor wartet Bello, der Hund der Nachbarn.“). Fehlt mitten im Satz das zweite Komma, liest man etwas anderes: „Frau Demir,
-unsere Lehrerin kommt“ klingt, als sprächest du Frau Demir an.
+folgt („Am Tor wartet Bello, der Hund der Nachbarn.“). Fehlt mitten im Satz das zweite Komma, liest man etwas anderes: „Frau Demir, unsere Trainerin kommt“ klingt, als sprächest du Frau Demir an.
 
 **Merke: Nennt eine nachgeschobene Nomengruppe das Nomen davor im selben Fall noch einmal, setz Kommas um sie.**
 
@@ -91,14 +90,14 @@ Bild: Der Satz „Bello bellt laut“ als drei Karten. Darunter hängt die Karte
 
 ### Aufgabe zweiter-zaun
 
-- Aufgabe: Was ist in Nachricht B anders als in Nachricht A?
+- Aufgabe: In welcher Nachricht kommen drei Personen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „unsere Trainerin“ meint in B eine zweite Person, in A meint sie Frau Demir. – A: „kommt“, eine Person. B: „kommen“, zwei Personen.
-  - ✗ „unsere Trainerin“ meint in A eine zweite Person, in B meint sie Frau Demir. – Schau auf „kommt“ und „kommen“: In A kommt nur eine Person.
-  - ✗ In beiden Nachrichten sind es zwei Personen, B hat nur die Kommas vergessen. – In B steht „und“: Das verbindet zwei Personen. Dafür braucht es kein Komma.
-- Lösung: „unsere Trainerin“ meint in B eine zweite Person, in A meint sie Frau Demir.
-- Erklärung: In A nennt die Gruppe dieselbe Person ein zweites Mal. In B fügt „und“ eine weitere hinzu.
+  - ✗ In A: Dort stehen mehr Kommas, also auch mehr Personen. – Das zweite Komma in A schließt nur „unsere Trainerin“ ein. Sie ist Frau Demir.
+  - ✓ In B: Dort ist „unsere Trainerin“ eine eigene Person. – Ohne das zweite Komma wird aufgezählt: Frau Demir, die Trainerin und Paul.
+  - ✗ In beiden: Die Wörter sind gleich, also auch die Personen. – Die Wörter sind gleich, aber ein Komma ändert, wer mit wem gemeint ist.
+- Lösung: In B: Dort ist „unsere Trainerin“ eine eigene Person.
+- Erklärung: In A erklärt die Gruppe zwischen den Kommas Frau Demir. In B ist sie ein Glied einer Aufzählung.
 - Link: [../?via=tutor#zweiter-zaun](../?via=tutor#zweiter-zaun)
 
 ### Aufgabe weglassprobe

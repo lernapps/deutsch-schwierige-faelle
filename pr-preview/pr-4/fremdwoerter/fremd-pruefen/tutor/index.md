@@ -234,20 +234,20 @@ zweite erlaubte Schreibung? In „Die Apoteke hat neue Saxofone.“ fehlt bei �
   - Nr. 61: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Ben will auf keinen Fall schwarzfahren. Die Klasse ist heute sehr aktiv. Ida liest in der Pause eine Zeitschrift über Füsik. Die Tante wünscht dir alles gute. → Lösung: Satz 3: statt „Füsik“ richtig „Physik“. Satz 4: statt „gute“ richtig „Gute“.
   - Nr. 62: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Im Aquarium schwimmt ein Delfihn. Lea möchte schönsingen lernen. Du sollst deutlich sprechen. Im Zirkus zeigt ein Akrobad einen Salto. → Lösung: Satz 1: statt „Delfihn“ richtig „Delfin“ oder „Delphin“. Satz 2: statt „schönsingen“ richtig „schön singen“. Satz 4: statt „Akrobad“ richtig „Akrobat“.
   - Nr. 63: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Wir wollen morgen ein neues Rezept probiren. Paul möchte Fußball spielen. Mia sucht den Fluss im Athlas. Der Kaktus will heimlich Rad fahren. → Lösung: Satz 1: statt „probiren“ richtig „probieren“. Satz 3: statt „Athlas“ richtig „Atlas“.
-  - Nr. 64: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Die Ärztin lernt an der Universität. Paul misst mit dem Thermometer Fieber. Im Winter möchte Mia Eis laufen. Die Tante wünscht dir alles Gute. → Lösung: Satz 3: statt „Eis laufen“ richtig „eislaufen“.
-- Hier stehen die Nummern 1 bis 64 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 63 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe eigene-fremdwoerter
 
 - Aufgabe: Deine Klasse bastelt ein Plakat für das Schulfest. Die Rechtschreibhilfe hat drei Wörter unterstrichen. Schreib Jonas, der das Plakat tippt, welche Wörter er ändern muss, welche nicht, und wie du das prüfst.
 - Material:
 
+  - **Aus einem Wörterbuch (nachgebaut):** Bibliothek, die · Ketchup, der oder das · Saxofon, auch Saxophon, das · Tomate, die
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) „Bibliotek“ ist falsch: Es heißt „Bibliothek“, mit th. Quelle: [/fremdwoerter/bausteine/#regel](../../../fremdwoerter/bausteine/#regel)
   - P2 (Inhalt) „Saxophon“ ist richtig: Es ist eine erlaubte zweite Schreibung von „Saxofon“. Quelle: [/fremdwoerter/nachschlagen/#regel](../../../fremdwoerter/nachschlagen/#regel)
   - P3 (Inhalt) „Tomatenketchup“ ist richtig: „Tomaten“ und „Ketchup“ stimmen, die Hilfe irrt sich hier. Quelle: [/fremdwoerter/bausteine/#regel](../../../fremdwoerter/bausteine/#regel)
   - P4 (Inhalt) Ich prüfe jedes markierte Wort selbst im Wörterbuch, bei zusammengesetzten die Teile, und übernehme nicht einfach den Vorschlag der Hilfe. Quelle: [/fremdwoerter/nachschlagen/#regel](../../../fremdwoerter/nachschlagen/#regel)
-- Musterantwort: „Jonas, ändere nur ‚Bibliotek‘ in ‚Bibliothek‘, da fehlt das h. ‚Saxophon‘ darfst du lassen, ‚Saxofon‘ und ‚Saxophon‘ sind beide richtig. ‚Tomatenketchup‘ stimmt auch: Ich habe ‚Tomate‘ und ‚Ketchup‘ im Wörterbuch nachgeschlagen. Die Hilfe kennt das zusammengesetzte Wort wohl nur nicht.“
+- Musterantwort: „Jonas, ändere nur ‚Bibliotek‘ in ‚Bibliothek‘, da fehlt das h. ‚Saxophon‘ darfst du lassen, ‚Saxofon‘ und ‚Saxophon‘ sind beide richtig. ‚Tomatenketchup‘ stimmt auch: Ich habe ‚Tomate‘ und ‚Ketchup‘ im Wörterbuch nachgeschlagen. Die Hilfe kennt das zusammengesetzte Wort wohl nur nicht. Übernimm ihre Vorschläge nicht einfach, sondern schlag jedes Wort selbst nach, so wie ich „Saxophon“ im Wörterbuch gefunden habe.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-fremdwoerter](../?via=tutor#eigene-fremdwoerter)

@@ -62,15 +62,14 @@ das Wort nicht aus Vorsicht großschreiben.
 
 - Aufgabe `welche-frage` (unten)
 
-### Drei Fallen
+### Zwei Fallen
 
 In A zeigt „beim“ (bei dem) auf „Üben“, also groß. In B steckt in „am schnellsten“ keine Sache: Du fragst „**Wie** läuft Ida?“, und
 die Antwort ist die höchste Stufe eines Adjektivs, der **Superlativ**. Er bleibt klein. Fragst du dagegen „**Woran?**“, ist es ein
 Nomen und groß: „Es fehlt am **Nötigsten**.“ Die zweite Falle ist „zu“ vor einem Verb: In „Er beginnt zu singen.“ ist „singen“ ein
-Verb im Infinitiv und bleibt klein. Die dritte: Ein gebeugtes Verb richtet sich nach dem Subjekt und ist nie Kern, etwa „Sie singt
-im Bad.“
+Verb im Infinitiv und bleibt klein. 
 
-**Merke: Klein bleibt das Verb nach „zu“, das gebeugte Verb und „am …sten“ als Antwort auf „Wie?“.**
+**Merke: Klein bleiben das Verb nach „zu“ und „am …sten“ als Antwort auf „Wie?“.**
 
 - **Superlativ**: Der Superlativ ist die höchste Stufe eines Adjektivs, wie „am schnellsten“ oder „der schnellste“.
 

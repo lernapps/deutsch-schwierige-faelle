@@ -52,13 +52,13 @@ Du findest falsche Getrennt- und Zusammenschreibung in Sätzen.
 Drei Arten kennst du. Bei einem ganzen Aushang musst du zuerst erkennen, welche Art du vor dir hast, sonst nimmst du die falsche
 Probe.
 
-### Manchmal zählt beides
+### Die falsche Probe
 
 - Aufgabe `beide-richtig` (unten)
 
 ### Zuerst die Wortarten
 
-Oben ist nur bei einem Paar beides erlaubt. Frag bei jeder Stelle zuerst, **welche Wortarten** sich treffen. Zwei Verben: getrennt, außer bei „kennen lernen“ und bei übertragener Bedeutung wie „sitzenbleiben“, da geht beides. Verbzusatz und Verb: zusammen. Nomen und Verb: meist getrennt, außer bei Merkwörtern. Adjektiv und Verb: neue Bedeutung, Ergebnis
+Mia hat jedes Mal die Probe für eine andere Art genommen. Frag bei jeder Stelle zuerst, **welche Wortarten** sich treffen. Zwei Verben: getrennt, außer bei „kennen lernen“ und bei übertragener Bedeutung wie „sitzenbleiben“, da geht beides. Verbzusatz und Verb: zusammen. Nomen und Verb: meist getrennt, außer bei Merkwörtern. Adjektiv und Verb: neue Bedeutung, Ergebnis
 oder „sehr“-Probe? In „Paul will heute rad fahren.“ treffen sich Nomen und Verb, „Rad fahren“ ist kein Merkwort: also „**Rad**
 fahren“.
 
@@ -74,14 +74,14 @@ fahren“.
 
 ### Aufgabe beide-richtig
 
-- Aufgabe: Bei welchem Paar sind beide Schreibungen richtig?
+- Aufgabe: Mia prüft „Rad fahren“ mit „sehr“ und sucht „laut singen“ unter den Merkwörtern. Was ist schiefgegangen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ stattfinden und statt finden – Nur „stattfinden“ ist richtig.
-  - ✓ Halt machen und haltmachen – Beide Schreibungen sind erlaubt.
-  - ✗ Rad fahren und radfahren – Als Verbindung schreibt man „Rad fahren“.
-- Lösung: Halt machen und haltmachen
-- Erklärung: Bei einigen Verbindungen wie „haltmachen“ lässt das Wörterverzeichnis beides zu.
+  - ✓ Sie hat die Proben vertauscht, jede passt zu anderen Wortarten. – „sehr“ gehört zu Adjektiv und Verb, Merkwörter zu Nomen und Verb.
+  - ✗ Die Proben passen, sie hat nur beide zu schnell durchgeführt. – „sehr Rad fahren“ sagt nichts: „Rad“ ist kein Adjektiv.
+  - ✗ Für beide Verbindungen braucht man nur die Liste der Merkwörter. – „laut“ ist ein Adjektiv. Dafür gibt es die „sehr“-Probe.
+- Lösung: Sie hat die Proben vertauscht, jede passt zu anderen Wortarten.
+- Erklärung: Welche Probe passt, hängt von den Wortarten ab.
 - Link: [../?via=tutor#beide-richtig](../?via=tutor#beide-richtig)
 
 ### Aufgabe fehlertext-woerter

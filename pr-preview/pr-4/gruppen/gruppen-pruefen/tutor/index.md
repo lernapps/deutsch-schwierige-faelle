@@ -64,7 +64,7 @@ weglassen.
 
 **Merke: Ein fehlendes freiwilliges Komma ist kein Fehler.**
 
-Interaktiv: Die Komma-Checkliste hat sechs Fragen. Die sechste ist neu: Gibt es eine Gruppe mit „zu“ oder mit einem Partizip, bei der ein Komma stehen muss? Steht es da?
+Interaktiv: Die Komma-Checkliste hat sechs Fragen. Die sechste ist neu: Gibt es eine Gruppe mit „zu“ oder mit einem Partizip, Steht das Komma dort richtig?
 
 ### Prüfen und antworten
 
@@ -184,15 +184,15 @@ Nr. | Text | Lösung | F1 | F2 | F3
 
 ### Aufgabe eigene-gruppen
 
-- Aufgabe: Lea hat Sam diese Nachricht geschickt. Schreib Sam die Nachricht richtig auf, mit allen Kommas, die nötig sind. Der Satz „Ich versprach meinem Trainer oft zu üben.“ ist auch ohne Komma richtig, kann aber zweierlei heißen: Schreib beide Fassungen mit Komma auf und sag, was sie bedeuten. Sam fragt außerdem, ob in „Du brauchst nicht zu warten.“ ein Komma fehlt. Antworte ihm.
+- Aufgabe: Lea bittet dich, ihre Nachricht an Sam zu prüfen. Schreib Lea: die Nachricht mit allen nötigen Kommas und warum du sie setzt. Der Satz „Ich versprach meinem Trainer oft zu üben.“ ist auch ohne Komma richtig, kann aber zweierlei heißen: Schreib beide Fassungen mit Komma auf und sag, was sie bedeuten. Lea ist außerdem unsicher, ob in „Du brauchst nicht zu warten.“ ein Komma fehlt. Antworte ihr.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Vor „um den Bus zu bekommen“ steht ein Komma, weil die Gruppe mit „um“ beginnt. Quelle: [/gruppen/pflichtkomma/#regel](../../../gruppen/pflichtkomma/#regel)
   - P2 (Inhalt) „vom Training erschöpft“ hat davor und dahinter ein Komma, weil die Gruppe als Einschub zwischen „Paul“ und „bleibt“ steht. Quelle: [/gruppen/partizipgruppen/#regel](../../../gruppen/partizipgruppen/#regel)
-  - P3 (Inhalt) „… meinem Trainer, oft zu üben“ heißt: Ich will oft üben. „… meinem Trainer oft, zu üben“ heißt: Ich habe es oft versprochen. Pflicht ist dieses Komma nicht, es legt aber den Sinn fest. Quelle: [/gruppen/pflichtkomma/#regel](../../../gruppen/pflichtkomma/#regel)
+  - P3 (Inhalt) „… meinem Trainer, oft zu üben“ heißt: Ich will oft üben. „… meinem Trainer oft, zu üben“ heißt: Ich habe es oft versprochen. Pflicht ist dieses Komma nicht, es legt aber den Sinn fest. Quelle: [/gruppen/kannkomma/#regel](../../../gruppen/kannkomma/#regel)
   - P4 (Inhalt) In „Du brauchst nicht zu warten.“ fehlt nichts: Nach „brauchen“ steht kein Komma. Quelle: [/gruppen/kannkomma/#regel](../../../gruppen/kannkomma/#regel)
-- Musterantwort: „Hallo Sam! Ich versprach meinem Trainer, oft zu üben. Heute muss ich früher gehen, um den Bus zu bekommen. Paul, vom Training erschöpft, bleibt noch da. Du brauchst nicht zu warten.“ Sam, das Komma im zweiten Satz ist frei. So, wie es oben steht, heißt er: Ich will oft üben. Mit „Ich versprach meinem Trainer oft, zu üben.“ hätte ich es dagegen schon oft versprochen. Und beim letzten Satz fehlt kein Komma, denn nach „brauchen“ steht keines.
+- Musterantwort: „Hallo Sam! Ich versprach meinem Trainer, oft zu üben. Heute muss ich früher gehen, um den Bus zu bekommen. Paul, vom Training erschöpft, bleibt noch da. Du brauchst nicht zu warten.“ Lea, vor „um den Bus zu bekommen“ steht ein Komma, weil die Gruppe mit „um“ beginnt. „vom Training erschöpft“ steht als Einschub zwischen „Paul“ und „bleibt“, also zwei Kommas. Das Komma im zweiten Satz ist frei: So, wie es oben steht, heißt er „Ich will oft üben“. Mit „Ich versprach meinem Trainer oft, zu üben.“ hättest du es schon oft versprochen. Beim letzten Satz fehlt keines, denn nach „brauchen“ steht kein Komma.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-gruppen](../?via=tutor#eigene-gruppen)

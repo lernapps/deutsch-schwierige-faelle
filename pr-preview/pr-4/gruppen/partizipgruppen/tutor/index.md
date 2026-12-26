@@ -50,7 +50,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 Am Satzanfang darfst du wählen, ein Nachtrag braucht zwei Kommas.
 
 Gruppen mit „zu“ kennst du nun. Die zweite Art hat ein **Partizip**, eine Verbform wie „lächelnd“ oder „erschöpft“. Damit beschreibst
-du beim Erzählen, wie es jemandem gerade geht: „Vom Rennen erschöpft, setzt sich Ali.“
+du beim Erzählen, wie es jemandem gerade geht: „Vom Training müde, setzt sich Ali.“
 
 ### Ein Komma, ein anderer Ton
 
@@ -69,7 +69,7 @@ Die Gruppe aus Partizip und dem, was dazugehört, heißt **Partizipgruppe**. In 
 „Leise pfeifend(,) kehrt Ida den Hof.“ Anders ist es zwischen Name und gebeugtem Verb: „Ida, leise pfeifend, kehrt den Hof.“ Vor dem
 Verb ist nur Platz für einen Teil, und das ist „Ida“. Die Gruppe kann dort nur ein Einschub sein und braucht **zwei** Kommas.
 
-**Merke: Am Anfang darfst du wählen; als Nachtrag zwischen Name und Verb braucht die Gruppe zwei Kommas.**
+**Merke: Am Anfang darfst du wählen; als Nachtrag bekommt die Gruppe ein Komma davor, mitten im Satz auch eines dahinter.**
 
 - **Nachtrag**: Ein Nachtrag ist nachgeschoben und nicht fest in den Satz eingebaut. Er wird mit Komma abgetrennt.
 

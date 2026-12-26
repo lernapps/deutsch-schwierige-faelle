@@ -52,7 +52,7 @@ Manche Fremdwörter darf man zweifach schreiben. Das Wörterbuch zeigt es.
 Bausteine helfen, verraten aber nicht alles: Manche Wörter darf man auf zwei Arten schreiben. Bevor du auf dem Plakat „Megaphon“
 als Fehler anstreichst, schlägst du nach.
 
-### Zwei Schreibungen, eine zu viel
+### Zweimal richtig, einmal falsch
 
 - Aufgabe `delfin` (unten)
 

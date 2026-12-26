@@ -49,7 +49,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Getrennt, zusammen oder beides: Drei Proben helfen.
 
-Zuletzt treffen Adjektiv und Verb aufeinander. Hier entscheidet der Sinn: Dieselben zwei Wörter können in einer Nachricht zwei
+Zuletzt treffen Adjektiv und Verb aufeinander. Schreibst du einer Freundin, dass dir etwas schwerfällt, entscheidet der Sinn: Dieselben zwei Wörter können in einer Nachricht zwei
 oder eines sein.
 
 ### Zweimal „schwer“ und „fallen“

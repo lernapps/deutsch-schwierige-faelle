@@ -49,8 +49,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zwei Verben schreibst du getrennt, ein Verbzusatz mit Verb zusammen.
 
-Du weißt, wie aus zwei Nomen ein Wort wird. Bei Verben stellt sich die Frage beim Verabreden: Schreibst du „spazieren gehen“ oder
-„spazierengehen“?
+Du weißt, wie aus zwei Nomen ein Wort wird. Bei Verben stellt sich die Frage beim Verabreden: Schreibst du „spazieren gehen“ oder „spazierengehen“, „zurück fahren“ oder „zurückfahren“?
 
 ### Mal getrennt, mal in einem Stück
 

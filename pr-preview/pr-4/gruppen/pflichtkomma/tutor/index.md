@@ -64,16 +64,15 @@ kann dieses eine Zeichen den Sinn umdrehen.
 
 ### Wo die Gruppe beginnt
 
-Auf beiden Zetteln steht eine Gruppe mit „zu“. Das Komma davor zeigt, wo sie anfängt: Auf Zettel 2 gehört „Paul“ dazu, auf
-Zettel 1 nicht. Gehört zum „zu“-Verb noch etwas, etwa „**ein Eis** zu essen“, heißt die Gruppe **erweitert**, und du setzt ein
-Komma. Ganz sicher ist das, wenn die Gruppe mit „um“, „ohne“, „statt“, „anstatt“, „außer“ oder „als“ beginnt („Ida läuft hinaus,
-um den Hund zu rufen.“), wenn sie an einem Nomen hängt („Paul hat Lust, ein Eis zu essen.“) oder wenn ein Wort wie „daran“,
-„darauf“ oder „es“ vorher auf sie zeigt („Nele achtet darauf, die Tür zu schließen.“). Aber auch wenn sie nur am Verb hängt, steht
-es: „Paul hofft, das Turnier zu gewinnen.“ Steht nur „zu“ mit dem Verb da, darfst du wählen: „Paul hofft(,) zu gewinnen.“ Am
-Satzanfang kommt das Komma hinter die Gruppe, mitten im Satz davor und dahinter. Nach „scheinen“, „brauchen“, „pflegen“ und
-„drohen“ steht keines, nach Verben wie „versuchen“, „probieren“ und „wagen“ darfst du wählen; warum, klärt die nächste Seite.
+Auf beiden Zetteln steht eine Gruppe mit „zu“, und auf beiden steht ein Komma genau dort, wo sie beginnt: Auf Zettel 2 gehört „Paul“
+dazu, auf Zettel 1 nicht. Gehört zum „zu“-Verb noch etwas, etwa „**ein Eis** zu essen“, heißt die Gruppe **erweitert** und bekommt
+ein Komma, am Satzanfang dahinter, mitten im Satz davor und dahinter. Wo sie beginnt, verraten dir oft Wörter wie „um“, „ohne“ oder
+„statt“ am Anfang, ein Nomen, an dem sie hängt („Lust, ein Eis zu essen“), oder ein Wort wie „daran“ oder „es“, das sie ankündigt.
+Steht nur „zu“ mit dem Verb da, darfst du wählen („Paul hofft(,) zu gewinnen.“), nur nach „um“, „ohne“ und „statt“ nicht. Bei
+wenigen Verben ist es anders: Nach „scheinen“, „brauchen“, „pflegen“ und „drohen“ steht keines, nach Verben wie „versuchen“,
+„probieren“ und „wagen“ darfst du wählen. Warum, zeigt die nächste Seite.
 
-**Merke: Gehört mehr als „zu“ und das Verb zur Gruppe, setz ein Komma, wenn das Verb davor nichts anderes erlaubt.**
+**Merke: Gehört mehr als „zu“ und das Verb zur Gruppe, steht vor ihr ein Komma, außer bei diesen wenigen Verben.**
 
 - **Verweiswort**: Ein Verweiswort wie „daran“, „darauf“, „es“ oder „dazu“ kündigt an, was gleich kommt.
 
@@ -115,7 +114,7 @@ Satzanfang kommt das Komma hinter die Gruppe, mitten im Satz davor und dahinter.
 
 ### Aufgabe grund-nennen
 
-- Aufgabe: „Er freut sich darauf, endlich Ferien zu haben.“ Warum muss hier ein Komma stehen?
+- Aufgabe: „Er freut sich darauf, endlich Ferien zu haben.“ Woran erkennst du hier sofort, wo die Gruppe beginnt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Weil vor „endlich“ immer ein Komma steht – Vor einzelnen Wörtern steht nicht automatisch ein Komma.
