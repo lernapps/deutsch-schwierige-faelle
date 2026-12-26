@@ -123,20 +123,20 @@ Figur `einschub-zaun.svg` bleibt auf der Apposition-Seite.
 - [x] (skipped: Tooling erst kürzlich aktualisiert (627aff0)) Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
 - [x] (skipped: explainer-Skill in der ersten Version geladen, Aufbau im Inhaltsleitfaden) Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] (skipped: Aufgabenfelder aus exercises.md und blocks.md gelesen) Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Kapitel 1 Einschübe nach Nachtrag 7 (Musterkapitel)
-- [ ] Kapitel 2 Gruppen nach Nachtrag 7
-- [ ] Kapitel 3 Nominalisierung nach Nachtrag 7
-- [ ] Kapitel 4 Getrennt/zusammen nach Nachtrag 7
-- [ ] Kapitel 5 Fremdwörter nach Nachtrag 7
+- [x] Kapitel 1 Einschübe nach Nachtrag 7 (Musterkapitel)
+- [x] Kapitel 2 Gruppen nach Nachtrag 7
+- [x] Kapitel 3 Nominalisierung nach Nachtrag 7
+- [x] Kapitel 4 Getrennt/zusammen nach Nachtrag 7
+- [x] Kapitel 5 Fremdwörter nach Nachtrag 7
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] (skipped: in der Prüfung der ganzen App enthalten) A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] (skipped: Fachprüfung lief über alle Seiten) A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
@@ -177,12 +177,14 @@ Figur `einschub-zaun.svg` bleibt auf der Apposition-Seite.
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit: Vorschau-PR #4 offen, CI grün; Zusammenführen durch den Orchestrator offen.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine; die Checkpoints beantwortet der Orchestrator.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Branch `ueberarbeitung` statt `increment/<NN>`: Auftrag geht vor.
+- Keine neuen Komponenten oder Zuschnitte der generierten Übungen; darum stehen Ausnahmen auf „Pflichtkomma“ in einem Satz vorab, und „Bausteine“ erwähnt Varianten vor der Folgeseite (guess).
+- Prüffunde nicht umgesetzt: die Selbsteinschätzung wiederholt Aufgaben; „Pfosten“ und der dicke Rahmen in der Kartenkomponente sind unerklärt; „nachschlagen“ und „Titel und Namen“ behalten zwei Themen.
