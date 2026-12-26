@@ -71,9 +71,9 @@ um den Hund zu rufen.“), wenn sie an einem Nomen hängt („Paul hat Lust, ein
 „darauf“ oder „es“ vorher auf sie zeigt („Nele achtet darauf, die Tür zu schließen.“). Aber auch wenn sie nur am Verb hängt, steht
 es: „Paul hofft, das Turnier zu gewinnen.“ Steht nur „zu“ mit dem Verb da, darfst du wählen: „Paul hofft(,) zu gewinnen.“ Am
 Satzanfang kommt das Komma hinter die Gruppe, mitten im Satz davor und dahinter. Nach „scheinen“, „brauchen“, „pflegen“ und
-„drohen“ steht keines, nach „versuchen“ und „wagen“ darfst du wählen; warum, klärt die nächste Seite.
+„drohen“ steht keines, nach Verben wie „versuchen“ und „wagen“ darfst du wählen; warum, klärt die nächste Seite.
 
-**Merke: Gehört mehr als „zu“ und das Verb zur Gruppe, setz ein Komma.**
+**Merke: Gehört mehr als „zu“ und das Verb zur Gruppe, setz ein Komma, wenn das Verb davor nichts anderes erlaubt.**
 
 - **Verweiswort**: Ein Verweiswort wie „daran“, „darauf“, „es“ oder „dazu“ kündigt an, was gleich kommt.
 
@@ -118,7 +118,7 @@ Satzanfang kommt das Komma hinter die Gruppe, mitten im Satz davor und dahinter.
 - Aufgabe: „Er freut sich darauf, endlich Ferien zu haben.“ Warum muss hier ein Komma stehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil die Gruppe mit „um“ beginnt – Die Gruppe beginnt mit „endlich“, nicht mit „um“.
+  - ✗ Weil vor „endlich“ immer ein Komma steht – Vor einzelnen Wörtern steht nicht automatisch ein Komma.
   - ✓ Weil „darauf“ auf die Gruppe zeigt – „darauf“ kündigt an, worauf er sich freut.
   - ✗ Weil die Gruppe an einem Nomen hängt – Vor der Gruppe steht kein Nomen, an dem sie hängt.
 - Lösung: Weil „darauf“ auf die Gruppe zeigt

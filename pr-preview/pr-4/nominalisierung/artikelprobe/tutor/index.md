@@ -63,12 +63,12 @@ ist es ein Nomen: **die** Brücke, **das** Fenster.
 
 ### Aufgabe artikelprobe-ueben
 
-- Aufgabe: Bei welchem Wort klappt die Artikelprobe?
+- Aufgabe: Alle Wörter sind hier klein geschrieben. Bei welchem klappt die Artikelprobe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ rennt – „das rennt“ geht nicht. „rennt“ ist ein gebeugtes Verb.
   - ✗ sehr – „das sehr“ geht nicht. „sehr“ verstärkt nur ein anderes Wort.
-  - ✓ Fahrrad – „das Fahrrad“ klappt, also ein Nomen.
-- Lösung: Fahrrad
+  - ✓ fahrrad – „das Fahrrad“ klappt, also ein Nomen.
+- Lösung: fahrrad
 - Erklärung: Mit Artikel wird klar, ob ein Wort als Nomen steht.
 - Link: [../?via=tutor#artikelprobe-ueben](../?via=tutor#artikelprobe-ueben)

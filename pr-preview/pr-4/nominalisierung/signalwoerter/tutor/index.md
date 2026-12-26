@@ -71,7 +71,7 @@ Schnarchen“), ein Adjektiv davor („lautes Singen“), ein Mengenwort („etw
 Lachen“). Fehlt jedes Signal, hilft die Artikelprobe: „Hier ist **Rauchen** verboten.“ Du kannst sagen: „Hier ist **das** Rauchen
 verboten.“
 
-**Merke: Zeigt ein Begleiter auf ein Verb oder Adjektiv, ist es der Kern und wird großgeschrieben.**
+**Merke: Gehört ein Begleiter zu einem Verb oder Adjektiv und folgt kein Nomen, das er begleitet, wird das Wort großgeschrieben.**
 
 - **Nominalisierung**: Eine Nominalisierung ist ein Verb oder Adjektiv, das als Nomen gebraucht wird und großgeschrieben wird.
 
@@ -140,22 +140,22 @@ Nr. | Text | Lösung | F1
 3 | Zum lesen braucht Oma eine Brille. Ihr lachen steckt alle an. Hier ist angeln verboten. Der Hund ist klein und schnell. | lesen, lachen, angeln | lachen, angeln, braucht
 4 | Jeden Abend hört man ein leises summen im Garten. Das Wasser ist am kältesten. Dein Fahrrad ist am schönsten. Ali fängt an zu kochen. | summen | hört
 5 | Lea läuft von allen am schnellsten. Dein Fahrrad ist am schönsten. Mit schreien erreichst du nichts. Jeden Abend hört man ein leises summen im Garten. | schreien, summen | summen, läuft
-6 | Zum lesen braucht Oma eine Brille. Ich mag dieses blau an deiner Tür. Er beginnt laut zu singen. Das Wasser ist am kältesten. | lesen, blau | blau, braucht
-7 | Wir tanzen heute in der Aula. Beim kochen hilft Opa gern. Tom kann vor lachen kaum sprechen. Er beginnt laut zu singen. | kochen, lachen | lachen, tanzen
+6 | Zum lesen braucht Oma eine Brille. Ich mag dieses blau an deiner Tür. Er beginnt, laut zu singen. Das Wasser ist am kältesten. | lesen, blau | blau, braucht
+7 | Wir tanzen heute in der Aula. Beim kochen hilft Opa gern. Tom kann vor lachen kaum sprechen. Er beginnt, laut zu singen. | kochen, lachen | lachen, tanzen
 8 | Die Vögel singen sehr schön. Dein Fahrrad ist am schönsten. Die Tante wünscht dir alles gute zum Geburtstag. Lea hat etwas neues gelernt. | gute, neues | neues, singen
 9 | Das tanzen macht Sara Spaß. Ali fängt an zu kochen. Beim kochen hilft Opa gern. Tom kann vor lachen kaum sprechen. | tanzen, kochen, lachen | kochen, lachen, macht
 10 | Der Pinguin übt das tubaspielen auf dem Mond. Sie singt den ganzen Tag im Bad. Der Hund ist klein und schnell. Beim kochen hilft Opa gern. | tubaspielen, kochen | kochen, übt
-11 | Vom langen warten wird Mia müde. Ihr lachen steckt alle an. Zum lesen braucht Oma eine Brille. Er beginnt laut zu singen. | warten, lachen, lesen | lachen, lesen, langen
+11 | Vom langen warten wird Mia müde. Ihr lachen steckt alle an. Zum lesen braucht Oma eine Brille. Er beginnt, laut zu singen. | warten, lachen, lesen | lachen, lesen, langen
 12 | Zum lesen braucht Oma eine Brille. Sein lautes schnarchen weckt das ganze Haus. Wir tanzen heute in der Aula. Ich mag dieses blau an deiner Tür. | lesen, schnarchen, blau | schnarchen, blau, braucht
 13 | Sie singt den ganzen Tag im Bad. Ben bringt uns nichts schlechtes mit. Beim kochen hilft Opa gern. Zum lesen braucht Oma eine Brille. | schlechtes, kochen, lesen | kochen, lesen, singt
 14 | Das tanzen macht Sara Spaß. Ali fängt an zu kochen. Jonas will heute schwimmen gehen. Wir tanzen heute in der Aula. | tanzen | macht
 15 | Der Hund ist klein und schnell. Hier ist angeln verboten. Dein Fahrrad ist am schönsten. Beim kochen hilft Opa gern. | angeln, kochen | kochen, ist
-16 | Wir tanzen heute in der Aula. Er beginnt laut zu singen. Die Kinder versuchen leise zu lesen. Ben hört ein lautes klopfen an der Tür. | klopfen | tanzen
+16 | Wir tanzen heute in der Aula. Er beginnt, laut zu singen. Die Kinder versuchen leise zu lesen. Ben hört ein lautes klopfen an der Tür. | klopfen | tanzen
 17 | Dein Fahrrad ist am schönsten. Lea hat etwas neues gelernt. Jonas will heute schwimmen gehen. Ali fängt an zu kochen. | neues | ist
 18 | Ihr lachen steckt alle an. Lea hat etwas neues gelernt. Ali fängt an zu kochen. Hier ist angeln verboten. | lachen, neues, angeln | neues, angeln, steckt
 19 | Heute lernt die Klasse etwas wichtiges. Hier ist angeln verboten. Lea läuft von allen am schnellsten. Emma mag das grün der Wiese. | wichtiges, angeln, grün | angeln, grün, lernt
 20 | Sein lautes schnarchen weckt das ganze Haus. Sie singt den ganzen Tag im Bad. Mit schreien erreichst du nichts. Das klettern fällt ihm schwer. | schnarchen, schreien, klettern | schreien, klettern, lautes
-21 | Sie singt den ganzen Tag im Bad. Beim kochen hilft Opa gern. Er beginnt laut zu singen. Dein Fahrrad ist am schönsten. | kochen | singt
+21 | Sie singt den ganzen Tag im Bad. Beim kochen hilft Opa gern. Er beginnt, laut zu singen. Dein Fahrrad ist am schönsten. | kochen | singt
 22 | Ben bringt uns nichts schlechtes mit. Die Vögel singen sehr schön. Mit schreien erreichst du nichts. Beim bügeln der Wolke hilft der Giraffe etwas grünes. | schlechtes, schreien, bügeln, grünes | schreien, bügeln, grünes, bringt
 23 | Das klettern fällt ihm schwer. Lea hat etwas neues gelernt. Mit schreien erreichst du nichts. Lea läuft von allen am schnellsten. | klettern, neues, schreien | neues, schreien, fällt
 24 | Die Tante wünscht dir alles gute zum Geburtstag. Der Hund ist klein und schnell. Emma mag das grün der Wiese. Lea hat etwas neues gelernt. | gute, grün, neues | grün, neues, wünscht
@@ -169,11 +169,11 @@ Nr. | Text | Lösung | F1
 32 | Noah friert beim warten auf den Bus. Ben bringt uns nichts schlechtes mit. Emma mag das grün der Wiese. Der Hund ist klein und schnell. | warten, schlechtes, grün | schlechtes, grün, friert
 33 | Ben bringt uns nichts schlechtes mit. Sie singt den ganzen Tag im Bad. Dein Fahrrad ist am schönsten. Jonas will heute schwimmen gehen. | schlechtes | bringt
 34 | Jeden Abend hört man ein leises summen im Garten. Die Vögel singen sehr schön. Sein lautes schnarchen weckt das ganze Haus. Das tanzen macht Sara Spaß. | summen, schnarchen, tanzen | schnarchen, tanzen, hört
-35 | Mit schreien erreichst du nichts. Ben hört ein lautes klopfen an der Tür. Tom kann vor lachen kaum sprechen. Er beginnt laut zu singen. | schreien, klopfen, lachen | klopfen, lachen, erreichst
-36 | Ich mag dieses blau an deiner Tür. Er beginnt laut zu singen. Heute lernt die Klasse etwas wichtiges. Wir tanzen heute in der Aula. | blau, wichtiges | wichtiges, mag
+35 | Mit schreien erreichst du nichts. Ben hört ein lautes klopfen an der Tür. Tom kann vor lachen kaum sprechen. Er beginnt, laut zu singen. | schreien, klopfen, lachen | klopfen, lachen, erreichst
+36 | Ich mag dieses blau an deiner Tür. Er beginnt, laut zu singen. Heute lernt die Klasse etwas wichtiges. Wir tanzen heute in der Aula. | blau, wichtiges | wichtiges, mag
 37 | Sein lautes schnarchen weckt das ganze Haus. Dein Fahrrad ist am schönsten. Emma mag das grün der Wiese. Sie singt den ganzen Tag im Bad. | schnarchen, grün | grün, lautes
-38 | Er beginnt laut zu singen. Heute lernt die Klasse etwas wichtiges. Wir tanzen heute in der Aula. Die Vögel singen sehr schön. | wichtiges | beginnt
-39 | Der Hund ist klein und schnell. Dein Fahrrad ist am schönsten. Er beginnt laut zu singen. Mit schreien erreichst du nichts. | schreien | ist
+38 | Er beginnt, laut zu singen. Heute lernt die Klasse etwas wichtiges. Wir tanzen heute in der Aula. Die Vögel singen sehr schön. | wichtiges | beginnt
+39 | Der Hund ist klein und schnell. Dein Fahrrad ist am schönsten. Er beginnt, laut zu singen. Mit schreien erreichst du nichts. | schreien | ist
 40 | Emma mag das grün der Wiese. Der Hund ist klein und schnell. Mit schreien erreichst du nichts. Ihr lachen steckt alle an. | grün, schreien, lachen | schreien, lachen, mag
 41 | Das klettern fällt ihm schwer. Jonas will heute schwimmen gehen. Die Vögel singen sehr schön. Sein lautes schnarchen weckt das ganze Haus. | klettern, schnarchen | schnarchen, fällt
 42 | Dein Fahrrad ist am schönsten. Emma mag das grün der Wiese. Wir tanzen heute in der Aula. Die Vögel singen sehr schön. | grün | ist
@@ -184,7 +184,7 @@ Nr. | Text | Lösung | F1
 47 | Das tanzen macht Sara Spaß. Sie singt den ganzen Tag im Bad. Jonas will heute schwimmen gehen. Das Wasser ist am kältesten. | tanzen | macht
 48 | Jonas will heute schwimmen gehen. Lea hat etwas neues gelernt. Wir tanzen heute in der Aula. Sie singt den ganzen Tag im Bad. | neues | will
 49 | Der Pinguin übt das tubaspielen auf dem Mond. Sein lautes schnarchen weckt das ganze Haus. Dein Fahrrad ist am schönsten. Emma mag das grün der Wiese. | tubaspielen, schnarchen, grün | schnarchen, grün, übt
-50 | Auf dem Flohmarkt gibt es viel schönes. Er beginnt laut zu singen. Ben bringt uns nichts schlechtes mit. Wir tanzen heute in der Aula. | schönes, schlechtes | schlechtes, dem
+50 | Auf dem Flohmarkt gibt es viel schönes. Er beginnt, laut zu singen. Ben bringt uns nichts schlechtes mit. Wir tanzen heute in der Aula. | schönes, schlechtes | schlechtes, dem
 51 | Zum lesen braucht Oma eine Brille. Die Vögel singen sehr schön. Das klettern fällt ihm schwer. Wir tanzen heute in der Aula. | lesen, klettern | klettern, braucht
 52 | Ben hört ein lautes klopfen an der Tür. Vom langen warten wird Mia müde. Sie singt den ganzen Tag im Bad. Jonas will heute schwimmen gehen. | klopfen, warten | warten, hört
 53 | Dein Fahrrad ist am schönsten. Sie singt den ganzen Tag im Bad. Lea läuft von allen am schnellsten. Hier ist angeln verboten. | angeln | ist
@@ -192,7 +192,7 @@ Nr. | Text | Lösung | F1
 55 | Dein Fahrrad ist am schönsten. Das klettern fällt ihm schwer. Wir tanzen heute in der Aula. Beim kochen hilft Opa gern. | klettern, kochen | kochen, ist
 56 | Das tanzen macht Sara Spaß. Ben hört ein lautes klopfen an der Tür. Zum lesen braucht Oma eine Brille. Lea läuft von allen am schnellsten. | tanzen, klopfen, lesen | klopfen, lesen, macht
 57 | Tom kann vor lachen kaum sprechen. Das tanzen macht Sara Spaß. Das Wasser ist am kältesten. Sie singt den ganzen Tag im Bad. | lachen, tanzen | tanzen, kann
-58 | Der Hund ist klein und schnell. Er beginnt laut zu singen. Ali fängt an zu kochen. Auf dem Flohmarkt gibt es viel schönes. | schönes | ist
+58 | Der Hund ist klein und schnell. Er beginnt, laut zu singen. Ali fängt an zu kochen. Auf dem Flohmarkt gibt es viel schönes. | schönes | ist
 59 | Mit schreien erreichst du nichts. Beim bügeln der Wolke hilft der Giraffe etwas grünes. Die Kinder versuchen leise zu lesen. Zum lesen braucht Oma eine Brille. | schreien, bügeln, grünes, lesen | bügeln, grünes, lesen, erreichst
 60 | Noah friert beim warten auf den Bus. Sie singt den ganzen Tag im Bad. Beim kochen hilft Opa gern. Jonas will heute schwimmen gehen. | warten, kochen | kochen, friert
 61 | Auf dem Flohmarkt gibt es viel schönes. Wir tanzen heute in der Aula. Ali fängt an zu kochen. Lea läuft von allen am schnellsten. | schönes | dem

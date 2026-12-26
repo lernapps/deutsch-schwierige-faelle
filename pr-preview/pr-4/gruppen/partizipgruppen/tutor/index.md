@@ -100,7 +100,7 @@ Verb ist nur Platz für einen Teil, und das ist „Ida“. Die Gruppe kann dort 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Der Hund liegt zufrieden schnaufend im Korb. – Ohne Komma sagt die Gruppe, wie er liegt.
   - ✓ Der Hund liegt im Korb, zufrieden schnaufend. – Das Komma trennt die Gruppe als Nachtrag ab.
-  - ✗ Zufrieden schnaufend legt sich der Hund hin. – Am Satzanfang steht kein Nachtrag. Ein Komma wäre hier nur erlaubt.
+  - ✗ Wenn er müde ist, liegt der Hund zufrieden schnaufend da. – Das Komma trennt den Nebensatz ab. Die Gruppe selbst steht fest im Satz.
 - Lösung: Der Hund liegt im Korb, zufrieden schnaufend.
 - Erklärung: Ein Nachtrag steht nachgeschoben und mit Komma abgetrennt.
 - Link: [../?via=tutor#nachtrag-finden](../?via=tutor#nachtrag-finden)

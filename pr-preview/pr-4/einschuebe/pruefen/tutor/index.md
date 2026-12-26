@@ -90,7 +90,7 @@ Interaktiv: Die Komma-Checkliste hat fünf Fragen: nach dem Zeichen am Satzende,
 
 ### Aufgabe nur-b
 
-- Aufgabe: Warum steht in B ein Komma und in A nicht?
+- Aufgabe: Warum stehen in B Kommas und in A nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ohne den Namen geht A nicht mehr, B bleibt auch ohne ihn vollständig. – „Direktorin begrüßt die Gäste.“ klingt falsch. „Unsere Direktorin begrüßt die Gäste.“ ist richtig.

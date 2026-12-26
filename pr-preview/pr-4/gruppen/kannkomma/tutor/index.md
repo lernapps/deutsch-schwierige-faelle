@@ -67,8 +67,7 @@ stehen darf, etwa wenn du schreibst: „Du brauchst nicht zu warten.“
 ### Muss, darf oder nie
 
 In Satz C bilden zwei Verben zusammen **ein** Prädikat, wie „hat gelacht“. Man nennt das **mehrteiliges Prädikat**, und dazwischen
-steht kein Komma: nach „scheinen“, „brauchen“, „pflegen“ und „drohen“ (im Sinn von „gleich passieren“). Bei „versuchen“,
-„versprechen“, „wagen“ und „probieren“ kannst du es so lesen wie in C (kein Komma) oder die Gruppe als eigenen Teil abtrennen
+steht kein Komma: nach „scheinen“, „brauchen“, „pflegen“ und „drohen“ (im Sinn von „gleich passieren“). Bei Verben wie „versuchen“, „versprechen“, „wagen“, „probieren“ oder „erlauben“ kannst du es so lesen wie in C (kein Komma) oder die Gruppe als eigenen Teil abtrennen
 (Komma). Beides ist richtig, darum steht in B keines und könnte doch eines stehen. In A bleibt die Grundregel: Nach „hoffen“ und
 allen anderen Verben bekommt die erweiterte Gruppe ein Komma. Steht nur „zu“ mit dem Verb da („Er hat keine Lust zu gehen.“),
 darfst du auch wählen, außer bei „um“, „ohne“ und „statt“.
@@ -107,7 +106,7 @@ darfst du auch wählen, außer bei „um“, „ohne“ und „statt“.
   - ✓ Jonas verspricht pünktlich zu kommen. – Nach „versprechen“ darf das Komma fehlen.
   - ✓ Jonas verspricht, pünktlich zu kommen. – Das freiwillige Komma darf auch stehen.
   - ✗ Die Katze scheint, den Vogel zu sehen. – Nach „scheinen“ steht kein Komma.
-  - ✗ Ida hofft am Abend zu gewinnen. – „hoffen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht (Regelwerk § 73, E1).
+  - ✗ Ida hofft das Rennen zu gewinnen. – „hoffen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht (Regelwerk § 73, E1).
 - Lösung: Jonas verspricht pünktlich zu kommen.; Jonas verspricht, pünktlich zu kommen.
 - Erklärung: Frag beim Verb nach. Nur bei wenigen darfst du wählen.
 - Link: [../?via=tutor#beides-richtig](../?via=tutor#beides-richtig)
@@ -133,7 +132,7 @@ darfst du auch wählen, außer bei „um“, „ohne“ und „statt“.
   - ✗ Tom, denn jede erweiterte Gruppe braucht eines. – Die Grundregel hat Ausnahmen. „wagen“ ist eine davon.
   - ✗ Keiner, denn nach „wagen“ darf nie eines stehen. – Ein Komma darf dort stehen: „Ich wage, vom Turm zu springen.“
 - Lösung: Ida, denn nach „wagen“ darf das Komma fehlen.
-- Erklärung: Nur nach wenigen Verben darfst du wählen.
+- Erklärung: Ob du wählen darfst, hängt vom Verb davor ab.
 - Link: [../?via=tutor#wer-recht](../?via=tutor#wer-recht)
 
 ### Aufgabe frei-gemischt

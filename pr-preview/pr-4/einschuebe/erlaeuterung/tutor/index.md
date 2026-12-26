@@ -90,7 +90,7 @@ Du findest auch Sätze ohne das zweite Komma; in den Sätzen hier sind zwei imme
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ In A ist der Satz vor „vor allem“ schon fertig, der Rest erklärt ihn nur. – „Bring warme Sachen mit.“ ist ein ganzer Satz. „vor allem Socken“ sagt genauer, was.
   - ✗ In A steht „vor allem“ näher am Satzende als in B und braucht darum eines. – Die Stelle allein entscheidet nicht. Es kommt darauf an, ob der Satz davor fertig ist.
-  - ✗ In B wurde das Komma vergessen, vor „vor allem“ steht nämlich immer eines. – „Achte.“ allein ist nicht gemeint: „auf die Socken“ gehört fest zum Satz.
+  - ✗ In B wurde das Komma vergessen, vor „vor allem“ steht nämlich immer eines. – „auf die Socken“ gehört fest zu „achte“, es ist nichts Nachgeschobenes.
 - Lösung: In A ist der Satz vor „vor allem“ schon fertig, der Rest erklärt ihn nur.
 - Erklärung: Ein Komma steht, wenn der Teil ab „vor allem“ nur nachgeschoben ist.
 - Link: [../?via=tutor#komma-warum](../?via=tutor#komma-warum)
@@ -143,11 +143,11 @@ Du findest auch Sätze ohne das zweite Komma; in den Sätzen hier sind zwei imme
 Nr. | Satz | Lösung | F7
 1 | Das (1) / liegt (2) / vor allem am Wetter (3) | (1) leer; (2) leer; (3) Punkt. Das liegt vor allem am Wetter. | (1) leer; (2) leer; (3) leer. Das liegt vor allem am Wetter
 2 | Im Garten (1) / wachsen (2) / viele Kräuter (3) / zum Beispiel Minze (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Im Garten wachsen viele Kräuter, zum Beispiel Minze. | (1) leer; (2) leer; (3) Komma; (4) leer. Im Garten wachsen viele Kräuter, zum Beispiel Minze
-3 | Wir (1) / rechnen (2) / besonders mit Regen (3) | (1) leer; (2) leer; (3) Punkt. Wir rechnen besonders mit Regen. | (1) leer; (2) leer; (3) leer. Wir rechnen besonders mit Regen
+3 | Wir (1) / sorgen (2) / besonders für Ordnung (3) | (1) leer; (2) leer; (3) Punkt. Wir sorgen besonders für Ordnung. | (1) leer; (2) leer; (3) leer. Wir sorgen besonders für Ordnung
 4 | Zwei Fächer (1) / nämlich Kunst und Sport (2) / liegen (3) / Emma (4) / besonders (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Zwei Fächer, nämlich Kunst und Sport, liegen Emma besonders. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Zwei Fächer, nämlich Kunst und Sport, liegen Emma besonders
 5 | Tom (1) / isst (2) / gern Obst (3) / vor allem Trauben (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Tom isst gern Obst, vor allem Trauben. | (1) leer; (2) leer; (3) Komma; (4) leer. Tom isst gern Obst, vor allem Trauben
 6 | Ihr (1) / solltet (2) / besonders auf Ruhe (3) / achten (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ihr solltet besonders auf Ruhe achten. | (1) leer; (2) leer; (3) leer; (4) leer. Ihr solltet besonders auf Ruhe achten
-7 | Er (1) / wohnt (2) / vor allem bei Oma (3) | (1) leer; (2) leer; (3) Punkt. Er wohnt vor allem bei Oma. | (1) leer; (2) leer; (3) leer. Er wohnt vor allem bei Oma
+7 | Das (1) / besteht (2) / vor allem aus Wasser (3) | (1) leer; (2) leer; (3) Punkt. Das besteht vor allem aus Wasser. | (1) leer; (2) leer; (3) leer. Das besteht vor allem aus Wasser
 8 | Wir (1) / kommen (2) / nächste Woche (3) / und zwar am Freitag (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Wir kommen nächste Woche, und zwar am Freitag. | (1) leer; (2) leer; (3) Komma; (4) leer. Wir kommen nächste Woche, und zwar am Freitag
 9 | Emma (1) / sammelt (2) / viele Dinge (3) / zum Beispiel Münzen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Emma sammelt viele Dinge, zum Beispiel Münzen. | (1) leer; (2) leer; (3) Komma; (4) leer. Emma sammelt viele Dinge, zum Beispiel Münzen
 10 | Ali (1) / isst (2) / gern Obst (3) / besonders Birnen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ali isst gern Obst, besonders Birnen. | (1) leer; (2) leer; (3) Komma; (4) leer. Ali isst gern Obst, besonders Birnen

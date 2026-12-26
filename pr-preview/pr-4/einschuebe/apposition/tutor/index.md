@@ -71,7 +71,7 @@ darum einen **Einschub** und grenzt sie mit Kommas ab: mitten im Satz davor und 
 folgt („Am Tor wartet Bello, der Hund der Nachbarn.“). Fehlt mitten im Satz das zweite Komma, liest man etwas anderes: „Frau Demir,
 unsere Lehrerin kommt“ klingt, als sprächest du Frau Demir an.
 
-**Merke: Erklärt die Gruppe das Wort davor und kannst du sie weglassen, setz Kommas um sie.**
+**Merke: Nennt eine nachgeschobene Nomengruppe das Nomen davor im selben Fall noch einmal, setz Kommas um sie.**
 
 Bild: Der Satz „Bello bellt laut“ als drei Karten. Darunter hängt die Karte „der Hund von nebenan“ mit gestricheltem Rand. Vor und hinter ihr steht ein Zaun mit Komma. Die Beschriftung sagt: Einschub, erklärt „Bello“. Bildunterschrift: Die orangen Doppelstriche sind die Zäune. Wo ein Zaun steht, schreibst du ein Komma.
 
