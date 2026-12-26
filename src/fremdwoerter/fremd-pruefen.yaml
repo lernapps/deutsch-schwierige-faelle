@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Einen Text prüfen
+title: Fremdwörter im ganzen Text
 description: Du findest falsch geschriebene Fremdwörter.
 competencies:
   - fremdwoerter-schreiben

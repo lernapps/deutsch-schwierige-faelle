@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Getrennt oder zusammen
-summary: Ein Wort oder zwei? Eine Probe an der Gruppe und ein paar Merkwörter helfen.
+summary: Ein Wort oder zwei? Die Wortarten, ein paar Proben und Merkwörter helfen.
 pages: [zusammensetzung, verb-und-verb, nomen-und-verb, adjektiv-und-verb, woerter-pruefen]
 selfAssessment:
   pages:

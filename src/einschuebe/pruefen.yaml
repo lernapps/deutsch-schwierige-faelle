@@ -56,7 +56,7 @@ blocks:
         term: Enge Apposition
         explanation: Bei einer engen Apposition bilden Titel oder Anrede und Name eine Einheit, ohne Komma.
       - type: text
-        text: "Für einen ganzen Text nimmst du die Komma-Checkliste. Ihre Frage nach dem Einschub ist neu:"
+        text: "Für einen ganzen Text nimmst du die Komma-Checkliste. Sie fragt zuerst nach Zeichen, die du schon kennst: am Satzende, bei wörtlicher Rede, in Aufzählungen und zwischen Teilsätzen. Neu ist die Frage nach dem Einschub. Unter „Woran erkenne ich das?“ steht zu jeder Frage ein Hinweis."
       - type: vue-component
         id: checkliste-liste
         component: ChecklisteAnzeige

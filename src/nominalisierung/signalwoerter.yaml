@@ -43,12 +43,11 @@ blocks:
     blocks:
       - type: text
         text: |
-          In B ist „Schwimmen“ kein Verb mehr, das sagt, was jemand tut, sondern der **Kern** einer Nominalgruppe: Ein **Begleiter** (ein Wort
+          In B ist „Schwimmen“ kein Verb mehr, das sagt, was jemand tut, sondern der **Kern** einer Nominalgruppe, also eines Nomens mit allem, was zu ihm gehört: Ein **Begleiter** (ein Wort
           vor dem Nomen wie „das“ oder „sein“) zeigt darauf. Ein Verb oder Adjektiv, das so gebraucht wird, heißt **Nominalisierung**, und du
           schreibst es groß. Signale sind: der Artikel, auch versteckt in „beim“, „zum“ oder „vom“ („beim Bügeln“), ein Pronomen („sein
           Schnarchen“), ein Adjektiv davor („lautes Singen“), ein Mengenwort („etwas Neues“, „alles Gute“) oder eine Präposition („vor
-          Lachen“). Fehlt jedes Signal, hilft die Artikelprobe: „Hier ist **Rauchen** verboten.“ Du kannst sagen: „Hier ist **das** Rauchen
-          verboten.“
+          Lachen“). Fehlt jedes Signal, hilft die Artikelprobe: „Hier ist **Angeln** verboten.“ Du kannst sagen: „Hier ist **das** Angeln verboten.“
 
           **Merke: Gehört ein Begleiter zu einem Verb oder Adjektiv und folgt kein Nomen, das er begleitet, wird das Wort großgeschrieben.**
       - type: definition

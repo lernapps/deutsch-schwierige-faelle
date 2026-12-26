@@ -9,7 +9,7 @@
   nr: 2
   kapitel: 0
   text: Spricht jemand? Stehen dann Anführungszeichen, Doppelpunkt und Komma richtig um die Rede und den Begleitsatz?
-  hinweis: Die Rede steht zwischen „ und “. Vorn steht ein Doppelpunkt, hinten ein Komma nach dem schließenden Anführungszeichen, und der Punkt der Rede fällt vor dem Begleitsatz weg.
+  hinweis: Die Rede steht zwischen „ und “. Steht der Begleitsatz vorn, folgt ein Doppelpunkt. Steht er hinten oder in der Mitte, trennen ihn Kommas, hinten nach dem schließenden Anführungszeichen, und der Punkt der Rede fällt vor dem Begleitsatz weg.
 - id: aufzaehlung
   nr: 3
   kapitel: 0

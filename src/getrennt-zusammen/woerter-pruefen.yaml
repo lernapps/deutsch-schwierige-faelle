@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Einen Text prüfen
+title: Getrennt oder zusammen im ganzen Text
 description: Du findest falsche Getrennt- und Zusammenschreibung in Sätzen.
 competencies:
   - getrennt-und-zusammen
@@ -34,7 +34,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Oben ist nur bei einem Paar beides erlaubt. Frag bei jeder Stelle zuerst, **welche Wortarten** sich treffen. Zwei Verben: getrennt, außer bei übertragener Bedeutung wie „sitzenbleiben“, da geht beides. Verbzusatz und Verb: zusammen. Nomen und Verb: meist getrennt, außer bei Merkwörtern. Adjektiv und Verb: neue Bedeutung, Ergebnis
+          Oben ist nur bei einem Paar beides erlaubt. Frag bei jeder Stelle zuerst, **welche Wortarten** sich treffen. Zwei Verben: getrennt, außer bei „kennen lernen“ und bei übertragener Bedeutung wie „sitzenbleiben“, da geht beides. Verbzusatz und Verb: zusammen. Nomen und Verb: meist getrennt, außer bei Merkwörtern. Adjektiv und Verb: neue Bedeutung, Ergebnis
           oder „sehr“-Probe? In „Paul will heute rad fahren.“ treffen sich Nomen und Verb, „Rad fahren“ ist kein Merkwort: also „**Rad**
           fahren“.
 

@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Das brauchst du hier
+title: "Das brauchst du hier: Attribute"
 description: "Kurz wiederholt: Attribute erklären ein Nomen genauer."
 recap: deutsch/attribut
 scope: |

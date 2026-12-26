@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Einen Text prüfen
+title: Groß oder klein im ganzen Text
 description: Du findest falsche Groß- und Kleinschreibung in Sätzen.
 competencies:
   - nominalisierung-grossschreiben
@@ -36,8 +36,7 @@ blocks:
       - type: text
         text: |
           Im Satz oben muss man zwei Wörter verschieden behandeln: „lange“ beschreibt nur, „Warten“ ist der Kern. Geh bei jedem Wort so
-          vor: Zuerst die **Falle** (steht „zu“ vor einem Verb, oder antwortet „am …sten“ auf „Wie?“, bleibt es klein). Dann das **Signal** (zeigt ein
-          Begleiter oder ein Adjektiv darauf, wird es groß). Und zuletzt die **Artikelprobe**. In „Beim Üben lernt Ida zu jonglieren.“ ist
+          vor: Zuerst die **Falle** (steht „zu“ vor einem Verb, oder antwortet „am …sten“ auf „Wie?“, bleibt es klein). Dann das **Signal** (zeigt ein Begleiter, ein Adjektiv, ein Mengenwort oder eine Präposition darauf, wird es groß). Und zuletzt die **Artikelprobe**. In „Beim Üben lernt Ida zu jonglieren.“ ist
           „Üben“ keine Falle, in „beim“ steckt ein Artikel, also groß; vor „jonglieren“ steht „zu“, also klein.
 
           **Merke: Erst die Falle, dann das Signal, zuletzt die Artikelprobe.**
