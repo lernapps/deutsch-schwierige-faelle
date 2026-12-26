@@ -53,7 +53,7 @@ blocks:
           wenigen Verben ist es anders: Nach „scheinen“, „brauchen“, „pflegen“ und „drohen“ steht keines, nach Verben wie „versuchen“,
           „probieren“ und „wagen“ darfst du wählen. Warum, zeigt die nächste Seite.
 
-          **Merke: Gehört mehr als „zu“ und das Verb zur Gruppe, steht vor ihr ein Komma, außer bei diesen wenigen Verben.**
+          **Merke: Gehört mehr als „zu“ und das Verb zur Gruppe, wird sie mit Komma abgetrennt, außer bei diesen wenigen Verben.**
       - type: definition
         term: Verweiswort
         explanation: Ein Verweiswort wie „daran“, „darauf“, „es“ oder „dazu“ kündigt an, was gleich kommt.
@@ -91,13 +91,13 @@ blocks:
         id: grund-nennen
         text: „Er freut sich darauf, endlich Ferien zu haben.“ Woran erkennst du hier sofort, wo die Gruppe beginnt?
         options:
-          - text: Weil vor „endlich“ immer ein Komma steht
+          - text: "Am Wort „endlich“: Davor steht immer ein Komma."
             correct: false
             info: Vor einzelnen Wörtern steht nicht automatisch ein Komma.
-          - text: Weil „darauf“ auf die Gruppe zeigt
+          - text: "Am Wort „darauf“: Es zeigt auf die Gruppe."
             correct: true
             info: „darauf“ kündigt an, worauf er sich freut.
-          - text: Weil die Gruppe an einem Nomen hängt
+          - text: An einem Nomen, an dem die Gruppe hängt.
             correct: false
             info: Vor der Gruppe steht kein Nomen, an dem sie hängt.
         explanation: Das Verweiswort „darauf“ kündigt die Gruppe an.

@@ -10,7 +10,7 @@ blocks:
   - type: text
     text: |
       Gruppen mit „zu“ kennst du nun. Die zweite Art hat ein **Partizip**, eine Verbform wie „lächelnd“ oder „erschöpft“. Damit beschreibst
-      du beim Erzählen, wie es jemandem gerade geht: „Vom Training müde, setzt sich Ali.“
+      du beim Erzählen, wie es jemandem gerade geht: „Laut keuchend, setzt sich Ali.“
   - type: section
     id: einstieg
     title: Ein Komma, ein anderer Ton
@@ -86,7 +86,7 @@ blocks:
           - text: Ali vom Rennen erschöpft, setzt sich.
             correct: false
             info: Vor dem Nachtrag fehlt das Komma.
-        explanation: Am Anfang darfst du wählen, als Nachtrag stehen zwei Kommas.
+        explanation: Am Anfang darfst du wählen, als Nachtrag mitten im Satz stehen zwei Kommas.
       - type: vue-component
         id: pz-gemischt
         component: SatzKarten
