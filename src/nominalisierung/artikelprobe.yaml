@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Das brauchst du hier
+title: "Das brauchst du hier: Artikelprobe"
 description: "Kurz wiederholt: Nomen erkennen mit der Artikelprobe."
 recap: deutsch/grossschreibung
 scope: |
@@ -7,13 +7,16 @@ scope: |
 blocks:
   - type: text
     text: |
+      In den Kommakapiteln ging es um Zeichen, jetzt geht es um Großbuchstaben. Auf Aushängen und in Nachrichten werden auch Verben
+      plötzlich groß, wie in „Beim Laufen bitte rechts bleiben“. Um das zu verstehen, brauchst du zuerst die Probe für Nomen.
+
       Kannst du das schon? Ich kann Satzanfänge, Eigennamen und Nomen großschreiben und Nomen mit der Artikelprobe erkennen.
 
       **Artikelprobe:** Kannst du „der“, „die“ oder „das“ (oder „ein“) vor ein Wort setzen und klingt der Satz richtig,
       ist es ein Nomen: **die** Brücke, **das** Fenster.
   - type: single-choice
     id: artikelprobe-ueben
-    text: "Bei welchem Wort klappt die Artikelprobe?"
+    text: Alle Wörter sind hier klein geschrieben. Bei welchem klappt die Artikelprobe?
     options:
       - text: rennt
         correct: false
@@ -21,7 +24,7 @@ blocks:
       - text: sehr
         correct: false
         info: „das sehr“ geht nicht. „sehr“ verstärkt nur ein anderes Wort.
-      - text: Fahrrad
+      - text: fahrrad
         correct: true
         info: „das Fahrrad“ klappt, also ein Nomen.
     explanation: Mit Artikel wird klar, ob ein Wort als Nomen steht.

@@ -1,26 +1,31 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Einen Text mit Gruppen prüfen
-description: "Du prüfst Kommas bei Gruppen mit der Checkliste und im Text."
-competencies: [komma-infinitiv-partizip]
+description: Du prüfst Kommas bei Gruppen mit der Checkliste und im Text.
+competencies:
+  - komma-infinitiv-partizip
 scope: |
   Die Komma-Checkliste hat jetzt sechs Fragen. Geprüft werden Kommas aller bisherigen Seiten, besonders bei Infinitiv-
   und Partizipgruppen. Ein freiwilliges Komma ist nie ein Fehler.
 blocks:
+  - type: text
+    text: |
+      Beide Arten von Gruppen kennst du. Bevor du eine Nachricht abschickst, in der etwas verabredet wird, gehst du sie mit der
+      Checkliste durch. Die sechste Frage kommt neu dazu.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Nicht jedes fehlende Komma ist ein Fehler
     blocks:
       - type: single-choice
         id: kein-fehler
         text: In welchem Satz steckt ein Kommafehler?
         options:
-          - text: "Lea versucht das Zelt aufzubauen."
+          - text: Lea versucht das Zelt aufzubauen.
             correct: false
             info: Nach „versuchen“ darf das Komma fehlen.
-          - text: "Gespannt wartend steht Mia am Fenster."
+          - text: Gespannt wartend steht Mia am Fenster.
             correct: false
             info: Am Satzanfang ist das Komma freiwillig.
-          - text: "Er geht los ohne sich zu verabschieden."
+          - text: Er geht los ohne sich zu verabschieden.
             correct: true
             info: Vor „ohne“ fehlt das Pflichtkomma.
         explanation: Ein fehlendes freiwilliges Komma ist kein Fehler. Ein fehlendes Pflichtkomma schon.
@@ -30,123 +35,190 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Checkliste bekommt die sechste Frage. Sie gilt neben den fünf, die du schon kennst.
+          Drei der Sätze oben haben an einer Stelle kein Komma, aber nur einer ist falsch. Prüf darum in dieser Reihenfolge: Wo ist die
+          Gruppe? Welches Verb steht davor? Womit beginnt sie, und wo steht sie im Satz? Ist das Komma dort frei, darfst du es setzen oder
+          weglassen.
+
+          **Merke: Ein fehlendes freiwilliges Komma ist kein Fehler.**
       - type: vue-component
         id: checkliste-liste
         component: ChecklisteAnzeige
         props:
-          fragen: { data: checkfragen }
+          fragen:
+            data: checkfragen
           bisKapitel: 2
-          texte: { data: meldungen }
+          texte:
+            data: meldungen
         nojs: |
           Die Komma-Checkliste hat sechs Fragen. Die sechste ist neu: Gibt es eine Gruppe mit „zu“ oder mit einem
-          Partizip, bei der ein Komma stehen muss? Steht es da?
+          Partizip? Steht das Komma dort richtig?
   - type: section
     id: uebung
-    title: Übung
+    title: Prüfen und antworten
     blocks:
       - type: vue-component
         id: checkliste-text
         component: Checkliste
         props:
           bisKapitel: 2
-          plaene: [grp-alle, ein-alle, rede-arten, zs-gefuege, reihe-objekt]
-          fragen: { data: checkfragen }
-          maengel: { data: checkmaengel }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          satzpaare: { data: satzpaare }
-          gegensaetze: { data: gegensaetze }
-          redeverben: { data: redeverben }
-          bauplaene: { data: bauplaene }
-          rahmen: { data: rahmen }
-          bezuege: { data: bezuege }
-          erlaeuterungen: { data: erlaeuterungen }
-          nachbarn: { data: nachbarn }
-          gruppen: { data: gruppen }
-          texte: { data: meldungen }
+          plaene:
+            - grp-alle
+            - ein-alle
+            - rede-arten
+            - zs-gefuege
+            - reihe-objekt
+          fragen:
+            data: checkfragen
+          maengel:
+            data: checkmaengel
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          satzpaare:
+            data: satzpaare
+          gegensaetze:
+            data: gegensaetze
+          redeverben:
+            data: redeverben
+          bauplaene:
+            data: bauplaene
+          rahmen:
+            data: rahmen
+          bezuege:
+            data: bezuege
+          erlaeuterungen:
+            data: erlaeuterungen
+          nachbarn:
+            data: nachbarn
+          gruppen:
+            data: gruppen
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - {
-                "answer":
-                  {
-                    "satzende": { "urteil": "erfuellt" },
-                    "rede": { "urteil": "erfuellt" },
-                    "aufzaehlung": { "urteil": "erfuellt" },
-                    "satz": { "urteil": "erfuellt" },
-                    "einschub": { "urteil": "erfuellt" },
-                    "gruppe": { "urteil": "nicht-erfuellt", "stelle": 3 },
-                  },
-                "seed": 1,
-              }
+            - answer:
+                satzende:
+                  urteil: erfuellt
+                rede:
+                  urteil: erfuellt
+                aufzaehlung:
+                  urteil: erfuellt
+                satz:
+                  urteil: erfuellt
+                einschub:
+                  urteil: erfuellt
+                gruppe:
+                  urteil: nicht-erfuellt
+                  stelle: 3
+              seed: 1
           rejected:
-            - {
-                "answer":
-                  {
-                    "satzende": { "urteil": "erfuellt" },
-                    "rede": { "urteil": "erfuellt" },
-                    "aufzaehlung": { "urteil": "erfuellt" },
-                    "satz": { "urteil": "erfuellt" },
-                    "einschub": { "urteil": "erfuellt" },
-                    "gruppe": { "urteil": "erfuellt" },
-                  },
-                "seed": 1,
-              }
+            - answer:
+                satzende:
+                  urteil: erfuellt
+                rede:
+                  urteil: erfuellt
+                aufzaehlung:
+                  urteil: erfuellt
+                satz:
+                  urteil: erfuellt
+                einschub:
+                  urteil: erfuellt
+                gruppe:
+                  urteil: erfuellt
+              seed: 1
       - type: vue-component
         id: fehlertext
         component: Fehlertext
         props:
           quelle: zeichen
           saetze: 4
-          plaene: [grp-alle]
+          plaene:
+            - grp-alle
           bisKapitel: 2
-          fragen: { data: checkfragen }
-          maengel: { data: checkmaengel }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          satzpaare: { data: satzpaare }
-          gegensaetze: { data: gegensaetze }
-          redeverben: { data: redeverben }
-          bauplaene: { data: bauplaene }
-          rahmen: { data: rahmen }
-          bezuege: { data: bezuege }
-          erlaeuterungen: { data: erlaeuterungen }
-          nachbarn: { data: nachbarn }
-          gruppen: { data: gruppen }
-          texte: { data: meldungen }
+          fragen:
+            data: checkfragen
+          maengel:
+            data: checkmaengel
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          satzpaare:
+            data: satzpaare
+          gegensaetze:
+            data: gegensaetze
+          redeverben:
+            data: redeverben
+          bauplaene:
+            data: bauplaene
+          rahmen:
+            data: rahmen
+          bezuege:
+            data: bezuege
+          erlaeuterungen:
+            data: erlaeuterungen
+          nachbarn:
+            data: nachbarn
+          gruppen:
+            data: gruppen
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": [{ "wort": 28, "text": "können." }], "seed": 1 }
+            - answer:
+                - wort: 28
+                  text: können.
+              seed: 1
           rejected:
-            - { "answer": [{ "wort": 28, "text": "können" }], "seed": 1 }
+            - answer:
+                - wort: 28
+                  text: können
+              seed: 1
       - type: open-task
         id: eigene-gruppen
         task: |
-          Schreib eine kurze Nachricht an eine Freundin oder einen Freund, vier bis sechs Sätze. Baue ein „um … zu“,
-          ein „versuchen … zu“ und ein Partizip als Nachtrag ein. Prüfe sie danach mit allen sechs Fragen der Checkliste.
+          Lea bittet dich, ihre Nachricht an Sam zu prüfen. Schreib Lea zurück: Schick ihr die Nachricht mit allen nötigen Kommas und erkläre, warum du sie setzt. Der Satz „Ich
+          versprach meinem Trainer oft zu üben.“ ist auch ohne Komma richtig, kann aber zweierlei heißen: Schreib beide Fassungen mit Komma
+          auf und sag, was sie bedeuten. Lea ist außerdem unsicher, ob in „Du brauchst nicht zu warten.“ ein Komma fehlt. Antworte ihr.
+        material:
+          - type: text
+            text: |
+              **Nachricht von Lea (ausgedacht):** „Hallo Sam! Ich versprach meinem Trainer oft zu üben. Heute muss ich früher gehen um den Bus
+              zu bekommen. Paul vom Training erschöpft bleibt noch da. Du brauchst nicht zu warten.“
         points:
-          - {
-              text: "Jede erweiterte Gruppe mit „zu“ hat ein Komma, außer nach „scheinen“ oder „brauchen“.",
-              source: /gruppen/pflichtkomma/#regel,
-            }
-          - {
-              text: "Nach „versuchen“ hast du dich bewusst für oder gegen das Komma entschieden.",
-              source: /gruppen/kannkomma/#regel,
-            }
-          - {
-              text: "Die Partizipgruppe hinter dem Namen hat vorn und hinten ein Komma.",
-              source: /gruppen/partizipgruppen/#regel,
-            }
-          - { text: "Du hast jede der sechs Fragen an deinen Text gestellt.", source: /gruppen/gruppen-pruefen/#regel }
+          - text: Vor „um den Bus zu bekommen“ steht ein Komma, weil die Gruppe mit „um“ beginnt.
+            source: /gruppen/pflichtkomma/#regel
+          - text:
+              „vom Training erschöpft“ hat davor und dahinter ein Komma, weil die Gruppe als Einschub zwischen „Paul“
+              und „bleibt“ steht.
+            source: /gruppen/partizipgruppen/#regel
+          - text: "„… meinem Trainer, oft zu üben“ heißt: Ich will oft üben. „… meinem Trainer oft, zu üben“ heißt: Ich
+              habe es oft versprochen. Pflicht ist dieses Komma nicht, es legt aber den Sinn fest."
+            source: /gruppen/kannkomma/#regel
+          - text: "In „Du brauchst nicht zu warten.“ fehlt nichts: Nach „brauchen“ steht kein Komma."
+            source: /gruppen/kannkomma/#regel
         solution: |
-          Zum Beispiel: „Hallo Ida, ich komme früher, um dir beim Packen zu helfen. Ich versuche(,) pünktlich zu sein. Paul,
-          vom Training erschöpft, bleibt zu Hause. Bringst du Saft, Brot und Obst mit? Bis bald!“ Die Klammer heißt: Das
-          Komma darf stehen oder fehlen.
+          „Hallo Sam! Ich versprach meinem Trainer, oft zu üben. Heute muss ich früher gehen, um den Bus zu bekommen. Paul, vom Training
+          erschöpft, bleibt noch da. Du brauchst nicht zu warten.“
+
+          Lea, vor „um den Bus zu bekommen“ steht ein Komma, weil die Gruppe mit „um“ beginnt. „vom Training erschöpft“ steht als Einschub
+          zwischen „Paul“ und „bleibt“, also zwei Kommas. Das Komma im zweiten Satz ist frei: So, wie es oben steht, heißt er „Ich will oft
+          üben“. Mit „Ich versprach meinem Trainer oft, zu üben.“ hättest du es schon oft versprochen. Beim letzten Satz fehlt keines, denn
+          nach „brauchen“ steht kein Komma.

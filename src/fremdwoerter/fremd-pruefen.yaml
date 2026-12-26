@@ -1,41 +1,46 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Einen Text prüfen
-description: "Du findest falsch geschriebene Fremdwörter."
-competencies: [fremdwoerter-schreiben]
+title: Fremdwörter im ganzen Text
+description: Du findest falsch geschriebene Fremdwörter.
+competencies:
+  - fremdwoerter-schreiben
 scope: |
   Fehlertext mit Fremdwörtern, zum Schluss gemischt mit Getrennt- und Zusammenschreibung. Erlaubte Varianten sind keine Fehler.
 blocks:
+  - type: text
+    text: Bausteine und Nachschlagen kennst du. Jetzt prüfst du ganze Sätze, wie es eine Rechtschreibhilfe allein
+      nicht kann.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Ein Fehler unter drei Sätzen
     blocks:
       - type: single-choice
         id: ein-fehler
         text: In welchem Satz steckt ein Fehler?
         options:
-          - text: "Der Delphin springt."
+          - text: Der Delphin springt.
             correct: false
             info: „Delphin“ ist erlaubt.
-          - text: "Die Apoteke ist offen."
+          - text: Die Apoteke ist offen.
             correct: true
             info: „Apotheke“ hat th.
-          - text: "Das Saxofon klingt laut."
+          - text: Das Saxofon klingt laut.
             correct: false
             info: „Saxofon“ ist erlaubt.
         explanation: Suche fremde Bausteine und vergleiche mit einem sicheren Wort.
   - type: section
     id: regel
-    title: So prüfst du
+    title: Baustein, Wörterbuch, Entscheidung
     blocks:
       - type: text
         text: |
-          Such in jedem Satz das fremde Wort. Sprich es langsam und frag: Welche Bausteine hat es? Kennst du sie aus
-          einem sicheren Wort? Gibt es eine zweite erlaubte Schreibung?
+          Oben ist nur „Apoteke“ falsch: Der Baustein „th“ fehlt. „Delphin“ und „Saxofon“ sind erlaubte Schreibungen. Such darum in jedem
+          Satz zuerst das fremde Wort und sprich es langsam: Welche Bausteine hat es? Kennst du sie aus einem sicheren Wort? Gibt es eine
+          zweite erlaubte Schreibung? In „Die Apoteke hat neue Saxofone.“ fehlt bei „Apotheke“ das h, „Saxofone“ ist richtig.
 
-          So sieht das aus: „Die Apoteke hat neue Saxofone.“ „Apoteke“: Sprich den Baustein nach: „Apotheke“ hat th wie „Theater“. Fehler. „Saxofone“: „Saxofon“ und „Saxophon“ sind erlaubt. Kein Fehler.
+          **Merke: Erst den Baustein prüfen, dann nachschlagen, dann entscheiden.**
   - type: section
     id: uebung
-    title: Übung
+    title: Prüfen und antworten
     blocks:
       - type: vue-component
         id: fehlertext-fremd
@@ -43,38 +48,66 @@ blocks:
         props:
           quelle: schreibung
           kapitel: 5
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
+          schreibfaelle:
+            data: schreibfaelle
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": [{ "wort": 5, "text": "Thermometer" }], "seed": 1 }
+            - answer:
+                - wort: 5
+                  text: Thermometer
+              seed: 1
           rejected:
-            - { "answer": [{ "wort": 5, "text": "Termometer" }], "seed": 1 }
+            - answer:
+                - wort: 5
+                  text: Termometer
+              seed: 1
       - type: vue-component
         id: fehlertext-alles
         component: Fehlertext
         props:
           quelle: schreibung
           kapitel: 0
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
+          schreibfaelle:
+            data: schreibfaelle
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": [{ "wort": 2, "text": "lesen üben" }], "seed": 1 }
+            - answer:
+                - wort: 2
+                  text: lesen üben
+              seed: 1
           rejected:
-            - { "answer": [{ "wort": 2, "text": "lesenüben" }], "seed": 1 }
+            - answer:
+                - wort: 2
+                  text: lesenüben
+              seed: 1
       - type: open-task
         id: eigene-fremdwoerter
-        task: Schreib drei Sätze über deine Schule oder dein Hobby mit je einem Fremdwort, das einen fremden Baustein hat.
+        task: |
+          Deine Klasse bastelt ein Plakat für das Schulfest. Die Rechtschreibhilfe hat drei Wörter unterstrichen. Schreib Jonas, der
+          das Plakat tippt, welche Wörter er ändern muss, welche nicht, und wie du das prüfst.
+        material:
+          - type: text
+            text: |
+              **Plakat-Entwurf (ausgedacht):** „Schulfest! Die Band spielt Saxophon, die Bibliotek zeigt alte Bücher, und am Stand gibt es Tomatenketchup.“
+
+              **Die Rechtschreibhilfe unterstreicht:** „Saxophon“, „Bibliotek“, „Tomatenketchup“.
+          - type: text
+            text:
+              "**Aus einem Wörterbuch (nachgebaut):** Bibliothek, die · Ketchup, der oder das · Saxofon, auch Saxophon,
+              das · Tomate, die"
         points:
-          - {
-              text: "Jeder Satz enthält ein Fremdwort mit ph, th, rh, y oder einer fremden Endung.",
-              source: /fremdwoerter/bausteine/#regel,
-            }
-          - {
-              text: "Du hast im Wörterbuch nachgeschlagen, wenn du unsicher warst.",
-              source: /fremdwoerter/nachschlagen/#regel,
-            }
+          - text: "„Bibliotek“ ist falsch: Es heißt „Bibliothek“, mit th."
+            source: /fremdwoerter/bausteine/#regel
+          - text: "„Saxophon“ ist richtig: Es ist eine erlaubte zweite Schreibung von „Saxofon“."
+            source: /fremdwoerter/nachschlagen/#regel
+          - text: "„Tomatenketchup“ ist richtig: „Tomaten“ und „Ketchup“ stimmen, die Hilfe irrt sich hier."
+            source: /fremdwoerter/bausteine/#regel
+          - text: Ich prüfe jedes markierte Wort selbst im Wörterbuch, bei zusammengesetzten die Teile, und übernehme
+              nicht einfach den Vorschlag der Hilfe.
+            source: /fremdwoerter/nachschlagen/#regel
         solution: |
-          Zum Beispiel: „In Physik bauen wir eine Pyramide. Nach der Schule übe ich Saxofon. Am Sonntag gehen wir ins
-          Theater.“
+          „Jonas, ändere nur ‚Bibliotek‘ in ‚Bibliothek‘, da fehlt das h. ‚Saxophon‘ darfst du lassen, ‚Saxofon‘ und ‚Saxophon‘ sind beide richtig. ‚Tomatenketchup‘ stimmt auch: Ich habe ‚Tomate‘ und ‚Ketchup‘ im Wörterbuch nachgeschlagen. Die Hilfe kennt das zusammengesetzte Wort wohl nur nicht. Übernimm ihre Vorschläge nicht einfach, sondern schlag jedes Wort selbst nach, so wie ich ‚Saxophon‘ im Wörterbuch gefunden habe.“

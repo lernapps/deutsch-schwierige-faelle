@@ -1,84 +1,93 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Adjektiv und Verb
 description: "Getrennt, zusammen oder beides: Drei Proben helfen."
-competencies: [getrennt-und-zusammen]
+competencies:
+  - getrennt-und-zusammen
 scope: |
   Adjektiv und Verb schreibt man meist getrennt („laut singen“). Zusammen bei neuer Bedeutung („schwerfallen“),
   beides oft, wenn das Adjektiv das Ergebnis nennt („blank putzen/blankputzen“).
 blocks:
+  - type: text
+    text: |
+      Zuletzt treffen Adjektiv und Verb aufeinander. Schreibst du einer Freundin, dass dir etwas schwerfällt, entscheidet der Sinn: Dieselben zwei Wörter können in einer Nachricht zwei
+      oder eines sein.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Zweimal „schwer“ und „fallen“
     blocks:
-      - type: text
-        text: |
-          Jetzt steht ein Adjektiv beim Verb. Wähle zu jedem Satz die Schreibung.
-      - type: vue-component
-        id: einstieg-adj
-        component: Schreibweise
-        props:
-          modus: wahl
-          kapitel: 4
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
-          teil: adj
-        examples:
-          accepted:
-            - { "answer": ["nur „schön singen“", "nur „schnell laufen“", "nur „sehr laut singt“"], "seed": 1 }
-          rejected:
-            - { "answer": ["nur „schönsingen“", "nur „schnell laufen“", "nur „sehr laut singt“"], "seed": 1 }
-  - type: section
-    id: regel
-    title: Drei Proben
-    blocks:
-      - type: text
-        text: |
-          **Adjektiv und Verb** schreibst du meist getrennt: „laut singen“, „schnell laufen“. Prüf in dieser Reihenfolge:
-
-          1. **Neue Bedeutung?** Dann zusammen: „schwerfallen“ heißt „Mühe machen“, nicht „schwer hinfallen“.
-          2. **Sagt das Adjektiv, wie etwas danach ist?** Dann ist beides richtig: „blank putzen“ und „blankputzen“.
-          3. **Sonst getrennt.** Probier „sehr“ davor: „**sehr** laut singen“. Passt es, bleibt es getrennt.
-      - type: definition
-        term: Erweiterungsprobe
-        explanation: Setz „sehr“ oder „ganz“ vor das Adjektiv. Passt das und bleibt der Sinn gleich, schreibst du getrennt. Prüf zuerst, ob eine neue Bedeutung vorliegt.
       - type: example
-        title: Der typische Fehler
+        title: Aus zwei Nachrichten (ausgedacht)
         blocks:
           - type: text
             text: |
-              „Ben will lautsingen.“ „sehr laut singen“ geht. Also getrennt: „laut singen“.
+              **A:** „Pass auf der Treppe auf, sonst wirst du schwer fallen.“
+
+              **B:** „Diese Aufgabe wird mir schwerfallen.“
+      - type: single-choice
+        id: sinn
+        text: Warum steht nur in B ein Wort?
+        options:
+          - text: In B heißt es „Mühe machen“, eine neue Bedeutung.
+            correct: true
+            info: In A fällt jemand wirklich hin, und zwar heftig.
+          - text: In B geht es um eine Aufgabe, die schreibt man so.
+            correct: false
+            info: Nicht das Thema entscheidet, sondern die Bedeutung der zwei Wörter.
+          - text: In A steht eine Warnung, Warnungen schreibt man getrennt.
+            correct: false
+            info: Die Art des Satzes ändert nichts an der Schreibung.
+        explanation: Haben die zwei Teile zusammen eine neue Bedeutung, werden sie ein Wort.
+  - type: section
+    id: regel
+    title: Erst die Bedeutung
+    blocks:
+      - type: text
+        text: |
+          In B bedeutet „schwerfallen“ etwas anderes als „schwer“ und „fallen“ für sich: Dann schreibst du zusammen. Sonst bleiben Adjektiv
+          und Verb meist getrennt: „laut singen“, „schnell laufen“. Die **Erweiterungsprobe** hilft dabei: Passt „sehr“ vor das Adjektiv und
+          bleibt der Sinn („sehr laut singen“), sind es zwei Wörter. Sagt das Adjektiv aber, wie etwas **danach** ist, etwa „blank putzen“,
+          sind beide Schreibungen richtig: auch „blankputzen“.
+
+          Im Hauptsatz rückt das erste Wort wie ein Verbzusatz ans Ende, auch bei neuer Bedeutung: „Mir **fällt** das Lernen **schwer**.“
+
+          **Merke: Erst die Bedeutung prüfen, dann das Ergebnis, sonst getrennt.**
+      - type: definition
+        term: Erweiterungsprobe
+        explanation:
+          Setz „sehr“ oder „ganz“ vor das Adjektiv. Passt das und bleibt der Sinn gleich, schreibst du getrennt.
+          Prüf zuerst, ob eine neue Bedeutung vorliegt.
   - type: section
     id: uebung
-    title: Übung
+    title: Entscheiden und wählen
     blocks:
       - type: single-choice
         id: erweitern
-        text: "Bei welchem Satz passt „sehr“ vor das Adjektiv und zeigt: getrennt schreiben?"
+        text: In welchem Satz schreibst du getrennt?
         options:
-          - text: "Die Aufgabe wird ihm ___ (schwer + fallen)."
+          - text: Die Aufgabe wird ihm ___ (schwer + fallen).
             correct: false
             info: "Hier heißt es „Mühe machen“: neue Bedeutung, zusammen."
-          - text: "Opa will ___ (langsam + gehen)."
+          - text: Opa will ___ (langsam + gehen).
             correct: true
             info: "„sehr langsam gehen“ passt: getrennt."
-          - text: "Er will heute ___ (krank + feiern)."
+          - text: Er will heute ___ (krank + feiern).
             correct: false
             info: "„krankfeiern“ hat eine neue Bedeutung: zu Hause bleiben, ohne krank zu sein."
         explanation: Passt „sehr“ und bleibt der Sinn, schreibst du getrennt.
       - type: multiple-choice
         id: adj-welche
-        text: "Welche Sätze sind richtig geschrieben?"
+        text: Welche Sätze sind richtig geschrieben?
         options:
-          - text: "Der Hund will den Ball nicht kaputtmachen."
+          - text: Der Hund will den Ball nicht kaputtmachen.
             correct: true
             info: Das Adjektiv nennt das Ergebnis, beides ist richtig.
-          - text: "Die Gruppe will lautlachen."
+          - text: Die Gruppe will lautlachen.
             correct: false
             info: "„sehr laut lachen“ geht: getrennt."
-          - text: "Mir fällt das Lernen schwer."
+          - text: Mir fällt das Lernen schwer.
             correct: true
             info: Im Hauptsatz rückt „schwer“ ans Ende, das ist richtig.
-          - text: "Du musst die Fenster sehr sauberputzen."
+          - text: Du musst die Fenster sehr sauberputzen.
             correct: false
             info: Mit „sehr“ davor schreibt man getrennt.
         explanation: Neue Bedeutung zusammen, Ergebnis beides, sonst getrennt.
@@ -88,11 +97,21 @@ blocks:
         props:
           modus: wahl
           kapitel: 4
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
+          schreibfaelle:
+            data: schreibfaelle
+          texte:
+            data: meldungen
           teil: adj
         examples:
           accepted:
-            - { "answer": ["nur „schön singen“", "nur „schnell laufen“", "nur „sehr laut singt“"], "seed": 1 }
+            - answer:
+                - nur „schön singen“
+                - nur „schnell laufen“
+                - nur „sehr laut singt“
+              seed: 1
           rejected:
-            - { "answer": ["nur „schönsingen“", "nur „schnell laufen“", "nur „sehr laut singt“"], "seed": 1 }
+            - answer:
+                - nur „schönsingen“
+                - nur „schnell laufen“
+                - nur „sehr laut singt“
+              seed: 1

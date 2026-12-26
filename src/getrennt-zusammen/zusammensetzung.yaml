@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Das brauchst du hier
+title: "Das brauchst du hier: Zusammensetzungen"
 description: "Kurz wiederholt: zusammengesetzte Wörter."
 recap: deutsch/zusammensetzung
 scope: |
@@ -7,13 +7,16 @@ scope: |
 blocks:
   - type: text
     text: |
+      Eben ging es darum, wann ein Wort groß wird. Jetzt geht es darum, ob etwas ein Wort ist oder zwei. Das fragst du dich beim Tippen,
+      etwa wenn du einen Aushang für den Verein schreibst.
+
       Kannst du das schon? Ich kann zusammengesetzte Wörter in Grund- und Bestimmungswort zerlegen.
 
       In **Haustür** ist „Tür“ das **Grundwort** und „Haus“ das **Bestimmungswort**: Die Tür gehört zum Haus. So wird aus
       zwei Wörtern eines. Die Frage in diesem Kapitel ist: Wann geschieht das auch bei Verben?
   - type: single-choice
     id: grundwort
-    text: "Welches ist das Grundwort in „Spielplatz“?"
+    text: Welches ist das Grundwort in „Spielplatz“?
     options:
       - text: Spiel
         correct: false

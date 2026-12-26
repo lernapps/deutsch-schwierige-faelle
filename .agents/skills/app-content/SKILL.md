@@ -28,10 +28,20 @@ Je ein Kapitel, in dieser Reihenfolge (`src/app.yaml`). Jedes beginnt mit seiner
 
 ## Content structure
 
-Kapitel: Wiederholungsseite (`recap: deutsch/<vorwissen>`, nennt das Vorwissen, höchstens zwei Übungen), dann Seiten
-von leicht zu schwer, am Ende `open-task` mit Punkten und Musterlösung. Seite: Abschnitte `einstieg` (Aufgabe vor der
-Regel), `regel` (Text, Bild, Tabelle, Definitionen, Beispiel „Der typische Fehler“), `uebung` (leicht zu schwer).
-Jede Seite hat `scope`.
+Kapitel: Wiederholungsseite (`recap: deutsch/<vorwissen>`; erst Anschluss und Wozu, dann „Kannst du das schon? Ich kann
+…“, höchstens zwei Übungen), dann Seiten von leicht zu schwer. Jede Inhaltsseite, in dieser Reihenfolge:
+
+1. Absatz ohne Überschrift: Anschluss an die vorige Seite und wozu, an einer Lage aus dem Leben (nicht „Hier lernst du“).
+2. `einstieg`: ausgedachtes Material mit einem Fund (meist zwei fast gleiche Sätze in einem `example`), dazu eine Frage,
+   an der das Kind den Unterschied selbst bemerkt. Kein Zeichenraten.
+3. `regel`: **eine** Erklärung im Fließtext, die den Fund erklärt, mit genau einem fett gesetzten „Merke:“.
+   `definition` nur für ein neues Fachwort. Keine Notiz- oder „typischer Fehler“-Boxen, Tabelle nur, wo sie nichts
+   wiederholt (Bausteine, Wörterbuchseite).
+4. `uebung`: Fragen, die begründen oder anwenden, dann die generierte Komponente.
+
+Die letzte Seite jedes Kapitels endet mit `open-task`: Lage mit Adressat, abgedrucktes `material`, Auftrag, der mehr
+verlangt als die Fragen davor (auch die Stellen, die richtig sind), 3 bis 4 Punkte, die den Inhalt an diesem Material
+nennen (nicht die Form), Musterlösung, die genau diese Punkte erfüllt. Jede Seite hat `scope`.
 
 ## Terminology
 
@@ -58,7 +68,8 @@ erklärt, dazu ein `definition`-Block.
   `checkfragen.yaml`, `checkmaengel.yaml`) oder `quelle: schreibung` (Kapitel 3 bis 5; Fälle aus
   `schreibfaelle.yaml` mit `kapitel`, Groß/klein zählt; `kapitel: 0` mischt alle Schreibfälle zum Abschluss).
 - `Checkliste` und `ChecklisteAnzeige` (nur Kommakapitel 1 und 2): je Kapitel eine Frage mehr (`bisKapitel`).
-- Kapitelende: `open-task` mit Punkten (jeder mit `source` auf eine Regel der App) und Musterlösung.
+- Kapitelende: `open-task` wie oben, jeder Punkt mit `source` auf eine Regel der App.
+- Keine Zuordnungen, deren Etiketten man am Wortlaut löst: stattdessen eine Frage, die nach dem Grund fragt.
 - Gruppen: `gruppen.yaml` und `SatzbaukastenGruppen.ts` (Formen `um`, `nomen`, `verweis`, `verb` = Pflicht,
   `frei` nur versuchen/versprechen/wagen/probieren, `bloss` = nur „zu“ mit Verb, `nie` = scheinen/brauchen/pflegen/drohen; Plan `inf-uebung` mischt auf der Pflichtseite etwa ein Drittel ohne Pflichtkomma, `vorn`, `einschub`).
 - Nachgestellte Erläuterung: `kein: true` in `erlaeuterungen.yaml` ist ein Gegenbeispiel (Plan `erl-misch`).

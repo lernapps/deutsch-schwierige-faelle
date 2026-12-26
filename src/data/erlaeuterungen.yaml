@@ -74,8 +74,8 @@
     nach: [],
   }
 - { id: faecher, vor: ["Zwei Fächer"], zusatz: ["nämlich Kunst und Sport"], nach: ["*liegen", "Emma", "besonders"] }
-- { id: k-oma, kein: true, vor: ["Er", "*wohnt"], zusatz: ["vor allem bei Oma"], nach: [] }
+- { id: k-oma, kein: true, vor: ["Das", "*besteht"], zusatz: ["vor allem aus Wasser"], nach: [] }
 - { id: k-katze, kein: true, vor: ["Ben", "*kümmert", "sich"], zusatz: ["vor allem um die Katze"], nach: [] }
 - { id: k-wetter, kein: true, vor: ["Das", "*liegt"], zusatz: ["vor allem am Wetter"], nach: [] }
-- { id: k-regen, kein: true, vor: ["Wir", "*rechnen"], zusatz: ["besonders mit Regen"], nach: [] }
+- { id: k-regen, kein: true, vor: ["Wir", "*sorgen"], zusatz: ["besonders für Ordnung"], nach: [] }
 - { id: k-ruhe, kein: true, vor: ["Ihr", "*solltet"], zusatz: ["besonders auf Ruhe"], nach: ["achten"] }

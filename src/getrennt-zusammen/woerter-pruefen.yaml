@@ -1,42 +1,47 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Einen Text prüfen
-description: "Du findest falsche Getrennt- und Zusammenschreibung in Sätzen."
-competencies: [getrennt-und-zusammen]
+title: Getrennt oder zusammen im ganzen Text
+description: Du findest falsche Getrennt- und Zusammenschreibung in Sätzen.
+competencies:
+  - getrennt-und-zusammen
 scope: |
   Fehlertext zu Getrennt- und Zusammenschreibung. Erlaubte zweite Schreibungen sind nie Fehler.
 blocks:
+  - type: text
+    text: |
+      Drei Arten kennst du. Bei einem ganzen Aushang musst du zuerst erkennen, welche Art du vor dir hast, sonst nimmst du die falsche
+      Probe.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Die falsche Probe
     blocks:
       - type: single-choice
         id: beide-richtig
-        text: Bei welchem Paar sind beide Schreibungen richtig?
+        text: Mia prüft „Rad fahren“ mit „sehr“ und sucht „laut singen“ unter den Merkwörtern. Was ist schiefgegangen?
         options:
-          - text: "stattfinden und statt finden"
-            correct: false
-            info: Nur „stattfinden“ ist richtig.
-          - text: "Halt machen und haltmachen"
+          - text: Sie hat die Proben vertauscht, jede passt zu anderen Wortarten.
             correct: true
-            info: Beide Schreibungen sind erlaubt.
-          - text: "Rad fahren und radfahren"
+            info: „sehr“ gehört zu Adjektiv und Verb, Merkwörter zu Nomen und Verb.
+          - text: Die Proben passen, sie hat nur beide zu schnell durchgeführt.
             correct: false
-            info: Als Verbindung schreibt man „Rad fahren“.
-        explanation: Bei einigen Verbindungen wie „haltmachen“ lässt das Wörterverzeichnis beides zu.
+            info: "„sehr Rad fahren“ sagt nichts: „Rad“ ist kein Adjektiv."
+          - text: Für beide Verbindungen braucht man nur die Liste der Merkwörter.
+            correct: false
+            info: „laut“ ist ein Adjektiv. Dafür gibt es die „sehr“-Probe.
+        explanation: Welche Probe passt, hängt von den Wortarten ab.
   - type: section
     id: regel
-    title: So prüfst du
+    title: Zuerst die Wortarten
     blocks:
       - type: text
         text: |
-          Frag bei jeder Stelle: **Welche Wortarten** treffen sich? Zwei Verben: getrennt. Verbzusatz und Verb: zusammen.
-          Nomen und Verb: Merkwort? Adjektiv und Verb: neue Bedeutung, Ergebnis oder „sehr“-Probe?
+          Mia hat jedes Mal die Probe für eine andere Art genommen. Frag bei jeder Stelle zuerst, **welche Wortarten** sich treffen. Zwei Verben: getrennt, außer bei „kennen lernen“ und bei übertragener Bedeutung wie „sitzenbleiben“, da geht beides. Verbzusatz und Verb: zusammen. Nomen und Verb: meist getrennt, außer bei Merkwörtern. Adjektiv und Verb: neue Bedeutung, Ergebnis
+          oder „sehr“-Probe? In „Paul will heute rad fahren.“ treffen sich Nomen und Verb, „Rad fahren“ ist kein Merkwort: also „**Rad**
+          fahren“.
 
-          So sieht das aus: „Paul will heute **rad fahren** und **laut singen**.“ „rad fahren“: Nomen und Verb, kein
-          Merkwort, also „**Rad** fahren“. „laut singen“: „sehr laut“ passt, also richtig getrennt.
+          **Merke: Frag zuerst, welche Wortarten sich treffen, dann wähle die Probe.**
   - type: section
     id: uebung
-    title: Übung
+    title: Prüfen und antworten
     blocks:
       - type: vue-component
         id: fehlertext-woerter
@@ -44,37 +49,58 @@ blocks:
         props:
           quelle: schreibung
           kapitel: 4
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
+          schreibfaelle:
+            data: schreibfaelle
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": [{ "wort": 3, "text": "eislaufen" }], "seed": 1 }
+            - answer:
+                - wort: 3
+                  text: eislaufen
+              seed: 1
           rejected:
-            - { "answer": [{ "wort": 3, "text": "Eis laufen" }], "seed": 1 }
-      - type: matching
-        id: regel-zuordnen
-        text: "Welche Regel entscheidet?"
-        pairs:
-          - { left: "Ida will lesen üben.", right: "zwei Verben: getrennt" }
-          - { left: "Paul will morgen zurückfahren.", right: "Verbzusatz: zusammen" }
-          - { left: "Mir wird das Warten schwerfallen.", right: "neue Bedeutung: zusammen" }
-          - { left: "Ben will laut singen.", right: "Adjektiv und Verb ohne neue Bedeutung: getrennt" }
-          - { left: "Oma will am Lauf teilnehmen.", right: "Merkwort: zusammen" }
-        explanation: "Zuerst die Wortarten, dann die passende Probe."
+            - answer:
+                - wort: 3
+                  text: Eis laufen
+              seed: 1
+      - type: single-choice
+        id: zuerst-sinn
+        text: In welchem Satz darfst du die zwei Verben auch zusammenschreiben?
+        options:
+          - text: „Wir wollen im Bus sitzen bleiben.“
+            correct: false
+            info: "Hier bleibt man wirklich sitzen: getrennt."
+          - text: „Ida will heute noch lesen üben.“
+            correct: false
+            info: "Keine übertragene Bedeutung: getrennt."
+          - text: „Niemand soll in der Schule sitzen bleiben.“
+            correct: true
+            info: "Hier heißt es „nicht versetzt werden“: auch „sitzenbleiben“ ist richtig."
+        explanation: Bei „bleiben“ und „lassen“ erlaubt eine übertragene Bedeutung beide Schreibungen.
       - type: open-task
         id: eigene-woerter
-        task: Schreib vier Sätze mit je einer Verbindung, eine mit zwei Verben, eine mit Verbzusatz, eine mit Merkwort und eine mit Adjektiv und Verb.
+        task: |
+          Mia hat den Aushang zum Sportfest verbessert. Sag ihr bei jeder ihrer vier Änderungen, ob sie nötig war und richtig ist, und
+          erkläre, warum.
+        material:
+          - type: text
+            text: |
+              **Mias Änderungen am Aushang (ausgedacht):**
+
+              - „Im Winter wollen wir Ski fahren.“ Mia schreibt: „skifahren“.
+              - „Danach wollen wir tanzengehen.“ Mia schreibt: „tanzen gehen“.
+              - „Alle sollen auf dem Eis Acht geben.“ Mia schreibt: „achtgeben“.
+              - „Die ersten Runden werden dir leichtfallen.“ Mia schreibt: „leicht fallen“.
         points:
-          - { text: "Die zwei Verben sind getrennt geschrieben.", source: /getrennt-zusammen/verb-und-verb/#regel }
-          - {
-              text: "Verbzusatz und Verb sind zusammen, wo sie beieinanderstehen.",
-              source: /getrennt-zusammen/verb-und-verb/#regel,
-            }
-          - {
-              text: "Beim Adjektiv hast du „sehr“ ausprobiert oder die neue Bedeutung geprüft.",
-              source: /getrennt-zusammen/adjektiv-und-verb/#regel,
-            }
-          - { text: "Das Merkwort ist zusammengeschrieben.", source: /getrennt-zusammen/nomen-und-verb/#regel }
+          - text: "„Ski fahren“ war richtig: Nomen und Verb schreibt man getrennt, „skifahren“ ist falsch."
+            source: /getrennt-zusammen/nomen-und-verb/#regel
+          - text: "„tanzen gehen“ ist richtig verbessert: Zwei Verben schreibt man getrennt."
+            source: /getrennt-zusammen/verb-und-verb/#regel
+          - text: "Bei „Acht geben“ war die Änderung nicht nötig: „Acht geben“ und „achtgeben“ sind beide richtig."
+            source: /getrennt-zusammen/nomen-und-verb/#regel
+          - text: "„leichtfallen“ war richtig: Es heißt „keine Mühe machen“, eine neue Bedeutung, darum ein Wort."
+            source: /getrennt-zusammen/adjektiv-und-verb/#regel
         solution: |
-          Zum Beispiel: „Morgen wollen wir schwimmen gehen. Ich fahre erst spät zurück, weil ich noch mitspielen will. Am Freitag soll
-          das Fest stattfinden. Die Gruppe will laut singen.“
+          „Mia, ‚Ski fahren‘ bleibt getrennt, Nomen und Verb. ‚tanzen gehen‘ hast du richtig verbessert, das sind zwei Verben.
+          ‚Acht geben‘ hättest du lassen können, beides ist erlaubt. ‚leichtfallen‘ war richtig, denn hier heißt es ‚keine Mühe machen‘.“

@@ -1,98 +1,110 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Nomen und Verb
-description: "Meist getrennt, ein paar Merkwörter zusammen."
-competencies: [getrennt-und-zusammen]
+description: Meist getrennt, ein paar Merkwörter zusammen.
+competencies:
+  - getrennt-und-zusammen
 scope: |
   Nomen und Verb schreibt man meist getrennt („Rad fahren“). Die Merkwörter „teilnehmen“, „eislaufen“, „leidtun“,
   „stattfinden“ schreibt man zusammen, „achtgeben/Acht geben“ beides. Als Nomen zusammen („das Radfahren“).
 blocks:
+  - type: text
+    text: "Jetzt trifft ein Nomen auf ein Verb. Das steht in jeder Anmeldung zum Sportfest: Ski fahren, teilnehmen,
+      Fußball spielen."
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Ein Teil, der keiner mehr ist
     blocks:
-      - type: text
-        text: |
-          Ein Nomen und ein Verb stehen zusammen. Wähle zu jedem Satz die Schreibung.
-      - type: vue-component
-        id: einstieg-nomen
-        component: Schreibweise
-        props:
-          modus: wahl
-          kapitel: 4
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
-          teil: nomen
-        examples:
-          accepted:
-            - { "answer": ["nur „Angst haben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
-          rejected:
-            - { "answer": ["nur „angsthaben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
+      - type: example
+        title: Am Aushang (ausgedacht)
+        blocks:
+          - type: text
+            text: „Ida will Klavier spielen. Paul will an dem Rennen teilnehmen.“
+      - type: single-choice
+        id: teil
+        text: In „teilnehmen“ steckt das Nomen „Teil“. Warum schreibt man trotzdem ein Wort?
+        options:
+          - text: „teil“ meint hier kein eigenes Ding mehr, das man nehmen könnte.
+            correct: true
+            info: Anders als „Klavier“, das man sehen und spielen kann.
+          - text: Nach dem Wort „will“ schreibt man Verbindungen zusammen.
+            correct: false
+            info: „Ida will Klavier spielen.“ hat nach „will“ zwei Wörter.
+          - text: Am Ende eines Satzes schreibt man Nomen und Verb zusammen.
+            correct: false
+            info: „Ida will Rad fahren.“ endet auch mit zwei Wörtern.
+        explanation: Wenn der Teil kein eigenes Ding mehr meint, wird es ein Wort.
   - type: section
     id: regel
     title: Meist getrennt
     blocks:
       - type: text
         text: |
-          **Nomen und Verb** schreibst du meist getrennt, das Nomen bleibt groß: „**Rad** fahren“, „**Klavier** spielen“.
-          Ein paar **Merkwörter** schreibst du zusammen. Wird die ganze Verbindung zum Nomen, schreibst du sie auch
-          zusammen und groß: „**das Radfahren**“, „beim **Klavierspielen**“.
-      - type: table
-        caption: Merkwörter und erlaubte Paare
-        header: ["Immer zusammen", "Beides richtig"]
-        rows:
-          - ["teilnehmen", "achtgeben / Acht geben"]
-          - ["eislaufen", "haltmachen / Halt machen"]
-          - ["leidtun, stattfinden", "maßhalten / Maß halten"]
+          In „Klavier spielen“ ist „Klavier“ ein Instrument: Nomen und Verb bleiben getrennt, das Nomen groß, ebenso in „Rad fahren“ und
+          „Fußball spielen“. In „teilnehmen“ hat „teil“ diese Bedeutung weitgehend verloren. Solche **Merkwörter** schreibst du zusammen:
+          „teilnehmen“, „eislaufen“, „leidtun“, „stattfinden“. Bei „achtgeben“, „haltmachen“ und „maßhalten“ sind beide Schreibungen
+          richtig („Acht geben“). Wird die ganze Verbindung zum Nomen, schreibst du sie auch zusammen und groß: „das Radfahren“, „beim
+          Klavierspielen“.
+
+          **Merke: Nomen und Verb schreibst du meist getrennt; Merkwörter und Nominalisierungen zusammen.**
       - type: definition
         term: Merkwort
         explanation: Ein Merkwort schreibst du zusammen, obwohl ein Nomen darin steckt. Du lernst es auswendig.
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Ich gehe radfahren.“ „Rad“ bleibt ein Nomen: „Ich gehe **Rad fahren**.“
   - type: section
     id: uebung
-    title: Übung
+    title: Entscheiden und wählen
     blocks:
       - type: multiple-choice
         id: nomen-welche
-        text: "Welche Sätze sind richtig geschrieben?"
+        text: Welche Sätze sind richtig geschrieben?
         options:
-          - text: "Sie wird am Lauf teil nehmen."
+          - text: Sie wird am Lauf teil nehmen.
             correct: false
             info: „teilnehmen“ ist ein Merkwort.
-          - text: "Lea spielt sehr gern Klavier."
+          - text: Lea spielt sehr gern Klavier.
             correct: true
             info: „Klavier“ bleibt ein Nomen.
-          - text: "Er konnte vor Kälte kaum Eis laufen."
+          - text: Er konnte vor Kälte kaum Eis laufen.
             correct: false
             info: „eislaufen“ schreibt man zusammen.
-          - text: "Das Skifahren macht Paul Spaß."
+          - text: Das Skifahren macht Paul Spaß.
             correct: true
             info: Als Nomen schreibt man zusammen.
         explanation: Merkwörter zusammen, Nomen und Verb sonst getrennt, als Nomen wieder zusammen.
+      - type: single-choice
+        id: rad-nomen
+        text: Lea will schreiben, dass ihr das Fahren mit dem Rad Spaß macht. Welche Schreibung ist richtig?
+        options:
+          - text: „Das Rad fahren macht mir Spaß.“
+            correct: false
+            info: "Nach „das“ ist die ganze Verbindung ein Nomen: ein Wort, groß."
+          - text: „Das Radfahren macht mir Spaß.“
+            correct: true
+            info: "„Das“ zeigt auf die ganze Verbindung: zusammen und groß."
+          - text: „Das rad Fahren macht mir Spaß.“
+            correct: false
+            info: Die Verbindung wird ein Wort, und nur sein Anfang ist groß.
+        explanation: Als Nomen wird die Verbindung ein großgeschriebenes Wort.
       - type: vue-component
         id: nomen-wahl
         component: Schreibweise
         props:
           modus: wahl
           kapitel: 4
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
+          schreibfaelle:
+            data: schreibfaelle
+          texte:
+            data: meldungen
           teil: nomen
         examples:
           accepted:
-            - { "answer": ["nur „Angst haben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
+            - answer:
+                - nur „Angst haben“
+                - nur „stattfinden“
+                - nur „teilnehmen“
+              seed: 1
           rejected:
-            - { "answer": ["nur „angsthaben“", "nur „stattfinden“", "nur „teilnehmen“"], "seed": 1 }
-      - type: matching
-        id: nomen-ordnen
-        text: "Wie schreibst du die Verbindung im Satz? Ordne den Grund zu."
-        pairs:
-          - { left: "Ida will am Lauf teilnehmen.", right: "Merkwort: zusammen" }
-          - { left: "Paul kann gut Klavier spielen.", right: "Nomen und Verb: getrennt" }
-          - { left: "Das Klavierspielen macht ihm Spaß.", right: "als Nomen: zusammen" }
-          - { left: "Bei Glatteis soll man achtgeben.", right: "beides erlaubt" }
-        explanation: "Erst nach dem Merkwort fragen, dann nach dem Nomen."
+            - answer:
+                - nur „angsthaben“
+                - nur „stattfinden“
+                - nur „teilnehmen“
+              seed: 1

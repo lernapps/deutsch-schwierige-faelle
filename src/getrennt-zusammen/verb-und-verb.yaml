@@ -1,80 +1,77 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Verb und Verb, Verbzusatz und Verb
-description: "Zwei Verben schreibst du getrennt, ein Verbzusatz mit Verb zusammen."
-competencies: [getrennt-und-zusammen]
+description: Zwei Verben schreibst du getrennt, ein Verbzusatz mit Verb zusammen.
+competencies:
+  - getrennt-und-zusammen
 scope: |
   Zwei Verben werden getrennt geschrieben („spazieren gehen“). Bei „bleiben“ und „lassen“ in übertragener Bedeutung und
   bei „kennen lernen“ ist auch Zusammenschreibung richtig. Verbzusätze wie „zurück“, „ab“, „an“ bilden mit dem Verb ein
   Wort: im Infinitiv, mit „zu“ in der Mitte, im Partizip und im Nebensatz.
 blocks:
+  - type: text
+    text: |
+      Du weißt, wie aus zwei Nomen ein Wort wird. Bei Verben stellt sich die Frage beim Verabreden: Schreibst du „spazieren gehen“ oder „spazierengehen“, „zurück fahren“ oder „zurückfahren“?
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Mal getrennt, mal in einem Stück
     blocks:
-      - type: text
-        text: |
-          Ein Wort oder zwei? Wähle zu jedem Satz die Schreibung, die du für richtig hältst.
-      - type: vue-component
-        id: einstieg-wahl
-        component: Schreibweise
-        props:
-          modus: wahl
-          kapitel: 4
-          teil: verb
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { "answer": ["nur „zurückfährt“", "nur „zurückgefahren“", "nur „spazieren gehen“"], "seed": 1 }
-          rejected:
-            - { "answer": ["nur „zurück fährt“", "nur „zurückgefahren“", "nur „spazieren gehen“"], "seed": 1 }
+      - type: example
+        title: Zwei Nachrichten (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **A:** „Oma fährt morgen zurück.“
+
+              **B:** „Ich glaube, dass Oma morgen zurückfährt.“
+      - type: single-choice
+        id: klammer-fund
+        text: Warum steht „zurückfährt“ in B in einem Wort?
+        options:
+          - text: „zurück“ und „fährt“ stehen im Nebensatz wieder nebeneinander.
+            correct: true
+            info: Im Hauptsatz stehen sie auseinander, im Nebensatz am Ende beisammen.
+          - text: Nach „dass“ schreibt man die letzten Wörter immer zusammen.
+            correct: false
+            info: „…, dass Oma Rad fährt“ hat nach „dass“ zwei Wörter.
+          - text: Wörter mit „fahren“ schreibt man stets in einem Wort.
+            correct: false
+            info: „Oma will Rad fahren.“ sind zwei Wörter.
+        explanation: Der Zusatz „zurück“ gehört zum Verb.
   - type: section
     id: regel
     title: Die Klammer hilft
     blocks:
       - type: text
         text: |
-          **Zwei Verben** schreibst du getrennt: „Ida will **lesen üben**.“
+          „zurück“ ist ein **Verbzusatz** wie „ab“, „an“ oder „ein“. Im Hauptsatz rückt er ans Ende und bildet mit dem Verb eine
+          **Verbklammer**: „Oma **fährt** morgen **zurück**.“ Stehen Zusatz und Verb beieinander, sind sie **ein** Wort: „weil sie
+          **zurückfährt**“, „um **zurückzufahren**“, „sie ist **zurückgefahren**“. Zwei Verben dagegen schreibst du getrennt: „lesen üben“,
+          „spazieren gehen“. Ausnahmen sind „kennen lernen“ und Verbindungen mit „bleiben“ und „lassen“ in übertragener Bedeutung, etwa
+          „sitzen bleiben“ (nicht versetzt werden): Da sind beide Schreibungen richtig. Wird aus der Verbindung ein Nomen, schreibst du sie
+          zusammen und groß: „beim Spazierengehen“.
 
-          Manche Verben haben einen **Verbzusatz** wie „zurück“, „ab“ oder „ein“. Im Hauptsatz rückt er ans Ende: „Sie
-          **fährt** morgen **zurück**.“ Die beiden Teile bilden eine **Verbklammer**. Stehen Zusatz und Verb beieinander,
-          schreibst du **ein** Wort: „weil sie **zurückfährt**“, „um **zurückzufahren**“, „sie ist **zurückgefahren**“.
-      - type: table
-        caption: Wann getrennt, wann zusammen?
-        header: ["Verbindung", "Schreibung und Beispiel"]
-        rows:
-          - ["Verb + Verb", "getrennt: lesen üben"]
-          - ["Zusatz + Verb", "zusammen: zurückfahren"]
-          - ["kennen + lernen", "beides: kennen lernen, kennenlernen"]
-          - ["sitzen bleiben (in der Schule)", "beides: sitzenbleiben"]
-          - ["als Nomen", "zusammen: beim Spazierengehen"]
+          **Merke: Zwei Verben trennst du, einen Verbzusatz verbindest du mit dem Verb.**
       - type: definition
         term: Verbzusatz
         explanation: Ein Verbzusatz wie „zurück“ oder „ab“ gehört zum Verb. Im Hauptsatz rückt er ans Satzende.
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Wir wollen spazierengehen.“ Zwei Verben schreibst du getrennt: „spazieren gehen“. Ausnahmen stehen in der Tabelle.
   - type: section
     id: uebung
-    title: Übung
+    title: Entscheiden und wählen
     blocks:
       - type: multiple-choice
         id: formen
-        text: "Welche Sätze sind richtig geschrieben?"
+        text: Welche Sätze sind richtig geschrieben?
         options:
-          - text: "Ida versucht, pünktlich zurückzufahren."
+          - text: Ida versucht, pünktlich zurückzufahren.
             correct: true
             info: "Infinitiv mit „zu“: Zusatz, „zu“ und Verb in einem Wort."
-          - text: "Ida versucht, pünktlich zurück zu fahren."
+          - text: Ida versucht, pünktlich zurück zu fahren.
             correct: false
             info: "„zurück“ ist ein Verbzusatz: „zurückzufahren“."
-          - text: "Paul ist gestern zurückgefahren."
+          - text: Paul ist gestern zurückgefahren.
             correct: true
             info: "Partizip: ein Wort."
-          - text: "Ich glaube, dass Paul morgen zurück fährt."
+          - text: Ich glaube, dass Paul morgen zurück fährt.
             correct: false
             info: Im Nebensatz stehen Zusatz und Verb zusammen.
         explanation: Stehen Zusatz und Verb beieinander, schreibst du ein Wort.
@@ -82,16 +79,16 @@ blocks:
         id: welche-form
         text: Welche Schreibung ist falsch?
         options:
-          - text: "Sie hat ihn kennen gelernt."
+          - text: Sie hat ihn kennen gelernt.
             correct: false
             info: Bei „kennen lernen“ sind beide Schreibungen richtig.
-          - text: "Er will schwimmenlernen."
+          - text: Er will schwimmenlernen.
             correct: true
             info: Zwei Verben schreibst du getrennt, also „schwimmen lernen“.
-          - text: "Er ist in der Schule sitzengeblieben."
+          - text: Er ist in der Schule sitzengeblieben.
             correct: false
             info: In dieser Bedeutung (die Klasse wiederholen) sind beide Schreibungen richtig.
-          - text: "Ich habe mich zurückgezogen."
+          - text: Ich habe mich zurückgezogen.
             correct: false
             info: Verbzusatz und Partizip gehören zusammen.
         explanation: Bei zwei Verben trennst du, beim Verbzusatz verbindest du.
@@ -102,10 +99,20 @@ blocks:
           modus: wahl
           kapitel: 4
           teil: verb
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
+          schreibfaelle:
+            data: schreibfaelle
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": ["nur „zurückfährt“", "nur „zurückgefahren“", "nur „spazieren gehen“"], "seed": 1 }
+            - answer:
+                - nur „zurückfährt“
+                - nur „zurückgefahren“
+                - nur „spazieren gehen“
+              seed: 1
           rejected:
-            - { "answer": ["nur „zurück fährt“", "nur „zurückgefahren“", "nur „spazieren gehen“"], "seed": 1 }
+            - answer:
+                - nur „zurück fährt“
+                - nur „zurückgefahren“
+                - nur „spazieren gehen“
+              seed: 1
