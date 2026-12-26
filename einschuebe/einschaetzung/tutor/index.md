@@ -47,7 +47,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Komma bei Einschüben“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du hier: Attribute“
 - „Ein Einschub zwischen zwei Kommas“ · Aufgaben A1, A2
 - „Nämlich, vor allem, zum Beispiel“ · Aufgaben A3, A4
 - „Titel, Namen und Text prüfen“ · nicht abgefragt
@@ -55,7 +55,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Komma bei Infinitiv- und Partizipgruppen“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du hier: Gruppen erkennen“
 - „Wann das Komma Pflicht ist“
 - „Komma frei oder gar keines“
 - „Komma bei Partizipgruppen“
@@ -64,19 +64,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Großschreibung von Nominalisierungen“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du hier: Artikelprobe“
 - „Signalwörter vor dem Wort“
 - „Wo du klein bleibst“
-- „Einen Text prüfen“
+- „Groß oder klein im ganzen Text“
 
 ### Kapitel „Getrennt oder zusammen“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du hier: Zusammensetzungen“
 - „Verb und Verb, Verbzusatz und Verb“
 - „Nomen und Verb“
 - „Adjektiv und Verb“
-- „Einen Text prüfen“
+- „Getrennt oder zusammen im ganzen Text“
 
 ### Kapitel „Fremdwörter schreiben“
 
@@ -85,7 +85,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier: Fremdwörter erkennen“
 - „Fremde Bausteine“
 - „Varianten und Nachschlagen“
-- „Einen Text prüfen“
+- „Fremdwörter im ganzen Text“
 
 ## Die Aufgaben dieser Selbsteinschätzung
 

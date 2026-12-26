@@ -51,6 +51,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: woran du ein Fremdwort erkennst.
 
+Nachschlagen musst du vor allem Wörter, deren Schreibung du nicht hören kannst. Meist sind es Fremdwörter, und die erkennst du,
+bevor du nachschlägst.
+
 Kannst du das schon? Ich kann Erbwörter, Lehnwörter und Fremdwörter unterscheiden und Wörter aus anderen Sprachen erkennen.
 
 Ein **Erbwort** ist schon lange deutsch („Baum“). Ein **Lehnwort** kam aus einer anderen Sprache und hat sich

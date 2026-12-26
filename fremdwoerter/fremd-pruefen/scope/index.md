@@ -1,4 +1,4 @@
-# Einen Text prüfen
+# Fremdwörter im ganzen Text
 
 Fehlertext mit Fremdwörtern, zum Schluss gemischt mit Getrennt- und Zusammenschreibung. Erlaubte Varianten sind keine Fehler.
 

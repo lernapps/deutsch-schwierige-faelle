@@ -1,6 +1,6 @@
 # Großschreibung von Nominalisierungen
 
-## Das brauchst du hier
+## Das brauchst du hier: Artikelprobe
 
 Nomen, Eigennamen und Satzanfänge werden großgeschrieben. Ein Nomen erkennst du mit der Artikelprobe.
 
@@ -14,7 +14,7 @@ Präposition, Pronomen, Adjektiv davor, Mengenwort wie etwas, nichts, alles, vie
 Nach „zu“ steht ein Verb klein („zu singen“). „am schnellsten“ ist der Superlativ und bleibt klein. Ein Verb, das etwas
 tut, und ein Adjektiv, das ein Nomen beschreibt, bleiben klein.
 
-## Einen Text prüfen
+## Groß oder klein im ganzen Text
 
 Fehlertext zu Groß- und Kleinschreibung bei Nominalisierungen: Verben und Adjektive als Nomen groß, nach „zu“ und beim
 Superlativ mit „am“ klein.

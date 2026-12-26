@@ -47,7 +47,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Komma bei Einschüben“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du hier: Attribute“
 - „Ein Einschub zwischen zwei Kommas“ · Aufgaben A1, A2
 - „Nämlich, vor allem, zum Beispiel“ · Aufgaben A3, A4
 - „Titel, Namen und Text prüfen“ · nicht abgefragt
@@ -55,7 +55,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Komma bei Infinitiv- und Partizipgruppen“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du hier: Gruppen erkennen“
 - „Wann das Komma Pflicht ist“ · Aufgaben A5, A6
 - „Komma frei oder gar keines“ · Aufgaben A7, A8
 - „Komma bei Partizipgruppen“ · nicht abgefragt
@@ -64,19 +64,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Großschreibung von Nominalisierungen“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du hier: Artikelprobe“
 - „Signalwörter vor dem Wort“ · Aufgaben A9, A10
 - „Wo du klein bleibst“ · Aufgaben A11, A12
-- „Einen Text prüfen“ · nicht abgefragt
+- „Groß oder klein im ganzen Text“ · nicht abgefragt
 
 ### Kapitel „Getrennt oder zusammen“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du hier: Zusammensetzungen“
 - „Verb und Verb, Verbzusatz und Verb“ · Aufgaben A13, A14
 - „Nomen und Verb“ · Aufgaben A15, A16
 - „Adjektiv und Verb“ · nicht abgefragt
-- „Einen Text prüfen“ · nicht abgefragt
+- „Getrennt oder zusammen im ganzen Text“ · nicht abgefragt
 
 ### Kapitel „Fremdwörter schreiben“
 
@@ -85,7 +85,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier: Fremdwörter erkennen“
 - „Fremde Bausteine“ · Aufgaben A17, A18
 - „Varianten und Nachschlagen“ · Aufgaben A19, A20
-- „Einen Text prüfen“ · nicht abgefragt
+- „Fremdwörter im ganzen Text“ · nicht abgefragt
 
 ## Die Aufgaben dieser Selbsteinschätzung
 

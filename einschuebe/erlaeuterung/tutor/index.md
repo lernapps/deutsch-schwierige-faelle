@@ -28,11 +28,11 @@ das Zeichen zu nennen.
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?einstieg-erl=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?erl-gemischt=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/einschuebe/erlaeuterung/?einstieg-erl=12&via=tutor#einstieg-erl`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/einschuebe/erlaeuterung/?erl-gemischt=12&via=tutor#erl-gemischt`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -49,45 +49,32 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du erkennst eine nachgestellte Erläuterung und setzt das Komma davor.
 
-### Probier es aus
+Eben hast du Gruppen abgetrennt, die ein Wort davor erklären. Oft wird auch etwas nachgeschoben, das genauer sagt, was gemeint ist,
+etwa in einer Packliste für den Ausflug: „… vor allem Socken“. Ob dort ein Komma hingehört, hängt nicht allein am Wort „vor allem“.
 
-Ein Teil dieses Satzes wird nachgeschoben und erklärt genauer. Setz das Komma dort, wo du eines brauchst, und
-den Punkt ans Ende.
+### Zweimal „vor allem“
 
-- Aufgabe `einstieg-erl` (unten)
+**Beispiel: Zwei Nachrichten vor dem Ausflug (ausgedacht)**
 
-### Das Komma vor der Erläuterung
+**A:** „Bring warme Sachen mit, vor allem Socken.“
 
-„Mia isst gern Obst, **besonders Erdbeeren**.“ Der Teil ab dem Komma erklärt genauer, was davor steht. So ein
-Teil heißt **nachgestellte Erläuterung**. Du erkennst ihn oft an einem Signalwort am Anfang.
+**B:** „Achte vor allem auf die Socken.“
 
-Welche Wörter kündigen eine Erläuterung an?:
-- Signalwort | Beispiel
-- nämlich | Ben treibt viel Sport, nämlich Judo.
-- und zwar | Wir kommen nächste Woche, und zwar am Dienstag.
-- vor allem, besonders | Mia isst gern Obst, vor allem Kirschen.
-- zum Beispiel, insbesondere | Sie sammelt Steine, zum Beispiel Kiesel.
+- Aufgabe `komma-warum` (unten)
+
+### Nachgeschoben und erklärt
+
+In A ist der Satz vor dem Komma schon fertig. Was danach kommt, sagt genauer, was gemeint ist. So ein Teil heißt **nachgestellte
+Erläuterung**. Oft beginnt sie mit einem Signalwort wie „nämlich“, „und zwar“, „vor allem“, „besonders“, „insbesondere“ oder „zum
+Beispiel“: „Wir kommen nächste Woche, und zwar am Dienstag.“ Lass dich dabei vom „und“ nicht täuschen: „und zwar“ reiht nichts Neues an, es erklärt. In B dagegen gehört „vor allem auf die Socken“ fest zum Satz, ohne diesen Teil fehlt etwas. Darum steht
+dort kein Komma. Geht der Satz hinter der Erläuterung weiter, setzt du ein zweites: „Viele Vögel, vor allem Stare, ziehen im Herbst fort.“
+Du findest auch Sätze ohne das zweite Komma; in den Sätzen hier sind zwei immer richtig.
+
+**Merke: Kannst du den Satz vor dem Signalwort beenden, und der Rest erklärt ihn nur? Dann setz dort ein Komma.**
 
 - **Nachgestellte Erläuterung**: Eine nachgestellte Erläuterung folgt dem, was sie erklärt, und beginnt oft mit „nämlich“, „und zwar“ oder „vor allem“.
 
-**Merke: Mitten im Satz**
-
-Geht der Satz hinter der Erläuterung weiter, setzt du **zwei** Kommas, wie beim Einschub: „Viele Tiere, vor
-allem Igel, schlafen im Winter.“ Du findest auch Sätze ohne das zweite Komma. Dann liest man den Teil als
-festen Teil des Satzes. In den Sätzen hier sind zwei Kommas immer richtig.
-
-**Merke: Probe mit Weglassen**
-
-Nicht jedes „vor allem“ braucht ein Komma. Lass den Teil ab dem Signalwort weg. Bleibt ein vollständiger
-Satz, der dasselbe sagt, nur ungenauer? Dann Komma: „Ida liest gern, **vor allem Krimis**.“ Fehlt etwas Wichtiges oder
-ändert sich der Sinn? Dann keines: „Paul kümmert sich **vor allem** um den Garten.“
-
-**Beispiel: Der typische Fehler**
-
-„Wir kommen nächste Woche und zwar am Dienstag.“ Hier fehlt das Komma **vor** „und zwar“. Lass dich vom
-„und“ nicht täuschen: „und zwar“ verbindet keine gleichrangigen Teile, sondern erklärt genauer.
-
-### Übung
+### Begründen und setzen
 
 - Aufgabe `erl-welche` (unten)
 
@@ -95,95 +82,17 @@ Satz, der dasselbe sagt, nur ungenauer? Dann Komma: „Ida liest gern, **vor all
 
 - Aufgabe `erl-gemischt` (unten)
 
-### Aufgabe einstieg-erl
+### Aufgabe komma-warum
 
-- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
-- Aufgabe: „Setze die Satzzeichen in die Lücken des Satzes: {Satz}“
-- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen) oder die angetippten Karten (pfosten).
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten. Pfosten: genau die gebeugten Verben sind angetippt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
-  - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
-  - F3: Beim Schneiden eine Wortgruppe getrennt, die beim Umstellen zusammen wandert.
-  - F4: Zeichen: Ein Komma vor „und“ oder „oder“ gesetzt, obwohl die Konjunktion schon verbindet.
-  - F5: Zeichen: Ein Komma zwischen gleichrangigen Gliedern ohne „und“ vergessen.
-  - F6: Zeichen: Ein Komma zwischen Subjekt, Verb und Objekt gesetzt, weil man beim Sprechen Luft holt.
-  - F7: Zeichen: Das Zeichen am Satzende vergessen.
-  - F8: Pfosten: ein gebeugtes Verb übersehen.
-  - F9: Pfosten: ein Wort angetippt, das kein gebeugtes Verb ist.
-- Link zu Nummer n: `../?einstieg-erl=n&via=tutor#einstieg-erl`
-- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
-
-```
-Nr. | Satz | Lösung | F7
-1 | Sara (1) / spielt (2) / im Verein (3) / und zwar jeden Samstag (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Sara spielt im Verein, und zwar jeden Samstag. | (1) leer; (2) leer; (3) Komma; (4) leer. Sara spielt im Verein, und zwar jeden Samstag
-2 | Viele Kinder (1) / zum Beispiel Lea und Ben (2) / singen (3) / heute (4) / mit (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Viele Kinder, zum Beispiel Lea und Ben, singen heute mit. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Viele Kinder, zum Beispiel Lea und Ben, singen heute mit
-3 | Emma (1) / spielt (2) / im Verein (3) / und zwar als Torwart (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Emma spielt im Verein, und zwar als Torwart. | (1) leer; (2) leer; (3) Komma; (4) leer. Emma spielt im Verein, und zwar als Torwart
-4 | Zwei Fächer (1) / nämlich Kunst und Sport (2) / liegen (3) / Emma (4) / besonders (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Zwei Fächer, nämlich Kunst und Sport, liegen Emma besonders. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Zwei Fächer, nämlich Kunst und Sport, liegen Emma besonders
-5 | Emma (1) / sammelt (2) / viele Dinge (3) / vor allem Muscheln (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Emma sammelt viele Dinge, vor allem Muscheln. | (1) leer; (2) leer; (3) Komma; (4) leer. Emma sammelt viele Dinge, vor allem Muscheln
-6 | Tom (1) / isst (2) / gern Obst (3) / vor allem Trauben (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Tom isst gern Obst, vor allem Trauben. | (1) leer; (2) leer; (3) Komma; (4) leer. Tom isst gern Obst, vor allem Trauben
-7 | Zwei Fächer (1) / nämlich Kunst und Sport (2) / liegen (3) / Ayla (4) / besonders (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Zwei Fächer, nämlich Kunst und Sport, liegen Ayla besonders. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Zwei Fächer, nämlich Kunst und Sport, liegen Ayla besonders
-8 | Mia (1) / spielt (2) / im Verein (3) / und zwar jeden Samstag (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Mia spielt im Verein, und zwar jeden Samstag. | (1) leer; (2) leer; (3) Komma; (4) leer. Mia spielt im Verein, und zwar jeden Samstag
-9 | Jonas (1) / spielt (2) / im Verein (3) / und zwar jeden Samstag (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Jonas spielt im Verein, und zwar jeden Samstag. | (1) leer; (2) leer; (3) Komma; (4) leer. Jonas spielt im Verein, und zwar jeden Samstag
-10 | Im Garten (1) / wachsen (2) / viele Kräuter (3) / nämlich Salbei und Dill (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Im Garten wachsen viele Kräuter, nämlich Salbei und Dill. | (1) leer; (2) leer; (3) Komma; (4) leer. Im Garten wachsen viele Kräuter, nämlich Salbei und Dill
-11 | Jonas (1) / treibt (2) / viel Sport (3) / nämlich Schwimmen und Klettern (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Jonas treibt viel Sport, nämlich Schwimmen und Klettern. | (1) leer; (2) leer; (3) Komma; (4) leer. Jonas treibt viel Sport, nämlich Schwimmen und Klettern
-12 | Viele Kinder (1) / vor allem die aus der ersten Reihe (2) / singen (3) / heute (4) / mit (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Viele Kinder, vor allem die aus der ersten Reihe, singen heute mit. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Viele Kinder, vor allem die aus der ersten Reihe, singen heute mit
-13 | Ali (1) / isst (2) / gern Obst (3) / besonders Birnen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ali isst gern Obst, besonders Birnen. | (1) leer; (2) leer; (3) Komma; (4) leer. Ali isst gern Obst, besonders Birnen
-14 | Jonas (1) / sammelt (2) / viele Dinge (3) / zum Beispiel Münzen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Jonas sammelt viele Dinge, zum Beispiel Münzen. | (1) leer; (2) leer; (3) Komma; (4) leer. Jonas sammelt viele Dinge, zum Beispiel Münzen
-15 | In der Stadt (1) / vor allem am Bahnhof (2) / ist (3) / es (4) / abends (5) / sehr laut (6) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer; (6) Punkt. In der Stadt, vor allem am Bahnhof, ist es abends sehr laut. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer; (6) leer. In der Stadt, vor allem am Bahnhof, ist es abends sehr laut
-16 | Noah (1) / isst (2) / gern Obst (3) / zum Beispiel Pflaumen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Noah isst gern Obst, zum Beispiel Pflaumen. | (1) leer; (2) leer; (3) Komma; (4) leer. Noah isst gern Obst, zum Beispiel Pflaumen
-17 | Mia (1) / sammelt (2) / viele Dinge (3) / zum Beispiel Münzen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Mia sammelt viele Dinge, zum Beispiel Münzen. | (1) leer; (2) leer; (3) Komma; (4) leer. Mia sammelt viele Dinge, zum Beispiel Münzen
-18 | Noah (1) / treibt (2) / viel Sport (3) / zum Beispiel Judo (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Noah treibt viel Sport, zum Beispiel Judo. | (1) leer; (2) leer; (3) Komma; (4) leer. Noah treibt viel Sport, zum Beispiel Judo
-19 | Viele Tiere (1) / besonders Murmeltiere (2) / schlafen (3) / im Winter (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Viele Tiere, besonders Murmeltiere, schlafen im Winter. | (1) Komma; (2) Komma; (3) leer; (4) leer. Viele Tiere, besonders Murmeltiere, schlafen im Winter
-20 | Wir (1) / kommen (2) / nächste Woche (3) / nämlich am Montag (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Wir kommen nächste Woche, nämlich am Montag. | (1) leer; (2) leer; (3) Komma; (4) leer. Wir kommen nächste Woche, nämlich am Montag
-21 | Zwei Fächer (1) / nämlich Kunst und Sport (2) / liegen (3) / Jonas (4) / besonders (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Zwei Fächer, nämlich Kunst und Sport, liegen Jonas besonders. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Zwei Fächer, nämlich Kunst und Sport, liegen Jonas besonders
-22 | Viele Tiere (1) / zum Beispiel Bären (2) / schlafen (3) / im Winter (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Viele Tiere, zum Beispiel Bären, schlafen im Winter. | (1) Komma; (2) Komma; (3) leer; (4) leer. Viele Tiere, zum Beispiel Bären, schlafen im Winter
-23 | Am Nachmittag (1) / und zwar gegen drei Uhr (2) / zieht (3) / ein Gewitter (4) / auf (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Am Nachmittag, und zwar gegen drei Uhr, zieht ein Gewitter auf. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Am Nachmittag, und zwar gegen drei Uhr, zieht ein Gewitter auf
-24 | Zwei Fächer (1) / nämlich Kunst und Sport (2) / liegen (3) / Ben (4) / besonders (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Zwei Fächer, nämlich Kunst und Sport, liegen Ben besonders. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Zwei Fächer, nämlich Kunst und Sport, liegen Ben besonders
-25 | Das Sofa (1) / liest (2) / gern (3) / besonders Kochbücher (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Das Sofa liest gern, besonders Kochbücher. | (1) leer; (2) leer; (3) Komma; (4) leer. Das Sofa liest gern, besonders Kochbücher
-26 | Zwei Fächer (1) / nämlich Kunst und Sport (2) / liegen (3) / Lea (4) / besonders (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Zwei Fächer, nämlich Kunst und Sport, liegen Lea besonders. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Zwei Fächer, nämlich Kunst und Sport, liegen Lea besonders
-27 | Viele Tiere (1) / vor allem Igel (2) / schlafen (3) / im Winter (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Viele Tiere, vor allem Igel, schlafen im Winter. | (1) Komma; (2) Komma; (3) leer; (4) leer. Viele Tiere, vor allem Igel, schlafen im Winter
-28 | In der Stadt (1) / besonders am Marktplatz (2) / ist (3) / es (4) / abends (5) / sehr laut (6) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer; (6) Punkt. In der Stadt, besonders am Marktplatz, ist es abends sehr laut. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer; (6) leer. In der Stadt, besonders am Marktplatz, ist es abends sehr laut
-29 | Ali (1) / spielt (2) / im Verein (3) / und zwar jeden Samstag (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ali spielt im Verein, und zwar jeden Samstag. | (1) leer; (2) leer; (3) Komma; (4) leer. Ali spielt im Verein, und zwar jeden Samstag
-30 | Im Garten (1) / wachsen (2) / viele Kräuter (3) / zum Beispiel Minze (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Im Garten wachsen viele Kräuter, zum Beispiel Minze. | (1) leer; (2) leer; (3) Komma; (4) leer. Im Garten wachsen viele Kräuter, zum Beispiel Minze
-31 | Die Pinguine (1) / nämlich die aus Hamburg (2) / üben (3) / Tuba (4) / im Keller (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Die Pinguine, nämlich die aus Hamburg, üben Tuba im Keller. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Die Pinguine, nämlich die aus Hamburg, üben Tuba im Keller
-32 | Die Pinguine (1) / vor allem der kleinste (2) / üben (3) / Tuba (4) / im Keller (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Die Pinguine, vor allem der kleinste, üben Tuba im Keller. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Die Pinguine, vor allem der kleinste, üben Tuba im Keller
-33 | Lea (1) / isst (2) / gern Obst (3) / zum Beispiel Pflaumen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Lea isst gern Obst, zum Beispiel Pflaumen. | (1) leer; (2) leer; (3) Komma; (4) leer. Lea isst gern Obst, zum Beispiel Pflaumen
-34 | Noah (1) / sammelt (2) / viele Dinge (3) / zum Beispiel Münzen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Noah sammelt viele Dinge, zum Beispiel Münzen. | (1) leer; (2) leer; (3) Komma; (4) leer. Noah sammelt viele Dinge, zum Beispiel Münzen
-35 | Mia (1) / spielt (2) / im Verein (3) / und zwar als Torwart (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Mia spielt im Verein, und zwar als Torwart. | (1) leer; (2) leer; (3) Komma; (4) leer. Mia spielt im Verein, und zwar als Torwart
-36 | Wir (1) / kommen (2) / nächste Woche (3) / und zwar am Freitag (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Wir kommen nächste Woche, und zwar am Freitag. | (1) leer; (2) leer; (3) Komma; (4) leer. Wir kommen nächste Woche, und zwar am Freitag
-37 | Mia (1) / isst (2) / gern Obst (3) / vor allem Trauben (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Mia isst gern Obst, vor allem Trauben. | (1) leer; (2) leer; (3) Komma; (4) leer. Mia isst gern Obst, vor allem Trauben
-38 | Zwei Fächer (1) / nämlich Kunst und Sport (2) / liegen (3) / Ali (4) / besonders (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Zwei Fächer, nämlich Kunst und Sport, liegen Ali besonders. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Zwei Fächer, nämlich Kunst und Sport, liegen Ali besonders
-39 | Noah (1) / sammelt (2) / viele Dinge (3) / vor allem Muscheln (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Noah sammelt viele Dinge, vor allem Muscheln. | (1) leer; (2) leer; (3) Komma; (4) leer. Noah sammelt viele Dinge, vor allem Muscheln
-40 | Sara (1) / sammelt (2) / viele Dinge (3) / vor allem Muscheln (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Sara sammelt viele Dinge, vor allem Muscheln. | (1) leer; (2) leer; (3) Komma; (4) leer. Sara sammelt viele Dinge, vor allem Muscheln
-41 | Ali (1) / treibt (2) / viel Sport (3) / zum Beispiel Judo (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ali treibt viel Sport, zum Beispiel Judo. | (1) leer; (2) leer; (3) Komma; (4) leer. Ali treibt viel Sport, zum Beispiel Judo
-42 | Mia (1) / treibt (2) / viel Sport (3) / vor allem Fußball (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Mia treibt viel Sport, vor allem Fußball. | (1) leer; (2) leer; (3) Komma; (4) leer. Mia treibt viel Sport, vor allem Fußball
-43 | Am Nachmittag (1) / und zwar gegen vier Uhr (2) / zieht (3) / ein Gewitter (4) / auf (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Am Nachmittag, und zwar gegen vier Uhr, zieht ein Gewitter auf. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Am Nachmittag, und zwar gegen vier Uhr, zieht ein Gewitter auf
-44 | Tom (1) / spielt (2) / im Verein (3) / und zwar jeden Samstag (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Tom spielt im Verein, und zwar jeden Samstag. | (1) leer; (2) leer; (3) Komma; (4) leer. Tom spielt im Verein, und zwar jeden Samstag
-45 | Tom (1) / treibt (2) / viel Sport (3) / vor allem Fußball (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Tom treibt viel Sport, vor allem Fußball. | (1) leer; (2) leer; (3) Komma; (4) leer. Tom treibt viel Sport, vor allem Fußball
-46 | Lea (1) / isst (2) / gern Obst (3) / besonders Birnen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Lea isst gern Obst, besonders Birnen. | (1) leer; (2) leer; (3) Komma; (4) leer. Lea isst gern Obst, besonders Birnen
-47 | Zwei Fächer (1) / nämlich Kunst und Sport (2) / liegen (3) / Sara (4) / besonders (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Zwei Fächer, nämlich Kunst und Sport, liegen Sara besonders. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Zwei Fächer, nämlich Kunst und Sport, liegen Sara besonders
-48 | Jonas (1) / treibt (2) / viel Sport (3) / vor allem Fußball (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Jonas treibt viel Sport, vor allem Fußball. | (1) leer; (2) leer; (3) Komma; (4) leer. Jonas treibt viel Sport, vor allem Fußball
-49 | Ben (1) / sammelt (2) / viele Dinge (3) / vor allem Muscheln (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ben sammelt viele Dinge, vor allem Muscheln. | (1) leer; (2) leer; (3) Komma; (4) leer. Ben sammelt viele Dinge, vor allem Muscheln
-50 | Lea (1) / sammelt (2) / viele Dinge (3) / vor allem Muscheln (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Lea sammelt viele Dinge, vor allem Muscheln. | (1) leer; (2) leer; (3) Komma; (4) leer. Lea sammelt viele Dinge, vor allem Muscheln
-51 | Ben (1) / spielt (2) / im Verein (3) / und zwar als Torwart (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ben spielt im Verein, und zwar als Torwart. | (1) leer; (2) leer; (3) Komma; (4) leer. Ben spielt im Verein, und zwar als Torwart
-52 | Das Sofa (1) / liest (2) / gern (3) / zum Beispiel Fahrpläne (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Das Sofa liest gern, zum Beispiel Fahrpläne. | (1) leer; (2) leer; (3) Komma; (4) leer. Das Sofa liest gern, zum Beispiel Fahrpläne
-53 | Emma (1) / spielt (2) / im Verein (3) / und zwar jeden Samstag (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Emma spielt im Verein, und zwar jeden Samstag. | (1) leer; (2) leer; (3) Komma; (4) leer. Emma spielt im Verein, und zwar jeden Samstag
-54 | Zwei Fächer (1) / nämlich Kunst und Sport (2) / liegen (3) / Tom (4) / besonders (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Zwei Fächer, nämlich Kunst und Sport, liegen Tom besonders. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Zwei Fächer, nämlich Kunst und Sport, liegen Tom besonders
-55 | Sara (1) / spielt (2) / im Verein (3) / und zwar als Torwart (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Sara spielt im Verein, und zwar als Torwart. | (1) leer; (2) leer; (3) Komma; (4) leer. Sara spielt im Verein, und zwar als Torwart
-56 | Ben (1) / spielt (2) / im Verein (3) / und zwar jeden Samstag (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ben spielt im Verein, und zwar jeden Samstag. | (1) leer; (2) leer; (3) Komma; (4) leer. Ben spielt im Verein, und zwar jeden Samstag
-57 | Mia (1) / treibt (2) / viel Sport (3) / nämlich Schwimmen und Klettern (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Mia treibt viel Sport, nämlich Schwimmen und Klettern. | (1) leer; (2) leer; (3) Komma; (4) leer. Mia treibt viel Sport, nämlich Schwimmen und Klettern
-58 | Lea (1) / spielt (2) / im Verein (3) / und zwar jeden Samstag (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Lea spielt im Verein, und zwar jeden Samstag. | (1) leer; (2) leer; (3) Komma; (4) leer. Lea spielt im Verein, und zwar jeden Samstag
-59 | Zwei Fächer (1) / nämlich Kunst und Sport (2) / liegen (3) / Noah (4) / besonders (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Zwei Fächer, nämlich Kunst und Sport, liegen Noah besonders. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Zwei Fächer, nämlich Kunst und Sport, liegen Noah besonders
-60 | Sara (1) / sammelt (2) / viele Dinge (3) / zum Beispiel Münzen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Sara sammelt viele Dinge, zum Beispiel Münzen. | (1) leer; (2) leer; (3) Komma; (4) leer. Sara sammelt viele Dinge, zum Beispiel Münzen
-61 | Tom (1) / spielt (2) / im Verein (3) / und zwar als Torwart (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Tom spielt im Verein, und zwar als Torwart. | (1) leer; (2) leer; (3) Komma; (4) leer. Tom spielt im Verein, und zwar als Torwart
-62 | Zwei Fächer (1) / nämlich Kunst und Sport (2) / liegen (3) / Mia (4) / besonders (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Zwei Fächer, nämlich Kunst und Sport, liegen Mia besonders. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Zwei Fächer, nämlich Kunst und Sport, liegen Mia besonders
-63 | Emma (1) / sammelt (2) / viele Dinge (3) / zum Beispiel Münzen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Emma sammelt viele Dinge, zum Beispiel Münzen. | (1) leer; (2) leer; (3) Komma; (4) leer. Emma sammelt viele Dinge, zum Beispiel Münzen
-64 | Ayla (1) / spielt (2) / im Verein (3) / und zwar als Torwart (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ayla spielt im Verein, und zwar als Torwart. | (1) leer; (2) leer; (3) Komma; (4) leer. Ayla spielt im Verein, und zwar als Torwart
-65 | Tom (1) / treibt (2) / viel Sport (3) / nämlich Schwimmen und Klettern (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Tom treibt viel Sport, nämlich Schwimmen und Klettern. | (1) leer; (2) leer; (3) Komma; (4) leer. Tom treibt viel Sport, nämlich Schwimmen und Klettern
-66 | Lea (1) / spielt (2) / im Verein (3) / und zwar als Torwart (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Lea spielt im Verein, und zwar als Torwart. | (1) leer; (2) leer; (3) Komma; (4) leer. Lea spielt im Verein, und zwar als Torwart
-67 | Mia (1) / sammelt (2) / viele Dinge (3) / vor allem Muscheln (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Mia sammelt viele Dinge, vor allem Muscheln. | (1) leer; (2) leer; (3) Komma; (4) leer. Mia sammelt viele Dinge, vor allem Muscheln
-```
+- Aufgabe: Warum steht nur in A ein Komma vor „vor allem“?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ In A ist der Satz vor „vor allem“ schon fertig, der Rest erklärt ihn nur. – „Bring warme Sachen mit.“ ist ein ganzer Satz. „vor allem Socken“ sagt genauer, was.
+  - ✗ In A steht „vor allem“ näher am Satzende als in B und braucht darum eines. – Die Stelle allein entscheidet nicht. Es kommt darauf an, ob der Satz davor fertig ist.
+  - ✗ In B wurde das Komma vergessen, vor „vor allem“ steht nämlich immer eines. – „auf die Socken“ gehört fest zu „achte“, es ist nichts Nachgeschobenes.
+- Lösung: In A ist der Satz vor „vor allem“ schon fertig, der Rest erklärt ihn nur.
+- Erklärung: Ein Komma steht, wenn der Teil ab „vor allem“ nur nachgeschoben ist.
+- Link: [../?via=tutor#komma-warum](../?via=tutor#komma-warum)
 
 ### Aufgabe erl-welche
 
@@ -233,11 +142,11 @@ Nr. | Satz | Lösung | F7
 Nr. | Satz | Lösung | F7
 1 | Das (1) / liegt (2) / vor allem am Wetter (3) | (1) leer; (2) leer; (3) Punkt. Das liegt vor allem am Wetter. | (1) leer; (2) leer; (3) leer. Das liegt vor allem am Wetter
 2 | Im Garten (1) / wachsen (2) / viele Kräuter (3) / zum Beispiel Minze (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Im Garten wachsen viele Kräuter, zum Beispiel Minze. | (1) leer; (2) leer; (3) Komma; (4) leer. Im Garten wachsen viele Kräuter, zum Beispiel Minze
-3 | Wir (1) / rechnen (2) / besonders mit Regen (3) | (1) leer; (2) leer; (3) Punkt. Wir rechnen besonders mit Regen. | (1) leer; (2) leer; (3) leer. Wir rechnen besonders mit Regen
+3 | Wir (1) / sorgen (2) / besonders für Ordnung (3) | (1) leer; (2) leer; (3) Punkt. Wir sorgen besonders für Ordnung. | (1) leer; (2) leer; (3) leer. Wir sorgen besonders für Ordnung
 4 | Zwei Fächer (1) / nämlich Kunst und Sport (2) / liegen (3) / Emma (4) / besonders (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Zwei Fächer, nämlich Kunst und Sport, liegen Emma besonders. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Zwei Fächer, nämlich Kunst und Sport, liegen Emma besonders
 5 | Tom (1) / isst (2) / gern Obst (3) / vor allem Trauben (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Tom isst gern Obst, vor allem Trauben. | (1) leer; (2) leer; (3) Komma; (4) leer. Tom isst gern Obst, vor allem Trauben
 6 | Ihr (1) / solltet (2) / besonders auf Ruhe (3) / achten (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ihr solltet besonders auf Ruhe achten. | (1) leer; (2) leer; (3) leer; (4) leer. Ihr solltet besonders auf Ruhe achten
-7 | Er (1) / wohnt (2) / vor allem bei Oma (3) | (1) leer; (2) leer; (3) Punkt. Er wohnt vor allem bei Oma. | (1) leer; (2) leer; (3) leer. Er wohnt vor allem bei Oma
+7 | Das (1) / besteht (2) / vor allem aus Wasser (3) | (1) leer; (2) leer; (3) Punkt. Das besteht vor allem aus Wasser. | (1) leer; (2) leer; (3) leer. Das besteht vor allem aus Wasser
 8 | Wir (1) / kommen (2) / nächste Woche (3) / und zwar am Freitag (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Wir kommen nächste Woche, und zwar am Freitag. | (1) leer; (2) leer; (3) Komma; (4) leer. Wir kommen nächste Woche, und zwar am Freitag
 9 | Emma (1) / sammelt (2) / viele Dinge (3) / zum Beispiel Münzen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Emma sammelt viele Dinge, zum Beispiel Münzen. | (1) leer; (2) leer; (3) Komma; (4) leer. Emma sammelt viele Dinge, zum Beispiel Münzen
 10 | Ali (1) / isst (2) / gern Obst (3) / besonders Birnen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ali isst gern Obst, besonders Birnen. | (1) leer; (2) leer; (3) Komma; (4) leer. Ali isst gern Obst, besonders Birnen

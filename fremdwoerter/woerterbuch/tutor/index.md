@@ -51,6 +51,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: ein Wort im Wörterbuch finden.
 
+Nach getrennt und zusammen geht es um Wörter aus anderen Sprachen. Bei ihnen hilft oft nur Nachschlagen, etwa wenn du ein Plakat
+beschriftest. Darum wiederholst du zuerst, wie ein Wörterbuch aufgebaut ist.
+
 Kannst du das schon? Ich kann die Schreibung eines Wortes im Wörterbuch und mit einer digitalen Rechtschreibhilfe nachschlagen.
 
 Im Wörterbuch stehen die Wörter **nach dem Alphabet** und in der **Grundform**: „Häuser“ findest du unter „Haus“.

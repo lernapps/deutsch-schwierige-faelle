@@ -5,7 +5,7 @@
   "pages": [
     {
       "path": "einschuebe/attribut/",
-      "title": "Das brauchst du hier",
+      "title": "Das brauchst du hier: Attribute",
       "recap": "deutsch/attribut"
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "path": "gruppen/gruppe-erkennen/",
-      "title": "Das brauchst du hier",
+      "title": "Das brauchst du hier: Gruppen erkennen",
       "recap": "deutsch/infinitiv-und-partizipgruppen"
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "path": "nominalisierung/artikelprobe/",
-      "title": "Das brauchst du hier",
+      "title": "Das brauchst du hier: Artikelprobe",
       "recap": "deutsch/grossschreibung"
     },
     {
@@ -83,14 +83,14 @@
     },
     {
       "path": "nominalisierung/nomen-pruefen/",
-      "title": "Einen Text prüfen",
+      "title": "Groß oder klein im ganzen Text",
       "competencies": [
         "nominalisierung-grossschreiben"
       ]
     },
     {
       "path": "getrennt-zusammen/zusammensetzung/",
-      "title": "Das brauchst du hier",
+      "title": "Das brauchst du hier: Zusammensetzungen",
       "recap": "deutsch/zusammensetzung"
     },
     {
@@ -116,7 +116,7 @@
     },
     {
       "path": "getrennt-zusammen/woerter-pruefen/",
-      "title": "Einen Text prüfen",
+      "title": "Getrennt oder zusammen im ganzen Text",
       "competencies": [
         "getrennt-und-zusammen"
       ]
@@ -147,7 +147,7 @@
     },
     {
       "path": "fremdwoerter/fremd-pruefen/",
-      "title": "Einen Text prüfen",
+      "title": "Fremdwörter im ganzen Text",
       "competencies": [
         "fremdwoerter-schreiben"
       ]

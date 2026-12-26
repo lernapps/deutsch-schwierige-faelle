@@ -28,11 +28,11 @@ das Zeichen zu nennen.
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?einstieg-pz=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?pz-gemischt=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/gruppen/partizipgruppen/?einstieg-pz=12&via=tutor#einstieg-pz`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/gruppen/partizipgruppen/?pz-gemischt=12&via=tutor#pz-gemischt`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -49,34 +49,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Am Satzanfang darfst du wählen, ein Nachtrag braucht zwei Kommas.
 
-### Probier es aus
+Gruppen mit „zu“ kennst du nun. Die zweite Art hat ein **Partizip**, eine Verbform wie „lächelnd“ oder „erschöpft“. Damit beschreibst
+du beim Erzählen, wie es jemandem gerade geht: „Laut keuchend, setzt sich Ali.“
 
-Ein **Partizip** ist eine Verbform wie „summend“ oder „erschöpft“. Mit den Wörtern, die dazugehören, bildet es
-eine **Partizipgruppe**: „vom Lauf erschöpft“. Setz die Kommas, die du für richtig hältst.
+### Ein Komma, ein anderer Ton
 
-- Aufgabe `einstieg-pz` (unten)
+**Beispiel: Aus einer Erzählung (ausgedacht)**
+
+**A:** „Am Tor wartet Paul müde lächelnd.“
+
+**B:** „Am Tor wartet Paul, müde lächelnd.“
+
+- Aufgabe `ton` (unten)
 
 ### Die Stelle entscheidet
 
-Braucht die Partizipgruppe ein Komma?:
-- Wo steht sie? | Beispiel | Komma
-- am Satzanfang | Leise pfeifend(,) kehrt Ida den Hof. | darf
-- Nachtrag nach dem Namen | Ida, leise pfeifend, kehrt den Hof. | muss, zweimal
-- Nachtrag am Satzende | Ida kehrt den Hof, leise pfeifend. | muss, davor
+Die Gruppe aus Partizip und dem, was dazugehört, heißt **Partizipgruppe**. In A sagt sie, **wie** Paul wartet; in B ist sie ein
+**Nachtrag**, nachgeschoben und nicht fest eingebaut, und bekommt darum ein Komma davor. Am Satzanfang darfst du ebenso wählen:
+„Leise pfeifend(,) kehrt Ida den Hof.“ Anders ist es zwischen Name und gebeugtem Verb: „Ida, leise pfeifend, kehrt den Hof.“ Vor dem
+Verb ist nur Platz für einen Teil, und das ist „Ida“. Die Gruppe kann dort nur ein Einschub sein und braucht **zwei** Kommas.
 
-**Merke: Das Komma macht die Gruppe zum Nachtrag**
-
-„Am Tor wartet Paul müde lächelnd.“ und „Am Tor wartet Paul, müde lächelnd.“ sind beide richtig. Ohne Komma
-sagt die Gruppe, **wie** Paul wartet. Mit Komma liest du sie als Nachtrag extra.
+**Merke: Am Anfang darfst du wählen; als Nachtrag bekommt die Gruppe ein Komma davor, mitten im Satz auch eines dahinter.**
 
 - **Nachtrag**: Ein Nachtrag ist nachgeschoben und nicht fest in den Satz eingebaut. Er wird mit Komma abgetrennt.
 
-**Beispiel: Der typische Fehler**
-
-„Ida, leise pfeifend kehrt den Hof.“ Hier fehlt das zweite Komma. Ein Nachtrag in der Mitte braucht zwei
-Zäune.
-
-### Übung
+### Entscheiden und setzen
 
 - Aufgabe `nachtrag-finden` (unten)
 
@@ -84,83 +81,17 @@ Zäune.
 
 - Aufgabe `pz-gemischt` (unten)
 
-### Aufgabe einstieg-pz
+### Aufgabe ton
 
-- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
-- Aufgabe: „Setze die Satzzeichen in die Lücken des Satzes: {Satz}“
-- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen) oder die angetippten Karten (pfosten).
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten. Pfosten: genau die gebeugten Verben sind angetippt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
-  - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
-  - F3: Beim Schneiden eine Wortgruppe getrennt, die beim Umstellen zusammen wandert.
-  - F4: Zeichen: Ein Komma vor „und“ oder „oder“ gesetzt, obwohl die Konjunktion schon verbindet.
-  - F5: Zeichen: Ein Komma zwischen gleichrangigen Gliedern ohne „und“ vergessen.
-  - F6: Zeichen: Ein Komma zwischen Subjekt, Verb und Objekt gesetzt, weil man beim Sprechen Luft holt.
-  - F7: Zeichen: Das Zeichen am Satzende vergessen.
-  - F8: Pfosten: ein gebeugtes Verb übersehen.
-  - F9: Pfosten: ein Wort angetippt, das kein gebeugtes Verb ist.
-- Link zu Nummer n: `../?einstieg-pz=n&via=tutor#einstieg-pz`
-- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
-
-```
-Nr. | Satz | Lösung | F7
-1 | Fröhlich pfeifend (1) / radelt (2) / Jonas (3) / zur Schule (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Fröhlich pfeifend radelt Jonas zur Schule. | (1) leer; (2) leer; (3) leer; (4) leer. Fröhlich pfeifend radelt Jonas zur Schule
-2 | Ungeduldig wartend (1) / steht (2) / Mia (3) / am Fenster (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ungeduldig wartend steht Mia am Fenster. | (1) leer; (2) leer; (3) leer; (4) leer. Ungeduldig wartend steht Mia am Fenster
-3 | Fröhlich pfeifend (1) / radelt (2) / Noah (3) / zur Schule (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Fröhlich pfeifend radelt Noah zur Schule. | (1) leer; (2) leer; (3) leer; (4) leer. Fröhlich pfeifend radelt Noah zur Schule
-4 | Frau Demir (1) / sichtlich überrascht (2) / liest (3) / die Karte (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Frau Demir, sichtlich überrascht, liest die Karte. | (1) Komma; (2) Komma; (3) leer; (4) leer. Frau Demir, sichtlich überrascht, liest die Karte
-5 | Laut summend (1) / bügelt (2) / Opa (3) / die Hemden (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Laut summend bügelt Opa die Hemden. | (1) leer; (2) leer; (3) leer; (4) leer. Laut summend bügelt Opa die Hemden
-6 | Fröhlich pfeifend (1) / radelt (2) / Ben (3) / zur Schule (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Fröhlich pfeifend radelt Ben zur Schule. | (1) leer; (2) leer; (3) leer; (4) leer. Fröhlich pfeifend radelt Ben zur Schule
-7 | Lea (1) / mit zwei Taschen bepackt (2) / steigt (3) / in den Zug (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Lea, mit zwei Taschen bepackt, steigt in den Zug. | (1) Komma; (2) Komma; (3) leer; (4) leer. Lea, mit zwei Taschen bepackt, steigt in den Zug
-8 | Ungeduldig wartend (1) / steht (2) / Noah (3) / am Fenster (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ungeduldig wartend steht Noah am Fenster. | (1) leer; (2) leer; (3) leer; (4) leer. Ungeduldig wartend steht Noah am Fenster
-9 | Mia (1) / vom Lauf erschöpft (2) / setzt (3) / sich (4) / ins Gras (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Mia, vom Lauf erschöpft, setzt sich ins Gras. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Mia, vom Lauf erschöpft, setzt sich ins Gras
-10 | Vom Lauf erschöpft (1) / setzt (2) / sich (3) / Noah (4) / ins Gras (5) | (1) leer; (2) leer; (3) leer; (4) leer; (5) Punkt. Vom Lauf erschöpft setzt sich Noah ins Gras. | (1) leer; (2) leer; (3) leer; (4) leer; (5) leer. Vom Lauf erschöpft setzt sich Noah ins Gras
-11 | Opa (1) / laut vor sich hin summend (2) / bügelt (3) / die Hemden (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Opa, laut vor sich hin summend, bügelt die Hemden. | (1) Komma; (2) Komma; (3) leer; (4) leer. Opa, laut vor sich hin summend, bügelt die Hemden
-12 | Ungeduldig wartend (1) / steht (2) / Sara (3) / am Fenster (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ungeduldig wartend steht Sara am Fenster. | (1) leer; (2) leer; (3) leer; (4) leer. Ungeduldig wartend steht Sara am Fenster
-13 | Ayla (1) / vom Lauf erschöpft (2) / setzt (3) / sich (4) / ins Gras (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Ayla, vom Lauf erschöpft, setzt sich ins Gras. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Ayla, vom Lauf erschöpft, setzt sich ins Gras
-14 | Vom Lauf erschöpft (1) / setzt (2) / sich (3) / Ayla (4) / ins Gras (5) | (1) leer; (2) leer; (3) leer; (4) leer; (5) Punkt. Vom Lauf erschöpft setzt sich Ayla ins Gras. | (1) leer; (2) leer; (3) leer; (4) leer; (5) leer. Vom Lauf erschöpft setzt sich Ayla ins Gras
-15 | Emma (1) / vom Lauf erschöpft (2) / setzt (3) / sich (4) / ins Gras (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Emma, vom Lauf erschöpft, setzt sich ins Gras. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Emma, vom Lauf erschöpft, setzt sich ins Gras
-16 | Jonas (1) / mit zwei Taschen bepackt (2) / steigt (3) / in den Zug (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Jonas, mit zwei Taschen bepackt, steigt in den Zug. | (1) Komma; (2) Komma; (3) leer; (4) leer. Jonas, mit zwei Taschen bepackt, steigt in den Zug
-17 | Die Giraffe (1) / leise Opern singend (2) / putzt (3) / ihre Fenster (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Die Giraffe, leise Opern singend, putzt ihre Fenster. | (1) Komma; (2) Komma; (3) leer; (4) leer. Die Giraffe, leise Opern singend, putzt ihre Fenster
-18 | Mia (1) / mit zwei Taschen bepackt (2) / steigt (3) / in den Zug (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Mia, mit zwei Taschen bepackt, steigt in den Zug. | (1) Komma; (2) Komma; (3) leer; (4) leer. Mia, mit zwei Taschen bepackt, steigt in den Zug
-19 | Vom Lauf erschöpft (1) / setzt (2) / sich (3) / Tom (4) / ins Gras (5) | (1) leer; (2) leer; (3) leer; (4) leer; (5) Punkt. Vom Lauf erschöpft setzt sich Tom ins Gras. | (1) leer; (2) leer; (3) leer; (4) leer; (5) leer. Vom Lauf erschöpft setzt sich Tom ins Gras
-20 | Fröhlich pfeifend (1) / radelt (2) / Tom (3) / zur Schule (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Fröhlich pfeifend radelt Tom zur Schule. | (1) leer; (2) leer; (3) leer; (4) leer. Fröhlich pfeifend radelt Tom zur Schule
-21 | Fröhlich pfeifend (1) / radelt (2) / Lea (3) / zur Schule (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Fröhlich pfeifend radelt Lea zur Schule. | (1) leer; (2) leer; (3) leer; (4) leer. Fröhlich pfeifend radelt Lea zur Schule
-22 | Von seinem Erfolg begeistert (1) / tanzt (2) / der Kaktus (3) / Tango (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Von seinem Erfolg begeistert tanzt der Kaktus Tango. | (1) leer; (2) leer; (3) leer; (4) leer. Von seinem Erfolg begeistert tanzt der Kaktus Tango
-23 | Vom Lauf erschöpft (1) / setzt (2) / sich (3) / Emma (4) / ins Gras (5) | (1) leer; (2) leer; (3) leer; (4) leer; (5) Punkt. Vom Lauf erschöpft setzt sich Emma ins Gras. | (1) leer; (2) leer; (3) leer; (4) leer; (5) leer. Vom Lauf erschöpft setzt sich Emma ins Gras
-24 | Noah (1) / vom Lauf erschöpft (2) / setzt (3) / sich (4) / ins Gras (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Noah, vom Lauf erschöpft, setzt sich ins Gras. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Noah, vom Lauf erschöpft, setzt sich ins Gras
-25 | Vom Lauf erschöpft (1) / setzt (2) / sich (3) / Jonas (4) / ins Gras (5) | (1) leer; (2) leer; (3) leer; (4) leer; (5) Punkt. Vom Lauf erschöpft setzt sich Jonas ins Gras. | (1) leer; (2) leer; (3) leer; (4) leer; (5) leer. Vom Lauf erschöpft setzt sich Jonas ins Gras
-26 | Vom Lauf erschöpft (1) / setzt (2) / sich (3) / Mia (4) / ins Gras (5) | (1) leer; (2) leer; (3) leer; (4) leer; (5) Punkt. Vom Lauf erschöpft setzt sich Mia ins Gras. | (1) leer; (2) leer; (3) leer; (4) leer; (5) leer. Vom Lauf erschöpft setzt sich Mia ins Gras
-27 | Ben (1) / mit zwei Taschen bepackt (2) / steigt (3) / in den Zug (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Ben, mit zwei Taschen bepackt, steigt in den Zug. | (1) Komma; (2) Komma; (3) leer; (4) leer. Ben, mit zwei Taschen bepackt, steigt in den Zug
-28 | Vom Lauf erschöpft (1) / setzt (2) / sich (3) / Lea (4) / ins Gras (5) | (1) leer; (2) leer; (3) leer; (4) leer; (5) Punkt. Vom Lauf erschöpft setzt sich Lea ins Gras. | (1) leer; (2) leer; (3) leer; (4) leer; (5) leer. Vom Lauf erschöpft setzt sich Lea ins Gras
-29 | Ayla (1) / mit zwei Taschen bepackt (2) / steigt (3) / in den Zug (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Ayla, mit zwei Taschen bepackt, steigt in den Zug. | (1) Komma; (2) Komma; (3) leer; (4) leer. Ayla, mit zwei Taschen bepackt, steigt in den Zug
-30 | Vom Lauf erschöpft (1) / setzt (2) / sich (3) / Ali (4) / ins Gras (5) | (1) leer; (2) leer; (3) leer; (4) leer; (5) Punkt. Vom Lauf erschöpft setzt sich Ali ins Gras. | (1) leer; (2) leer; (3) leer; (4) leer; (5) leer. Vom Lauf erschöpft setzt sich Ali ins Gras
-31 | Tom (1) / vom Lauf erschöpft (2) / setzt (3) / sich (4) / ins Gras (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Tom, vom Lauf erschöpft, setzt sich ins Gras. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Tom, vom Lauf erschöpft, setzt sich ins Gras
-32 | Ungeduldig wartend (1) / steht (2) / Tom (3) / am Fenster (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ungeduldig wartend steht Tom am Fenster. | (1) leer; (2) leer; (3) leer; (4) leer. Ungeduldig wartend steht Tom am Fenster
-33 | Ungeduldig wartend (1) / steht (2) / Jonas (3) / am Fenster (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ungeduldig wartend steht Jonas am Fenster. | (1) leer; (2) leer; (3) leer; (4) leer. Ungeduldig wartend steht Jonas am Fenster
-34 | Fröhlich pfeifend (1) / radelt (2) / Sara (3) / zur Schule (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Fröhlich pfeifend radelt Sara zur Schule. | (1) leer; (2) leer; (3) leer; (4) leer. Fröhlich pfeifend radelt Sara zur Schule
-35 | Ali (1) / vom Lauf erschöpft (2) / setzt (3) / sich (4) / ins Gras (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Ali, vom Lauf erschöpft, setzt sich ins Gras. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Ali, vom Lauf erschöpft, setzt sich ins Gras
-36 | Ungeduldig wartend (1) / steht (2) / Lea (3) / am Fenster (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ungeduldig wartend steht Lea am Fenster. | (1) leer; (2) leer; (3) leer; (4) leer. Ungeduldig wartend steht Lea am Fenster
-37 | Ungeduldig wartend (1) / steht (2) / Ayla (3) / am Fenster (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ungeduldig wartend steht Ayla am Fenster. | (1) leer; (2) leer; (3) leer; (4) leer. Ungeduldig wartend steht Ayla am Fenster
-38 | Emma (1) / mit zwei Taschen bepackt (2) / steigt (3) / in den Zug (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Emma, mit zwei Taschen bepackt, steigt in den Zug. | (1) Komma; (2) Komma; (3) leer; (4) leer. Emma, mit zwei Taschen bepackt, steigt in den Zug
-39 | Sara (1) / vom Lauf erschöpft (2) / setzt (3) / sich (4) / ins Gras (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Sara, vom Lauf erschöpft, setzt sich ins Gras. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Sara, vom Lauf erschöpft, setzt sich ins Gras
-40 | Ungeduldig wartend (1) / steht (2) / Ben (3) / am Fenster (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ungeduldig wartend steht Ben am Fenster. | (1) leer; (2) leer; (3) leer; (4) leer. Ungeduldig wartend steht Ben am Fenster
-41 | Noah (1) / mit zwei Taschen bepackt (2) / steigt (3) / in den Zug (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Noah, mit zwei Taschen bepackt, steigt in den Zug. | (1) Komma; (2) Komma; (3) leer; (4) leer. Noah, mit zwei Taschen bepackt, steigt in den Zug
-42 | Fröhlich pfeifend (1) / radelt (2) / Emma (3) / zur Schule (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Fröhlich pfeifend radelt Emma zur Schule. | (1) leer; (2) leer; (3) leer; (4) leer. Fröhlich pfeifend radelt Emma zur Schule
-43 | Ungeduldig wartend (1) / steht (2) / Ali (3) / am Fenster (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ungeduldig wartend steht Ali am Fenster. | (1) leer; (2) leer; (3) leer; (4) leer. Ungeduldig wartend steht Ali am Fenster
-44 | Lea (1) / vom Lauf erschöpft (2) / setzt (3) / sich (4) / ins Gras (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Lea, vom Lauf erschöpft, setzt sich ins Gras. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Lea, vom Lauf erschöpft, setzt sich ins Gras
-45 | Fröhlich pfeifend (1) / radelt (2) / Ayla (3) / zur Schule (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Fröhlich pfeifend radelt Ayla zur Schule. | (1) leer; (2) leer; (3) leer; (4) leer. Fröhlich pfeifend radelt Ayla zur Schule
-46 | Sara (1) / mit zwei Taschen bepackt (2) / steigt (3) / in den Zug (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Sara, mit zwei Taschen bepackt, steigt in den Zug. | (1) Komma; (2) Komma; (3) leer; (4) leer. Sara, mit zwei Taschen bepackt, steigt in den Zug
-47 | Ungeduldig wartend (1) / steht (2) / Emma (3) / am Fenster (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ungeduldig wartend steht Emma am Fenster. | (1) leer; (2) leer; (3) leer; (4) leer. Ungeduldig wartend steht Emma am Fenster
-48 | Vom Lauf erschöpft (1) / setzt (2) / sich (3) / Ben (4) / ins Gras (5) | (1) leer; (2) leer; (3) leer; (4) leer; (5) Punkt. Vom Lauf erschöpft setzt sich Ben ins Gras. | (1) leer; (2) leer; (3) leer; (4) leer; (5) leer. Vom Lauf erschöpft setzt sich Ben ins Gras
-49 | Fröhlich pfeifend (1) / radelt (2) / Ali (3) / zur Schule (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Fröhlich pfeifend radelt Ali zur Schule. | (1) leer; (2) leer; (3) leer; (4) leer. Fröhlich pfeifend radelt Ali zur Schule
-50 | Vom Lauf erschöpft (1) / setzt (2) / sich (3) / Sara (4) / ins Gras (5) | (1) leer; (2) leer; (3) leer; (4) leer; (5) Punkt. Vom Lauf erschöpft setzt sich Sara ins Gras. | (1) leer; (2) leer; (3) leer; (4) leer; (5) leer. Vom Lauf erschöpft setzt sich Sara ins Gras
-51 | Ben (1) / vom Lauf erschöpft (2) / setzt (3) / sich (4) / ins Gras (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Ben, vom Lauf erschöpft, setzt sich ins Gras. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Ben, vom Lauf erschöpft, setzt sich ins Gras
-52 | Ali (1) / mit zwei Taschen bepackt (2) / steigt (3) / in den Zug (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Ali, mit zwei Taschen bepackt, steigt in den Zug. | (1) Komma; (2) Komma; (3) leer; (4) leer. Ali, mit zwei Taschen bepackt, steigt in den Zug
-53 | Fröhlich pfeifend (1) / radelt (2) / Mia (3) / zur Schule (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Fröhlich pfeifend radelt Mia zur Schule. | (1) leer; (2) leer; (3) leer; (4) leer. Fröhlich pfeifend radelt Mia zur Schule
-54 | Tom (1) / mit zwei Taschen bepackt (2) / steigt (3) / in den Zug (4) | (1) Komma; (2) Komma; (3) leer; (4) Punkt. Tom, mit zwei Taschen bepackt, steigt in den Zug. | (1) Komma; (2) Komma; (3) leer; (4) leer. Tom, mit zwei Taschen bepackt, steigt in den Zug
-55 | Jonas (1) / vom Lauf erschöpft (2) / setzt (3) / sich (4) / ins Gras (5) | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) Punkt. Jonas, vom Lauf erschöpft, setzt sich ins Gras. | (1) Komma; (2) Komma; (3) leer; (4) leer; (5) leer. Jonas, vom Lauf erschöpft, setzt sich ins Gras
-```
+- Aufgabe: Was bewirkt das Komma in B?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „müde lächelnd“ wird nachgeschoben und für sich betont. – Mit Komma liest du die Gruppe als Nachtrag.
+  - ✗ „müde lächelnd“ meint jetzt eine andere Person als Paul. – Es bleibt Paul. Nur die Art, wie man die Gruppe liest, ändert sich.
+  - ✗ Ohne das Komma wäre der Satz A falsch geschrieben. – Beide Sätze sind richtig.
+- Lösung: „müde lächelnd“ wird nachgeschoben und für sich betont.
+- Erklärung: Ohne Komma sagt die Gruppe, wie Paul wartet. Mit Komma liest du sie extra.
+- Link: [../?via=tutor#ton](../?via=tutor#ton)
 
 ### Aufgabe nachtrag-finden
 
@@ -169,7 +100,7 @@ Nr. | Satz | Lösung | F7
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Der Hund liegt zufrieden schnaufend im Korb. – Ohne Komma sagt die Gruppe, wie er liegt.
   - ✓ Der Hund liegt im Korb, zufrieden schnaufend. – Das Komma trennt die Gruppe als Nachtrag ab.
-  - ✗ Zufrieden schnaufend legt sich der Hund hin. – Am Satzanfang steht kein Nachtrag. Ein Komma wäre hier nur erlaubt.
+  - ✗ Wenn er müde ist, liegt der Hund zufrieden schnaufend da. – Das Komma trennt den Nebensatz ab. Die Gruppe selbst steht fest im Satz.
 - Lösung: Der Hund liegt im Korb, zufrieden schnaufend.
 - Erklärung: Ein Nachtrag steht nachgeschoben und mit Komma abgetrennt.
 - Link: [../?via=tutor#nachtrag-finden](../?via=tutor#nachtrag-finden)
@@ -184,7 +115,7 @@ Nr. | Satz | Lösung | F7
   - ✗ Ali, vom Rennen erschöpft setzt sich. – Ein Nachtrag braucht auch hinten ein Komma.
   - ✗ Ali vom Rennen erschöpft, setzt sich. – Vor dem Nachtrag fehlt das Komma.
 - Lösung: Vom Rennen erschöpft, setzt sich Ali.; Vom Rennen erschöpft setzt sich Ali.
-- Erklärung: Am Anfang darfst du wählen, als Nachtrag stehen zwei Kommas.
+- Erklärung: Am Anfang darfst du wählen, als Nachtrag mitten im Satz stehen zwei Kommas.
 - Link: [../?via=tutor#pz-welche](../?via=tutor#pz-welche)
 
 ### Aufgabe pz-gemischt

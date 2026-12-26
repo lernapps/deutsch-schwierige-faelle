@@ -1,4 +1,4 @@
-# Das brauchst du hier
+# Das brauchst du hier: Zusammensetzungen
 
 Ein zusammengesetztes Wort hat ein Grundwort (hinten) und ein Bestimmungswort (vorn).
 

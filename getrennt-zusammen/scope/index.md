@@ -1,6 +1,6 @@
 # Getrennt oder zusammen
 
-## Das brauchst du hier
+## Das brauchst du hier: Zusammensetzungen
 
 Ein zusammengesetztes Wort hat ein Grundwort (hinten) und ein Bestimmungswort (vorn).
 
@@ -20,7 +20,7 @@ Nomen und Verb schreibt man meist getrennt („Rad fahren“). Die Merkwörter �
 Adjektiv und Verb schreibt man meist getrennt („laut singen“). Zusammen bei neuer Bedeutung („schwerfallen“),
 beides oft, wenn das Adjektiv das Ergebnis nennt („blank putzen/blankputzen“).
 
-## Einen Text prüfen
+## Getrennt oder zusammen im ganzen Text
 
 Fehlertext zu Getrennt- und Zusammenschreibung. Erlaubte zweite Schreibungen sind nie Fehler.
 

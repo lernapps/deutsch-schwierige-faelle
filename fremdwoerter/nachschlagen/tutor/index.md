@@ -49,11 +49,22 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Manche Fremdwörter darf man zweifach schreiben. Das Wörterbuch zeigt es.
 
-### Probier es aus
+Bausteine helfen, verraten aber nicht alles: Manche Wörter darf man auf zwei Arten schreiben. Bevor du auf dem Plakat „Megaphon“
+als Fehler anstreichst, schlägst du nach.
+
+### Zweimal richtig, einmal falsch
 
 - Aufgabe `delfin` (unten)
 
-### Eine Seite im Wörterbuch lesen
+### Nachschlagen statt raten
+
+„Delfin“ und „Delphin“ sind beide richtig. Eine zweite erlaubte Schreibung heißt **Variante**, und nur das Wörterbuch zeigt dir,
+ob es eine gibt. Die **Leitwörter** oben auf der Seite nennen das erste und das letzte Wort: Liegt dein Wort im Alphabet dazwischen,
+bist du richtig. Steht hinter einem Eintrag ein zweites Wort, sind beide richtig. Eine Rechtschreibhilfe unterstreicht Wörter, die
+sie nicht kennt. Das kann auch richtige treffen, zum Beispiel seltene oder zusammengesetzte Wörter, und sie übersieht echte, aber
+falsch gebrauchte Wörter wie „seid“ statt „seit“.
+
+**Merke: Die Hilfe kennt Wörter, nicht deinen Satz. Im Zweifel schlägst du selbst nach.**
 
 Nachgebaute Wörterbuchseite. Leitwörter oben: Grafik und Joghurt:
 - Eintrag | Was du daraus liest
@@ -63,25 +74,15 @@ Nachgebaute Wörterbuchseite. Leitwörter oben: Grafik und Joghurt:
 - Information, die | eine Schreibung, mit t
 - Joghurt, der oder das | eine Schreibung, zwei Artikel
 
-Auch „Megafon“ und „Megaphon“, „Orthografie“ und „Orthographie“ sind solche Paare.
-
-Die **Leitwörter** oben auf der Seite nennen das erste und das letzte Wort. Liegt dein Wort dazwischen, bist du
-richtig. Steht hinter einem Wort ein zweites mit Komma, sind **beide** richtig.
-
 - **Variante**: Eine Variante ist eine zweite erlaubte Schreibung desselben Wortes.
 
-**Merke: Die Rechtschreibhilfe**
-
-Sie unterstreicht Wörter, die sie nicht kennt. Ein echtes, aber falsches Wort wie „seid“ statt „seit“
-unterstreicht sie oft nicht. Lies deinen Satz selbst noch einmal.
-
-### Übung
+### Nachschlagen und entscheiden
 
 - Aufgabe `nur-eine` (unten)
 
 - Aufgabe `leitwoerter` (unten)
 
-- Aufgabe `hilfe-faelle` (unten)
+- Aufgabe `unterstrichen` (unten)
 
 - Aufgabe `varianten-wahl` (unten)
 
@@ -122,13 +123,17 @@ unterstreicht sie oft nicht. Lies deinen Satz selbst noch einmal.
 - Erklärung: Liegt dein Wort im Alphabet zwischen den Leitwörtern, steht es auf der Seite.
 - Link: [../?via=tutor#leitwoerter](../?via=tutor#leitwoerter)
 
-### Aufgabe hilfe-faelle
+### Aufgabe unterstrichen
 
-- Aufgabe: Findet die Rechtschreibhilfe das wahrscheinlich? Ordne zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Rytmus“ – meist unterstrichen: kein bekanntes Wort; „seid gestern“ – oft übersehen: „seid“ gibt es; „Delphin“ – kein Fehler: erlaubte Schreibung
-- Erklärung: Die Hilfe kennt Wörter, nicht deinen Satz. Lies selbst noch einmal.
-- Link: [../?via=tutor#hilfe-faelle](../?via=tutor#hilfe-faelle)
+- Aufgabe: Die Rechtschreibhilfe unterstreicht „Rhabarberbowle“. Was tust du zuerst?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Teile einzeln im Wörterbuch nachschlagen. – Stimmen „Rhabarber“ und „Bowle“, ist wohl auch das Ganze richtig.
+  - ✗ Den ersten Vorschlag der Hilfe übernehmen. – Die Hilfe kennt das Wort vielleicht nur nicht.
+  - ✗ Das Wort durch ein einfacheres ersetzen. – Ein richtiges Wort musst du nicht vermeiden.
+- Lösung: Die Teile einzeln im Wörterbuch nachschlagen.
+- Erklärung: Eine Markierung ist ein Hinweis, kein Beweis.
+- Link: [../?via=tutor#unterstrichen](../?via=tutor#unterstrichen)
 
 ### Aufgabe varianten-wahl
 

@@ -28,11 +28,11 @@ das Zeichen zu nennen.
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?einstieg-frei=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?frei-gemischt=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/gruppen/kannkomma/?einstieg-frei=12&via=tutor#einstieg-frei`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/gruppen/kannkomma/?frei-gemischt=12&via=tutor#frei-gemischt`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -49,130 +49,54 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Bei manchen Verben darfst du wählen, bei anderen steht kein Komma.
 
-### Probier es aus
+Gerade hast du gelernt: erweiterte Gruppe, also Komma. Zwei Ausnahmen brauchst du, damit du nicht aus Vorsicht eines setzt, wo keines
+stehen darf, etwa wenn du schreibst: „Du brauchst nicht zu warten.“
 
-Nicht jeder Satz braucht ein Komma. Entscheide bei jedem: Komma oder keines? Setz den Punkt ans Ende.
+### Drei Sätze über Jonas
 
-- Aufgabe `einstieg-frei` (unten)
+**Beispiel: Aus einem Chat (ausgedacht)**
+
+**A:** „Jonas hofft, früh da zu sein.“
+
+**B:** „Jonas versucht früh da zu sein.“
+
+**C:** „Jonas scheint früh da zu sein.“
+
+- Aufgabe `scheint` (unten)
 
 ### Muss, darf oder nie
 
-Die Grundregel bleibt: Eine **erweiterte** Gruppe mit „zu“ bekommt ein Komma. Es gibt zwei Ausnahmen. Frag
-zuerst: Welches Verb steht vor der Gruppe?
+In Satz C bilden zwei Verben zusammen **ein** Prädikat, wie „hat gelacht“. Man nennt das **mehrteiliges Prädikat**, und dazwischen
+steht kein Komma: nach „scheinen“, „brauchen“, „pflegen“ und „drohen“ (im Sinn von „gleich passieren“). Bei Verben wie „versuchen“, „versprechen“, „wagen“, „probieren“ oder „erlauben“ kannst du es so lesen wie in C (kein Komma) oder die Gruppe als eigenen Teil abtrennen
+(Komma). Beides ist richtig, darum steht in B keines und könnte doch eines stehen. In A bleibt die Grundregel: Nach „hoffen“ und
+allen anderen Verben bekommt die erweiterte Gruppe ein Komma. Steht nur „zu“ mit dem Verb da („Er hat keine Lust zu gehen.“),
+darfst du auch wählen, außer bei „um“, „ohne“ und „statt“.
 
-Was gilt nach diesem Verb?:
-- Verb | Komma | Beispiel
-- scheinen, brauchen, pflegen, drohen | keines | Er scheint fest zu schlafen.
-- versuchen, versprechen, wagen, probieren | frei | Ida wagt(,) leise zu widersprechen.
-- alle anderen | Pflicht | Paul hofft, früh anzukommen.
-
-Warum keines? „scheint zu schlafen“ ist **ein** Prädikat aus zwei Verben. Warum frei? Bei „versuchen“ darfst du alles als ein Prädikat
-lesen (kein Komma) oder die Gruppe abtrennen (Komma). Steht nur „zu“ mit dem Verb da („Er hat keine Lust zu gehen.“), darfst du auch wählen, außer
-bei „um“, „ohne“ und „statt“ (Regelwerk § 73, E2).
+**Merke: Schau auf das Verb vor der Gruppe: Es entscheidet, ob das Komma muss, darf oder nicht darf.**
 
 - **Mehrteiliges Prädikat**: Zwei Verben bilden zusammen das Prädikat, wie „scheint zu schlafen“. Dazwischen steht kein Komma.
 
-**Beispiel: Der typische Fehler**
-
-„Du brauchst, nicht zu warten.“ Nach „brauchen“ steht kein Komma: „Du brauchst nicht zu warten.“
-
-### Übung
+### Entscheiden und begründen
 
 - Aufgabe `beides-richtig` (unten)
 
 - Aufgabe `muss-oder-darf` (unten)
 
+- Aufgabe `wer-recht` (unten)
+
 - Aufgabe `frei-gemischt` (unten)
 
-### Aufgabe einstieg-frei
+### Aufgabe scheint
 
-- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
-- Aufgabe: „Setze die Satzzeichen in die Lücken des Satzes: {Satz}“
-- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen) oder die angetippten Karten (pfosten).
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten. Pfosten: genau die gebeugten Verben sind angetippt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
-  - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
-  - F3: Beim Schneiden eine Wortgruppe getrennt, die beim Umstellen zusammen wandert.
-  - F4: Zeichen: Ein Komma vor „und“ oder „oder“ gesetzt, obwohl die Konjunktion schon verbindet.
-  - F5: Zeichen: Ein Komma zwischen gleichrangigen Gliedern ohne „und“ vergessen.
-  - F6: Zeichen: Ein Komma zwischen Subjekt, Verb und Objekt gesetzt, weil man beim Sprechen Luft holt.
-  - F7: Zeichen: Das Zeichen am Satzende vergessen.
-  - F8: Pfosten: ein gebeugtes Verb übersehen.
-  - F9: Pfosten: ein Wort angetippt, das kein gebeugtes Verb ist.
-- Link zu Nummer n: `../?einstieg-frei=n&via=tutor#einstieg-frei`
-- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
-
-```
-Nr. | Satz | Lösung | F7
-1 | Jonas (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Jonas probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Jonas probiert einen Handstand zu machen
-2 | Mia (1) / läuft (2) / um den Ball zu holen (3) | (1) leer; (2) Komma; (3) Punkt. Mia läuft, um den Ball zu holen. | (1) leer; (2) Komma; (3) leer. Mia läuft, um den Ball zu holen
-3 | Noah (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Noah probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Noah probiert einen Handstand zu machen
-4 | Ayla (1) / bittet (2) / die Lehrerin (3) / das Fenster zu öffnen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ayla bittet die Lehrerin, das Fenster zu öffnen. | (1) leer; (2) leer; (3) Komma; (4) leer. Ayla bittet die Lehrerin, das Fenster zu öffnen
-5 | Der Regen (1) / scheint (2) / nun (3) / bald aufzuhören (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Der Regen scheint nun bald aufzuhören. | (1) leer; (2) leer; (3) leer; (4) leer. Der Regen scheint nun bald aufzuhören
-6 | Ali (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Ali versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Ali versucht das Fahrrad zu reparieren
-7 | Ayla (1) / hofft (2) / am Samstag Kuchen backen zu dürfen (3) | (1) leer; (2) Komma; (3) Punkt. Ayla hofft, am Samstag Kuchen backen zu dürfen. | (1) leer; (2) Komma; (3) leer. Ayla hofft, am Samstag Kuchen backen zu dürfen
-8 | Der Nachbar (1) / scheint (2) / nun (3) / nichts zu hören (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Der Nachbar scheint nun nichts zu hören. | (1) leer; (2) leer; (3) leer; (4) leer. Der Nachbar scheint nun nichts zu hören
-9 | Statt zu schimpfen (1) / lacht (2) / Opa (3) / laut (4) | (1) Komma; (2) leer; (3) leer; (4) Punkt. Statt zu schimpfen, lacht Opa laut. | (1) Komma; (2) leer; (3) leer; (4) leer. Statt zu schimpfen, lacht Opa laut
-10 | Du (1) / brauchst (2) / heute (3) / nur kurz zu warten (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Du brauchst heute nur kurz zu warten. | (1) leer; (2) leer; (3) leer; (4) leer. Du brauchst heute nur kurz zu warten
-11 | Die Mutter (1) / verbietet (2) / dem Kind (3) / allein zum See zu gehen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Die Mutter verbietet dem Kind, allein zum See zu gehen. | (1) leer; (2) leer; (3) Komma; (4) leer. Die Mutter verbietet dem Kind, allein zum See zu gehen
-12 | Du (1) / brauchst (2) / heute (3) / nicht zu kochen (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Du brauchst heute nicht zu kochen. | (1) leer; (2) leer; (3) leer; (4) leer. Du brauchst heute nicht zu kochen
-13 | Jonas (1) / bittet (2) / die Lehrerin (3) / das Fenster zu öffnen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Jonas bittet die Lehrerin, das Fenster zu öffnen. | (1) leer; (2) leer; (3) Komma; (4) leer. Jonas bittet die Lehrerin, das Fenster zu öffnen
-14 | Lea (1) / hofft (2) / am Samstag Kuchen backen zu dürfen (3) | (1) leer; (2) Komma; (3) Punkt. Lea hofft, am Samstag Kuchen backen zu dürfen. | (1) leer; (2) Komma; (3) leer. Lea hofft, am Samstag Kuchen backen zu dürfen
-15 | Ali (1) / verspricht (2) / pünktlich zu kommen (3) | (1) leer; (2) leer; (3) Punkt. Ali verspricht pünktlich zu kommen. | (1) leer; (2) leer; (3) leer. Ali verspricht pünktlich zu kommen
-16 | Der Junge (1) / übt (2) / jeden Tag (3) / um Tuba zu spielen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Der Junge übt jeden Tag, um Tuba zu spielen. | (1) leer; (2) leer; (3) Komma; (4) leer. Der Junge übt jeden Tag, um Tuba zu spielen
-17 | Ali (1) / bittet (2) / die Lehrerin (3) / das Fenster zu öffnen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ali bittet die Lehrerin, das Fenster zu öffnen. | (1) leer; (2) leer; (3) Komma; (4) leer. Ali bittet die Lehrerin, das Fenster zu öffnen
-18 | Ben (1) / scheint (2) / schon (3) / das Rätsel zu kennen (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ben scheint schon das Rätsel zu kennen. | (1) leer; (2) leer; (3) leer; (4) leer. Ben scheint schon das Rätsel zu kennen
-19 | Opa (1) / pflegt (2) / jeden Tag (3) / am Abend Zeitung zu lesen (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Opa pflegt jeden Tag am Abend Zeitung zu lesen. | (1) leer; (2) leer; (3) leer; (4) leer. Opa pflegt jeden Tag am Abend Zeitung zu lesen
-20 | Der Trainer (1) / rät (2) / der Mannschaft (3) / früher schlafen zu gehen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Der Trainer rät der Mannschaft, früher schlafen zu gehen. | (1) leer; (2) leer; (3) Komma; (4) leer. Der Trainer rät der Mannschaft, früher schlafen zu gehen
-21 | Emma (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Emma versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Emma versucht das Fahrrad zu reparieren
-22 | Der alte Baum (1) / droht (2) / heute (3) / im Sturm umzufallen (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Der alte Baum droht heute im Sturm umzufallen. | (1) leer; (2) leer; (3) leer; (4) leer. Der alte Baum droht heute im Sturm umzufallen
-23 | Sara (1) / bittet (2) / die Lehrerin (3) / das Fenster zu öffnen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Sara bittet die Lehrerin, das Fenster zu öffnen. | (1) leer; (2) leer; (3) Komma; (4) leer. Sara bittet die Lehrerin, das Fenster zu öffnen
-24 | Ayla (1) / freut (2) / sich (3) / die neue Klasse kennenzulernen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ayla freut sich, die neue Klasse kennenzulernen. | (1) leer; (2) leer; (3) Komma; (4) leer. Ayla freut sich, die neue Klasse kennenzulernen
-25 | Der Kühlschrank (1) / scheint (2) / nachts (3) / vom Urlaub zu träumen (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Der Kühlschrank scheint nachts vom Urlaub zu träumen. | (1) leer; (2) leer; (3) leer; (4) leer. Der Kühlschrank scheint nachts vom Urlaub zu träumen
-26 | Mia (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Mia probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Mia probiert einen Handstand zu machen
-27 | Um rechtzeitig anzukommen (1) / fährt (2) / Tom (3) / früh los (4) | (1) Komma; (2) leer; (3) leer; (4) Punkt. Um rechtzeitig anzukommen, fährt Tom früh los. | (1) Komma; (2) leer; (3) leer; (4) leer. Um rechtzeitig anzukommen, fährt Tom früh los
-28 | Tom (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Tom probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Tom probiert einen Handstand zu machen
-29 | Ohne ein Wort zu sagen (1) / geht (2) / Lea (3) / ins Bett (4) | (1) Komma; (2) leer; (3) leer; (4) Punkt. Ohne ein Wort zu sagen, geht Lea ins Bett. | (1) Komma; (2) leer; (3) leer; (4) leer. Ohne ein Wort zu sagen, geht Lea ins Bett
-30 | Die Giraffe (1) / steigt (2) / auf eine Leiter (3) / um ihre Wolke zu bügeln (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Die Giraffe steigt auf eine Leiter, um ihre Wolke zu bügeln. | (1) leer; (2) leer; (3) Komma; (4) leer. Die Giraffe steigt auf eine Leiter, um ihre Wolke zu bügeln
-31 | Ayla (1) / verspricht (2) / pünktlich zu kommen (3) | (1) leer; (2) leer; (3) Punkt. Ayla verspricht pünktlich zu kommen. | (1) leer; (2) leer; (3) leer. Ayla verspricht pünktlich zu kommen
-32 | Den Rasen zu mähen (1) / hat (2) / Mia (3) / gestern (4) / vergessen (5) | (1) Komma; (2) leer; (3) leer; (4) leer; (5) Punkt. Den Rasen zu mähen, hat Mia gestern vergessen. | (1) Komma; (2) leer; (3) leer; (4) leer; (5) leer. Den Rasen zu mähen, hat Mia gestern vergessen
-33 | Tom (1) / vergisst oft (2) / sein Heft mitzubringen (3) | (1) leer; (2) Komma; (3) Punkt. Tom vergisst oft, sein Heft mitzubringen. | (1) leer; (2) Komma; (3) leer. Tom vergisst oft, sein Heft mitzubringen
-34 | Der Hund (1) / scheint (2) / im Korb (3) / tief zu schlafen (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Der Hund scheint im Korb tief zu schlafen. | (1) leer; (2) leer; (3) leer; (4) leer. Der Hund scheint im Korb tief zu schlafen
-35 | Jonas (1) / hofft (2) / am Samstag Kuchen backen zu dürfen (3) | (1) leer; (2) Komma; (3) Punkt. Jonas hofft, am Samstag Kuchen backen zu dürfen. | (1) leer; (2) Komma; (3) leer. Jonas hofft, am Samstag Kuchen backen zu dürfen
-36 | Das Regal (1) / droht (2) / im Flur (3) / gleich umzukippen (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Das Regal droht im Flur gleich umzukippen. | (1) leer; (2) leer; (3) leer; (4) leer. Das Regal droht im Flur gleich umzukippen
-37 | Oma (1) / pflegt (2) / früh aufzustehen (3) | (1) leer; (2) leer; (3) Punkt. Oma pflegt früh aufzustehen. | (1) leer; (2) leer; (3) leer. Oma pflegt früh aufzustehen
-38 | Lea (1) / verspricht (2) / pünktlich zu kommen (3) | (1) leer; (2) leer; (3) Punkt. Lea verspricht pünktlich zu kommen. | (1) leer; (2) leer; (3) leer. Lea verspricht pünktlich zu kommen
-39 | Jonas (1) / verspricht (2) / pünktlich zu kommen (3) | (1) leer; (2) leer; (3) Punkt. Jonas verspricht pünktlich zu kommen. | (1) leer; (2) leer; (3) leer. Jonas verspricht pünktlich zu kommen
-40 | Ali (1) / redet (2) / lange (3) / anstatt endlich anzufangen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ali redet lange, anstatt endlich anzufangen. | (1) leer; (2) leer; (3) Komma; (4) leer. Ali redet lange, anstatt endlich anzufangen
-41 | Tom (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Tom versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Tom versucht das Fahrrad zu reparieren
-42 | Die Klasse (1) / beschließt (2) / einen Ausflug zu machen (3) | (1) leer; (2) Komma; (3) Punkt. Die Klasse beschließt, einen Ausflug zu machen. | (1) leer; (2) Komma; (3) leer. Die Klasse beschließt, einen Ausflug zu machen
-43 | Anstatt Hausaufgaben zu machen (1) / zockt (2) / Tom (3) / am Handy (4) | (1) Komma; (2) leer; (3) leer; (4) Punkt. Anstatt Hausaufgaben zu machen, zockt Tom am Handy. | (1) Komma; (2) leer; (3) leer; (4) leer. Anstatt Hausaufgaben zu machen, zockt Tom am Handy
-44 | Emma (1) / scheint (2) / schon (3) / das Rätsel zu kennen (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Emma scheint schon das Rätsel zu kennen. | (1) leer; (2) leer; (3) leer; (4) leer. Emma scheint schon das Rätsel zu kennen
-45 | Um den Bus zu erreichen (1) / läuft (2) / Jonas (3) / sehr schnell (4) | (1) Komma; (2) leer; (3) leer; (4) Punkt. Um den Bus zu erreichen, läuft Jonas sehr schnell. | (1) Komma; (2) leer; (3) leer; (4) leer. Um den Bus zu erreichen, läuft Jonas sehr schnell
-46 | Ohne ein Wort zu sagen (1) / geht (2) / Sara (3) / ins Bett (4) | (1) Komma; (2) leer; (3) leer; (4) Punkt. Ohne ein Wort zu sagen, geht Sara ins Bett. | (1) Komma; (2) leer; (3) leer; (4) leer. Ohne ein Wort zu sagen, geht Sara ins Bett
-47 | Ohne lange zu überlegen (1) / springt (2) / Lea (3) / ins Wasser (4) | (1) Komma; (2) leer; (3) leer; (4) Punkt. Ohne lange zu überlegen, springt Lea ins Wasser. | (1) Komma; (2) leer; (3) leer; (4) leer. Ohne lange zu überlegen, springt Lea ins Wasser
-48 | Ayla (1) / wagt (2) / vom Dreier zu springen (3) | (1) leer; (2) leer; (3) Punkt. Ayla wagt vom Dreier zu springen. | (1) leer; (2) leer; (3) leer. Ayla wagt vom Dreier zu springen
-49 | Mia (1) / verspricht (2) / pünktlich zu kommen (3) | (1) leer; (2) leer; (3) Punkt. Mia verspricht pünktlich zu kommen. | (1) leer; (2) leer; (3) leer. Mia verspricht pünktlich zu kommen
-50 | Jonas (1) / scheint (2) / schon (3) / das Rätsel zu kennen (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Jonas scheint schon das Rätsel zu kennen. | (1) leer; (2) leer; (3) leer; (4) leer. Jonas scheint schon das Rätsel zu kennen
-51 | Sara (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Sara versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Sara versucht das Fahrrad zu reparieren
-52 | Oma (1) / macht (2) / nichts (3) / außer in Ruhe zu lesen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Oma macht nichts, außer in Ruhe zu lesen. | (1) leer; (2) leer; (3) Komma; (4) leer. Oma macht nichts, außer in Ruhe zu lesen
-53 | Jonas (1) / redet (2) / lange (3) / anstatt endlich anzufangen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Jonas redet lange, anstatt endlich anzufangen. | (1) leer; (2) leer; (3) Komma; (4) leer. Jonas redet lange, anstatt endlich anzufangen
-54 | Jonas (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Jonas versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Jonas versucht das Fahrrad zu reparieren
-55 | Ayla (1) / versucht (2) / das Fahrrad zu reparieren (3) | (1) leer; (2) leer; (3) Punkt. Ayla versucht das Fahrrad zu reparieren. | (1) leer; (2) leer; (3) leer. Ayla versucht das Fahrrad zu reparieren
-56 | Der Kaktus (1) / versucht (2) / heimlich Rad zu fahren (3) | (1) leer; (2) leer; (3) Punkt. Der Kaktus versucht heimlich Rad zu fahren. | (1) leer; (2) leer; (3) leer. Der Kaktus versucht heimlich Rad zu fahren
-57 | Ben (1) / wagt (2) / vom Dreier zu springen (3) | (1) leer; (2) leer; (3) Punkt. Ben wagt vom Dreier zu springen. | (1) leer; (2) leer; (3) leer. Ben wagt vom Dreier zu springen
-58 | Tom (1) / bittet (2) / die Lehrerin (3) / das Fenster zu öffnen (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Tom bittet die Lehrerin, das Fenster zu öffnen. | (1) leer; (2) leer; (3) Komma; (4) leer. Tom bittet die Lehrerin, das Fenster zu öffnen
-59 | Ohne ein Wort zu sagen (1) / geht (2) / Emma (3) / ins Bett (4) | (1) Komma; (2) leer; (3) leer; (4) Punkt. Ohne ein Wort zu sagen, geht Emma ins Bett. | (1) Komma; (2) leer; (3) leer; (4) leer. Ohne ein Wort zu sagen, geht Emma ins Bett
-60 | Ohne lange zu überlegen (1) / springt (2) / Ali (3) / ins Wasser (4) | (1) Komma; (2) leer; (3) leer; (4) Punkt. Ohne lange zu überlegen, springt Ali ins Wasser. | (1) Komma; (2) leer; (3) leer; (4) leer. Ohne lange zu überlegen, springt Ali ins Wasser
-61 | Ayla (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Ayla probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Ayla probiert einen Handstand zu machen
-62 | Ben (1) / probiert (2) / einen Handstand zu machen (3) | (1) leer; (2) leer; (3) Punkt. Ben probiert einen Handstand zu machen. | (1) leer; (2) leer; (3) leer. Ben probiert einen Handstand zu machen
-63 | Ben (1) / ruft (2) / an (3) / ohne lange zu warten (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Ben ruft an, ohne lange zu warten. | (1) leer; (2) leer; (3) Komma; (4) leer. Ben ruft an, ohne lange zu warten
-64 | Lea (1) / scheint (2) / schon (3) / das Rätsel zu kennen (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Lea scheint schon das Rätsel zu kennen. | (1) leer; (2) leer; (3) leer; (4) leer. Lea scheint schon das Rätsel zu kennen
-65 | Um nicht zu frieren (1) / zieht (2) / Tom (3) / zwei Pullover (4) / an (5) | (1) Komma; (2) leer; (3) leer; (4) leer; (5) Punkt. Um nicht zu frieren, zieht Tom zwei Pullover an. | (1) Komma; (2) leer; (3) leer; (4) leer; (5) leer. Um nicht zu frieren, zieht Tom zwei Pullover an
-66 | Bei dem Regen zu zelten (1) / gefällt (2) / niemandem (3) | (1) Komma; (2) leer; (3) Punkt. Bei dem Regen zu zelten, gefällt niemandem. | (1) Komma; (2) leer; (3) leer. Bei dem Regen zu zelten, gefällt niemandem
-67 | Ali (1) / scheint (2) / schon (3) / das Rätsel zu kennen (4) | (1) leer; (2) leer; (3) leer; (4) Punkt. Ali scheint schon das Rätsel zu kennen. | (1) leer; (2) leer; (3) leer; (4) leer. Ali scheint schon das Rätsel zu kennen
-```
+- Aufgabe: In welchem Satz tut Jonas nichts Eigenes: Es sieht nur so aus, als sei er früh da?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ In Satz A – Jonas tut hier etwas Eigenes: Er hofft. Worauf? Früh da zu sein.
+  - ✗ In Satz B – Jonas tut hier etwas Eigenes: Er versucht etwas. Was? Früh da zu sein.
+  - ✓ In Satz C – „scheint“ ist keine eigene Handlung. Es heißt nur: Es sieht so aus, als sei er früh da.
+- Lösung: In Satz C
+- Erklärung: In Satz C bilden „scheint“ und „zu sein“ zusammen das Prädikat.
+- Link: [../?via=tutor#scheint](../?via=tutor#scheint)
 
 ### Aufgabe beides-richtig
 
@@ -182,7 +106,7 @@ Nr. | Satz | Lösung | F7
   - ✓ Jonas verspricht pünktlich zu kommen. – Nach „versprechen“ darf das Komma fehlen.
   - ✓ Jonas verspricht, pünktlich zu kommen. – Das freiwillige Komma darf auch stehen.
   - ✗ Die Katze scheint, den Vogel zu sehen. – Nach „scheinen“ steht kein Komma.
-  - ✗ Ida hofft am Abend zu gewinnen. – „hoffen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht (Regelwerk § 73, E1).
+  - ✗ Ida hofft das Rennen zu gewinnen. – „hoffen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht (Regelwerk § 73, E1).
 - Lösung: Jonas verspricht pünktlich zu kommen.; Jonas verspricht, pünktlich zu kommen.
 - Erklärung: Frag beim Verb nach. Nur bei wenigen darfst du wählen.
 - Link: [../?via=tutor#beides-richtig](../?via=tutor#beides-richtig)
@@ -198,6 +122,18 @@ Nr. | Satz | Lösung | F7
 - Lösung: Er versprach, sein Zimmer aufzuräumen.
 - Erklärung: Prüf das Verb davor und das erste Wort der Gruppe.
 - Link: [../?via=tutor#muss-oder-darf](../?via=tutor#muss-oder-darf)
+
+### Aufgabe wer-recht
+
+- Aufgabe: Ida schreibt: „Ich wage vom Turm zu springen.“ Tom sagt, da fehle ein Komma. Wer hat recht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ida, denn nach „wagen“ darf das Komma fehlen. – „wagen“ gehört zu den Verben, bei denen du wählen darfst.
+  - ✗ Tom, denn jede erweiterte Gruppe braucht eines. – Die Grundregel hat Ausnahmen. „wagen“ ist eine davon.
+  - ✗ Keiner, denn nach „wagen“ darf nie eines stehen. – Ein Komma darf dort stehen: „Ich wage, vom Turm zu springen.“
+- Lösung: Ida, denn nach „wagen“ darf das Komma fehlen.
+- Erklärung: Ob du wählen darfst, hängt vom Verb davor ab.
+- Link: [../?via=tutor#wer-recht](../?via=tutor#wer-recht)
 
 ### Aufgabe frei-gemischt
 

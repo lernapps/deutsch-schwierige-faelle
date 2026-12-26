@@ -49,17 +49,24 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du prüfst Kommas bei Gruppen mit der Checkliste und im Text.
 
-### Probier es aus
+Beide Arten von Gruppen kennst du. Bevor du eine Nachricht abschickst, in der etwas verabredet wird, gehst du sie mit der
+Checkliste durch. Die sechste Frage kommt neu dazu.
+
+### Nicht jedes fehlende Komma ist ein Fehler
 
 - Aufgabe `kein-fehler` (unten)
 
 ### Die neue Frage
 
-Die Checkliste bekommt die sechste Frage. Sie gilt neben den fünf, die du schon kennst.
+Drei der Sätze oben haben an einer Stelle kein Komma, aber nur einer ist falsch. Prüf darum in dieser Reihenfolge: Wo ist die
+Gruppe? Welches Verb steht davor? Womit beginnt sie, und wo steht sie im Satz? Ist das Komma dort frei, darfst du es setzen oder
+weglassen.
 
-Interaktiv: Die Komma-Checkliste hat sechs Fragen. Die sechste ist neu: Gibt es eine Gruppe mit „zu“ oder mit einem Partizip, bei der ein Komma stehen muss? Steht es da?
+**Merke: Ein fehlendes freiwilliges Komma ist kein Fehler.**
 
-### Übung
+Interaktiv: Die Komma-Checkliste hat sechs Fragen. Die sechste ist neu: Gibt es eine Gruppe mit „zu“ oder mit einem Partizip? Steht das Komma dort richtig?
+
+### Prüfen und antworten
 
 - Aufgabe `checkliste-text` (unten)
 
@@ -177,13 +184,15 @@ Nr. | Text | Lösung | F1 | F2 | F3
 
 ### Aufgabe eigene-gruppen
 
-- Aufgabe: Schreib eine kurze Nachricht an eine Freundin oder einen Freund, vier bis sechs Sätze. Baue ein „um … zu“, ein „versuchen … zu“ und ein Partizip als Nachtrag ein. Prüfe sie danach mit allen sechs Fragen der Checkliste.
+- Aufgabe: Lea bittet dich, ihre Nachricht an Sam zu prüfen. Schreib Lea zurück: Schick ihr die Nachricht mit allen nötigen Kommas und erkläre, warum du sie setzt. Der Satz „Ich versprach meinem Trainer oft zu üben.“ ist auch ohne Komma richtig, kann aber zweierlei heißen: Schreib beide Fassungen mit Komma auf und sag, was sie bedeuten. Lea ist außerdem unsicher, ob in „Du brauchst nicht zu warten.“ ein Komma fehlt. Antworte ihr.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jede erweiterte Gruppe mit „zu“ hat ein Komma, außer nach „scheinen“ oder „brauchen“. Quelle: [/gruppen/pflichtkomma/#regel](../../../gruppen/pflichtkomma/#regel)
-  - P2 (Inhalt) Nach „versuchen“ hast du dich bewusst für oder gegen das Komma entschieden. Quelle: [/gruppen/kannkomma/#regel](../../../gruppen/kannkomma/#regel)
-  - P3 (Inhalt) Die Partizipgruppe hinter dem Namen hat vorn und hinten ein Komma. Quelle: [/gruppen/partizipgruppen/#regel](../../../gruppen/partizipgruppen/#regel)
-  - P4 (Inhalt) Du hast jede der sechs Fragen an deinen Text gestellt. Quelle: [/gruppen/gruppen-pruefen/#regel](../../../gruppen/gruppen-pruefen/#regel)
-- Musterantwort: Zum Beispiel: „Hallo Ida, ich komme früher, um dir beim Packen zu helfen. Ich versuche(,) pünktlich zu sein. Paul, vom Training erschöpft, bleibt zu Hause. Bringst du Saft, Brot und Obst mit? Bis bald!“ Die Klammer heißt: Das Komma darf stehen oder fehlen.
+  - P1 (Inhalt) Vor „um den Bus zu bekommen“ steht ein Komma, weil die Gruppe mit „um“ beginnt. Quelle: [/gruppen/pflichtkomma/#regel](../../../gruppen/pflichtkomma/#regel)
+  - P2 (Inhalt) „vom Training erschöpft“ hat davor und dahinter ein Komma, weil die Gruppe als Einschub zwischen „Paul“ und „bleibt“ steht. Quelle: [/gruppen/partizipgruppen/#regel](../../../gruppen/partizipgruppen/#regel)
+  - P3 (Inhalt) „… meinem Trainer, oft zu üben“ heißt: Ich will oft üben. „… meinem Trainer oft, zu üben“ heißt: Ich habe es oft versprochen. Pflicht ist dieses Komma nicht, es legt aber den Sinn fest. Quelle: [/gruppen/kannkomma/#regel](../../../gruppen/kannkomma/#regel)
+  - P4 (Inhalt) In „Du brauchst nicht zu warten.“ fehlt nichts: Nach „brauchen“ steht kein Komma. Quelle: [/gruppen/kannkomma/#regel](../../../gruppen/kannkomma/#regel)
+- Musterantwort: „Hallo Sam! Ich versprach meinem Trainer, oft zu üben. Heute muss ich früher gehen, um den Bus zu bekommen. Paul, vom Training erschöpft, bleibt noch da. Du brauchst nicht zu warten.“ Lea, vor „um den Bus zu bekommen“ steht ein Komma, weil die Gruppe mit „um“ beginnt. „vom Training erschöpft“ steht als Einschub zwischen „Paul“ und „bleibt“, also zwei Kommas. Das Komma im zweiten Satz ist frei: So, wie es oben steht, heißt er „Ich will oft üben“. Mit „Ich versprach meinem Trainer oft, zu üben.“ hättest du es schon oft versprochen. Beim letzten Satz fehlt keines, denn nach „brauchen“ steht kein Komma.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-gruppen](../?via=tutor#eigene-gruppen)

@@ -47,43 +47,58 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Titel, Namen und Text prüfen“
 
-Du erkennst, wann kein Komma hingehört, und prüfst einen Text mit der Komma-Checkliste.
+Du erkennst, wann kein Komma hingehört, und prüfst einen Text.
 
-### Probier es aus
+Appositionen und Erläuterungen kannst du jetzt abgrenzen. Bevor du einen eigenen Text verschickst, etwa eine Einladung, fehlt noch
+eins: Nicht jeder Name neben einem Wort bekommt Kommas. Und am Ende prüfst du den ganzen Text, Frage für Frage.
 
-- Aufgabe `enge-apposition` (unten)
+### Zwei Begrüßungen
 
-### Wann kein Komma steht
+**Beispiel: Auf dem Schulfest (ausgedacht)**
 
-**Titel oder Anrede und Name** gehören fest zusammen: „Onkel Paul“, „Frau Berger“, „Direktorin Engel“. Dazwischen
-steht kein Komma. Das nennt man **enge Apposition**.
+**A:** „Direktorin Engel begrüßt die Gäste.“
 
-Bei „der Igel Theo“ geht beides: als Einheit ohne Komma, oder mit zwei Kommas, wenn der Name nur nachgetragen
-wird: „Der Igel, Theo, tanzt.“
+**B:** „Unsere Direktorin, Frau Engel, begrüßt die Gäste.“
+
+- Aufgabe `nur-b` (unten)
+
+### Wann der Name keine Kommas bekommt
+
+In A ist „Direktorin“ nur ein Titel. Ohne den Namen steht es nicht allein, beide bilden eine Einheit: „Onkel Paul“, „Frau Berger“,
+„Direktorin Engel“. Das nennt man **enge Apposition**, und dazwischen steht kein Komma. In B beschreibt „Unsere Direktorin“ schon für
+sich, wer gemeint ist, und der Name ist nachgetragen. Manchmal geht beides: „Der Angeklagte Franz Meier schweigt.“ und „Der
+Angeklagte, Franz Meier, schweigt.“ sind richtig. Statt Kommas kann ein Einschub auch zwischen Gedankenstrichen oder in Klammern
+stehen: „Bello – der Hund von nebenan – bellt laut.“ Geübt wird hier das Komma.
+
+**Merke: Bilden Titel oder Anrede und Name eine Einheit, steht kein Komma.**
 
 - **Enge Apposition**: Bei einer engen Apposition bilden Titel oder Anrede und Name eine Einheit, ohne Komma.
 
-**Merke: Andere Zeichen für einen Einschub**
-
-Statt Kommas kann ein Einschub zwischen Gedankenstrichen oder in Klammern stehen: „Bello – der Hund von
-nebenan – bellt laut.“ „Bello (der Hund von nebenan) bellt laut.“ Geübt wird hier das Komma.
-
-Die vier Fragen davor, kurz wiederholt:
-- Frage nach | Darauf achtest du
-- Satzende | Frage mit ?, Aussage mit Punkt: „Kommst du?“
-- wörtlicher Rede | Lea ruft: „Komm her!“ Der Teil „Lea ruft“ ist der Begleitsatz.
-- Aufzählung | Gleichrangiges trennt ein Komma: „Äpfel, Birnen und Nüsse“
-- Teilsätzen | Jeder hat ein gebeugtes Verb: „Ich gehe, weil es regnet.“
+Für einen ganzen Text nimmst du die Komma-Checkliste. Sie fragt zuerst nach Zeichen, die du schon kennst: am Satzende, bei wörtlicher Rede, in Aufzählungen und zwischen Teilsätzen. Neu ist die Frage nach dem Einschub. Unter „Woran erkenne ich das?“ steht zu jeder Frage ein Hinweis.
 
 Interaktiv: Die Komma-Checkliste hat fünf Fragen: nach dem Zeichen am Satzende, nach der wörtlichen Rede, nach der Aufzählung, nach den Teilsätzen und, neu, nach dem Einschub: Erklärt eine Gruppe ein Wort davor, und kannst du sie weglassen? Steht sie dann zwischen Kommas?
 
-### Übung
+### Prüfen und antworten
+
+- Aufgabe `enge-apposition` (unten)
 
 - Aufgabe `checkliste-text` (unten)
 
 - Aufgabe `fehlertext` (unten)
 
 - Aufgabe `eigene-saetze` (unten)
+
+### Aufgabe nur-b
+
+- Aufgabe: Warum stehen in B Kommas und in A nicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ohne den Namen geht A nicht mehr, B bleibt auch ohne ihn vollständig. – „Direktorin begrüßt die Gäste.“ klingt falsch. „Unsere Direktorin begrüßt die Gäste.“ ist richtig.
+  - ✗ B ist der längere Satz, und in langen Sätzen braucht man Atempausen. – Die Länge entscheidet nicht über Kommas, sondern der Bau.
+  - ✗ Vor einem Namen, der mit „Frau“ anfängt, steht immer ein Komma. – „Wir fahren mit Frau Berger.“ hat keines.
+- Lösung: Ohne den Namen geht A nicht mehr, B bleibt auch ohne ihn vollständig.
+- Erklärung: Steht „Direktorin“ nur als Titel vor dem Namen, bilden beide eine Einheit.
+- Link: [../?via=tutor#nur-b](../?via=tutor#nur-b)
 
 ### Aufgabe enge-apposition
 
@@ -195,13 +210,15 @@ Nr. | Text | Lösung | F1 | F2 | F3
 
 ### Aufgabe eigene-saetze
 
-- Aufgabe: Schreib drei Sätze über eine erfundene Person oder ein erfundenes Tier. Im ersten steht eine Apposition mitten im Satz, im zweiten am Satzende. Im dritten steht eine Erläuterung mit „nämlich“ oder „vor allem“.
+- Aufgabe: Tom aus der Theater-AG will diese Ankündigung aushängen. Er hat alle Kommas vergessen. Schreib ihm zurück: den Text mit Kommas. Erkläre ihm außerdem, warum du bei „unsere neue Leiterin“, bei „Hausmeister Sommer“ und an den beiden Stellen mit „vor allem“ und „und zwar“ so entschieden hast.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Apposition mitten im Satz hat ein Komma davor und eines dahinter. Quelle: [/einschuebe/apposition/#regel](../../../einschuebe/apposition/#regel)
-  - P2 (Inhalt) Die Apposition am Satzende hat nur davor ein Komma. Quelle: [/einschuebe/apposition/#regel](../../../einschuebe/apposition/#regel)
-  - P3 (Inhalt) Vor der Erläuterung steht ein Komma. Quelle: [/einschuebe/erlaeuterung/#regel](../../../einschuebe/erlaeuterung/#regel)
-  - P4 (Inhalt) Titel oder Anrede und Name stehen ohne Komma. Quelle: [/einschuebe/pruefen/#regel](../../../einschuebe/pruefen/#regel)
-- Musterantwort: Zum Beispiel: „Kurt, ein alter Kapitän, strickt Mützen. Er wohnt neben Lotte, seiner Nichte. Sie isst gern Suppe, vor allem Linsensuppe.“
+  - P1 (Inhalt) Um „unsere neue Leiterin“ stehen zwei Kommas, weil die Gruppe Frau Demir erklärt und mitten im Satz steht. Quelle: [/einschuebe/apposition/#regel](../../../einschuebe/apposition/#regel)
+  - P2 (Inhalt) „Hausmeister Sommer“ bleibt ohne Komma, weil Titel und Name eine Einheit sind. Quelle: [/einschuebe/pruefen/#regel](../../../einschuebe/pruefen/#regel)
+  - P3 (Inhalt) Vor „vor allem Geschwister“ steht ein Komma, weil der Satz schon davor fertig ist. Vor „vor allem auf die Uhrzeit“ steht keines, denn ohne diesen Teil fehlt etwas. Quelle: [/einschuebe/erlaeuterung/#regel](../../../einschuebe/erlaeuterung/#regel)
+  - P4 (Inhalt) Vor „und zwar im Musikraum“ steht ein Komma, weil die Gruppe nur genauer erklärt. Quelle: [/einschuebe/erlaeuterung/#regel](../../../einschuebe/erlaeuterung/#regel)
+- Musterantwort: „Am Freitag spielt Frau Demir, unsere neue Leiterin, selbst mit. Den Räuber spielt Hausmeister Sommer. Ihr dürft Freunde mitbringen, vor allem Geschwister. Bitte achtet vor allem auf die Uhrzeit. Nach dem Stück gibt es Kuchen, und zwar im Musikraum.“ Tom, die Kommas um „unsere neue Leiterin“ stehen, weil die Gruppe nur noch einmal Frau Demir erklärt. Sie steht mitten im Satz, darum braucht sie zwei Kommas. „Hausmeister Sommer“ ist Titel und Name, also ohne Komma. „vor allem Geschwister“ ist nachgeschoben, der Satz war vorher schon fertig. „vor allem auf die Uhrzeit“ gehört fest zum Satz. „und zwar im Musikraum“ erklärt nur genauer, wo es Kuchen gibt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-saetze](../?via=tutor#eigene-saetze)

@@ -1,6 +1,6 @@
-# Einen Text prüfen – für deinen KI-Tutor
+# Getrennt oder zusammen im ganzen Text – für deinen KI-Tutor
 
-Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Schwierige Fälle: Komma und Rechtschreibung“ von lernapps.net, gerade auf der Seite „Einen Text prüfen“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
+Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Schwierige Fälle: Komma und Rechtschreibung“ von lernapps.net, gerade auf der Seite „Getrennt oder zusammen im ganzen Text“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
@@ -45,40 +45,43 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - `klar-und-woertlich`: Schreib wörtlich: keine Ironie, keine Redewendungen. Im Gegensatz zu oben fragst du am Anfang mit zwei oder drei Antworten zur Auswahl und nennst immer „Abschnitt x von y“.
 - `rechnen-anschaulich`: Zeig Zahlen der Seite als Menge, z. B. „37 sind 3 Zehner und 7 Einer“, aber nie das Ergebnis einer Aufgabe. Ein Schritt pro Nachricht, nie Zeitdruck.
 
-## Kontext: die Seite „Einen Text prüfen“
+## Kontext: die Seite „Getrennt oder zusammen im ganzen Text“
 
 Du findest falsche Getrennt- und Zusammenschreibung in Sätzen.
 
-### Probier es aus
+Drei Arten kennst du. Bei einem ganzen Aushang musst du zuerst erkennen, welche Art du vor dir hast, sonst nimmst du die falsche
+Probe.
+
+### Die falsche Probe
 
 - Aufgabe `beide-richtig` (unten)
 
-### So prüfst du
+### Zuerst die Wortarten
 
-Frag bei jeder Stelle: **Welche Wortarten** treffen sich? Zwei Verben: getrennt. Verbzusatz und Verb: zusammen.
-Nomen und Verb: Merkwort? Adjektiv und Verb: neue Bedeutung, Ergebnis oder „sehr“-Probe?
+Mia hat jedes Mal die Probe für eine andere Art genommen. Frag bei jeder Stelle zuerst, **welche Wortarten** sich treffen. Zwei Verben: getrennt, außer bei „kennen lernen“ und bei übertragener Bedeutung wie „sitzenbleiben“, da geht beides. Verbzusatz und Verb: zusammen. Nomen und Verb: meist getrennt, außer bei Merkwörtern. Adjektiv und Verb: neue Bedeutung, Ergebnis
+oder „sehr“-Probe? In „Paul will heute rad fahren.“ treffen sich Nomen und Verb, „Rad fahren“ ist kein Merkwort: also „**Rad**
+fahren“.
 
-So sieht das aus: „Paul will heute **rad fahren** und **laut singen**.“ „rad fahren“: Nomen und Verb, kein
-Merkwort, also „**Rad** fahren“. „laut singen“: „sehr laut“ passt, also richtig getrennt.
+**Merke: Frag zuerst, welche Wortarten sich treffen, dann wähle die Probe.**
 
-### Übung
+### Prüfen und antworten
 
 - Aufgabe `fehlertext-woerter` (unten)
 
-- Aufgabe `regel-zuordnen` (unten)
+- Aufgabe `zuerst-sinn` (unten)
 
 - Aufgabe `eigene-woerter` (unten)
 
 ### Aufgabe beide-richtig
 
-- Aufgabe: Bei welchem Paar sind beide Schreibungen richtig?
+- Aufgabe: Mia prüft „Rad fahren“ mit „sehr“ und sucht „laut singen“ unter den Merkwörtern. Was ist schiefgegangen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ stattfinden und statt finden – Nur „stattfinden“ ist richtig.
-  - ✓ Halt machen und haltmachen – Beide Schreibungen sind erlaubt.
-  - ✗ Rad fahren und radfahren – Als Verbindung schreibt man „Rad fahren“.
-- Lösung: Halt machen und haltmachen
-- Erklärung: Bei einigen Verbindungen wie „haltmachen“ lässt das Wörterverzeichnis beides zu.
+  - ✓ Sie hat die Proben vertauscht, jede passt zu anderen Wortarten. – „sehr“ gehört zu Adjektiv und Verb, Merkwörter zu Nomen und Verb.
+  - ✗ Die Proben passen, sie hat nur beide zu schnell durchgeführt. – „sehr Rad fahren“ sagt nichts: „Rad“ ist kein Adjektiv.
+  - ✗ Für beide Verbindungen braucht man nur die Liste der Merkwörter. – „laut“ ist ein Adjektiv. Dafür gibt es die „sehr“-Probe.
+- Lösung: Sie hat die Proben vertauscht, jede passt zu anderen Wortarten.
+- Erklärung: Welche Probe passt, hängt von den Wortarten ab.
 - Link: [../?via=tutor#beide-richtig](../?via=tutor#beide-richtig)
 
 ### Aufgabe fehlertext-woerter
@@ -107,15 +110,15 @@ Merkwort, also „**Rad** fahren“. „laut singen“: „sehr laut“ passt, a
   - Nr. 13: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Am Abend wollen wir tanzen gehen. Das Rad fahren macht Ben Spaß. Der kleine Bruder muss noch laufenlernen. Oma will im Urlaub radfahren. → Lösung: Satz 2: statt „Rad fahren“ richtig „Radfahren“. Satz 3: statt „laufenlernen“ richtig „laufen lernen“. Satz 4: statt „radfahren“ richtig „Rad fahren“.
   - Nr. 14: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Kannst du das Licht ausschalten? Nach dem Ausflug ist die Klasse zurückgefahren. In der neuen Klasse kann man viele Kinder kennenlern. Morgen will Ben an dem Rennen teil nehmen. → Lösung: Satz 3: statt „kennenlern“ richtig „kennenlernen“ oder „kennen lernen“. Satz 4: statt „teil nehmen“ richtig „teilnehmen“.
   - Nr. 15: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Tom lernt seit einem Jahr klavierspielen. Am Freitag wird das Konzert stattfinden. Die Gruppe will heute laut singen. Du sollst deutlich sprechen. → Lösung: Satz 1: statt „klavierspielen“ richtig „Klavier spielen“.
-  - Nr. 16: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. In der Pause soll man leisereden. Die Rechnung darf dir nicht schwerfallen. Die Nachbarn hören, wie Jonas sehr lautsingt. Am Sonntag wollen wir spazierengehen. → Lösung: Satz 1: statt „leisereden“ richtig „leise reden“. Satz 3: statt „sehr lautsingt“ richtig „sehr laut singt“. Satz 4: statt „spazierengehen“ richtig „spazieren gehen“.
+  - Nr. 16: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. In der Pause soll man leisereden. Das Rechnen darf dir nicht schwerfallen. Die Nachbarn hören, wie Jonas sehr lautsingt. Am Sonntag wollen wir spazierengehen. → Lösung: Satz 1: statt „leisereden“ richtig „leise reden“. Satz 3: statt „sehr lautsingt“ richtig „sehr laut singt“. Satz 4: statt „spazierengehen“ richtig „spazieren gehen“.
   - Nr. 17: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Ben kann schnell laufen. Ida muss noch ein kaufen. Lea will heute lesenüben. Ida will die Suppe kaltstellen. → Lösung: Satz 2: statt „ein kaufen“ richtig „einkaufen“. Satz 3: statt „lesenüben“ richtig „lesen üben“.
   - Nr. 18: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Ida will die Suppe Kalt stellen. Der Weg soll dir nicht schwer fallen. Die Nachbarn hören, wie Jonas sehr lautsingt. Lea freut sich, weil die Tante heute zurückfährt. → Lösung: Satz 1: statt „Kalt stellen“ richtig „kalt stellen“ oder „kaltstellen“. Satz 2: statt „schwer fallen“ richtig „schwerfallen“. Satz 3: statt „sehr lautsingt“ richtig „sehr laut singt“.
   - Nr. 19: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Ida will die Suppe Kalt stellen. Lea will heute lesenüben. Am Freitag wird das Konzert stattfinden. Morgen will Ben an dem Rennen teilnehmen. → Lösung: Satz 1: statt „Kalt stellen“ richtig „kalt stellen“ oder „kaltstellen“. Satz 2: statt „lesenüben“ richtig „lesen üben“.
   - Nr. 20: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Im Winter möchte Mia Eis laufen. Am Abend wollen wir tanzengehen. Die Gruppe will heute laut singen. Es kann einem Leid tun, dass die Feier ausfällt. → Lösung: Satz 1: statt „Eis laufen“ richtig „eislaufen“. Satz 2: statt „tanzengehen“ richtig „tanzen gehen“. Satz 4: statt „Leid tun“ richtig „leidtun“.
-  - Nr. 21: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Der Weg soll dir nicht schwer fallen. Die Rechnung darf dir nicht schwer fallen. Der Hund darf den Teppich nicht Kaputt machen. Du sollst deutlich sprechen. → Lösung: Satz 1: statt „schwer fallen“ richtig „schwerfallen“. Satz 2: statt „schwer fallen“ richtig „schwerfallen“. Satz 3: statt „Kaputt machen“ richtig „kaputt machen“ oder „kaputtmachen“.
+  - Nr. 21: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Der Weg soll dir nicht schwer fallen. Das Rechnen darf dir nicht schwer fallen. Der Hund darf den Teppich nicht Kaputt machen. Du sollst deutlich sprechen. → Lösung: Satz 1: statt „schwer fallen“ richtig „schwerfallen“. Satz 2: statt „schwer fallen“ richtig „schwerfallen“. Satz 3: statt „Kaputt machen“ richtig „kaputt machen“ oder „kaputtmachen“.
   - Nr. 22: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Der Kaktus will heimlich radfahren. Das Rad fahren macht Ben Spaß. Der Hund darf den Teppich nicht kaputtmachen. In der Pause soll man leisereden. → Lösung: Satz 1: statt „radfahren“ richtig „Rad fahren“. Satz 2: statt „Rad fahren“ richtig „Radfahren“. Satz 4: statt „leisereden“ richtig „leise reden“.
   - Nr. 23: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Die Gruppe will heute laut singen. Tom lernt seit einem Jahr klavierspielen. Im Winter möchte Mia eislaufen. Lea will heute lesen üben. → Lösung: Satz 2: statt „klavierspielen“ richtig „Klavier spielen“.
-  - Nr. 24: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Die Rechnung darf dir nicht schwerfallen. Kein Kind soll vor dem Test angsthaben. Es wird dunkel, jetzt ist es Zeit, mit dem Bus zurück zu fahren. Morgen will Ben an dem Rennen teil nehmen. → Lösung: Satz 2: statt „angsthaben“ richtig „Angst haben“. Satz 3: statt „zurück zu fahren“ richtig „zurückzufahren“. Satz 4: statt „teil nehmen“ richtig „teilnehmen“.
+  - Nr. 24: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Das Rechnen darf dir nicht schwerfallen. Kein Kind soll vor dem Test angsthaben. Es wird dunkel, jetzt ist es Zeit, mit dem Bus zurück zu fahren. Morgen will Ben an dem Rennen teil nehmen. → Lösung: Satz 2: statt „angsthaben“ richtig „Angst haben“. Satz 3: statt „zurück zu fahren“ richtig „zurückzufahren“. Satz 4: statt „teil nehmen“ richtig „teilnehmen“.
   - Nr. 25: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Am Sonntag wollen wir spazierengehen. Die Giraffe will morgen auf dem Mond spazierengehen. Bei Glatteis soll jeder acht geben. Ben kann schnell laufen. → Lösung: Satz 1: statt „spazierengehen“ richtig „spazieren gehen“. Satz 2: statt „spazierengehen“ richtig „spazieren gehen“. Satz 3: statt „acht geben“ richtig „achtgeben“ oder „Acht geben“.
   - Nr. 26: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Du sollst deutlichsprechen. Lea möchte schön singen lernen. Der Hund darf den Teppich nicht Kaputt machen. Die Gruppe will heute laut singen. → Lösung: Satz 1: statt „deutlichsprechen“ richtig „deutlich sprechen“. Satz 3: statt „Kaputt machen“ richtig „kaputt machen“ oder „kaputtmachen“.
   - Nr. 27: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Der Hund darf den Teppich nicht Kaputt machen. Die Nachbarn hören, wie Jonas sehr laut singt. Die Probe soll um drei Uhr stattfinden. Paul möchte fußballspielen. → Lösung: Satz 1: statt „Kaputt machen“ richtig „kaputt machen“ oder „kaputtmachen“. Satz 4: statt „fußballspielen“ richtig „Fußball spielen“.
@@ -123,7 +126,7 @@ Merkwort, also „**Rad** fahren“. „laut singen“: „sehr laut“ passt, a
   - Nr. 29: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Die Giraffe will morgen auf dem Mond spazieren gehen. Der kleine Bruder muss noch laufenlernen. Oma will im Urlaub radfahren. In der Pause soll man leisereden. → Lösung: Satz 2: statt „laufenlernen“ richtig „laufen lernen“. Satz 3: statt „radfahren“ richtig „Rad fahren“. Satz 4: statt „leisereden“ richtig „leise reden“.
   - Nr. 30: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. In der Pause soll man leise reden. Tom lernt seit einem Jahr klavierspielen. Das Radfahren macht Ben Spaß. Am Sonntag wollen wir spazieren gehen. → Lösung: Satz 2: statt „klavierspielen“ richtig „Klavier spielen“.
   - Nr. 31: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Am Abend wollen wir tanzen gehen. Der Hund darf den Teppich nicht Kaputt machen. Der kleine Bruder muss noch laufen lernen. Kannst du das Licht ausschalten? → Lösung: Satz 2: statt „Kaputt machen“ richtig „kaputt machen“ oder „kaputtmachen“.
-  - Nr. 32: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Lea möchte schön singen lernen. Die Rechnung darf dir nicht schwer fallen. Kannst du das Licht ausschalten? Im Winter möchte Mia Eis laufen. → Lösung: Satz 2: statt „schwer fallen“ richtig „schwerfallen“. Satz 4: statt „Eis laufen“ richtig „eislaufen“.
+  - Nr. 32: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Lea möchte schön singen lernen. Das Rechnen darf dir nicht schwer fallen. Kannst du das Licht ausschalten? Im Winter möchte Mia Eis laufen. → Lösung: Satz 2: statt „schwer fallen“ richtig „schwerfallen“. Satz 4: statt „Eis laufen“ richtig „eislaufen“.
   - Nr. 33: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Kannst du das Licht aus schalten? Die Giraffe will morgen auf dem Mond spazieren gehen. In der neuen Klasse kann man viele Kinder kennenlern. Die Gruppe will heute laut singen. → Lösung: Satz 1: statt „aus schalten“ richtig „ausschalten“. Satz 3: statt „kennenlern“ richtig „kennenlernen“ oder „kennen lernen“.
   - Nr. 34: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Am Freitag wird das Konzert statt finden. In der Pause soll man leise reden. Lea möchte schön singen lernen. Oma will im Urlaub radfahren. → Lösung: Satz 1: statt „statt finden“ richtig „stattfinden“. Satz 4: statt „radfahren“ richtig „Rad fahren“.
   - Nr. 35: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Die Nachbarn hören, wie Jonas sehr laut singt. Am Abend wollen wir tanzen gehen. Am Sonntag wollen wir spazieren gehen. Das Rad fahren macht Ben Spaß. → Lösung: Satz 4: statt „Rad fahren“ richtig „Radfahren“.
@@ -145,7 +148,7 @@ Merkwort, also „**Rad** fahren“. „laut singen“: „sehr laut“ passt, a
   - Nr. 51: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Am Freitag wird das Konzert statt finden. Ida will die Suppe Kalt stellen. Die Probe soll um drei Uhr statt finden. Der Hund darf den Teppich nicht kaputtmachen. → Lösung: Satz 1: statt „statt finden“ richtig „stattfinden“. Satz 2: statt „Kalt stellen“ richtig „kalt stellen“ oder „kaltstellen“. Satz 3: statt „statt finden“ richtig „stattfinden“.
   - Nr. 52: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Ida will die Suppe kalt stellen. Tom lernt seit einem Jahr klavierspielen. Oma will im Urlaub Rad fahren. In der Pause soll man leise reden. → Lösung: Satz 2: statt „klavierspielen“ richtig „Klavier spielen“.
   - Nr. 53: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Morgen will Ben an dem Rennen teil nehmen. Der Hund darf den Teppich nicht kaputtmachen. Ben will auf keinen Fall schwarz fahren. Bei Glatteis soll jeder acht geben. → Lösung: Satz 1: statt „teil nehmen“ richtig „teilnehmen“. Satz 3: statt „schwarz fahren“ richtig „schwarzfahren“. Satz 4: statt „acht geben“ richtig „achtgeben“ oder „Acht geben“.
-  - Nr. 54: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Morgen will Ben an dem Rennen teil nehmen. Nach dem Ausflug ist die Klasse zurückgefahren. Ben kann schnell laufen. Die Rechnung darf dir nicht schwerfallen. → Lösung: Satz 1: statt „teil nehmen“ richtig „teilnehmen“.
+  - Nr. 54: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Morgen will Ben an dem Rennen teil nehmen. Nach dem Ausflug ist die Klasse zurückgefahren. Ben kann schnell laufen. Das Rechnen darf dir nicht schwerfallen. → Lösung: Satz 1: statt „teil nehmen“ richtig „teilnehmen“.
   - Nr. 55: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Die Gruppe will heute lautsingen. Nach dem Ausflug ist die Klasse zurück gefahren. Kein Kind soll vor dem Test angsthaben. In der neuen Klasse kann man viele Kinder kennen lernen. → Lösung: Satz 1: statt „lautsingen“ richtig „laut singen“. Satz 2: statt „zurück gefahren“ richtig „zurückgefahren“. Satz 3: statt „angsthaben“ richtig „Angst haben“.
   - Nr. 56: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Ben kann schnell laufen. Es kann einem Leid tun, dass die Feier ausfällt. Das Rad fahren macht Ben Spaß. Lea freut sich, weil die Tante heute zurückfährt. → Lösung: Satz 2: statt „Leid tun“ richtig „leidtun“. Satz 3: statt „Rad fahren“ richtig „Radfahren“.
   - Nr. 57: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Es wird dunkel, jetzt ist es Zeit, mit dem Bus zurück zu fahren. Du sollst deutlich sprechen. In der Pause soll man leisereden. Lea will heute lesen üben. → Lösung: Satz 1: statt „zurück zu fahren“ richtig „zurückzufahren“. Satz 3: statt „leisereden“ richtig „leise reden“.
@@ -160,23 +163,29 @@ Merkwort, also „**Rad** fahren“. „laut singen“: „sehr laut“ passt, a
   - Nr. 66: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Vor der Feier will Opa das Besteck blank putzen. Ben kann schnell laufen. Ben will auf keinen Fall schwarzfahren. Kannst du das Licht aus schalten? → Lösung: Satz 4: statt „aus schalten“ richtig „ausschalten“.
   - Nr. 67: Ein bis drei Stellen sind falsch geschrieben. Tipp jede an und schreib sie richtig. Die Nachbarn hören, wie Jonas sehr laut singt. Ida will die Suppe Kalt stellen. Kein Kind soll vor dem Test angsthaben. Ben kann schnell laufen. → Lösung: Satz 2: statt „Kalt stellen“ richtig „kalt stellen“ oder „kaltstellen“. Satz 3: statt „angsthaben“ richtig „Angst haben“.
 
-### Aufgabe regel-zuordnen
+### Aufgabe zuerst-sinn
 
-- Aufgabe: Welche Regel entscheidet?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ida will lesen üben. – zwei Verben: getrennt; Paul will morgen zurückfahren. – Verbzusatz: zusammen; Mir wird das Warten schwerfallen. – neue Bedeutung: zusammen; Ben will laut singen. – Adjektiv und Verb ohne neue Bedeutung: getrennt; Oma will am Lauf teilnehmen. – Merkwort: zusammen
-- Erklärung: Zuerst die Wortarten, dann die passende Probe.
-- Link: [../?via=tutor#regel-zuordnen](../?via=tutor#regel-zuordnen)
+- Aufgabe: In welchem Satz darfst du die zwei Verben auch zusammenschreiben?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Wir wollen im Bus sitzen bleiben.“ – Hier bleibt man wirklich sitzen: getrennt.
+  - ✗ „Ida will heute noch lesen üben.“ – Keine übertragene Bedeutung: getrennt.
+  - ✓ „Niemand soll in der Schule sitzen bleiben.“ – Hier heißt es „nicht versetzt werden“: auch „sitzenbleiben“ ist richtig.
+- Lösung: „Niemand soll in der Schule sitzen bleiben.“
+- Erklärung: Bei „bleiben“ und „lassen“ erlaubt eine übertragene Bedeutung beide Schreibungen.
+- Link: [../?via=tutor#zuerst-sinn](../?via=tutor#zuerst-sinn)
 
 ### Aufgabe eigene-woerter
 
-- Aufgabe: Schreib vier Sätze mit je einer Verbindung, eine mit zwei Verben, eine mit Verbzusatz, eine mit Merkwort und eine mit Adjektiv und Verb.
+- Aufgabe: Mia hat den Aushang zum Sportfest verbessert. Sag ihr bei jeder ihrer vier Änderungen, ob sie nötig war und richtig ist, und erkläre, warum.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die zwei Verben sind getrennt geschrieben. Quelle: [/getrennt-zusammen/verb-und-verb/#regel](../../../getrennt-zusammen/verb-und-verb/#regel)
-  - P2 (Inhalt) Verbzusatz und Verb sind zusammen, wo sie beieinanderstehen. Quelle: [/getrennt-zusammen/verb-und-verb/#regel](../../../getrennt-zusammen/verb-und-verb/#regel)
-  - P3 (Inhalt) Beim Adjektiv hast du „sehr“ ausprobiert oder die neue Bedeutung geprüft. Quelle: [/getrennt-zusammen/adjektiv-und-verb/#regel](../../../getrennt-zusammen/adjektiv-und-verb/#regel)
-  - P4 (Inhalt) Das Merkwort ist zusammengeschrieben. Quelle: [/getrennt-zusammen/nomen-und-verb/#regel](../../../getrennt-zusammen/nomen-und-verb/#regel)
-- Musterantwort: Zum Beispiel: „Morgen wollen wir schwimmen gehen. Ich fahre erst spät zurück, weil ich noch mitspielen will. Am Freitag soll das Fest stattfinden. Die Gruppe will laut singen.“
+  - P1 (Inhalt) „Ski fahren“ war richtig: Nomen und Verb schreibt man getrennt, „skifahren“ ist falsch. Quelle: [/getrennt-zusammen/nomen-und-verb/#regel](../../../getrennt-zusammen/nomen-und-verb/#regel)
+  - P2 (Inhalt) „tanzen gehen“ ist richtig verbessert: Zwei Verben schreibt man getrennt. Quelle: [/getrennt-zusammen/verb-und-verb/#regel](../../../getrennt-zusammen/verb-und-verb/#regel)
+  - P3 (Inhalt) Bei „Acht geben“ war die Änderung nicht nötig: „Acht geben“ und „achtgeben“ sind beide richtig. Quelle: [/getrennt-zusammen/nomen-und-verb/#regel](../../../getrennt-zusammen/nomen-und-verb/#regel)
+  - P4 (Inhalt) „leichtfallen“ war richtig: Es heißt „keine Mühe machen“, eine neue Bedeutung, darum ein Wort. Quelle: [/getrennt-zusammen/adjektiv-und-verb/#regel](../../../getrennt-zusammen/adjektiv-und-verb/#regel)
+- Musterantwort: „Mia, ‚Ski fahren‘ bleibt getrennt, Nomen und Verb. ‚tanzen gehen‘ hast du richtig verbessert, das sind zwei Verben. ‚Acht geben‘ hättest du lassen können, beides ist erlaubt. ‚leichtfallen‘ war richtig, denn hier heißt es ‚keine Mühe machen‘.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-woerter](../?via=tutor#eigene-woerter)

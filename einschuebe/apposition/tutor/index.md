@@ -28,11 +28,11 @@ das Zeichen zu nennen.
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?einstieg-satz=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?gemischt=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/einschuebe/apposition/?einstieg-satz=12&via=tutor#einstieg-satz`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/einschuebe/apposition/?gemischt=12&via=tutor#gemischt`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -49,146 +49,57 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du erkennst eine Apposition und setzt die Kommas um sie herum.
 
-### Probier es aus
+Eben hast du gesehen: Ein Attribut gehört zu seinem Nomen. Jetzt steht eine ganze Gruppe hinter dem Nomen. Das brauchst du, wenn du
+in einer Nachricht sagst, wer kommt. Denn ein Komma entscheidet, ob von zwei Personen die Rede ist oder von dreien.
 
-Unten liegt ein Satz als Karten. Die Karte mit dem dicken Rahmen ist das gebeugte Verb.
-Setz die Kommas und den Punkt, wo du sie für richtig hältst. Probier es erst aus. Danach erklärt die Seite,
-woran du die Stellen erkennst.
+### Zwei Nachrichten, fast gleich
 
-- Aufgabe `einstieg-satz` (unten)
+**Beispiel: Aus dem Gruppenchat (ausgedacht)**
 
-### Der Einschub hat zwei Zäune
+**Nachricht A:** „Morgen kommen Frau Demir, unsere Trainerin, und Paul.“
 
-Du kennst Attribute: Sie erklären ein Nomen genauer („der **freche** Kater“). Auch eine ganze Nominalgruppe,
-also ein Nomen mit seinen Begleitern, kann das tun: „Bello, **der Hund von nebenan**, bellt laut.“
-So ein Attribut heißt **Apposition**. Es steht als **Einschub** hinter dem Wort, das es erklärt (dem
-Bezugswort). Zusammen bilden beide ein Satzglied. Prüfe zwei Dinge:
+**Nachricht B:** „Morgen kommen Frau Demir, unsere Trainerin und Paul.“
 
-- **Wen oder was erklärt die Karte?** Ein Nomen davor, im selben Fall: „Ich sehe Bello, **den** Hund von nebenan.“
-- **Weglassprobe:** Ohne den Einschub bleibt der Satz vollständig: „Bello bellt laut.“
+- Aufgabe `zweiter-zaun` (unten)
 
-Nicht jede Erklärung bekommt Kommas: Titel oder Anrede und Name gehören fest zusammen und bilden eine
-Einheit: „Onkel Paul kommt.“ „Wir fahren mit Lehrer Schmidt.“
+### Die Gruppe, die nur noch einmal erklärt
+
+In Nachricht A sagt „unsere Trainerin“ noch einmal, wer Frau Demir ist. So eine Gruppe aus Nomen und Begleitern, die ein Nomen davor
+erklärt, heißt **Apposition**. Sie steht im selben Fall wie dieses Nomen, ihr Bezugswort: „Ich sehe Bello, **den** Hund von nebenan.“
+Weil sie nur nachgeschoben ist, bleibt der Satz ohne sie vollständig: „Morgen kommen Frau Demir und Paul.“ Man nennt sie
+darum einen **Einschub** und grenzt sie mit Kommas ab: mitten im Satz davor und dahinter, am Satzende nur davor, weil dort der Punkt
+folgt („Am Tor wartet Bello, der Hund der Nachbarn.“). Fehlt mitten im Satz das zweite Komma, liest man etwas anderes: In B wird aus der Erklärung ein weiteres Glied der
+Aufzählung, und aus zwei Personen werden drei.
+
+**Merke: Nennt eine nachgeschobene Nomengruppe das Nomen davor im selben Fall noch einmal, setz Kommas um sie.**
 
 Bild: Der Satz „Bello bellt laut“ als drei Karten. Darunter hängt die Karte „der Hund von nebenan“ mit gestricheltem Rand. Vor und hinter ihr steht ein Zaun mit Komma. Die Beschriftung sagt: Einschub, erklärt „Bello“. Bildunterschrift: Die orangen Doppelstriche sind die Zäune. Wo ein Zaun steht, schreibst du ein Komma.
-
-Wie viele Kommas?:
-- Der Einschub steht | Beispiel | Kommas
-- in der Mitte | Frau Demir, unsere Lehrerin, kommt heute. | davor und dahinter
-- am Satzende | Am Tor wartet Bello, der Hund der Nachbarn. | nur davor; dahinter steht der Punkt
 
 - **Apposition**: Eine Apposition ist ein Attribut aus Nomen und Begleitern. Sie erklärt ein Nomen davor und steht im selben Fall.
 
 - **Einschub**: Ein Einschub ist ein Zusatz im Satz. Er wird mit Kommas abgetrennt, der Satz bleibt ohne ihn vollständig.
 
-**Beispiel: Der typische Fehler**
-
-„Frau Demir, unsere Lehrerin kommt heute.“ Hier fehlt das zweite Komma. So liest man es, als würdest du
-Frau Demir ansprechen und ihr sagen, dass eure Lehrerin kommt. Ein Einschub in der Mitte braucht **beide** Zäune.
-
-### Übung
+### Begründen und setzen
 
 - Aufgabe `weglassprobe` (unten)
 
 - Aufgabe `welche-richtig` (unten)
 
-- Aufgabe `zweiter-zaun` (unten)
-
-- Aufgabe `weglassen` (unten)
-
 - Aufgabe `selber-fall` (unten)
 
 - Aufgabe `gemischt` (unten)
 
-### Aufgabe einstieg-satz
+### Aufgabe zweiter-zaun
 
-- Was zu tun ist: Ein generierter Satz liegt als Reihe von Wort- oder Satzglied-Karten da. Das gebeugte Verb ist ein fester Pfosten. Je nach Modus stellt das Kind Wörter um (Umstellprobe), setzt Grenzen oder Zeichen oder tippt die gebeugten Verben an. Danach drückt es „Prüfen“.
-- Aufgabe: „Setze die Satzzeichen in die Lücken des Satzes: {Satz}“
-- Antwortformat: Die neue Reihenfolge der Wörter oder Karten (umstellen), die gesetzten Grenzen (schneiden) oder je Lücke ein Zeichen oder keins (zeichen) oder die angetippten Karten (pfosten).
-- Was als richtig zählt: Umstellen: Vor dem Pfosten steht genau das gesuchte Satzglied, ganz und mit allen seinen Wörtern; die übrigen Karten sind nicht zerrissen. Schneiden: Die Grenzen sind genau die Grenzen der Satzglieder. Zeichen: In jeder Lücke steht das Zeichen, das der Satzbau verlangt, oder keins; wo ein Zeichen freiwillig ist, gelten beide Antworten. Pfosten: genau die gebeugten Verben sind angetippt.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Nur ein Wort eines Satzglieds nach vorn geholt, zum Beispiel das Nomen ohne seinen Artikel (die Karte ist zerrissen).
-  - F2: Zwei Satzglieder vor dem Pfosten gelassen: Vor dem gebeugten Verb hat im Aussagesatz nur ein Satzglied Platz.
-  - F3: Beim Schneiden eine Wortgruppe getrennt, die beim Umstellen zusammen wandert.
-  - F4: Zeichen: Ein Komma vor „und“ oder „oder“ gesetzt, obwohl die Konjunktion schon verbindet.
-  - F5: Zeichen: Ein Komma zwischen gleichrangigen Gliedern ohne „und“ vergessen.
-  - F6: Zeichen: Ein Komma zwischen Subjekt, Verb und Objekt gesetzt, weil man beim Sprechen Luft holt.
-  - F7: Zeichen: Das Zeichen am Satzende vergessen.
-  - F8: Pfosten: ein gebeugtes Verb übersehen.
-  - F9: Pfosten: ein Wort angetippt, das kein gebeugtes Verb ist.
-- Link zu Nummer n: `../?einstieg-satz=n&via=tutor#einstieg-satz`
-- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
-
-```
-Nr. | Satz | Lösung | F7
-1 | Nach dem Essen (1) / hilft (2) / Sara (3) / Frau Berger (4) / der Trainerin unserer Mannschaft (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Nach dem Essen hilft Sara Frau Berger, der Trainerin unserer Mannschaft. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Nach dem Essen hilft Sara Frau Berger, der Trainerin unserer Mannschaft
-2 | Am Abend (1) / ruft (2) / Lea (3) / Herrn Yilmaz (4) / unseren Hausmeister (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Am Abend ruft Lea Herrn Yilmaz, unseren Hausmeister. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Am Abend ruft Lea Herrn Yilmaz, unseren Hausmeister
-3 | Nach dem Essen (1) / hilft (2) / Sara (3) / Bello (4) / dem Hund unserer Nachbarn (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Nach dem Essen hilft Sara Bello, dem Hund unserer Nachbarn. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Nach dem Essen hilft Sara Bello, dem Hund unserer Nachbarn
-4 | Am Ende (1) / dankt (2) / die Klasse (3) / Onkel Kurt (4) / einem Lokführer aus Kiel (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Am Ende dankt die Klasse Onkel Kurt, einem Lokführer aus Kiel. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Am Ende dankt die Klasse Onkel Kurt, einem Lokführer aus Kiel
-5 | Am Tor (1) / wartet (2) / Frau Weber (3) / eine begeisterte Gärtnerin (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Am Tor wartet Frau Weber, eine begeisterte Gärtnerin. | (1) leer; (2) leer; (3) Komma; (4) leer. Am Tor wartet Frau Weber, eine begeisterte Gärtnerin
-6 | Nach dem Essen (1) / hilft (2) / Sara (3) / Hoppel (4) / dem Kaninchen meiner Schwester (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Nach dem Essen hilft Sara Hoppel, dem Kaninchen meiner Schwester. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Nach dem Essen hilft Sara Hoppel, dem Kaninchen meiner Schwester
-7 | Seit vielen Jahren (1) / steht (2) / der Dom (3) / das Wahrzeichen der Stadt (4) / am Marktplatz (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Seit vielen Jahren steht der Dom, das Wahrzeichen der Stadt, am Marktplatz. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Seit vielen Jahren steht der Dom, das Wahrzeichen der Stadt, am Marktplatz
-8 | Am Sonntag (1) / schreibt (2) / Jonas (3) / dem Kühlschrank (4) / einem begabten Sänger (5) / eine lange Karte (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Am Sonntag schreibt Jonas dem Kühlschrank, einem begabten Sänger, eine lange Karte. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Am Sonntag schreibt Jonas dem Kühlschrank, einem begabten Sänger, eine lange Karte
-9 | Nach dem Essen (1) / hilft (2) / Sara (3) / dem Kaktus (4) / einem berühmten Koch (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Nach dem Essen hilft Sara dem Kaktus, einem berühmten Koch. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Nach dem Essen hilft Sara dem Kaktus, einem berühmten Koch
-10 | Nach der Schule (1) / streichelt (2) / Ben (3) / Bello (4) / den Hund unserer Nachbarn (5) / im Garten (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Nach der Schule streichelt Ben Bello, den Hund unserer Nachbarn, im Garten. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Nach der Schule streichelt Ben Bello, den Hund unserer Nachbarn, im Garten
-11 | Am Tor (1) / wartet (2) / Onkel Kurt (3) / ein Lokführer aus Kiel (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Am Tor wartet Onkel Kurt, ein Lokführer aus Kiel. | (1) leer; (2) leer; (3) Komma; (4) leer. Am Tor wartet Onkel Kurt, ein Lokführer aus Kiel
-12 | Morgen (1) / zeigt (2) / Oma (3) / ihren Enkeln (4) / den alten Turm (5) / einen Treffpunkt für alle (6) | (1) leer; (2) leer; (3) leer; (4) leer; (5) Komma; (6) Punkt. Morgen zeigt Oma ihren Enkeln den alten Turm, einen Treffpunkt für alle. | (1) leer; (2) leer; (3) leer; (4) leer; (5) Komma; (6) leer. Morgen zeigt Oma ihren Enkeln den alten Turm, einen Treffpunkt für alle
-13 | Am Tor (1) / wartet (2) / der Kaktus (3) / ein berühmter Koch (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Am Tor wartet der Kaktus, ein berühmter Koch. | (1) leer; (2) leer; (3) Komma; (4) leer. Am Tor wartet der Kaktus, ein berühmter Koch
-14 | Heute (1) / fragt (2) / die Klasse (3) / Frau Weber (4) / eine begeisterte Gärtnerin (5) / nach dem Weg (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Heute fragt die Klasse Frau Weber, eine begeisterte Gärtnerin, nach dem Weg. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Heute fragt die Klasse Frau Weber, eine begeisterte Gärtnerin, nach dem Weg
-15 | Jeden Morgen (1) / frisst (2) / Hoppel (3) / das Kaninchen meiner Schwester (4) / eine Schale Futter (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Jeden Morgen frisst Hoppel, das Kaninchen meiner Schwester, eine Schale Futter. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Jeden Morgen frisst Hoppel, das Kaninchen meiner Schwester, eine Schale Futter
-16 | Heute (1) / kommt (2) / Frau Berger (3) / die Trainerin unserer Mannschaft (4) / zu Besuch (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Heute kommt Frau Berger, die Trainerin unserer Mannschaft, zu Besuch. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Heute kommt Frau Berger, die Trainerin unserer Mannschaft, zu Besuch
-17 | Am Abend (1) / ruft (2) / Lea (3) / Frau Weber (4) / eine begeisterte Gärtnerin (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Am Abend ruft Lea Frau Weber, eine begeisterte Gärtnerin. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Am Abend ruft Lea Frau Weber, eine begeisterte Gärtnerin
-18 | Morgen (1) / zeigt (2) / Oma (3) / ihren Enkeln (4) / den Dom (5) / das Wahrzeichen der Stadt (6) | (1) leer; (2) leer; (3) leer; (4) leer; (5) Komma; (6) Punkt. Morgen zeigt Oma ihren Enkeln den Dom, das Wahrzeichen der Stadt. | (1) leer; (2) leer; (3) leer; (4) leer; (5) Komma; (6) leer. Morgen zeigt Oma ihren Enkeln den Dom, das Wahrzeichen der Stadt
-19 | Am Montag (1) / erklärt (2) / Frau Berger (3) / die Trainerin unserer Mannschaft (4) / den neuen Plan (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Am Montag erklärt Frau Berger, die Trainerin unserer Mannschaft, den neuen Plan. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Am Montag erklärt Frau Berger, die Trainerin unserer Mannschaft, den neuen Plan
-20 | Vom Balkon (1) / winkt (2) / freundlich (3) / Onkel Kurt (4) / ein Lokführer aus Kiel (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Vom Balkon winkt freundlich Onkel Kurt, ein Lokführer aus Kiel. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Vom Balkon winkt freundlich Onkel Kurt, ein Lokführer aus Kiel
-21 | Am Nachmittag (1) / bringt (2) / der Bote (3) / Onkel Kurt (4) / einem Lokführer aus Kiel (5) / ein kleines Geschenk (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Am Nachmittag bringt der Bote Onkel Kurt, einem Lokführer aus Kiel, ein kleines Geschenk. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Am Nachmittag bringt der Bote Onkel Kurt, einem Lokführer aus Kiel, ein kleines Geschenk
-22 | Am Nachmittag (1) / bringt (2) / der Bote (3) / der Giraffe Gertrud (4) / einer Meisterin im Bügeln (5) / ein kleines Geschenk (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Am Nachmittag bringt der Bote der Giraffe Gertrud, einer Meisterin im Bügeln, ein kleines Geschenk. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Am Nachmittag bringt der Bote der Giraffe Gertrud, einer Meisterin im Bügeln, ein kleines Geschenk
-23 | Am Samstag (1) / besucht (2) / Mia (3) / Frau Demir (4) / unsere neue Lehrerin (5) / in der Stadt (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Am Samstag besucht Mia Frau Demir, unsere neue Lehrerin, in der Stadt. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Am Samstag besucht Mia Frau Demir, unsere neue Lehrerin, in der Stadt
-24 | Am Abend (1) / ruft (2) / Lea (3) / Frau Berger (4) / die Trainerin unserer Mannschaft (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Am Abend ruft Lea Frau Berger, die Trainerin unserer Mannschaft. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Am Abend ruft Lea Frau Berger, die Trainerin unserer Mannschaft
-25 | Nach dem Essen (1) / hilft (2) / Sara (3) / Frau Demir (4) / unserer neuen Lehrerin (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Nach dem Essen hilft Sara Frau Demir, unserer neuen Lehrerin. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Nach dem Essen hilft Sara Frau Demir, unserer neuen Lehrerin
-26 | Am Sonntag (1) / backt (2) / der Kaktus (3) / ein berühmter Koch (4) / einen Kuchen (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Am Sonntag backt der Kaktus, ein berühmter Koch, einen Kuchen. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Am Sonntag backt der Kaktus, ein berühmter Koch, einen Kuchen
-27 | Vom Balkon (1) / winkt (2) / freundlich (3) / Frau Demir (4) / unsere neue Lehrerin (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Vom Balkon winkt freundlich Frau Demir, unsere neue Lehrerin. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Vom Balkon winkt freundlich Frau Demir, unsere neue Lehrerin
-28 | Jeden Morgen (1) / frisst (2) / die Giraffe Gertrud (3) / eine Meisterin im Bügeln (4) / eine Schale Futter (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Jeden Morgen frisst die Giraffe Gertrud, eine Meisterin im Bügeln, eine Schale Futter. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Jeden Morgen frisst die Giraffe Gertrud, eine Meisterin im Bügeln, eine Schale Futter
-29 | Nach der Schule (1) / streichelt (2) / Ben (3) / die Giraffe Gertrud (4) / eine Meisterin im Bügeln (5) / im Garten (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Nach der Schule streichelt Ben die Giraffe Gertrud, eine Meisterin im Bügeln, im Garten. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Nach der Schule streichelt Ben die Giraffe Gertrud, eine Meisterin im Bügeln, im Garten
-30 | Am Sonntag (1) / backt (2) / Frau Weber (3) / eine begeisterte Gärtnerin (4) / einen Kuchen (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Am Sonntag backt Frau Weber, eine begeisterte Gärtnerin, einen Kuchen. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Am Sonntag backt Frau Weber, eine begeisterte Gärtnerin, einen Kuchen
-31 | Den ganzen Tag (1) / schläft (2) / Hoppel (3) / das Kaninchen meiner Schwester (4) / im Flur (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Den ganzen Tag schläft Hoppel, das Kaninchen meiner Schwester, im Flur. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Den ganzen Tag schläft Hoppel, das Kaninchen meiner Schwester, im Flur
-32 | Nach der Schule (1) / streichelt (2) / Ben (3) / Hoppel (4) / das Kaninchen meiner Schwester (5) / im Garten (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Nach der Schule streichelt Ben Hoppel, das Kaninchen meiner Schwester, im Garten. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Nach der Schule streichelt Ben Hoppel, das Kaninchen meiner Schwester, im Garten
-33 | Am Tor (1) / wartet (2) / Frau Demir (3) / unsere neue Lehrerin (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Am Tor wartet Frau Demir, unsere neue Lehrerin. | (1) leer; (2) leer; (3) Komma; (4) leer. Am Tor wartet Frau Demir, unsere neue Lehrerin
-34 | Am Montag (1) / erklärt (2) / Frau Weber (3) / eine begeisterte Gärtnerin (4) / den neuen Plan (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Am Montag erklärt Frau Weber, eine begeisterte Gärtnerin, den neuen Plan. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Am Montag erklärt Frau Weber, eine begeisterte Gärtnerin, den neuen Plan
-35 | Am Sonntag (1) / backt (2) / Herr Yilmaz (3) / unser Hausmeister (4) / einen Kuchen (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Am Sonntag backt Herr Yilmaz, unser Hausmeister, einen Kuchen. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Am Sonntag backt Herr Yilmaz, unser Hausmeister, einen Kuchen
-36 | Am Ende (1) / dankt (2) / die Klasse (3) / Frau Berger (4) / der Trainerin unserer Mannschaft (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Am Ende dankt die Klasse Frau Berger, der Trainerin unserer Mannschaft. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Am Ende dankt die Klasse Frau Berger, der Trainerin unserer Mannschaft
-37 | Nach dem Essen (1) / hilft (2) / Sara (3) / Herrn Yilmaz (4) / unserem Hausmeister (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Nach dem Essen hilft Sara Herrn Yilmaz, unserem Hausmeister. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Nach dem Essen hilft Sara Herrn Yilmaz, unserem Hausmeister
-38 | Am Sonntag (1) / backt (2) / der Kühlschrank (3) / ein begabter Sänger (4) / einen Kuchen (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Am Sonntag backt der Kühlschrank, ein begabter Sänger, einen Kuchen. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Am Sonntag backt der Kühlschrank, ein begabter Sänger, einen Kuchen
-39 | Am Abend (1) / ruft (2) / Lea (3) / Bello (4) / den Hund unserer Nachbarn (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Am Abend ruft Lea Bello, den Hund unserer Nachbarn. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Am Abend ruft Lea Bello, den Hund unserer Nachbarn
-40 | Vom Balkon (1) / winkt (2) / freundlich (3) / Frau Weber (4) / eine begeisterte Gärtnerin (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Vom Balkon winkt freundlich Frau Weber, eine begeisterte Gärtnerin. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Vom Balkon winkt freundlich Frau Weber, eine begeisterte Gärtnerin
-41 | Am Nachmittag (1) / bringt (2) / der Bote (3) / Frau Berger (4) / der Trainerin unserer Mannschaft (5) / ein kleines Geschenk (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Am Nachmittag bringt der Bote Frau Berger, der Trainerin unserer Mannschaft, ein kleines Geschenk. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Am Nachmittag bringt der Bote Frau Berger, der Trainerin unserer Mannschaft, ein kleines Geschenk
-42 | Heute (1) / fragt (2) / die Klasse (3) / Frau Berger (4) / die Trainerin unserer Mannschaft (5) / nach dem Weg (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Heute fragt die Klasse Frau Berger, die Trainerin unserer Mannschaft, nach dem Weg. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Heute fragt die Klasse Frau Berger, die Trainerin unserer Mannschaft, nach dem Weg
-43 | Jeden Morgen (1) / frisst (2) / Moritz (3) / ein dicker Kater (4) / eine Schale Futter (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Jeden Morgen frisst Moritz, ein dicker Kater, eine Schale Futter. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Jeden Morgen frisst Moritz, ein dicker Kater, eine Schale Futter
-44 | Am Ende (1) / dankt (2) / die Klasse (3) / Frau Weber (4) / einer begeisterten Gärtnerin (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Am Ende dankt die Klasse Frau Weber, einer begeisterten Gärtnerin. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Am Ende dankt die Klasse Frau Weber, einer begeisterten Gärtnerin
-45 | Vom Balkon (1) / winkt (2) / freundlich (3) / Herr Yilmaz (4) / unser Hausmeister (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Vom Balkon winkt freundlich Herr Yilmaz, unser Hausmeister. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Vom Balkon winkt freundlich Herr Yilmaz, unser Hausmeister
-46 | Am Montag (1) / erklärt (2) / Onkel Kurt (3) / ein Lokführer aus Kiel (4) / den neuen Plan (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Am Montag erklärt Onkel Kurt, ein Lokführer aus Kiel, den neuen Plan. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Am Montag erklärt Onkel Kurt, ein Lokführer aus Kiel, den neuen Plan
-47 | Am Tor (1) / wartet (2) / Herr Yilmaz (3) / unser Hausmeister (4) | (1) leer; (2) leer; (3) Komma; (4) Punkt. Am Tor wartet Herr Yilmaz, unser Hausmeister. | (1) leer; (2) leer; (3) Komma; (4) leer. Am Tor wartet Herr Yilmaz, unser Hausmeister
-48 | Nach der Schule (1) / streichelt (2) / Ben (3) / Moritz (4) / einen dicken Kater (5) / im Garten (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Nach der Schule streichelt Ben Moritz, einen dicken Kater, im Garten. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Nach der Schule streichelt Ben Moritz, einen dicken Kater, im Garten
-49 | Am Samstag (1) / besucht (2) / Mia (3) / den Kühlschrank (4) / einen begabten Sänger (5) / in der Stadt (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Am Samstag besucht Mia den Kühlschrank, einen begabten Sänger, in der Stadt. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Am Samstag besucht Mia den Kühlschrank, einen begabten Sänger, in der Stadt
-50 | Am Sonntag (1) / schreibt (2) / Jonas (3) / Herrn Yilmaz (4) / unserem Hausmeister (5) / eine lange Karte (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Am Sonntag schreibt Jonas Herrn Yilmaz, unserem Hausmeister, eine lange Karte. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Am Sonntag schreibt Jonas Herrn Yilmaz, unserem Hausmeister, eine lange Karte
-51 | Am Abend (1) / ruft (2) / Lea (3) / Hoppel (4) / das Kaninchen meiner Schwester (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Am Abend ruft Lea Hoppel, das Kaninchen meiner Schwester. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Am Abend ruft Lea Hoppel, das Kaninchen meiner Schwester
-52 | Heute (1) / kommt (2) / der Kühlschrank (3) / ein begabter Sänger (4) / zu Besuch (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Heute kommt der Kühlschrank, ein begabter Sänger, zu Besuch. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Heute kommt der Kühlschrank, ein begabter Sänger, zu Besuch
-53 | Seit vielen Jahren (1) / steht (2) / der alte Turm (3) / ein Treffpunkt für alle (4) / am Marktplatz (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Seit vielen Jahren steht der alte Turm, ein Treffpunkt für alle, am Marktplatz. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Seit vielen Jahren steht der alte Turm, ein Treffpunkt für alle, am Marktplatz
-54 | Am Nachmittag (1) / bringt (2) / der Bote (3) / Frau Demir (4) / unserer neuen Lehrerin (5) / ein kleines Geschenk (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Am Nachmittag bringt der Bote Frau Demir, unserer neuen Lehrerin, ein kleines Geschenk. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Am Nachmittag bringt der Bote Frau Demir, unserer neuen Lehrerin, ein kleines Geschenk
-55 | Vom Balkon (1) / winkt (2) / freundlich (3) / Frau Berger (4) / die Trainerin unserer Mannschaft (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Vom Balkon winkt freundlich Frau Berger, die Trainerin unserer Mannschaft. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Vom Balkon winkt freundlich Frau Berger, die Trainerin unserer Mannschaft
-56 | Den ganzen Tag (1) / schläft (2) / die Giraffe Gertrud (3) / eine Meisterin im Bügeln (4) / im Flur (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Den ganzen Tag schläft die Giraffe Gertrud, eine Meisterin im Bügeln, im Flur. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Den ganzen Tag schläft die Giraffe Gertrud, eine Meisterin im Bügeln, im Flur
-57 | Am Samstag (1) / besucht (2) / Mia (3) / Onkel Kurt (4) / einen Lokführer aus Kiel (5) / in der Stadt (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Am Samstag besucht Mia Onkel Kurt, einen Lokführer aus Kiel, in der Stadt. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Am Samstag besucht Mia Onkel Kurt, einen Lokführer aus Kiel, in der Stadt
-58 | Am Abend (1) / ruft (2) / Lea (3) / den Kühlschrank (4) / einen begabten Sänger (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Am Abend ruft Lea den Kühlschrank, einen begabten Sänger. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Am Abend ruft Lea den Kühlschrank, einen begabten Sänger
-59 | Heute (1) / kommt (2) / Frau Demir (3) / unsere neue Lehrerin (4) / zu Besuch (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Heute kommt Frau Demir, unsere neue Lehrerin, zu Besuch. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Heute kommt Frau Demir, unsere neue Lehrerin, zu Besuch
-60 | Am Nachmittag (1) / bringt (2) / der Bote (3) / Bello (4) / dem Hund unserer Nachbarn (5) / ein kleines Geschenk (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Am Nachmittag bringt der Bote Bello, dem Hund unserer Nachbarn, ein kleines Geschenk. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Am Nachmittag bringt der Bote Bello, dem Hund unserer Nachbarn, ein kleines Geschenk
-61 | Den ganzen Tag (1) / schläft (2) / Moritz (3) / ein dicker Kater (4) / im Flur (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Den ganzen Tag schläft Moritz, ein dicker Kater, im Flur. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Den ganzen Tag schläft Moritz, ein dicker Kater, im Flur
-62 | Am Sonntag (1) / schreibt (2) / Jonas (3) / Onkel Kurt (4) / einem Lokführer aus Kiel (5) / eine lange Karte (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Am Sonntag schreibt Jonas Onkel Kurt, einem Lokführer aus Kiel, eine lange Karte. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Am Sonntag schreibt Jonas Onkel Kurt, einem Lokführer aus Kiel, eine lange Karte
-63 | Nach dem Essen (1) / hilft (2) / Sara (3) / Frau Weber (4) / einer begeisterten Gärtnerin (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Nach dem Essen hilft Sara Frau Weber, einer begeisterten Gärtnerin. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Nach dem Essen hilft Sara Frau Weber, einer begeisterten Gärtnerin
-64 | Jeden Morgen (1) / frisst (2) / Bello (3) / der Hund unserer Nachbarn (4) / eine Schale Futter (5) | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) Punkt. Jeden Morgen frisst Bello, der Hund unserer Nachbarn, eine Schale Futter. | (1) leer; (2) leer; (3) Komma; (4) Komma; (5) leer. Jeden Morgen frisst Bello, der Hund unserer Nachbarn, eine Schale Futter
-65 | Heute (1) / fragt (2) / die Klasse (3) / den Kühlschrank (4) / einen begabten Sänger (5) / nach dem Weg (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Heute fragt die Klasse den Kühlschrank, einen begabten Sänger, nach dem Weg. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Heute fragt die Klasse den Kühlschrank, einen begabten Sänger, nach dem Weg
-66 | Am Nachmittag (1) / bringt (2) / der Bote (3) / Moritz (4) / einem dicken Kater (5) / ein kleines Geschenk (6) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) Punkt. Am Nachmittag bringt der Bote Moritz, einem dicken Kater, ein kleines Geschenk. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Komma; (6) leer. Am Nachmittag bringt der Bote Moritz, einem dicken Kater, ein kleines Geschenk
-67 | Am Abend (1) / ruft (2) / Lea (3) / Frau Demir (4) / unsere neue Lehrerin (5) | (1) leer; (2) leer; (3) leer; (4) Komma; (5) Punkt. Am Abend ruft Lea Frau Demir, unsere neue Lehrerin. | (1) leer; (2) leer; (3) leer; (4) Komma; (5) leer. Am Abend ruft Lea Frau Demir, unsere neue Lehrerin
-```
+- Aufgabe: In welcher Nachricht kommen drei Personen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ In A: Dort stehen mehr Kommas, also auch mehr Personen. – Das zweite Komma in A schließt nur „unsere Trainerin“ ein. Sie ist Frau Demir.
+  - ✓ In B: Dort ist „unsere Trainerin“ eine eigene Person. – Ohne das zweite Komma wird aufgezählt: Frau Demir, die Trainerin und Paul.
+  - ✗ In beiden: Die Wörter sind gleich, also auch die Personen. – Die Wörter sind gleich, aber ein Komma ändert, wer mit wem gemeint ist.
+- Lösung: In B: Dort ist „unsere Trainerin“ eine eigene Person.
+- Erklärung: In A erklärt die Gruppe zwischen den Kommas Frau Demir. In B ist sie ein Glied einer Aufzählung.
+- Link: [../?via=tutor#zweiter-zaun](../?via=tutor#zweiter-zaun)
 
 ### Aufgabe weglassprobe
 
@@ -196,7 +107,7 @@ Nr. | Satz | Lösung | F7
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Am Freitag kommt Paul, mein Onkel zum Essen. – „mein Onkel“ steht mitten im Satz. Es fehlt das Komma dahinter.
-  - ✗ Am Freitag kommt Onkel, Paul, zum Essen. – „Onkel Paul“ ist Anrede und Name, eine Einheit ohne Komma.
+  - ✗ Am Freitag kommt, Paul mein Onkel, zum Essen. – Vor „Paul“ beginnt kein Einschub: „Paul“ ist das Bezugswort.
   - ✓ Am Freitag kommt Paul, mein Onkel, zum Essen. – „mein Onkel“ erklärt „Paul“ und steht in der Mitte, also zwei Kommas.
   - ✗ Am Freitag schreibt Jonas Paul, eine Karte. – „eine Karte“ erklärt „Paul“ nicht. Wem? Paul. Was? Eine Karte. Kein Komma.
 - Lösung: Am Freitag kommt Paul, mein Onkel, zum Essen.
@@ -208,39 +119,14 @@ Nr. | Satz | Lösung | F7
 - Aufgabe: Welche Sätze sind richtig geschrieben?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Heute zeigt Oma ihren Enkeln den Dom, das Wahrzeichen der Stadt. – Die Apposition steht am Satzende. Davor steht ein Komma, dahinter der Punkt.
+  - ✓ Heute zeigt Oma ihren Enkeln den Dom, das Wahrzeichen der Stadt. – Die Apposition steht am Satzende: davor ein Komma, dahinter der Punkt.
   - ✗ Im Flur schläft der Kater Moritz, ein dicker Kerl den ganzen Tag. – Der Einschub steht in der Mitte. Es fehlt das Komma nach „Kerl“.
   - ✓ Im Garten spielt Mia mit Flocke, ihrem Kaninchen. – Am Satzende steht nur vor dem Einschub ein Komma.
   - ✗ Jonas schreibt Frau Demir unserer Lehrerin, eine Karte. – „unserer Lehrerin“ erklärt „Frau Demir“. Davor fehlt das Komma.
-  - ✗ Heute führt uns Direktorin, Engel, durch die Klinik. – Titel und Name sind eine Einheit. Hier steht kein Komma.
+  - ✗ Am Tor wartet Bello, der Hund, der Nachbarn. – „der Nachbarn“ gehört zur Apposition. Vor ihm steht kein Komma.
 - Lösung: Heute zeigt Oma ihren Enkeln den Dom, das Wahrzeichen der Stadt.; Im Garten spielt Mia mit Flocke, ihrem Kaninchen.
-- Erklärung: Mitten im Satz braucht die Apposition zwei Kommas, am Satzende nur eins davor.
+- Erklärung: Mitten im Satz braucht die Apposition zwei Kommas, am Satzende nur eines davor.
 - Link: [../?via=tutor#welche-richtig](../?via=tutor#welche-richtig)
-
-### Aufgabe zweiter-zaun
-
-- Aufgabe: In welchem Satz dankt Tom zwei Personen?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Tom dankt unserer Trainerin und Nachbarin, Frau Demir. – „unserer Trainerin und Nachbarin“ ist eine Person, Frau Demir. Das „und“ verbindet nur zwei Beschreibungen.
-  - ✗ Tom dankt Frau Demir, unserer Trainerin. – Das Komma macht „unserer Trainerin“ zur Apposition. Frau Demir ist die Trainerin, also eine Person.
-  - ✓ Tom dankt Frau Demir und unserer Trainerin. – Mit „und“ stehen zwei Personen nebeneinander, Frau Demir und die Trainerin.
-  - ✗ Tom dankt unserer Trainerin, Frau Demir. – Hier erklärt der Name die Trainerin. Auch so ist es eine Person.
-- Lösung: Tom dankt Frau Demir und unserer Trainerin.
-- Erklärung: Ein Komma kann den Sinn ändern. Die Apposition nennt dieselbe Person noch einmal, „und“ fügt eine weitere hinzu.
-- Link: [../?via=tutor#zweiter-zaun](../?via=tutor#zweiter-zaun)
-
-### Aufgabe weglassen
-
-- Aufgabe: „Unser Nachbar ein alter Seemann erzählt von der Insel.“ Hier fehlen die Kommas. Welchen Teil kannst du weglassen?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „ein alter Seemann“ – Ohne ihn bleibt „Unser Nachbar erzählt von der Insel.“ vollständig.
-  - ✗ „Unser Nachbar“ – Dann fehlt, wer erzählt. Das ist das Bezugswort.
-  - ✗ „von der Insel“ – Ohne ihn fehlt, wovon er erzählt. Es ist kein Einschub.
-- Lösung: „ein alter Seemann“
-- Erklärung: Den Einschub erkennst du daran, dass er das Wort davor erklärt. Ohne ihn bleibt der Satz vollständig.
-- Link: [../?via=tutor#weglassen](../?via=tutor#weglassen)
 
 ### Aufgabe selber-fall
 
@@ -248,8 +134,8 @@ Nr. | Satz | Lösung | F7
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ der neue Trainer – Das ist der erste Fall. „Herrn Sommer“ steht im vierten Fall.
-  - ✓ den neuen Trainer – Wen begrüßt Ida? Herrn Sommer, den neuen Trainer. Gleicher Fall.
   - ✗ dem neuen Trainer – Das ist der dritte Fall. „begrüßen“ verlangt den vierten.
+  - ✓ den neuen Trainer – Wen begrüßt Ida? Herrn Sommer, den neuen Trainer. Gleicher Fall.
 - Lösung: den neuen Trainer
 - Erklärung: Die Apposition steht im selben Fall wie ihr Bezugswort.
 - Link: [../?via=tutor#selber-fall](../?via=tutor#selber-fall)
