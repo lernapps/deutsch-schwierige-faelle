@@ -121,6 +121,7 @@ blocks:
         props:
           modus: wahl
           kapitel: 5
+          teil: baustein
           schreibfaelle:
             data: schreibfaelle
           texte:
@@ -128,13 +129,13 @@ blocks:
         examples:
           accepted:
             - answer:
-                - nur „Musik“
-                - beides ist richtig
-                - nur „Physik“
+                - nur „studieren“
+                - nur „Aktion“
+                - nur „Strophe“
               seed: 1
           rejected:
             - answer:
-                - nur „Musick“
-                - beides ist richtig
-                - nur „Physik“
+                - nur „studiren“
+                - nur „Aktion“
+                - nur „Strophe“
               seed: 1

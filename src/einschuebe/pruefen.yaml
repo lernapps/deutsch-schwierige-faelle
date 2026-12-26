@@ -11,8 +11,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      Appositionen und Erläuterungen kannst du jetzt abgrenzen. Bevor du einen eigenen Text verschickst, etwa eine Einladung, fehlt noch
-      eins: Nicht jeder Name neben einem Wort bekommt Kommas. Und am Ende prüfst du den ganzen Text, Frage für Frage.
+      Appositionen und Erläuterungen kannst du jetzt abgrenzen. Bevor du einen eigenen Text verschickst, etwa eine Einladung, prüfst du
+      ihn Frage für Frage. Dafür fehlt noch eins: Nicht jeder Name neben einem Wort bekommt Kommas.
   - type: section
     id: einstieg
     title: Zwei Begrüßungen

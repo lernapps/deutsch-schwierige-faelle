@@ -8,7 +8,7 @@ phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 1
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 3 }
+failedChecks: { checks-pass: 4 }
 ---
 
 # Increment: ueberarbeitung
@@ -157,16 +157,17 @@ Figur `einschub-zaun.svg` bleibt auf der Apposition-Seite.
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Creator, vom Orchestrator weitergegeben: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“ (PR #4 wurde zusammengeführt)
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Eintrag im Katalog unverändert: gleiche Klassenstufen und gleiche Zusammenfassung der App) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Auftrag: nie auf main pushen; der Plan kommt mit dem Folge-PR auf main) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: entry unchanged) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
@@ -178,14 +179,19 @@ Figur `einschub-zaun.svg` bleibt auf der Apposition-Seite.
 
 ### Phases reached
 
-Commit: Vorschau-PR #4 offen, CI grün; Zusammenführen durch den Orchestrator offen.
+Explore, Plan, Code, Commit. PR #4 zusammengeführt, Deploy geprüft (neue Inhalte online). Folge-PR mit Nacharbeiten offen.
 
 ### Creator turns after the plan
 
-Keine; die Checkpoints beantwortet der Orchestrator.
+Keine direkten; die Checkpoints beantwortet der Orchestrator. Der Creator hat ihm das Zusammenführen überlassen.
 
 ### Where I had to guess
 
 - Branch `ueberarbeitung` statt `increment/<NN>`: Auftrag geht vor.
 - Keine neuen Komponenten oder Zuschnitte der generierten Übungen; darum stehen Ausnahmen auf „Pflichtkomma“ in einem Satz vorab, und „Bausteine“ erwähnt Varianten vor der Folgeseite (guess).
-- Prüffunde nicht umgesetzt: die Selbsteinschätzung wiederholt Aufgaben; „Pfosten“ und der dicke Rahmen in der Kartenkomponente sind unerklärt; „nachschlagen“ und „Titel und Namen“ behalten zwei Themen.
+- Nacharbeit nach PR #4: „Pfosten“ und dicker Rahmen erklärt, wo die Satzkarten zuerst auftauchen; „Bausteine“ übt nur
+  Wörter mit einer Schreibung, die auf keiner Seite stehen; `varianten-wahl` nicht mehr in der Selbsteinschätzung.
+- „Keine Aufgabe, die auf einer Seite wörtlich steht“: ganze Aufgabensätze stehen auf keiner Seite. In Kapitel 4 stehen
+  die Wortgruppen selbst (Merkwörter, Regelbeispiele) weiter auf den Seiten, weil sie der Lernstoff sind (guess).
+- Offen: die Selbsteinschätzung kann in zwei Durchgängen dieselben Sätze ziehen; `nachschlagen` und `pruefen` behalten
+  zwei Themen, der erste Absatz verbindet sie.

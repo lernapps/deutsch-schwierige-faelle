@@ -123,6 +123,10 @@ blocks:
             correct: true
             info: Wen begrüßt Ida? Herrn Sommer, den neuen Trainer. Gleicher Fall.
         explanation: Die Apposition steht im selben Fall wie ihr Bezugswort.
+      - type: text
+        text: |
+          Gleich liegt ein Satz als Karten da. Die Karte mit dem dicken Rahmen ist das gebeugte Verb: Sie steht fest wie ein Pfosten, die
+          anderen Karten liegen davor und dahinter.
       - type: vue-component
         id: gemischt
         component: SatzKarten
