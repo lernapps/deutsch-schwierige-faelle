@@ -47,7 +47,8 @@ nennen (nicht die Form), Musterlösung, die genau diese Punkte erfüllt. Jede Se
 
 „du“, kurze Sätze. KMK-Begriffe (Nomen, Verb, Adjektiv, Satzglied, Attribut). Apposition = Attribut aus Nomen und
 Begleitern hinter seinem Bezugswort, Teil desselben Satzglieds, nie „eigenes Satzglied“. „Einschub“, „Zaun“ (Bild für
-das Komma), „gebeugtes Verb“, „Weglassprobe“. Kein „Pfosten“ im Seitentext. Jedes Fachwort beim ersten Vorkommen
+das Komma), „gebeugtes Verb“, „Weglassprobe“. „Pfosten“ (Bild für den dicken Rahmen am gebeugten Verb auf den Satzkarten) steht nur dort, wo die Karten
+zuerst auftauchen (`apposition.yaml`, vor `gemischt`). Jedes Fachwort beim ersten Vorkommen
 erklärt, dazu ein `definition`-Block.
 
 ## Exercise patterns
@@ -61,7 +62,7 @@ erklärt, dazu ein `definition`-Block.
 - Wort- und Schreibfälle: `vue-component` `Schreibweise`. `modus: antippen` (Kapitel 3, `teil: leicht|fallen`, `anzahl`) nimmt
   `nominalisierungen.yaml`: `^Wort/signalart/Signal` ist nominalisiert und erscheint klein, `~wort/zu|am|verb` bleibt
   klein. `modus: wahl` (Kapitel 4, 5) nimmt `schreibfaelle.yaml` mit `kapitel` und wahlweise `teil` (`verb`, `nomen`, `adj`,
-  `variante`): `satz` mit genau einer Stelle `{richtig|falsch}`, erlaubte Varianten mit `/`; angeboten werden immer
+  `variante`, `baustein`): `satz` mit genau einer Stelle `{richtig|falsch}`, erlaubte Varianten mit `/`; angeboten werden immer
   „nur A“, „nur B“, „beides ist richtig“.
   `warum` erscheint in der Meldung und in der Lösung.
 - Text prüfen: `vue-component` `Fehlertext`, `quelle: zeichen` (Kapitel 1, 2; Sätze aus `plaene`, Fragen aus
@@ -102,7 +103,10 @@ Amtliches Regelwerk 2024, https://www.rechtschreibrat.com/media/dummy_files/rfdr
 
 - § 73 E1 (2024): jede erweiterte Gruppe mit „zu“ bekommt ein Komma; E2: beim bloßen „zu“ mit Verb ist es frei; E4: im mehrteiligen Prädikat steht keines. Rückmeldungen, bei denen ein Kind die alte Kann-Regel erwartet, nennen den Paragrafen. Die alte Regel „sonst freiwillig“ ist falsch,
   auch wenn ein Auftrag sie noch nennt.
-- Ein Beispielsatz einer Regel darf nicht wörtlich in den Aufgabendaten stehen.
+- Ein Beispielsatz einer Regel darf nicht wörtlich in den Aufgabendaten stehen. Fälle mit `teil: baustein` (Übung und
+  Selbsteinschätzung) nehmen außerdem nur Wörter, die auf keiner Seite stehen: so wird der Baustein übertragen.
+- Keine Übung vor ihrer Erklärung: Schreibvarianten erst ab `nachschlagen` üben.
+- Die Selbsteinschätzung nimmt keine Übung, deren Vorrat aus Wörtern ihrer Seite besteht (`varianten-wahl` darum nicht).
 - Nicht jede Aufgabe eines Blocks hat ein Komma oder Treffer: Gegenbeispiele mischen, Zahl der Treffer wechseln, die
   neue Frage der Checkliste nur in etwa jedem zweiten Text verletzen.
 - Keine Ordnen- oder Zuordnen-Aufgaben, die man am Wortlaut löst.

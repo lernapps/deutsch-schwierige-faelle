@@ -499,3 +499,109 @@
     satz: "Ida liest in der Pause eine Zeitschrift über {Physik|Füsik}.",
     warum: "„Physik“ hat ph und y.",
   }
+- {
+    id: f34,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Die zweite {Strophe|Strofe} singt Ben allein.",
+    warum: "„Strophe“ hat ph.",
+  }
+- {
+    id: f35,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Für die Mannschaft war der Sieg ein {Triumph|Triumf}.",
+    warum: "„Triumph“ endet auf ph.",
+  }
+- {
+    id: f36,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Das Brot liegt hinter der {Theke|Teke}.",
+    warum: "„Theke“ beginnt mit th.",
+  }
+- { id: f37, teil: baustein, kapitel: 5, satz: "Opa hat {Rheuma|Reuma} im Knie.", warum: "„Rheuma“ hat rh." }
+- {
+    id: f38,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Ida zeichnet ein Quadrat und einen {Rhombus|Rombus}.",
+    warum: "„Rhombus“ hat rh.",
+  }
+- {
+    id: f39,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Am Morgen macht Oma {Gymnastik|Gimnastik}.",
+    warum: "„Gymnastik“ hat y und die Endung -ik.",
+  }
+- {
+    id: f40,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Die Gruppe beginnt mit der {Analyse|Analüse} des Textes.",
+    warum: "In „Analyse“ klingt y wie ü.",
+  }
+- {
+    id: f41,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Die {Aktion|Akzion} beginnt am Montag.",
+    warum: "Die Endung -tion spricht man „zion“, man schreibt aber t.",
+  }
+- {
+    id: f42,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Das Fest ist in unserer Stadt {Tradition|Tradizion}.",
+    warum: "Die Endung heißt -tion, mit t.",
+  }
+- {
+    id: f43,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Lea will später in Köln {studieren|studiren}.",
+    warum: "Die fremde Endung heißt -ieren.",
+  }
+- {
+    id: f44,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Jonas will heute mit Oma {telefonieren|telefoniren}.",
+    warum: "Die fremde Endung heißt -ieren.",
+  }
+- {
+    id: f45,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Der Stoff hat eine gute {Qualität|Qualitet}.",
+    warum: "Die Endung heißt -tät.",
+  }
+- {
+    id: f46,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Die Ärztin lobt Pauls {Aktivität|Aktivitet}.",
+    warum: "Die Endung heißt -tät.",
+  }
+- {
+    id: f47,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Im Raum für {Chemie|Chemi} riecht es seltsam.",
+    warum: "Die fremde Endung heißt -ie.",
+  }
+- {
+    id: f48,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Mia wartet vor der {Klinik|Klinick}.",
+    warum: "Die fremde Endung heißt -ik, mit k.",
+  }
+- {
+    id: f49,
+    teil: baustein,
+    kapitel: 5,
+    satz: "Die Nachricht ist für uns {positiv|positif}.",
+    warum: "Die fremde Endung heißt -iv, mit v.",
+  }

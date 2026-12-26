@@ -56,12 +56,12 @@ blocks:
           accepted:
             - answer:
                 - wort: 5
-                  text: Thermometer
+                  text: Pyramide
               seed: 1
           rejected:
             - answer:
                 - wort: 5
-                  text: Termometer
+                  text: Piramide
               seed: 1
       - type: vue-component
         id: fehlertext-alles
@@ -76,13 +76,13 @@ blocks:
         examples:
           accepted:
             - answer:
-                - wort: 2
-                  text: lesen üben
+                - wort: 5
+                  text: teilnehmen
               seed: 1
           rejected:
             - answer:
-                - wort: 2
-                  text: lesenüben
+                - wort: 5
+                  text: teil nehmen
               seed: 1
       - type: open-task
         id: eigene-fremdwoerter
