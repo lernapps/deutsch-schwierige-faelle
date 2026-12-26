@@ -222,13 +222,13 @@ blocks:
       - type: open-task
         id: eigene-saetze
         task: |
-          Jona aus der Theater-AG will diese Ankündigung aushängen. Er hat alle Kommas vergessen. Schreib ihm zurück: den Text mit
+          Tom aus der Theater-AG will diese Ankündigung aushängen. Er hat alle Kommas vergessen. Schreib ihm zurück: den Text mit
           Kommas. Erkläre ihm außerdem, warum du bei „unsere neue Leiterin“, bei „Herr Sommer“ und an den beiden Stellen mit „vor allem“ und
           „und zwar“ so entschieden hast.
         material:
           - type: text
             text: |
-              **Jonas Ankündigung (ausgedacht):** „Am Freitag spielt Frau Demir unsere neue Leiterin selbst mit. Den Räuber spielt Herr Sommer.
+              **Toms Ankündigung (ausgedacht):** „Am Freitag spielt Frau Demir unsere neue Leiterin selbst mit. Den Räuber spielt Herr Sommer.
               Ihr dürft Freunde mitbringen vor allem Geschwister. Bitte achtet vor allem auf die Uhrzeit. Nach dem Stück gibt es Kuchen und zwar
               im Musikraum.“
         points:
@@ -246,6 +246,6 @@ blocks:
           „Am Freitag spielt Frau Demir, unsere neue Leiterin, selbst mit. Den Räuber spielt Herr Sommer. Ihr dürft Freunde
           mitbringen, vor allem Geschwister. Bitte achtet vor allem auf die Uhrzeit. Nach dem Stück gibt es Kuchen, und zwar im Musikraum.“
 
-          Jona, die Kommas um „unsere neue Leiterin“ stehen, weil das nur noch einmal Frau Demir erklärt. „Herr Sommer“ ist Anrede und Name,
+          Tom, die Kommas um „unsere neue Leiterin“ stehen, weil das nur noch einmal Frau Demir erklärt. „Herr Sommer“ ist Anrede und Name,
           also ohne Komma. „vor allem Geschwister“ ist nachgeschoben, der Satz war vorher schon fertig. „vor allem auf die Uhrzeit“ gehört
           fest zum Satz. „und zwar im Musikraum“ erklärt nur genauer, wo es Kuchen gibt.
