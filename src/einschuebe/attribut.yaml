@@ -7,6 +7,9 @@ scope: |
 blocks:
   - type: text
     text: |
+      Wenn du jemanden vorstellst, etwa auf einem Aushang, willst du oft in einem Satz sagen, wer das ist: „Frau Demir, unsere neue
+      Trainerin, kommt am Montag.“ Damit du die Kommas dabei richtig setzt, brauchst du zuerst die Attribute.
+
       Kannst du das schon? Ich kann Attribute als Teil eines Satzglieds erkennen, zum Beispiel Adjektiv-, Genitiv- und
       Präpositionalattribut.
 
@@ -14,10 +17,12 @@ blocks:
       „**Der alte Hund des Nachbarn** bellt.“ „Heute bellt **der alte Hund des Nachbarn**.“
   - type: definition
     term: Attribut
-    explanation: Ein Attribut erklärt ein Nomen genauer, zum Beispiel ein Adjektiv („alte“), ein Genitiv („des Nachbarn“) oder eine Präposition mit Nomen („im Garten“).
+    explanation:
+      Ein Attribut erklärt ein Nomen genauer, zum Beispiel ein Adjektiv („alte“), ein Genitiv („des Nachbarn“)
+      oder eine Präposition mit Nomen („im Garten“).
   - type: single-choice
     id: attribut-finden
-    text: "„Die Katze mit dem weißen Fleck schläft auf dem Sofa.“ Welche Wortgruppe erklärt „die Katze“ genauer?"
+    text: „Die Katze mit dem weißen Fleck schläft auf dem Sofa.“ Welche Wortgruppe erklärt „die Katze“ genauer?
     options:
       - text: auf dem Sofa
         correct: false

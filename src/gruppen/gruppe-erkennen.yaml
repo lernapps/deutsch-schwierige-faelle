@@ -8,6 +8,9 @@ scope: |
 blocks:
   - type: text
     text: |
+      In den Nachrichten aus Kapitel 1 hast du Gruppen abgetrennt, die ein Wort erklären. Jetzt kommen Gruppen mit eigenem Verb. Du
+      brauchst sie ständig, wenn du sagst, wozu du etwas tust: „Ich komme früher, um zu helfen.“ Zuerst musst du die Gruppe finden.
+
       Kannst du das schon? Ich kann Infinitiv- und Partizipgruppen erkennen und in Sätzen verwenden.
 
       Eine **Infinitivgruppe** hat ein Verb mit „zu“ („**den Bus zu erwischen**“). Eine **Partizipgruppe** hat ein Partizip
@@ -21,7 +24,7 @@ blocks:
     explanation: Ein Partizip wie „summend“ oder „erschöpft“ und alles, was dazu gehört, zum Beispiel „laut summend“.
   - type: single-choice
     id: gruppe-finden
-    text: "„Tom versucht, seinen Schlüssel zu finden.“ Welche Wörter bilden die Infinitivgruppe?"
+    text: „Tom versucht, seinen Schlüssel zu finden.“ Welche Wörter bilden die Infinitivgruppe?
     options:
       - text: versucht, seinen Schlüssel zu finden
         correct: false

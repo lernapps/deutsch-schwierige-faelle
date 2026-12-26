@@ -1,95 +1,95 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Signalwörter vor dem Wort
-description: "Verben und Adjektive werden groß, wenn sie als Nomen gebraucht werden."
-competencies: [nominalisierung-grossschreiben]
+description: Verben und Adjektive werden groß, wenn sie als Nomen gebraucht werden.
+competencies:
+  - nominalisierung-grossschreiben
 scope: |
   Verben und Adjektive, die als Nomen gebraucht werden, schreibt man groß. Signale: Artikel (auch in beim, zum, vom, im),
   Präposition, Pronomen, Adjektiv davor, Mengenwort wie etwas, nichts, alles, viel. Ohne Signal hilft die Artikelprobe.
 blocks:
+  - type: text
+    text: |
+      Mit der Artikelprobe findest du Nomen. Auch Verben und Adjektive können zu Nomen werden. Das merkst du spätestens, wenn du für das
+      Schwimmbad aufschreibst, was beim Schwimmen verboten ist.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Zweimal „schwimmen“
     blocks:
-      - type: text
-        text: |
-          Hier sind alle Wörter, die als Nomen gebraucht werden, klein geschrieben. Welche müssten groß sein? Tipp sie an.
-      - type: vue-component
-        id: einstieg-nomi
-        component: Schreibweise
-        props:
-          modus: antippen
-          teil: leicht
-          nominalisierungen: { data: nominalisierungen }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { "answer": [8, 15], "seed": 1 }
-          rejected:
-            - { "answer": [15, 2], "seed": 1 }
+      - type: example
+        title: Auf der Pinnwand (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **A:** „Ich will heute schwimmen.“
+
+              **B:** „Heute macht das Schwimmen Spaß.“
+      - type: single-choice
+        id: warum-gross
+        text: Warum ist „Schwimmen“ in B großgeschrieben?
+        options:
+          - text: "Davor steht „das“: Das Wort wird wie ein Nomen gebraucht."
+            correct: true
+            info: Mit „das“ davor benennt „Schwimmen“ eine Sache.
+          - text: Es ist der Name einer Sportart, und die schreibt man groß.
+            correct: false
+            info: In A meint „schwimmen“ dieselbe Sportart und ist klein.
+          - text: In B steht es weiter vorn im Satz als in Satz A.
+            correct: false
+            info: Nur das erste Wort eines Satzes wird wegen seiner Stelle groß.
+        explanation: Ein Wort davor macht aus dem Verb ein Nomen.
   - type: section
     id: regel
-    title: Der Kern der Nominalgruppe
+    title: Wenn ein Wort davor darauf zeigt
     blocks:
       - type: text
         text: |
-          „Das **Rennen** fällt ihm schwer.“ Hier ist „Rennen“ kein Verb mehr, das etwas tut, sondern der **Kern** einer
-          Nominalgruppe: Ein Begleiter (ein Wort vor dem Nomen wie „das“ oder „sein“) zeigt darauf. Ein Verb oder Adjektiv, das so als Nomen steht, heißt
-          **Nominalisierung**, und du schreibst es groß.
-      - type: table
-        caption: Welches Wort zeigt auf den Kern?
-        header: ["Signal", "Beispiel"]
-        rows:
-          - ["Artikel, auch beim, zum, vom", "beim Bügeln, zum Lesen"]
-          - ["Pronomen", "dieses Blau, sein Schnarchen"]
-          - ["Adjektiv davor", "lautes Singen"]
-          - ["Mengenwort", "etwas Neues, nichts Schlechtes, alles Gute"]
-          - ["Präposition", "vor Lachen"]
+          In B ist „Schwimmen“ kein Verb mehr, das sagt, was jemand tut, sondern der **Kern** einer Nominalgruppe: Ein **Begleiter** (ein Wort
+          vor dem Nomen wie „das“ oder „sein“) zeigt darauf. Ein Verb oder Adjektiv, das so gebraucht wird, heißt **Nominalisierung**, und du
+          schreibst es groß. Signale sind: der Artikel, auch versteckt in „beim“, „zum“ oder „vom“ („beim Bügeln“), ein Pronomen („sein
+          Schnarchen“), ein Adjektiv davor („lautes Singen“), ein Mengenwort („etwas Neues“, „alles Gute“) oder eine Präposition („vor
+          Lachen“). Fehlt jedes Signal, hilft die Artikelprobe: „Hier ist **Rauchen** verboten.“ Du kannst sagen: „Hier ist **das** Rauchen
+          verboten.“
+
+          **Merke: Zeigt ein Begleiter auf ein Verb oder Adjektiv, ist es der Kern und wird großgeschrieben.**
       - type: definition
         term: Nominalisierung
-        explanation: Eine Nominalisierung ist ein Verb oder Adjektiv, das als Nomen gebraucht wird und großgeschrieben wird.
+        explanation: Eine Nominalisierung ist ein Verb oder Adjektiv, das als Nomen gebraucht wird und großgeschrieben
+          wird.
       - type: definition
         term: Kern
         explanation: Der Kern ist das wichtigste Wort einer Nominalgruppe. Begleiter und Adjektive gehören zu ihm.
-      - type: note
-        title: Ohne Signalwort
-        blocks:
-          - type: text
-            text: |
-              „Hier ist **Rauchen** verboten.“ Kein Signalwort, aber die Artikelprobe klappt: „Hier ist **das** Rauchen verboten.“
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Beim bügeln hilft Opa gern.“ In „beim“ steckt der Artikel („bei dem“). Richtig ist „Beim **Bügeln**“.
   - type: section
     id: uebung
-    title: Übung
+    title: Entscheiden und antippen
     blocks:
-      - type: matching
-        id: signal-zuordnen
-        text: Ordne jedem Ausdruck das Signal zu, das das Wort zum Kern macht.
-        pairs:
-          - { left: "vom Warten", right: versteckter Artikel }
-          - { left: "sein Schnarchen", right: Pronomen }
-          - { left: "nichts Neues", right: Mengenwort }
-          - { left: "lautes Singen", right: Adjektiv davor }
-          - { left: "vor Lachen", right: Präposition }
-        explanation: Alle Signale zeigen auf das Wort dahinter. Darum ist es der Kern und wird großgeschrieben.
+      - type: single-choice
+        id: ohne-signal
+        text: In welchem Satz wird „rauchen“ als Nomen gebraucht, obwohl kein Begleiter davorsteht?
+        options:
+          - text: „Hier darfst du nicht rauchen.“
+            correct: false
+            info: "Nach „darfst“ ist „rauchen“ ein Verb: „das“ passt nicht davor."
+          - text: „Hier ist rauchen verboten.“
+            correct: true
+            info: "Artikelprobe: „Hier ist das Rauchen verboten.“ Also groß: „Rauchen“."
+          - text: „Er hört auf zu rauchen.“
+            correct: false
+            info: „zu“ ist kein Begleiter. „rauchen“ bleibt ein Verb.
+        explanation: Ohne Signalwort entscheidet die Artikelprobe.
       - type: multiple-choice
         id: welche-gross
         text: In welchen Sätzen ist das Wort, das in Klammern steht, im Satz richtig geschrieben?
         options:
-          - text: "Zum Schwimmen gehe ich gern. (Schwimmen)"
+          - text: Zum Schwimmen gehe ich gern. (Schwimmen)
             correct: true
             info: „Zum“ ist „zu dem“, also ein Signal.
-          - text: "Sie kann gut Schwimmen. (Schwimmen)"
+          - text: Sie kann gut Schwimmen. (Schwimmen)
             correct: false
             info: Hier ist „schwimmen“ ein Verb nach „kann“.
-          - text: "Er hat viel Gutes getan. (Gutes)"
+          - text: Er hat viel Gutes getan. (Gutes)
             correct: true
             info: Nach „viel“ steht das Adjektiv als Nomen.
-          - text: "Ali hat ein Neues Rad. (Neues)"
+          - text: Ali hat ein Neues Rad. (Neues)
             correct: false
             info: „neu“ beschreibt nur „Rad“. Der Kern ist „Rad“, das Adjektiv bleibt klein.
         explanation: Frag, ob das Wort der Kern einer Nominalgruppe ist.
@@ -99,10 +99,18 @@ blocks:
         props:
           modus: antippen
           anzahl: 4
-          nominalisierungen: { data: nominalisierungen }
-          texte: { data: meldungen }
+          nominalisierungen:
+            data: nominalisierungen
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": [2, 20], "seed": 1 }
+            - answer:
+                - 2
+                - 20
+              seed: 1
           rejected:
-            - { "answer": [20, 1], "seed": 1 }
+            - answer:
+                - 20
+                - 1
+              seed: 1

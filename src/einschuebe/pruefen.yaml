@@ -1,166 +1,251 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: "Titel, Namen und Text prüfen"
-description: "Du erkennst, wann kein Komma hingehört, und prüfst einen Text mit der Komma-Checkliste."
-competencies: [komma-apposition]
+title: Titel, Namen und Text prüfen
+description: Du erkennst, wann kein Komma hingehört, und prüfst einen Text.
+competencies:
+  - komma-apposition
 scope: |
   Titel oder Anrede und Name bilden eine Einheit ohne Komma („Onkel Paul“, „Lehrer Schmidt“). Gehört ein Name als
   Nachtrag zu einem Wort („der Angeklagte, Franz Meier,“), geht beides. Ein Einschub kann auch zwischen Gedankenstrichen
   oder in Klammern stehen; geübt wird hier das Komma. Die Komma-Checkliste hat die Fragen nach dem Satzschlusszeichen, der
   wörtlichen Rede, der Aufzählung, den Teilsätzen und dem Einschub.
 blocks:
+  - type: text
+    text: |
+      Appositionen und Erläuterungen kannst du jetzt abgrenzen. Bevor du einen eigenen Text verschickst, etwa eine Einladung, fehlt noch
+      eins: Nicht jeder Name neben einem Wort bekommt Kommas. Und am Ende prüfst du den ganzen Text, Frage für Frage.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Zwei Begrüßungen
     blocks:
-      - type: single-choice
-        id: enge-apposition
-        text: In welchem Satz ist ein Komma zu viel?
-        options:
-          - text: "Morgen besucht uns Tante, Mia mit dem Zug."
-            correct: true
-            info: „Tante Mia“ ist eine Einheit aus Anrede und Name. Dazwischen steht kein Komma.
-          - text: "Morgen besucht uns Mia, meine Tante."
-            correct: false
-            info: Hier erklärt „meine Tante“ den Namen. Das ist eine Apposition am Satzende, mit Komma.
-          - text: "Morgen besucht uns meine Tante, eine Ärztin."
-            correct: false
-            info: „eine Ärztin“ sagt mehr über die Tante. Das Komma ist richtig.
-        explanation: Onkel, Frau oder Direktorin sind hier nur Anrede oder Titel. Sie beschreiben niemanden genauer. Darum bilden sie mit dem Namen eine Einheit.
-  - type: section
-    id: regel
-    title: Wann kein Komma steht
-    blocks:
-      - type: text
-        text: |
-          **Titel oder Anrede und Name** gehören fest zusammen: „Onkel Paul“, „Frau Berger“, „Direktorin Engel“. Dazwischen
-          steht kein Komma. Das nennt man **enge Apposition**.
-
-          Bei „der Igel Theo“ geht beides: als Einheit ohne Komma, oder mit zwei Kommas, wenn der Name nur nachgetragen
-          wird: „Der Igel, Theo, tanzt.“
-      - type: definition
-        term: Enge Apposition
-        explanation: Bei einer engen Apposition bilden Titel oder Anrede und Name eine Einheit, ohne Komma.
-      - type: note
-        title: Andere Zeichen für einen Einschub
+      - type: example
+        title: Auf dem Schulfest (ausgedacht)
         blocks:
           - type: text
             text: |
-              Statt Kommas kann ein Einschub zwischen Gedankenstrichen oder in Klammern stehen: „Bello – der Hund von
-              nebenan – bellt laut.“ „Bello (der Hund von nebenan) bellt laut.“ Geübt wird hier das Komma.
-      - type: table
-        caption: Die vier Fragen davor, kurz wiederholt
-        header: ["Frage nach", "Darauf achtest du"]
-        rows:
-          - ["Satzende", "Frage mit ?, Aussage mit Punkt: „Kommst du?“"]
-          - ["wörtlicher Rede", "Lea ruft: „Komm her!“ Der Teil „Lea ruft“ ist der Begleitsatz."]
-          - ["Aufzählung", "Gleichrangiges trennt ein Komma: „Äpfel, Birnen und Nüsse“"]
-          - ["Teilsätzen", "Jeder hat ein gebeugtes Verb: „Ich gehe, weil es regnet.“"]
+              **A:** „Direktorin Engel begrüßt die Gäste.“
+
+              **B:** „Unsere Direktorin, Frau Engel, begrüßt die Gäste.“
+      - type: single-choice
+        id: nur-b
+        text: Warum steht in B ein Komma und in A nicht?
+        options:
+          - text: Ohne den Namen geht A nicht mehr, B bleibt auch ohne ihn vollständig.
+            correct: true
+            info: „Direktorin begrüßt die Gäste.“ klingt falsch. „Unsere Direktorin begrüßt die Gäste.“ ist richtig.
+          - text: B ist der längere Satz, und in langen Sätzen braucht man Atempausen.
+            correct: false
+            info: Die Länge entscheidet nicht über Kommas, sondern der Bau.
+          - text: Vor einem Namen, der mit „Frau“ anfängt, steht immer ein Komma.
+            correct: false
+            info: „Wir fahren mit Frau Berger.“ hat keines.
+        explanation: Steht „Direktorin“ nur als Titel vor dem Namen, bilden beide eine Einheit.
+  - type: section
+    id: regel
+    title: Wann der Name keine Kommas bekommt
+    blocks:
+      - type: text
+        text: |
+          In A ist „Direktorin“ nur ein Titel. Ohne den Namen steht es nicht allein, beide bilden eine Einheit: „Onkel Paul“, „Frau Berger“,
+          „Direktorin Engel“. Das nennt man **enge Apposition**, und dazwischen steht kein Komma. In B beschreibt „Unsere Direktorin“ schon für
+          sich, wer gemeint ist, und der Name ist nachgetragen. Manchmal geht beides: „Der Angeklagte Franz Meier schweigt.“ und „Der
+          Angeklagte, Franz Meier, schweigt.“ sind richtig. Statt Kommas kann ein Einschub auch zwischen Gedankenstrichen oder in Klammern
+          stehen: „Bello – der Hund von nebenan – bellt laut.“ Geübt wird hier das Komma.
+
+          **Merke: Bilden Titel oder Anrede und Name eine Einheit, steht kein Komma.**
+      - type: definition
+        term: Enge Apposition
+        explanation: Bei einer engen Apposition bilden Titel oder Anrede und Name eine Einheit, ohne Komma.
+      - type: text
+        text: "Für einen ganzen Text nimmst du die Komma-Checkliste. Ihre Frage nach dem Einschub ist neu:"
       - type: vue-component
         id: checkliste-liste
         component: ChecklisteAnzeige
         props:
-          fragen: { data: checkfragen }
+          fragen:
+            data: checkfragen
           bisKapitel: 1
-          texte: { data: meldungen }
+          texte:
+            data: meldungen
         nojs: |
           Die Komma-Checkliste hat fünf Fragen: nach dem Zeichen am Satzende, nach der wörtlichen Rede, nach der Aufzählung,
           nach den Teilsätzen und, neu, nach dem Einschub: Erklärt eine Gruppe ein Wort davor, und kannst du sie weglassen?
           Steht sie dann zwischen Kommas?
   - type: section
     id: uebung
-    title: Übung
+    title: Prüfen und antworten
     blocks:
+      - type: single-choice
+        id: enge-apposition
+        text: In welchem Satz ist ein Komma zu viel?
+        options:
+          - text: Morgen besucht uns Tante, Mia mit dem Zug.
+            correct: true
+            info: „Tante Mia“ ist eine Einheit aus Anrede und Name. Dazwischen steht kein Komma.
+          - text: Morgen besucht uns Mia, meine Tante.
+            correct: false
+            info: Hier erklärt „meine Tante“ den Namen. Das ist eine Apposition am Satzende, mit Komma.
+          - text: Morgen besucht uns meine Tante, eine Ärztin.
+            correct: false
+            info: „eine Ärztin“ sagt mehr über die Tante. Das Komma ist richtig.
+        explanation: Onkel, Frau oder Direktorin sind hier nur Anrede oder Titel. Sie beschreiben niemanden genauer.
+          Darum bilden sie mit dem Namen eine Einheit.
       - type: vue-component
         id: checkliste-text
         component: Checkliste
         props:
           bisKapitel: 1
-          plaene: [ein-alle, rede-arten, zs-gefuege, reihe-objekt]
-          fragen: { data: checkfragen }
-          maengel: { data: checkmaengel }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          satzpaare: { data: satzpaare }
-          gegensaetze: { data: gegensaetze }
-          redeverben: { data: redeverben }
-          bauplaene: { data: bauplaene }
-          rahmen: { data: rahmen }
-          bezuege: { data: bezuege }
-          erlaeuterungen: { data: erlaeuterungen }
-          nachbarn: { data: nachbarn }
-          texte: { data: meldungen }
+          plaene:
+            - ein-alle
+            - rede-arten
+            - zs-gefuege
+            - reihe-objekt
+          fragen:
+            data: checkfragen
+          maengel:
+            data: checkmaengel
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          satzpaare:
+            data: satzpaare
+          gegensaetze:
+            data: gegensaetze
+          redeverben:
+            data: redeverben
+          bauplaene:
+            data: bauplaene
+          rahmen:
+            data: rahmen
+          bezuege:
+            data: bezuege
+          erlaeuterungen:
+            data: erlaeuterungen
+          nachbarn:
+            data: nachbarn
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - {
-                "answer":
-                  {
-                    "satzende": { "urteil": "nicht-erfuellt", "stelle": 3 },
-                    "rede": { "urteil": "nicht-erfuellt", "stelle": 2 },
-                    "aufzaehlung": { "urteil": "nicht-erfuellt", "stelle": 1 },
-                    "satz": { "urteil": "erfuellt" },
-                    "einschub": { "urteil": "erfuellt" },
-                  },
-                "seed": 1,
-              }
+            - answer:
+                satzende:
+                  urteil: nicht-erfuellt
+                  stelle: 3
+                rede:
+                  urteil: nicht-erfuellt
+                  stelle: 2
+                aufzaehlung:
+                  urteil: nicht-erfuellt
+                  stelle: 1
+                satz:
+                  urteil: erfuellt
+                einschub:
+                  urteil: erfuellt
+              seed: 1
           rejected:
-            - {
-                "answer":
-                  {
-                    "satzende": { "urteil": "erfuellt" },
-                    "rede": { "urteil": "nicht-erfuellt", "stelle": 2 },
-                    "aufzaehlung": { "urteil": "nicht-erfuellt", "stelle": 1 },
-                    "satz": { "urteil": "erfuellt" },
-                    "einschub": { "urteil": "erfuellt" },
-                  },
-                "seed": 1,
-              }
+            - answer:
+                satzende:
+                  urteil: erfuellt
+                rede:
+                  urteil: nicht-erfuellt
+                  stelle: 2
+                aufzaehlung:
+                  urteil: nicht-erfuellt
+                  stelle: 1
+                satz:
+                  urteil: erfuellt
+                einschub:
+                  urteil: erfuellt
+              seed: 1
       - type: vue-component
         id: fehlertext
         component: Fehlertext
         props:
           quelle: zeichen
           saetze: 4
-          plaene: [ein-alle]
+          plaene:
+            - ein-alle
           bisKapitel: 1
-          fragen: { data: checkfragen }
-          maengel: { data: checkmaengel }
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          satzpaare: { data: satzpaare }
-          gegensaetze: { data: gegensaetze }
-          redeverben: { data: redeverben }
-          bauplaene: { data: bauplaene }
-          rahmen: { data: rahmen }
-          bezuege: { data: bezuege }
-          erlaeuterungen: { data: erlaeuterungen }
-          nachbarn: { data: nachbarn }
-          texte: { data: meldungen }
+          fragen:
+            data: checkfragen
+          maengel:
+            data: checkmaengel
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          satzpaare:
+            data: satzpaare
+          gegensaetze:
+            data: gegensaetze
+          redeverben:
+            data: redeverben
+          bauplaene:
+            data: bauplaene
+          rahmen:
+            data: rahmen
+          bezuege:
+            data: bezuege
+          erlaeuterungen:
+            data: erlaeuterungen
+          nachbarn:
+            data: nachbarn
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": [{ "wort": 35, "text": "Freitag." }], "seed": 1 }
+            - answer:
+                - wort: 35
+                  text: Freitag.
+              seed: 1
           rejected:
-            - { "answer": [{ "wort": 35, "text": "Freitag" }], "seed": 1 }
+            - answer:
+                - wort: 35
+                  text: Freitag
+              seed: 1
       - type: open-task
         id: eigene-saetze
         task: |
-          Schreib drei Sätze über eine erfundene Person oder ein erfundenes Tier. Im ersten steht eine Apposition mitten
-          im Satz, im zweiten am Satzende. Im dritten steht eine Erläuterung mit „nämlich“ oder „vor allem“.
+          Jona aus der Theater-AG will diese Ankündigung aushängen. Er hat alle Kommas vergessen. Schreib ihm zurück: den Text mit
+          Kommas. Erkläre ihm außerdem, warum du bei „unsere neue Leiterin“, bei „Herr Sommer“ und an den beiden Stellen mit „vor allem“ und
+          „und zwar“ so entschieden hast.
+        material:
+          - type: text
+            text: |
+              **Jonas Ankündigung (ausgedacht):** „Am Freitag spielt Frau Demir unsere neue Leiterin selbst mit. Den Räuber spielt Herr Sommer.
+              Ihr dürft Freunde mitbringen vor allem Geschwister. Bitte achtet vor allem auf die Uhrzeit. Nach dem Stück gibt es Kuchen und zwar
+              im Musikraum.“
         points:
-          - {
-              text: Die Apposition mitten im Satz hat ein Komma davor und eines dahinter.,
-              source: /einschuebe/apposition/#regel,
-            }
-          - { text: Die Apposition am Satzende hat nur davor ein Komma., source: /einschuebe/apposition/#regel }
-          - { text: Vor der Erläuterung steht ein Komma., source: /einschuebe/erlaeuterung/#regel }
-          - { text: Titel oder Anrede und Name stehen ohne Komma., source: /einschuebe/pruefen/#regel }
+          - text: Um „unsere neue Leiterin“ stehen zwei Kommas, weil die Gruppe Frau Demir erklärt und mitten im Satz
+              steht.
+            source: /einschuebe/apposition/#regel
+          - text: „Herr Sommer“ bleibt ohne Komma, weil Anrede und Name eine Einheit sind.
+            source: /einschuebe/pruefen/#regel
+          - text: Vor „vor allem Geschwister“ steht ein Komma, weil der Satz schon davor fertig ist. Vor „vor allem auf
+              die Uhrzeit“ steht keines, denn ohne diesen Teil fehlt etwas.
+            source: /einschuebe/erlaeuterung/#regel
+          - text: Vor „und zwar im Musikraum“ steht ein Komma, weil die Gruppe nur genauer erklärt.
+            source: /einschuebe/erlaeuterung/#regel
         solution: |
-          Zum Beispiel: „Kurt, ein alter Kapitän, strickt Mützen. Er wohnt neben Lotte, seiner Nichte. Sie isst gern
-          Suppe, vor allem Linsensuppe.“
+          „Am Freitag spielt Frau Demir, unsere neue Leiterin, selbst mit. Den Räuber spielt Herr Sommer. Ihr dürft Freunde
+          mitbringen, vor allem Geschwister. Bitte achtet vor allem auf die Uhrzeit. Nach dem Stück gibt es Kuchen, und zwar im Musikraum.“
+
+          Jona, die Kommas um „unsere neue Leiterin“ stehen, weil das nur noch einmal Frau Demir erklärt. „Herr Sommer“ ist Anrede und Name,
+          also ohne Komma. „vor allem Geschwister“ ist nachgeschoben, der Satz war vorher schon fertig. „vor allem auf die Uhrzeit“ gehört
+          fest zum Satz. „und zwar im Musikraum“ erklärt nur genauer, wo es Kuchen gibt.

@@ -7,6 +7,9 @@ scope: |
 blocks:
   - type: text
     text: |
+      Nach getrennt und zusammen geht es um Wörter aus anderen Sprachen. Bei ihnen hilft oft nur Nachschlagen, etwa wenn du ein Plakat
+      beschriftest. Darum wiederholst du zuerst, wie ein Wörterbuch aufgebaut ist.
+
       Kannst du das schon? Ich kann die Schreibung eines Wortes im Wörterbuch und mit einer digitalen Rechtschreibhilfe nachschlagen.
 
       Im Wörterbuch stehen die Wörter **nach dem Alphabet** und in der **Grundform**: „Häuser“ findest du unter „Haus“.
@@ -14,5 +17,10 @@ blocks:
   - type: ordering
     id: ordnen
     text: Bring die Wörter in die Reihenfolge des Wörterbuchs.
-    items: [Symbol, System, Theater, Thermometer, Typ]
+    items:
+      - Symbol
+      - System
+      - Theater
+      - Thermometer
+      - Typ
     explanation: Bei gleichem Anfang entscheidet der nächste Buchstabe. „Sym“ steht vor „Sys“, „The-a“ vor „The-r“.

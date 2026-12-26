@@ -1,62 +1,86 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Fremde Bausteine
-description: "ph, th, rh, y und fremde Endungen behalten meist ihre Schreibung."
-competencies: [fremdwoerter-schreiben]
+description: ph, th, rh, y und fremde Endungen behalten meist ihre Schreibung.
+competencies:
+  - fremdwoerter-schreiben
 scope: |
   Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -iv, -ieren behalten meist ihre Schreibung. Manche Wörter darf man auch eingedeutscht schreiben.
 blocks:
+  - type: text
+    text: |
+      Auf einem Plakat fürs Schulfest steht schnell „Rytmus“. Wer die fremden Bausteine kennt, muss nicht jedes Wort einzeln
+      auswendig lernen.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Was man nicht hört
     blocks:
-      - type: text
-        text: |
-          Wie schreibt man das fremde Wort? Wähle zu jedem Satz die Schreibung.
-      - type: vue-component
-        id: einstieg-fremd
-        component: Schreibweise
-        props:
-          modus: wahl
-          kapitel: 5
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { "answer": ["nur „Musik“", "beides ist richtig", "nur „Physik“"], "seed": 1 }
-          rejected:
-            - { "answer": ["nur „Musick“", "beides ist richtig", "nur „Physik“"], "seed": 1 }
+      - type: example
+        title: Drei Wörter auf einem Zettel (ausgedacht)
+        blocks:
+          - type: text
+            text: „Theater, Thermometer, Apotheke“
+      - type: single-choice
+        id: gemeinsam
+        text: Was haben die drei Wörter gemeinsam, ohne dass du es hören kannst?
+        options:
+          - text: Sie haben alle „th“, das man wie „t“ spricht.
+            correct: true
+            info: "Genau: Man hört ein „t“ und schreibt „th“."
+          - text: Sie haben alle ein langes „e“ in der Mitte.
+            correct: false
+            info: Die Länge hörst du, und „e“ klingt in jedem anders.
+          - text: Sie beginnen alle mit dem Buchstaben „T“.
+            correct: false
+            info: „Apotheke“ beginnt mit „A“.
+        explanation: Der gemeinsame Teil ist eine Schreibung, die man nicht hört.
   - type: section
     id: regel
-    title: Die Bausteine
+    title: Ein Baustein, viele Wörter
     blocks:
       - type: text
         text: |
-          Fremdwörter sind aus **Bausteinen** gebaut. Ein Baustein schreibt sich in vielen Wörtern gleich. Kennst du ihn
-          aus einem Wort, hilft er dir bei dem nächsten: „ph“ steht in „**Ph**ysik“ und in „**Ph**ilosophie“.
+          „th“ ist ein **Baustein**: ein Teil, der in vielen Wörtern gleich geschrieben wird. Fremdwörter behalten solche Bausteine oft
+          aus ihrer Herkunftssprache, auch wenn man sie anders spricht. Deshalb hilft ein Wort, das du sicher kennst, beim nächsten: „ph“ in
+          „**Ph**ysik“ steht auch in „**Ph**ilosophie“.
+
+          **Merke: Kennst du einen Baustein aus einem Wort, hilft er dir beim nächsten.**
       - type: table
         caption: Fremde Bausteine mit Beispielen
-        header: ["Baustein", "Du sprichst", "Beispiele"]
+        header:
+          - Baustein
+          - Du sprichst
+          - Beispiele
         rows:
-          - ["ph", "f", "Physik, Alphabet, Atmosphäre"]
-          - ["th", "t", "Theater, Thermometer, Apotheke"]
-          - ["rh", "r", "Rhythmus, Rhabarber"]
-          - ["y", "ü oder i", "Typ, Pyramide, Baby"]
-          - ["-tion", "zion", "Funktion, Nation"]
-          - ["-ieren", "iern", "marschieren, probieren"]
-          - ["-tät, -ie", "tät, ie", "Universität, Batterie"]
-          - ["-ik, -iv", "ik, if", "Musik, aktiv"]
+          - - ph
+            - f
+            - Physik, Alphabet, Atmosphäre
+          - - th
+            - t
+            - Theater, Thermometer, Apotheke
+          - - rh
+            - r
+            - Rhythmus, Rhabarber
+          - - y
+            - ü oder i
+            - Typ, Pyramide, Baby
+          - - -tion
+            - zion
+            - Funktion, Nation
+          - - -ieren
+            - iern
+            - marschieren, probieren
+          - - -tät, -ie
+            - tät, ie
+            - Universität, Batterie
+          - - -ik, -iv
+            - ik, if
+            - Musik, aktiv
       - type: definition
         term: Baustein
         explanation: Ein Baustein ist ein Teil eines Wortes, der in vielen Wörtern gleich geschrieben wird.
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Rytmus“ lässt das h weg, weil man es nicht hört. Richtig ist „**Rh**y**th**mus“ mit zwei h.
   - type: section
     id: uebung
-    title: Übung
+    title: Anwenden
     blocks:
       - type: multiple-choice
         id: welche-ph
@@ -75,25 +99,40 @@ blocks:
             correct: false
             info: „Bibliothek“ hat th.
         explanation: Prüf jeden Baustein an einem Wort, das du sicher kennst.
+      - type: single-choice
+        id: helfer
+        text: Du schreibst „Rhabarber“ sicher richtig. Bei welchem Wort hilft dir das am meisten?
+        options:
+          - text: Theater
+            correct: false
+            info: „Theater“ hat „th“, nicht „rh“.
+          - text: Rhythmus
+            correct: true
+            info: Beide haben den Baustein „rh“.
+          - text: Atmosphäre
+            correct: false
+            info: „Atmosphäre“ hat „ph“, nicht „rh“.
+        explanation: Ein Wort hilft bei allen Wörtern mit demselben Baustein.
       - type: vue-component
         id: bausteine-wahl
         component: Schreibweise
         props:
           modus: wahl
           kapitel: 5
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
+          schreibfaelle:
+            data: schreibfaelle
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": ["nur „Musik“", "beides ist richtig", "nur „Physik“"], "seed": 1 }
+            - answer:
+                - nur „Musik“
+                - beides ist richtig
+                - nur „Physik“
+              seed: 1
           rejected:
-            - { "answer": ["nur „Musick“", "beides ist richtig", "nur „Physik“"], "seed": 1 }
-      - type: matching
-        id: baustein-laut
-        text: "Welcher Baustein fehlt in der Lücke?"
-        pairs:
-          - { left: "Biblio___ek", right: "th" }
-          - { left: "Al___abet", right: "ph" }
-          - { left: "___abarber", right: "Rh" }
-          - { left: "P___ramide", right: "y" }
-        explanation: "Erinnere dich an ein Wort mit demselben Baustein."
+            - answer:
+                - nur „Musick“
+                - beides ist richtig
+                - nur „Physik“
+              seed: 1

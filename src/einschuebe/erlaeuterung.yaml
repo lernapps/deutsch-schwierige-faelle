@@ -1,106 +1,78 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Nämlich, vor allem, zum Beispiel
-description: "Du erkennst eine nachgestellte Erläuterung und setzt das Komma davor."
-competencies: [komma-apposition]
+description: Du erkennst eine nachgestellte Erläuterung und setzt das Komma davor.
+competencies:
+  - komma-apposition
 scope: |
   Eine nachgestellte Erläuterung beginnt oft mit „nämlich“, „und zwar“, „vor allem“, „zum Beispiel“, „besonders“ oder
   „insbesondere“. Davor steht ein Komma, mitten im Satz auch dahinter.
 blocks:
+  - type: text
+    text: |
+      Eben hast du Gruppen abgetrennt, die ein Wort davor erklären. Oft wird auch etwas nachgeschoben, das genauer sagt, was gemeint ist,
+      etwa in einer Packliste für den Ausflug: „… vor allem Socken“. Ob dort ein Komma hingehört, hängt nicht allein am Wort „vor allem“.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Zweimal „vor allem“
     blocks:
-      - type: text
-        text: |
-          Ein Teil dieses Satzes wird nachgeschoben und erklärt genauer. Setz das Komma dort, wo du eines brauchst, und
-          den Punkt ans Ende.
-      - type: vue-component
-        id: einstieg-erl
-        component: SatzKarten
-        props:
-          modus: zeichen
-          zeichen: [",", "."]
-          plaene: [ein-erlaeuterung]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          satzpaare: { data: satzpaare }
-          gegensaetze: { data: gegensaetze }
-          redeverben: { data: redeverben }
-          bauplaene: { data: bauplaene }
-          rahmen: { data: rahmen }
-          bezuege: { data: bezuege }
-          erlaeuterungen: { data: erlaeuterungen }
-          nachbarn: { data: nachbarn }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { "answer": ["", "", ",", "."], "seed": 1 }
-          rejected:
-            - { "answer": ["", "", "", "."], "seed": 1 }
+      - type: example
+        title: Zwei Nachrichten vor dem Ausflug (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **A:** „Bring warme Sachen mit, vor allem Socken.“
+
+              **B:** „Achte vor allem auf die Socken.“
+      - type: single-choice
+        id: komma-warum
+        text: Warum steht nur in A ein Komma vor „vor allem“?
+        options:
+          - text: In A ist der Satz vor „vor allem“ schon fertig, der Rest erklärt ihn nur.
+            correct: true
+            info: „Bring warme Sachen mit.“ ist ein ganzer Satz. „vor allem Socken“ sagt genauer, was.
+          - text: In A steht „vor allem“ näher am Satzende als in B und braucht darum eines.
+            correct: false
+            info: Die Stelle allein entscheidet nicht. Es kommt darauf an, ob der Satz davor fertig ist.
+          - text: In B wurde das Komma vergessen, vor „vor allem“ steht nämlich immer eines.
+            correct: false
+            info: "„Achte.“ allein ist nicht gemeint: „auf die Socken“ gehört fest zum Satz."
+        explanation: Ein Komma steht, wenn der Teil ab „vor allem“ nur nachgeschoben ist.
   - type: section
     id: regel
-    title: Das Komma vor der Erläuterung
+    title: Nachgeschoben und erklärt
     blocks:
       - type: text
         text: |
-          „Mia isst gern Obst, **besonders Erdbeeren**.“ Der Teil ab dem Komma erklärt genauer, was davor steht. So ein
-          Teil heißt **nachgestellte Erläuterung**. Du erkennst ihn oft an einem Signalwort am Anfang.
-      - type: table
-        caption: Welche Wörter kündigen eine Erläuterung an?
-        header: ["Signalwort", "Beispiel"]
-        rows:
-          - ["nämlich", "Ben treibt viel Sport, nämlich Judo."]
-          - ["und zwar", "Wir kommen nächste Woche, und zwar am Dienstag."]
-          - ["vor allem, besonders", "Mia isst gern Obst, vor allem Kirschen."]
-          - ["zum Beispiel, insbesondere", "Sie sammelt Steine, zum Beispiel Kiesel."]
+          In A ist der Satz vor dem Komma schon fertig. Was danach kommt, sagt genauer, was gemeint ist. So ein Teil heißt **nachgestellte
+          Erläuterung**. Oft beginnt sie mit einem Signalwort wie „nämlich“, „und zwar“, „vor allem“, „besonders“, „insbesondere“ oder „zum
+          Beispiel“: „Wir kommen nächste Woche, und zwar am Dienstag.“ Lass dich dabei vom „und“ nicht täuschen: „und zwar“ verbindet nichts
+          Gleichrangiges, es erklärt. In B dagegen gehört „vor allem auf die Socken“ fest zum Satz, ohne diesen Teil fehlt etwas. Darum steht
+          dort kein Komma. Geht der Satz hinter der Erläuterung weiter, setzt du ein zweites: „Viele Tiere, vor allem Igel, schlafen im Winter.“
+          Du findest auch Sätze ohne das zweite Komma; in den Sätzen hier sind zwei immer richtig.
+
+          **Merke: Kannst du den Satz vor dem Signalwort beenden, und der Rest erklärt ihn nur? Dann setz dort ein Komma.**
       - type: definition
         term: Nachgestellte Erläuterung
-        explanation: Eine nachgestellte Erläuterung folgt dem, was sie erklärt, und beginnt oft mit „nämlich“, „und zwar“ oder „vor allem“.
-      - type: note
-        title: Mitten im Satz
-        blocks:
-          - type: text
-            text: |
-              Geht der Satz hinter der Erläuterung weiter, setzt du **zwei** Kommas, wie beim Einschub: „Viele Tiere, vor
-              allem Igel, schlafen im Winter.“ Du findest auch Sätze ohne das zweite Komma. Dann liest man den Teil als
-              festen Teil des Satzes. In den Sätzen hier sind zwei Kommas immer richtig.
-      - type: note
-        title: Probe mit Weglassen
-        blocks:
-          - type: text
-            text: |
-              Nicht jedes „vor allem“ braucht ein Komma. Lass den Teil ab dem Signalwort weg. Bleibt ein vollständiger
-              Satz, der dasselbe sagt, nur ungenauer? Dann Komma: „Ida liest gern, **vor allem Krimis**.“ Fehlt etwas Wichtiges oder
-              ändert sich der Sinn? Dann keines: „Paul kümmert sich **vor allem** um den Garten.“
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Wir kommen nächste Woche und zwar am Dienstag.“ Hier fehlt das Komma **vor** „und zwar“. Lass dich vom
-              „und“ nicht täuschen: „und zwar“ verbindet keine gleichrangigen Teile, sondern erklärt genauer.
+        explanation: Eine nachgestellte Erläuterung folgt dem, was sie erklärt, und beginnt oft mit „nämlich“, „und
+          zwar“ oder „vor allem“.
   - type: section
     id: uebung
-    title: Übung
+    title: Begründen und setzen
     blocks:
       - type: multiple-choice
         id: erl-welche
-        text: "Welche Sätze sind richtig geschrieben?"
+        text: Welche Sätze sind richtig geschrieben?
         options:
-          - text: "Alle Kinder, zum Beispiel Lea und Ben, singen heute mit."
+          - text: Alle Kinder, zum Beispiel Lea und Ben, singen heute mit.
             correct: true
             info: Die Erläuterung steht in der Mitte, also zwei Kommas.
-          - text: "Alle Kinder zum Beispiel Lea und Ben, singen heute mit."
+          - text: Alle Kinder zum Beispiel Lea und Ben, singen heute mit.
             correct: false
             info: Vor „zum Beispiel“ fehlt das Komma.
-          - text: "Am Nachmittag, und zwar gegen vier Uhr, zieht ein Gewitter auf."
+          - text: Am Nachmittag, und zwar gegen vier Uhr, zieht ein Gewitter auf.
             correct: true
             info: Beide Kommas sind richtig.
-          - text: "Ben treibt viel Sport nämlich Schwimmen."
+          - text: Ben treibt viel Sport nämlich Schwimmen.
             correct: false
             info: Vor „nämlich“ fehlt das Komma.
         explanation: Vor der Erläuterung steht ein Komma. Geht der Satz weiter, auch dahinter.
@@ -108,40 +80,68 @@ blocks:
         id: erl-oder-nicht
         text: In welchem Satz gehört ein Komma vor „vor allem“?
         options:
-          - text: "Sie besteht vor allem auf Pünktlichkeit."
+          - text: Sie besteht vor allem auf Pünktlichkeit.
             correct: false
-            info: Hier gehört „vor allem“ mitten in den Satz und erklärt nichts nach. Ohne „vor allem auf Pünktlichkeit“ fehlt etwas.
-          - text: "Sie mag Tiere vor allem Hunde."
+            info: Hier gehört „vor allem“ mitten in den Satz und erklärt nichts nach. Ohne „vor allem auf Pünktlichkeit“
+              fehlt etwas.
+          - text: Sie mag Tiere vor allem Hunde.
             correct: true
             info: „vor allem Hunde“ erklärt nachträglich, welche Tiere. Davor steht ein Komma.
-          - text: "Das Buch handelt vor allem von Pferden."
+          - text: Das Buch handelt vor allem von Pferden.
             correct: false
             info: Ohne „vor allem von Pferden“ fehlt etwas, also kein Nachtrag.
-        explanation: Kannst du den Satz schon vor „vor allem“ beenden, und der Rest erklärt ihn nur? Dann steht ein Komma davor.
+        explanation: Kannst du den Satz schon vor „vor allem“ beenden, und der Rest erklärt ihn nur? Dann steht ein
+          Komma davor.
       - type: vue-component
         id: erl-gemischt
         component: SatzKarten
         props:
           modus: zeichen
-          zeichen: [",", "."]
-          plaene: [ein-erl-misch]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          satzpaare: { data: satzpaare }
-          gegensaetze: { data: gegensaetze }
-          redeverben: { data: redeverben }
-          bauplaene: { data: bauplaene }
-          rahmen: { data: rahmen }
-          bezuege: { data: bezuege }
-          erlaeuterungen: { data: erlaeuterungen }
-          nachbarn: { data: nachbarn }
-          texte: { data: meldungen }
+          zeichen:
+            - ","
+            - .
+          plaene:
+            - ein-erl-misch
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          satzpaare:
+            data: satzpaare
+          gegensaetze:
+            data: gegensaetze
+          redeverben:
+            data: redeverben
+          bauplaene:
+            data: bauplaene
+          rahmen:
+            data: rahmen
+          bezuege:
+            data: bezuege
+          erlaeuterungen:
+            data: erlaeuterungen
+          nachbarn:
+            data: nachbarn
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": ["", "", "."], "seed": 1 }
+            - answer:
+                - ""
+                - ""
+                - .
+              seed: 1
           rejected:
-            - { "answer": ["", "", ""], "seed": 1 }
+            - answer:
+                - ""
+                - ""
+                - ""
+              seed: 1

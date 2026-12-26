@@ -1,46 +1,49 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Einen Text prüfen
-description: "Du findest falsche Groß- und Kleinschreibung in Sätzen."
-competencies: [nominalisierung-grossschreiben]
+description: Du findest falsche Groß- und Kleinschreibung in Sätzen.
+competencies:
+  - nominalisierung-grossschreiben
 scope: |
   Fehlertext zu Groß- und Kleinschreibung bei Nominalisierungen: Verben und Adjektive als Nomen groß, nach „zu“ und beim
   Superlativ mit „am“ klein.
 blocks:
+  - type: text
+    text: |
+      Signale und Fallen kennst du. Wenn du einen ganzen Aushang prüfst, brauchst du eine Reihenfolge, damit du bei jedem Wort dieselben
+      Fragen stellst.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Ein Satz, zwei Fehler
     blocks:
       - type: single-choice
         id: probe-waehlen
-        text: "„Das Lange warten nervt.“ Was stimmt hier nicht?"
+        text: „Das Lange warten nervt.“ Was stimmt hier nicht?
         options:
-          - text: "„lange“ muss klein, „Warten“ muss groß sein."
+          - text: „lange“ muss klein, „Warten“ muss groß sein.
             correct: true
             info: „lange“ ist das Adjektiv davor, „Warten“ der Kern.
-          - text: "Alles richtig."
+          - text: Alles richtig.
             correct: false
             info: „Lange“ ist hier kein Nomen, „warten“ aber schon.
-          - text: "„Lange“ und „warten“ müssen beide groß sein."
+          - text: „Lange“ und „warten“ müssen beide groß sein.
             correct: false
             info: „lange“ ist nur ein Adjektiv davor und bleibt klein.
         explanation: Such den Kern der Nominalgruppe. Das Adjektiv davor bleibt klein.
   - type: section
     id: regel
-    title: Die Proben
+    title: Erst die Falle, dann das Signal
     blocks:
       - type: text
         text: |
-          Geh bei jedem Wort in dieser Reihenfolge vor:
+          Im Satz oben muss man zwei Wörter verschieden behandeln: „lange“ beschreibt nur, „Warten“ ist der Kern. Geh bei jedem Wort so
+          vor: Zuerst die **Falle** (steht „zu“ davor, oder antwortet „am …sten“ auf „Wie?“, bleibt es klein). Dann das **Signal** (zeigt ein
+          Begleiter oder ein Adjektiv darauf, wird es groß). Und zuletzt die **Artikelprobe**. In „Beim Üben lernt Ida zu jonglieren.“ ist
+          „Üben“ keine Falle, in „beim“ steckt ein Artikel, also groß; vor „jonglieren“ steht „zu“, also klein.
 
-          1. **Falle?** Steht „zu“ davor, oder antwortet „am …sten“ auf die Frage „Wie?“: klein.
-          2. **Signal?** Zeigt ein Begleiter oder ein Adjektiv auf das Wort: groß.
-          3. **Sonst Artikelprobe:** Passt „das“ davor, und der Satz klingt richtig: groß.
-
-          So sieht das aus: „Beim Üben lernt Ida zu jonglieren.“ „üben“: keine Falle, in „beim“ steckt ein Artikel, also
-          groß. „jonglieren“: „zu“ steht davor, also klein.
+          **Merke: Erst die Falle, dann das Signal, zuletzt die Artikelprobe.**
   - type: section
     id: uebung
-    title: Übung
+    title: Prüfen und antworten
     blocks:
       - type: vue-component
         id: fehlertext-nomen
@@ -48,31 +51,55 @@ blocks:
         props:
           quelle: schreibung
           kapitel: 3
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
+          schreibfaelle:
+            data: schreibfaelle
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": [{ "wort": 3, "text": "Neues" }], "seed": 1 }
+            - answer:
+                - wort: 3
+                  text: Neues
+              seed: 1
           rejected:
-            - { "answer": [{ "wort": 3, "text": "neues" }], "seed": 1 }
-      - type: matching
+            - answer:
+                - wort: 3
+                  text: neues
+              seed: 1
+      - type: single-choice
         id: welche-probe
-        text: "Welcher Schritt entscheidet beim genannten Wort?"
-        pairs:
-          - { left: "„tauchen“ in: Ida lernt zu tauchen.", right: "Falle: Verb im Infinitiv" }
-          - { left: "„Turnen“ in: Nach dem Turnen ist Paul müde.", right: "Signal: versteckter Artikel" }
-          - { left: "„Tauchen“ in: Tauchen macht Spaß.", right: "nur die Artikelprobe hilft" }
-          - { left: "„weitesten“ in: Er springt am weitesten.", right: "Falle: Superlativ" }
-        explanation: "Erst die Falle, dann das Signal, zuletzt die Artikelprobe."
+        text: „Tauchen macht Spaß.“ Mit welchem Schritt findest du die Großschreibung?
+        options:
+          - text: "Mit dem Signal: Vor dem Wort steht ein Mengenwort."
+            correct: false
+            info: Vor „Tauchen“ steht gar nichts.
+          - text: "Mit der Falle: Das Verb steht nach dem Wort „zu“."
+            correct: false
+            info: Ein „zu“ kommt im Satz nicht vor.
+          - text: "Mit der Artikelprobe: „Das Tauchen macht Spaß.“"
+            correct: true
+            info: Ohne Falle und Signal entscheidet die Artikelprobe.
+        explanation: Die Artikelprobe ist der letzte Schritt.
       - type: open-task
         id: eigene-nomen
-        task: Schreib drei Sätze mit je einer Nominalisierung, zum Beispiel mit „beim“, „etwas“ und einem Adjektiv davor.
+        task: |
+          Tim hat in eine Gruppe geschrieben, was er sich gemerkt hat. Schreib ihm zurück: Stimmt seine Regel? Verbessere seine drei Sätze
+          und erkläre bei jedem verbesserten Wort, warum.
+        material:
+          - type: text
+            text: |
+              **Tim (ausgedacht):** „Merkt euch: Nach ‚am‘ schreibt man immer klein. Meine Beispiele: Ich bin gerade am üben. Paul läuft am
+              Schnellsten. Er versucht, etwas neues zu Lernen.“
         points:
-          - { text: "Jedes nominalisierte Wort ist großgeschrieben.", source: /nominalisierung/signalwoerter/#regel }
-          - {
-              text: "Ein Signalwort oder die Artikelprobe zeigt, dass es ein Kern ist.",
-              source: /nominalisierung/signalwoerter/#regel,
-            }
-          - { text: "Verben nach „zu“ sind klein geschrieben.", source: /nominalisierung/fallen/#regel }
+          - text: "Tims Regel stimmt nicht: In „am Üben“ steckt „an dem“, „Üben“ ist ein Nomen und wird großgeschrieben."
+            source: /nominalisierung/fallen/#regel
+          - text: „am schnellsten“ bleibt klein, weil man „Wie läuft Paul?“ fragt.
+            source: /nominalisierung/fallen/#regel
+          - text: „Neues“ wird großgeschrieben, weil das Mengenwort „etwas“ davorsteht.
+            source: /nominalisierung/signalwoerter/#regel
+          - text: „lernen“ bleibt klein, weil „zu“ davorsteht.
+            source: /nominalisierung/fallen/#regel
         solution: |
-          Zum Beispiel: „Beim Kochen singt Papa. Sie erzählt etwas Lustiges. Sein lautes Gähnen stört niemanden.“
+          „Tim, deine Regel ist zu grob. Ich bin gerade am Üben: Da steckt ‚an dem‘ drin, ‚Üben‘ ist ein Nomen. Paul läuft am schnellsten:
+          Du fragst ‚Wie läuft Paul?‘, also klein. Er versucht, etwas Neues zu lernen: ‚etwas‘ macht ‚Neues‘ zum Nomen, und nach ‚zu‘ bleibt
+          ‚lernen‘ klein.“

@@ -1,92 +1,112 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wo du klein bleibst
-description: "Nach zu, beim Superlativ mit am und bei gebeugten Verben bleibt das Wort klein."
-competencies: [nominalisierung-grossschreiben]
+description: Nach zu, beim Superlativ mit am und bei gebeugten Verben bleibt das Wort klein.
+competencies:
+  - nominalisierung-grossschreiben
 scope: |
   Nach „zu“ steht ein Verb klein („zu singen“). „am schnellsten“ ist der Superlativ und bleibt klein. Ein Verb, das etwas
   tut, und ein Adjektiv, das ein Nomen beschreibt, bleiben klein.
 blocks:
+  - type: text
+    text: |
+      Signalwörter machen Wörter groß. Manches sieht aber nur so aus. Wenn du schreibst, wer beim Wettkampf am schnellsten war, willst du
+      das Wort nicht aus Vorsicht großschreiben.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Zweimal etwas davor
     blocks:
-      - type: text
-        text: |
-          Vorsicht: Nicht alles, was nach Nomen klingt, wird groß. Tipp nur die Wörter an, die groß sein müssen.
-      - type: vue-component
-        id: einstieg-fallen
-        component: Schreibweise
-        props:
-          modus: antippen
-          nominalisierungen: { data: nominalisierungen }
-          teil: fallen
-          anzahl: 4
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { "answer": [2, 20], "seed": 1 }
-          rejected:
-            - { "answer": [20, 1], "seed": 1 }
+      - type: example
+        title: Vom Sportfest (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **A:** „Beim Üben lernt Ida viel.“
+
+              **B:** „Ida läuft am schnellsten.“
+      - type: single-choice
+        id: welche-frage
+        text: „Beim“ und „am“ sehen ähnlich aus. Welche Frage beantwortet „am schnellsten“?
+        options:
+          - text: „Wie läuft Ida?“
+            correct: true
+            info: So fragt man nach einem Adjektiv. „am schnellsten“ ist dessen höchste Stufe.
+          - text: „Woran läuft Ida?“
+            correct: false
+            info: "„woran“ passt nicht: Ida läuft nicht an einem Ding."
+          - text: „Wobei läuft Ida?“
+            correct: false
+            info: „wobei“ passt zu „beim Üben“, nicht zu „am schnellsten“.
+        explanation: "Bei „am schnellsten“ fragt man „Wie?“: ein Adjektiv, also klein."
   - type: section
     id: regel
     title: Drei Fallen
     blocks:
-      - type: table
-        caption: Wann bleibt das Wort klein?
-        header: ["Falle", "Beispiel", "Warum klein?"]
-        rows:
-          - ["Verb nach „zu“", "Er beginnt zu singen.", "Das Verb im Infinitiv"]
-          - ["„am“ + Superlativ", "Sie läuft am schnellsten.", "Die höchste Stufe eines Adjektivs"]
-          - ["gebeugtes Verb", "Sie singt im Bad.", "Es richtet sich nach dem Subjekt"]
+      - type: text
+        text: |
+          In A zeigt „beim“ (bei dem) auf „Üben“, also groß. In B steckt in „am schnellsten“ keine Sache: Du fragst „**Wie** läuft Ida?“, und
+          die Antwort ist die höchste Stufe eines Adjektivs, der **Superlativ**. Er bleibt klein. Fragst du dagegen „**Woran?**“, ist es ein
+          Nomen und groß: „Es fehlt am **Nötigsten**.“ Die zweite Falle ist „zu“ vor einem Verb: In „Er beginnt zu singen.“ ist „singen“ ein
+          Verb im Infinitiv und bleibt klein. Die dritte: Ein gebeugtes Verb richtet sich nach dem Subjekt und ist nie Kern, etwa „Sie singt
+          im Bad.“
+
+          **Merke: Steht „zu“ davor oder fragst du „Wie?“ und antwortest mit „am …sten“, bleibt das Wort klein.**
       - type: definition
         term: Superlativ
         explanation: Der Superlativ ist die höchste Stufe eines Adjektivs, wie „am schnellsten“ oder „der schnellste“.
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Lea läuft am Schnellsten.“ Das sieht wie „am“ plus Nomen aus, ist aber der Superlativ. Frag „**Wie** läuft
-              sie?“: „am schnellsten“. Also klein.
   - type: section
     id: uebung
-    title: Übung
+    title: Entscheiden und antippen
     blocks:
-      - type: matching
-        id: falle-zuordnen
-        text: Ordne jedem Wort den Grund für seine Schreibung zu.
-        pairs:
-          - { left: "lachen: „Er beginnt zu lachen.“", right: "klein, Verb nach „zu“" }
-          - { left: "schönsten: „Sie tanzt am schönsten.“", right: "klein, Superlativ" }
-          - { left: "Lachen: „Beim Lachen hüpft er.“", right: "groß, „beim“ zeigt auf den Kern" }
-          - { left: "Essen: „Nach dem Essen lacht er.“", right: "groß, Artikel in „dem“" }
-          - { left: "lacht: „Er lacht sehr laut.“", right: "klein, gebeugtes Verb" }
-        explanation: Zeigt ein Begleiter auf das Wort, ist es ein Kern. Sonst bleibt es klein.
       - type: single-choice
-        id: welcher-falsch
-        text: Welcher Satz ist falsch geschrieben?
+        id: warum-lachen
+        text: „Er beginnt zu lachen.“ Warum bleibt „lachen“ klein?
         options:
-          - text: "Beim Warten wird mir kalt."
-            correct: false
-            info: Richtig. „Beim“ zeigt auf den Kern.
-          - text: "Er versucht, leise zu Sprechen."
+          - text: Nach „zu“ steht das Verb im Infinitiv, es ist kein Nomen.
             correct: true
-            info: Nach „zu“ bleibt das Verb klein.
-          - text: "Mein Rad fährt am leisesten."
+            info: „zu“ ist kein Begleiter, sondern gehört zum Verb.
+          - text: Wörter am Ende eines Satzes schreibt man immer klein.
             correct: false
-            info: Richtig. Superlativ, klein.
-        explanation: Nach „zu“ und beim Superlativ mit „am“ bleibt das Wort klein.
+            info: „Er hört das Lachen.“ endet auf ein großes Wort.
+          - text: Verben schreibt man auch nach einem Artikel immer klein.
+            correct: false
+            info: „das Lachen“ ist groß, der Artikel zeigt darauf.
+        explanation: Nach „zu“ ist das Verb ein Verb und bleibt klein.
+      - type: multiple-choice
+        id: welche-falsch
+        text: Welche Sätze sind falsch geschrieben?
+        options:
+          - text: „Er versucht, leise zu Sprechen.“
+            correct: true
+            info: "Nach „zu“ bleibt das Verb klein: „sprechen“."
+          - text: „Beim Warten wird mir kalt.“
+            correct: false
+            info: "Richtig: In „Beim“ steckt der Artikel."
+          - text: „Mein Rad fährt am Leisesten.“
+            correct: true
+            info: "Du fragst „Wie fährt es?“: Superlativ, also klein."
+          - text: „Es fehlt uns am Nötigsten.“
+            correct: false
+            info: "Richtig: Du fragst „Woran fehlt es?“."
+        explanation: Nach „zu“ und beim Superlativ mit „Wie?“ bleibt das Wort klein.
       - type: vue-component
         id: fallen-gemischt
         component: Schreibweise
         props:
           modus: antippen
-          nominalisierungen: { data: nominalisierungen }
+          nominalisierungen:
+            data: nominalisierungen
           teil: fallen
           anzahl: 4
-          texte: { data: meldungen }
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": [2, 20], "seed": 1 }
+            - answer:
+                - 2
+                - 20
+              seed: 1
           rejected:
-            - { "answer": [20, 1], "seed": 1 }
+            - answer:
+                - 20
+                - 1
+              seed: 1

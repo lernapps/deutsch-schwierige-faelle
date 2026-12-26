@@ -1,42 +1,48 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Einen Text prüfen
-description: "Du findest falsche Getrennt- und Zusammenschreibung in Sätzen."
-competencies: [getrennt-und-zusammen]
+description: Du findest falsche Getrennt- und Zusammenschreibung in Sätzen.
+competencies:
+  - getrennt-und-zusammen
 scope: |
   Fehlertext zu Getrennt- und Zusammenschreibung. Erlaubte zweite Schreibungen sind nie Fehler.
 blocks:
+  - type: text
+    text: |
+      Drei Arten kennst du. Bei einem ganzen Aushang musst du zuerst erkennen, welche Art du vor dir hast, sonst nimmst du die falsche
+      Probe.
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Manchmal zählt beides
     blocks:
       - type: single-choice
         id: beide-richtig
         text: Bei welchem Paar sind beide Schreibungen richtig?
         options:
-          - text: "stattfinden und statt finden"
+          - text: stattfinden und statt finden
             correct: false
             info: Nur „stattfinden“ ist richtig.
-          - text: "Halt machen und haltmachen"
+          - text: Halt machen und haltmachen
             correct: true
             info: Beide Schreibungen sind erlaubt.
-          - text: "Rad fahren und radfahren"
+          - text: Rad fahren und radfahren
             correct: false
             info: Als Verbindung schreibt man „Rad fahren“.
         explanation: Bei einigen Verbindungen wie „haltmachen“ lässt das Wörterverzeichnis beides zu.
   - type: section
     id: regel
-    title: So prüfst du
+    title: Zuerst die Wortarten
     blocks:
       - type: text
         text: |
-          Frag bei jeder Stelle: **Welche Wortarten** treffen sich? Zwei Verben: getrennt. Verbzusatz und Verb: zusammen.
-          Nomen und Verb: Merkwort? Adjektiv und Verb: neue Bedeutung, Ergebnis oder „sehr“-Probe?
+          Oben ist nur bei einem Paar beides erlaubt. Frag bei jeder Stelle zuerst, **welche Wortarten** sich treffen. Zwei Verben: getrennt.
+          Verbzusatz und Verb: zusammen. Nomen und Verb: meist getrennt, außer bei Merkwörtern. Adjektiv und Verb: neue Bedeutung, Ergebnis
+          oder „sehr“-Probe? In „Paul will heute rad fahren.“ treffen sich Nomen und Verb, „Rad fahren“ ist kein Merkwort: also „**Rad**
+          fahren“.
 
-          So sieht das aus: „Paul will heute **rad fahren** und **laut singen**.“ „rad fahren“: Nomen und Verb, kein
-          Merkwort, also „**Rad** fahren“. „laut singen“: „sehr laut“ passt, also richtig getrennt.
+          **Merke: Frag zuerst, welche Wortarten sich treffen, dann wähle die Probe.**
   - type: section
     id: uebung
-    title: Übung
+    title: Prüfen und antworten
     blocks:
       - type: vue-component
         id: fehlertext-woerter
@@ -44,37 +50,58 @@ blocks:
         props:
           quelle: schreibung
           kapitel: 4
-          schreibfaelle: { data: schreibfaelle }
-          texte: { data: meldungen }
+          schreibfaelle:
+            data: schreibfaelle
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": [{ "wort": 3, "text": "eislaufen" }], "seed": 1 }
+            - answer:
+                - wort: 3
+                  text: eislaufen
+              seed: 1
           rejected:
-            - { "answer": [{ "wort": 3, "text": "Eis laufen" }], "seed": 1 }
-      - type: matching
-        id: regel-zuordnen
-        text: "Welche Regel entscheidet?"
-        pairs:
-          - { left: "Ida will lesen üben.", right: "zwei Verben: getrennt" }
-          - { left: "Paul will morgen zurückfahren.", right: "Verbzusatz: zusammen" }
-          - { left: "Mir wird das Warten schwerfallen.", right: "neue Bedeutung: zusammen" }
-          - { left: "Ben will laut singen.", right: "Adjektiv und Verb ohne neue Bedeutung: getrennt" }
-          - { left: "Oma will am Lauf teilnehmen.", right: "Merkwort: zusammen" }
-        explanation: "Zuerst die Wortarten, dann die passende Probe."
+            - answer:
+                - wort: 3
+                  text: Eis laufen
+              seed: 1
+      - type: single-choice
+        id: zuerst-sinn
+        text: Bei welcher Verbindung musst du zuerst nach der Bedeutung fragen?
+        options:
+          - text: „lesen“ und „üben“
+            correct: false
+            info: "Zwei Verben: Die Schreibung steht ohne Bedeutungsfrage fest."
+          - text: „Rad“ und „fahren“
+            correct: false
+            info: "Nomen und Verb: Hier fragst du, ob es ein Merkwort ist."
+          - text: „schwer“ und „fallen“
+            correct: true
+            info: "Adjektiv und Verb: Eine neue Bedeutung entscheidet."
+        explanation: Nur bei Adjektiv und Verb ändert die Bedeutung die Schreibung so.
       - type: open-task
         id: eigene-woerter
-        task: Schreib vier Sätze mit je einer Verbindung, eine mit zwei Verben, eine mit Verbzusatz, eine mit Merkwort und eine mit Adjektiv und Verb.
+        task: |
+          Mia hat den Aushang zum Sportfest verbessert. Sag ihr bei jeder ihrer vier Änderungen, ob sie nötig war und richtig ist, und
+          erkläre, warum.
+        material:
+          - type: text
+            text: |
+              **Mias Änderungen am Aushang (ausgedacht):**
+
+              - „Wir wollen Rad fahren.“ Mia schreibt: „radfahren“.
+              - „Danach wollen wir spazierengehen.“ Mia schreibt: „spazieren gehen“.
+              - „An der Station wird haltgemacht. Alle sollen haltmachen.“ Mia schreibt: „Halt machen“.
+              - „Der Lauf wird vielen schwerfallen.“ Mia schreibt: „schwer fallen“.
         points:
-          - { text: "Die zwei Verben sind getrennt geschrieben.", source: /getrennt-zusammen/verb-und-verb/#regel }
-          - {
-              text: "Verbzusatz und Verb sind zusammen, wo sie beieinanderstehen.",
-              source: /getrennt-zusammen/verb-und-verb/#regel,
-            }
-          - {
-              text: "Beim Adjektiv hast du „sehr“ ausprobiert oder die neue Bedeutung geprüft.",
-              source: /getrennt-zusammen/adjektiv-und-verb/#regel,
-            }
-          - { text: "Das Merkwort ist zusammengeschrieben.", source: /getrennt-zusammen/nomen-und-verb/#regel }
+          - text: "„Rad fahren“ war richtig: Nomen und Verb schreibt man getrennt, „radfahren“ ist falsch."
+            source: /getrennt-zusammen/nomen-und-verb/#regel
+          - text: "„spazieren gehen“ ist richtig verbessert: Zwei Verben schreibt man getrennt."
+            source: /getrennt-zusammen/verb-und-verb/#regel
+          - text: "Bei „haltmachen“ war die Änderung nicht nötig: „haltmachen“ und „Halt machen“ sind beide richtig."
+            source: /getrennt-zusammen/nomen-und-verb/#regel
+          - text: "„schwerfallen“ war richtig: Es heißt „Mühe machen“, eine neue Bedeutung, darum ein Wort."
+            source: /getrennt-zusammen/adjektiv-und-verb/#regel
         solution: |
-          Zum Beispiel: „Morgen wollen wir schwimmen gehen. Ich fahre erst spät zurück, weil ich noch mitspielen will. Am Freitag soll
-          das Fest stattfinden. Die Gruppe will laut singen.“
+          „Mia, ‚Rad fahren‘ bleibt getrennt, Nomen und Verb. ‚spazieren gehen‘ hast du richtig verbessert, das sind zwei Verben.
+          ‚haltmachen‘ hättest du lassen können, beides ist erlaubt. ‚schwerfallen‘ war richtig, denn hier heißt es ‚Mühe machen‘.“

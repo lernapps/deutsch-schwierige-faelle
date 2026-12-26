@@ -1,135 +1,163 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Komma frei oder gar keines
-description: "Bei manchen Verben darfst du wählen, bei anderen steht kein Komma."
-competencies: [komma-infinitiv-partizip]
+description: Bei manchen Verben darfst du wählen, bei anderen steht kein Komma.
+competencies:
+  - komma-infinitiv-partizip
 scope: |
   Bei versuchen, versprechen, wagen und probieren darf das Komma vor der Gruppe mit „zu“ stehen oder fehlen. Ebenso,
   wenn nur „zu“ mit dem Verb dasteht. Nach scheinen, brauchen, pflegen und drohen steht kein Komma.
 blocks:
+  - type: text
+    text: |
+      Gerade hast du gelernt: erweiterte Gruppe, also Komma. Zwei Ausnahmen brauchst du, damit du nicht aus Vorsicht eines setzt, wo keines
+      stehen darf, etwa wenn du schreibst: „Du brauchst nicht zu warten.“
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Drei Sätze über Jonas
     blocks:
-      - type: text
-        text: |
-          Nicht jeder Satz braucht ein Komma. Entscheide bei jedem: Komma oder keines? Setz den Punkt ans Ende.
-      - type: vue-component
-        id: einstieg-frei
-        component: SatzKarten
-        props:
-          modus: zeichen
-          zeichen: [",", "."]
-          plaene: [inf-misch]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          satzpaare: { data: satzpaare }
-          gegensaetze: { data: gegensaetze }
-          redeverben: { data: redeverben }
-          bauplaene: { data: bauplaene }
-          rahmen: { data: rahmen }
-          bezuege: { data: bezuege }
-          erlaeuterungen: { data: erlaeuterungen }
-          nachbarn: { data: nachbarn }
-          gruppen: { data: gruppen }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { "answer": ["", "", "."], "seed": 1 }
-          rejected:
-            - { "answer": ["", "", ""], "seed": 1 }
+      - type: example
+        title: Aus einem Chat (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **A:** „Jonas hofft, früh da zu sein.“
+
+              **B:** „Jonas versucht früh da zu sein.“
+
+              **C:** „Jonas scheint früh da zu sein.“
+      - type: single-choice
+        id: scheint
+        text: In welchem Satz gehören das erste Verb und „zu sein“ so eng zusammen, dass Jonas gar nichts „tut“ als
+          „da sein“?
+        options:
+          - text: In Satz A
+            correct: false
+            info: "Jonas tut hier etwas Eigenes: Er hofft. Worauf? Früh da zu sein."
+          - text: In Satz B
+            correct: false
+            info: "Jonas tut hier etwas Eigenes: Er versucht etwas. Was? Früh da zu sein."
+          - text: In Satz C
+            correct: true
+            info: "„scheint“ ist keine eigene Handlung. Es heißt nur: Es sieht so aus, als sei er früh da."
+        explanation: In Satz C bilden „scheint“ und „zu sein“ zusammen das Prädikat.
   - type: section
     id: regel
     title: Muss, darf oder nie
     blocks:
       - type: text
         text: |
-          Die Grundregel bleibt: Eine **erweiterte** Gruppe mit „zu“ bekommt ein Komma. Es gibt zwei Ausnahmen. Frag
-          zuerst: Welches Verb steht vor der Gruppe?
-      - type: table
-        caption: Was gilt nach diesem Verb?
-        header: ["Verb", "Komma", "Beispiel"]
-        rows:
-          - ["scheinen, brauchen, pflegen, drohen", "keines", "Er scheint fest zu schlafen."]
-          - ["versuchen, versprechen, wagen, probieren", "frei", "Ida wagt(,) leise zu widersprechen."]
-          - ["alle anderen", "Pflicht", "Paul hofft, früh anzukommen."]
-      - type: text
-        text: |
-          Warum keines? „scheint zu schlafen“ ist **ein** Prädikat aus zwei Verben. Warum frei? Bei „versuchen“ darfst du alles als ein Prädikat
-          lesen (kein Komma) oder die Gruppe abtrennen (Komma). Steht nur „zu“ mit dem Verb da („Er hat keine Lust zu gehen.“), darfst du auch wählen, außer
-          bei „um“, „ohne“ und „statt“ (Regelwerk § 73, E2).
+          In Satz C bilden zwei Verben zusammen **ein** Prädikat, wie „hat gelacht“. Man nennt das **mehrteiliges Prädikat**, und dazwischen
+          steht kein Komma: nach „scheinen“, „brauchen“, „pflegen“ und „drohen“ (im Sinn von „gleich passieren“). Bei „versuchen“,
+          „versprechen“, „wagen“ und „probieren“ kannst du es so lesen wie in C (kein Komma) oder die Gruppe als eigenen Teil abtrennen
+          (Komma). Beides ist richtig, darum steht in B keines und könnte doch eines stehen. In A bleibt die Grundregel: Nach „hoffen“ und
+          allen anderen Verben bekommt die erweiterte Gruppe ein Komma. Steht nur „zu“ mit dem Verb da („Er hat keine Lust zu gehen.“),
+          darfst du auch wählen, außer bei „um“, „ohne“ und „statt“.
+
+          **Merke: Schau auf das Verb vor der Gruppe: Es entscheidet, ob das Komma muss, darf oder nicht darf.**
       - type: definition
         term: Mehrteiliges Prädikat
         explanation: Zwei Verben bilden zusammen das Prädikat, wie „scheint zu schlafen“. Dazwischen steht kein Komma.
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Du brauchst, nicht zu warten.“ Nach „brauchen“ steht kein Komma: „Du brauchst nicht zu warten.“
   - type: section
     id: uebung
-    title: Übung
+    title: Entscheiden und begründen
     blocks:
       - type: multiple-choice
         id: beides-richtig
-        text: "Welche Sätze sind richtig geschrieben?"
+        text: Welche Sätze sind richtig geschrieben?
         options:
-          - text: "Jonas verspricht pünktlich zu kommen."
+          - text: Jonas verspricht pünktlich zu kommen.
             correct: true
             info: Nach „versprechen“ darf das Komma fehlen.
-          - text: "Jonas verspricht, pünktlich zu kommen."
+          - text: Jonas verspricht, pünktlich zu kommen.
             correct: true
             info: Das freiwillige Komma darf auch stehen.
-          - text: "Die Katze scheint, den Vogel zu sehen."
+          - text: Die Katze scheint, den Vogel zu sehen.
             correct: false
             info: Nach „scheinen“ steht kein Komma.
-          - text: "Ida hofft am Abend zu gewinnen."
+          - text: Ida hofft am Abend zu gewinnen.
             correct: false
             info: „hoffen“ ist keine Ausnahme, die Gruppe ist erweitert. Das Komma ist Pflicht (Regelwerk § 73, E1).
         explanation: Frag beim Verb nach. Nur bei wenigen darfst du wählen.
       - type: single-choice
         id: muss-oder-darf
-        text: "In welchem Satz darf das Komma vor der Gruppe mit „zu“ fehlen?"
+        text: In welchem Satz darf das Komma vor der Gruppe mit „zu“ fehlen?
         options:
-          - text: "Sie beschloss, morgen früher aufzustehen."
+          - text: Sie beschloss, morgen früher aufzustehen.
             correct: false
             info: „beschließen“ ist keine Ausnahme. Die Gruppe ist erweitert (Regelwerk § 73, E1).
-          - text: "Er versprach, sein Zimmer aufzuräumen."
+          - text: Er versprach, sein Zimmer aufzuräumen.
             correct: true
             info: „versprechen“ gehört zu den Verben, bei denen du wählen darfst.
-          - text: "Sie spart, um ein Zelt zu kaufen."
+          - text: Sie spart, um ein Zelt zu kaufen.
             correct: false
             info: „um“ verlangt das Komma.
         explanation: Prüf das Verb davor und das erste Wort der Gruppe.
+      - type: single-choice
+        id: wer-recht
+        text: "Ida schreibt: „Ich wage vom Turm zu springen.“ Tom sagt, da fehle ein Komma. Wer hat recht?"
+        options:
+          - text: Ida, denn nach „wagen“ darf das Komma fehlen.
+            correct: true
+            info: „wagen“ gehört zu den Verben, bei denen du wählen darfst.
+          - text: Tom, denn jede erweiterte Gruppe braucht eines.
+            correct: false
+            info: Die Grundregel hat Ausnahmen. „wagen“ ist eine davon.
+          - text: Keiner, denn nach „wagen“ darf nie eines stehen.
+            correct: false
+            info: "Ein Komma darf dort stehen: „Ich wage, vom Turm zu springen.“"
+        explanation: Nur nach wenigen Verben darfst du wählen.
       - type: vue-component
         id: frei-gemischt
         component: SatzKarten
         props:
           modus: zeichen
-          zeichen: [",", "."]
-          plaene: [inf-misch]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          satzpaare: { data: satzpaare }
-          gegensaetze: { data: gegensaetze }
-          redeverben: { data: redeverben }
-          bauplaene: { data: bauplaene }
-          rahmen: { data: rahmen }
-          bezuege: { data: bezuege }
-          erlaeuterungen: { data: erlaeuterungen }
-          nachbarn: { data: nachbarn }
-          gruppen: { data: gruppen }
-          texte: { data: meldungen }
+          zeichen:
+            - ","
+            - .
+          plaene:
+            - inf-misch
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          satzpaare:
+            data: satzpaare
+          gegensaetze:
+            data: gegensaetze
+          redeverben:
+            data: redeverben
+          bauplaene:
+            data: bauplaene
+          rahmen:
+            data: rahmen
+          bezuege:
+            data: bezuege
+          erlaeuterungen:
+            data: erlaeuterungen
+          nachbarn:
+            data: nachbarn
+          gruppen:
+            data: gruppen
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": ["", "", "."], "seed": 1 }
+            - answer:
+                - ""
+                - ""
+                - .
+              seed: 1
           rejected:
-            - { "answer": ["", "", ""], "seed": 1 }
+            - answer:
+                - ""
+                - ""
+                - ""
+              seed: 1

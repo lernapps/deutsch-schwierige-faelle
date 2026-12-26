@@ -1,107 +1,89 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Komma bei Partizipgruppen
-description: "Am Satzanfang darfst du wählen, ein Nachtrag braucht zwei Kommas."
-competencies: [komma-infinitiv-partizip]
+description: Am Satzanfang darfst du wählen, ein Nachtrag braucht zwei Kommas.
+competencies:
+  - komma-infinitiv-partizip
 scope: |
   Eine Partizipgruppe am Satzanfang darf ein Komma haben. Steht sie als Nachtrag zwischen Name und Verb, braucht sie
   vorn und hinten eines.
 blocks:
+  - type: text
+    text: |
+      Gruppen mit „zu“ kennst du nun. Die zweite Art hat ein **Partizip**, eine Verbform wie „lächelnd“ oder „erschöpft“. Damit beschreibst
+      du beim Erzählen, wie es jemandem gerade geht: „Vom Rennen erschöpft, setzt sich Ali.“
   - type: section
     id: einstieg
-    title: Probier es aus
+    title: Ein Komma, ein anderer Ton
     blocks:
-      - type: text
-        text: |
-          Ein **Partizip** ist eine Verbform wie „summend“ oder „erschöpft“. Mit den Wörtern, die dazugehören, bildet es
-          eine **Partizipgruppe**: „vom Lauf erschöpft“. Setz die Kommas, die du für richtig hältst.
-      - type: vue-component
-        id: einstieg-pz
-        component: SatzKarten
-        props:
-          modus: zeichen
-          zeichen: [",", "."]
-          plaene: [pz]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          satzpaare: { data: satzpaare }
-          gegensaetze: { data: gegensaetze }
-          redeverben: { data: redeverben }
-          bauplaene: { data: bauplaene }
-          rahmen: { data: rahmen }
-          bezuege: { data: bezuege }
-          erlaeuterungen: { data: erlaeuterungen }
-          nachbarn: { data: nachbarn }
-          gruppen: { data: gruppen }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - { "answer": ["", "", "", "."], "seed": 1 }
-          rejected:
-            - { "answer": ["", "", "", ""], "seed": 1 }
+      - type: example
+        title: Aus einer Erzählung (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **A:** „Am Tor wartet Paul müde lächelnd.“
+
+              **B:** „Am Tor wartet Paul, müde lächelnd.“
+      - type: single-choice
+        id: ton
+        text: Was bewirkt das Komma in B?
+        options:
+          - text: „müde lächelnd“ wird nachgeschoben und für sich betont.
+            correct: true
+            info: Mit Komma liest du die Gruppe als Nachtrag.
+          - text: „müde lächelnd“ meint jetzt eine andere Person als Paul.
+            correct: false
+            info: Es bleibt Paul. Nur die Art, wie man die Gruppe liest, ändert sich.
+          - text: Ohne das Komma wäre der Satz A falsch geschrieben.
+            correct: false
+            info: Beide Sätze sind richtig.
+        explanation: Ohne Komma sagt die Gruppe, wie Paul wartet. Mit Komma liest du sie extra.
   - type: section
     id: regel
     title: Die Stelle entscheidet
     blocks:
-      - type: table
-        caption: Braucht die Partizipgruppe ein Komma?
-        header: ["Wo steht sie?", "Beispiel", "Komma"]
-        rows:
-          - ["am Satzanfang", "Leise pfeifend(,) kehrt Ida den Hof.", "darf"]
-          - ["Nachtrag nach dem Namen", "Ida, leise pfeifend, kehrt den Hof.", "muss, zweimal"]
-          - ["Nachtrag am Satzende", "Ida kehrt den Hof, leise pfeifend.", "muss, davor"]
-      - type: note
-        title: Das Komma macht die Gruppe zum Nachtrag
-        blocks:
-          - type: text
-            text: |
-              „Am Tor wartet Paul müde lächelnd.“ und „Am Tor wartet Paul, müde lächelnd.“ sind beide richtig. Ohne Komma
-              sagt die Gruppe, **wie** Paul wartet. Mit Komma liest du sie als Nachtrag extra.
+      - type: text
+        text: |
+          Die Gruppe aus Partizip und dem, was dazugehört, heißt **Partizipgruppe**. In A sagt sie, **wie** Paul wartet; in B ist sie ein
+          **Nachtrag**, nachgeschoben und nicht fest eingebaut, und bekommt darum ein Komma davor. Am Satzanfang darfst du ebenso wählen:
+          „Leise pfeifend(,) kehrt Ida den Hof.“ Anders ist es zwischen Name und gebeugtem Verb: „Ida, leise pfeifend, kehrt den Hof.“ Vor dem
+          Verb ist nur Platz für einen Teil, und das ist „Ida“. Die Gruppe kann dort nur ein Einschub sein und braucht **zwei** Kommas.
+
+          **Merke: Am Anfang darfst du wählen; als Nachtrag zwischen Name und Verb braucht die Gruppe zwei Kommas.**
       - type: definition
         term: Nachtrag
         explanation: Ein Nachtrag ist nachgeschoben und nicht fest in den Satz eingebaut. Er wird mit Komma abgetrennt.
-      - type: example
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Ida, leise pfeifend kehrt den Hof.“ Hier fehlt das zweite Komma. Ein Nachtrag in der Mitte braucht zwei
-              Zäune.
   - type: section
     id: uebung
-    title: Übung
+    title: Entscheiden und setzen
     blocks:
       - type: single-choice
         id: nachtrag-finden
-        text: "In welchem Satz ist die Gruppe ein Nachtrag, der extra gelesen wird?"
+        text: In welchem Satz ist die Gruppe ein Nachtrag, der extra gelesen wird?
         options:
-          - text: "Der Hund liegt zufrieden schnaufend im Korb."
+          - text: Der Hund liegt zufrieden schnaufend im Korb.
             correct: false
             info: Ohne Komma sagt die Gruppe, wie er liegt.
-          - text: "Der Hund liegt im Korb, zufrieden schnaufend."
+          - text: Der Hund liegt im Korb, zufrieden schnaufend.
             correct: true
             info: Das Komma trennt die Gruppe als Nachtrag ab.
-          - text: "Zufrieden schnaufend legt sich der Hund hin."
+          - text: Zufrieden schnaufend legt sich der Hund hin.
             correct: false
             info: Am Satzanfang steht kein Nachtrag. Ein Komma wäre hier nur erlaubt.
         explanation: Ein Nachtrag steht nachgeschoben und mit Komma abgetrennt.
       - type: multiple-choice
         id: pz-welche
-        text: "Welche Sätze sind richtig geschrieben?"
+        text: Welche Sätze sind richtig geschrieben?
         options:
-          - text: "Vom Rennen erschöpft, setzt sich Ali."
+          - text: Vom Rennen erschöpft, setzt sich Ali.
             correct: true
             info: Am Satzanfang darf das Komma stehen.
-          - text: "Vom Rennen erschöpft setzt sich Ali."
+          - text: Vom Rennen erschöpft setzt sich Ali.
             correct: true
             info: Am Satzanfang darf es auch fehlen.
-          - text: "Ali, vom Rennen erschöpft setzt sich."
+          - text: Ali, vom Rennen erschöpft setzt sich.
             correct: false
             info: Ein Nachtrag braucht auch hinten ein Komma.
-          - text: "Ali vom Rennen erschöpft, setzt sich."
+          - text: Ali vom Rennen erschöpft, setzt sich.
             correct: false
             info: Vor dem Nachtrag fehlt das Komma.
         explanation: Am Anfang darfst du wählen, als Nachtrag stehen zwei Kommas.
@@ -110,26 +92,55 @@ blocks:
         component: SatzKarten
         props:
           modus: zeichen
-          zeichen: [",", "."]
-          plaene: [pz]
-          nomen: { data: nomen }
-          verben: { data: verben }
-          adjektive: { data: adjektive }
-          adverbien: { data: adverbien }
-          praepositionen: { data: praepositionen }
-          konjunktionen: { data: konjunktionen }
-          satzpaare: { data: satzpaare }
-          gegensaetze: { data: gegensaetze }
-          redeverben: { data: redeverben }
-          bauplaene: { data: bauplaene }
-          rahmen: { data: rahmen }
-          bezuege: { data: bezuege }
-          erlaeuterungen: { data: erlaeuterungen }
-          nachbarn: { data: nachbarn }
-          gruppen: { data: gruppen }
-          texte: { data: meldungen }
+          zeichen:
+            - ","
+            - .
+          plaene:
+            - pz
+          nomen:
+            data: nomen
+          verben:
+            data: verben
+          adjektive:
+            data: adjektive
+          adverbien:
+            data: adverbien
+          praepositionen:
+            data: praepositionen
+          konjunktionen:
+            data: konjunktionen
+          satzpaare:
+            data: satzpaare
+          gegensaetze:
+            data: gegensaetze
+          redeverben:
+            data: redeverben
+          bauplaene:
+            data: bauplaene
+          rahmen:
+            data: rahmen
+          bezuege:
+            data: bezuege
+          erlaeuterungen:
+            data: erlaeuterungen
+          nachbarn:
+            data: nachbarn
+          gruppen:
+            data: gruppen
+          texte:
+            data: meldungen
         examples:
           accepted:
-            - { "answer": ["", "", "", "."], "seed": 1 }
+            - answer:
+                - ""
+                - ""
+                - ""
+                - .
+              seed: 1
           rejected:
-            - { "answer": ["", "", "", ""], "seed": 1 }
+            - answer:
+                - ""
+                - ""
+                - ""
+                - ""
+              seed: 1

@@ -7,13 +7,16 @@ scope: |
 blocks:
   - type: text
     text: |
+      In den Kommakapiteln ging es um Zeichen, jetzt geht es um Großbuchstaben. Auf Aushängen und in Nachrichten werden auch Verben
+      plötzlich groß, wie in „Beim Laufen bitte rechts bleiben“. Um das zu verstehen, brauchst du zuerst die Probe für Nomen.
+
       Kannst du das schon? Ich kann Satzanfänge, Eigennamen und Nomen großschreiben und Nomen mit der Artikelprobe erkennen.
 
       **Artikelprobe:** Kannst du „der“, „die“ oder „das“ (oder „ein“) vor ein Wort setzen und klingt der Satz richtig,
       ist es ein Nomen: **die** Brücke, **das** Fenster.
   - type: single-choice
     id: artikelprobe-ueben
-    text: "Bei welchem Wort klappt die Artikelprobe?"
+    text: Bei welchem Wort klappt die Artikelprobe?
     options:
       - text: rennt
         correct: false

@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: plan
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -62,8 +62,9 @@ Bestand: 18 Inhaltsseiten ohne Wozu, Einstieg ohne Fund, Regel als Box-Stapel; 5
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] (skipped: keine neue Inhaltsart, nur neuer Aufbau nach Nachtrag 7) The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja zu Recherche und Plan; bei 5 nennt die Checkliste eine falsch-positive Markierung der Rechtschreibhilfe; weiter bis Fertig ohne Zwischenstopp.
 
 ### Answers
 
@@ -125,7 +126,12 @@ Figur `einschub-zaun.svg` bleibt auf der Apposition-Seite.
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Kapitel 1 Einschübe nach Nachtrag 7 (Musterkapitel)
+- [ ] Kapitel 2 Gruppen nach Nachtrag 7
+- [ ] Kapitel 3 Nominalisierung nach Nachtrag 7
+- [ ] Kapitel 4 Getrennt/zusammen nach Nachtrag 7
+- [ ] Kapitel 5 Fremdwörter nach Nachtrag 7
+<!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
