@@ -6,7 +6,7 @@ ist das Amtliche Regelwerk der deutschen Rechtschreibung.
 
 ## Komma bei Einschüben
 
-### Das brauchst du hier
+### Das brauchst du hier: Attribute
 
 Ein Attribut erklärt ein Nomen genauer und gehört zum selben Satzglied (Adjektiv-, Genitiv- und Präpositionalattribut).
 
@@ -31,7 +31,7 @@ wörtlichen Rede, der Aufzählung, den Teilsätzen und dem Einschub.
 
 ## Komma bei Infinitiv- und Partizipgruppen
 
-### Das brauchst du hier
+### Das brauchst du hier: Gruppen erkennen
 
 Infinitivgruppe: ein Infinitiv mit „zu“ und das, was zu ihm gehört. Partizipgruppe: ein Partizip und das, was zu ihm
 gehört. Keines dieser Verben ist gebeugt.
@@ -60,7 +60,7 @@ und Partizipgruppen. Ein freiwilliges Komma ist nie ein Fehler.
 
 ## Großschreibung von Nominalisierungen
 
-### Das brauchst du hier
+### Das brauchst du hier: Artikelprobe
 
 Nomen, Eigennamen und Satzanfänge werden großgeschrieben. Ein Nomen erkennst du mit der Artikelprobe.
 
@@ -74,14 +74,14 @@ Präposition, Pronomen, Adjektiv davor, Mengenwort wie etwas, nichts, alles, vie
 Nach „zu“ steht ein Verb klein („zu singen“). „am schnellsten“ ist der Superlativ und bleibt klein. Ein Verb, das etwas
 tut, und ein Adjektiv, das ein Nomen beschreibt, bleiben klein.
 
-### Einen Text prüfen
+### Groß oder klein im ganzen Text
 
 Fehlertext zu Groß- und Kleinschreibung bei Nominalisierungen: Verben und Adjektive als Nomen groß, nach „zu“ und beim
 Superlativ mit „am“ klein.
 
 ## Getrennt oder zusammen
 
-### Das brauchst du hier
+### Das brauchst du hier: Zusammensetzungen
 
 Ein zusammengesetztes Wort hat ein Grundwort (hinten) und ein Bestimmungswort (vorn).
 
@@ -101,7 +101,7 @@ Nomen und Verb schreibt man meist getrennt („Rad fahren“). Die Merkwörter �
 Adjektiv und Verb schreibt man meist getrennt („laut singen“). Zusammen bei neuer Bedeutung („schwerfallen“),
 beides oft, wenn das Adjektiv das Ergebnis nennt („blank putzen/blankputzen“).
 
-### Einen Text prüfen
+### Getrennt oder zusammen im ganzen Text
 
 Fehlertext zu Getrennt- und Zusammenschreibung. Erlaubte zweite Schreibungen sind nie Fehler.
 
@@ -124,7 +124,7 @@ Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -iv, -ie
 Einige Fremdwörter haben zwei erlaubte Schreibungen (Delfin/Delphin). Im Wörterbuch stehen beide. Eine digitale
 Rechtschreibhilfe zeigt Tippfehler an, findet aber nicht jeden Fehler.
 
-### Einen Text prüfen
+### Fremdwörter im ganzen Text
 
 Fehlertext mit Fremdwörtern, zum Schluss gemischt mit Getrennt- und Zusammenschreibung. Erlaubte Varianten sind keine Fehler.
 

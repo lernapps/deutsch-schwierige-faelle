@@ -66,8 +66,7 @@ etwa in einer Packliste für den Ausflug: „… vor allem Socken“. Ob dort ei
 
 In A ist der Satz vor dem Komma schon fertig. Was danach kommt, sagt genauer, was gemeint ist. So ein Teil heißt **nachgestellte
 Erläuterung**. Oft beginnt sie mit einem Signalwort wie „nämlich“, „und zwar“, „vor allem“, „besonders“, „insbesondere“ oder „zum
-Beispiel“: „Wir kommen nächste Woche, und zwar am Dienstag.“ Lass dich dabei vom „und“ nicht täuschen: „und zwar“ verbindet nichts
-Gleichrangiges, es erklärt. In B dagegen gehört „vor allem auf die Socken“ fest zum Satz, ohne diesen Teil fehlt etwas. Darum steht
+Beispiel“: „Wir kommen nächste Woche, und zwar am Dienstag.“ Lass dich dabei vom „und“ nicht täuschen: „und zwar“ reiht nichts Neues an, es erklärt. In B dagegen gehört „vor allem auf die Socken“ fest zum Satz, ohne diesen Teil fehlt etwas. Darum steht
 dort kein Komma. Geht der Satz hinter der Erläuterung weiter, setzt du ein zweites: „Viele Tiere, vor allem Igel, schlafen im Winter.“
 Du findest auch Sätze ohne das zweite Komma; in den Sätzen hier sind zwei immer richtig.
 

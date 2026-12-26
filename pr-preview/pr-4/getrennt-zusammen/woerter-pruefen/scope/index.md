@@ -1,4 +1,4 @@
-# Einen Text prüfen
+# Getrennt oder zusammen im ganzen Text
 
 Fehlertext zu Getrennt- und Zusammenschreibung. Erlaubte zweite Schreibungen sind nie Fehler.
 

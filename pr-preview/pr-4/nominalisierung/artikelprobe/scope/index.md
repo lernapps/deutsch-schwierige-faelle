@@ -1,4 +1,4 @@
-# Das brauchst du hier
+# Das brauchst du hier: Artikelprobe
 
 Nomen, Eigennamen und Satzanfänge werden großgeschrieben. Ein Nomen erkennst du mit der Artikelprobe.
 

@@ -1,4 +1,4 @@
-# Das brauchst du hier
+# Das brauchst du hier: Gruppen erkennen
 
 Infinitivgruppe: ein Infinitiv mit „zu“ und das, was zu ihm gehört. Partizipgruppe: ein Partizip und das, was zu ihm
 gehört. Keines dieser Verben ist gebeugt.

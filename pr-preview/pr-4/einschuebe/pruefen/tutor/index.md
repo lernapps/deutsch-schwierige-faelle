@@ -74,7 +74,7 @@ stehen: „Bello – der Hund von nebenan – bellt laut.“ Geübt wird hier da
 
 - **Enge Apposition**: Bei einer engen Apposition bilden Titel oder Anrede und Name eine Einheit, ohne Komma.
 
-Für einen ganzen Text nimmst du die Komma-Checkliste. Ihre Frage nach dem Einschub ist neu:
+Für einen ganzen Text nimmst du die Komma-Checkliste. Sie fragt zuerst nach Zeichen, die du schon kennst: am Satzende, bei wörtlicher Rede, in Aufzählungen und zwischen Teilsätzen. Neu ist die Frage nach dem Einschub. Unter „Woran erkenne ich das?“ steht zu jeder Frage ein Hinweis.
 
 Interaktiv: Die Komma-Checkliste hat fünf Fragen: nach dem Zeichen am Satzende, nach der wörtlichen Rede, nach der Aufzählung, nach den Teilsätzen und, neu, nach dem Einschub: Erklärt eine Gruppe ein Wort davor, und kannst du sie weglassen? Steht sie dann zwischen Kommas?
 

@@ -70,7 +70,7 @@ Nomen und groß: „Es fehlt am **Nötigsten**.“ Die zweite Falle ist „zu“
 Verb im Infinitiv und bleibt klein. Die dritte: Ein gebeugtes Verb richtet sich nach dem Subjekt und ist nie Kern, etwa „Sie singt
 im Bad.“
 
-**Merke: Steht „zu“ vor einem Verb im Infinitiv oder fragst du „Wie?“ und antwortest mit „am …sten“, bleibt das Wort klein.**
+**Merke: Klein bleibt das Verb nach „zu“, das gebeugte Verb und „am …sten“ als Antwort auf „Wie?“.**
 
 - **Superlativ**: Der Superlativ ist die höchste Stufe eines Adjektivs, wie „am schnellsten“ oder „der schnellste“.
 

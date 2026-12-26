@@ -17,7 +17,7 @@ Fremde Bausteine ph, th, rh, y und die Endungen -tion, -tät, -ie, -ik, -iv, -ie
 Einige Fremdwörter haben zwei erlaubte Schreibungen (Delfin/Delphin). Im Wörterbuch stehen beide. Eine digitale
 Rechtschreibhilfe zeigt Tippfehler an, findet aber nicht jeden Fehler.
 
-## Einen Text prüfen
+## Fremdwörter im ganzen Text
 
 Fehlertext mit Fremdwörtern, zum Schluss gemischt mit Getrennt- und Zusammenschreibung. Erlaubte Varianten sind keine Fehler.
 

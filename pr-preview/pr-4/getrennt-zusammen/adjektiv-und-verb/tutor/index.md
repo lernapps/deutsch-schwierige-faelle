@@ -69,6 +69,8 @@ und Verb meist getrennt: „laut singen“, „schnell laufen“. Die **Erweiter
 bleibt der Sinn („sehr laut singen“), sind es zwei Wörter. Sagt das Adjektiv aber, wie etwas **danach** ist, etwa „blank putzen“,
 sind beide Schreibungen richtig: auch „blankputzen“.
 
+Im Hauptsatz rückt das erste Wort wie ein Verbzusatz ans Ende, auch bei neuer Bedeutung: „Mir **fällt** das Lernen **schwer**.“
+
 **Merke: Erst die Bedeutung prüfen, dann das Ergebnis, sonst getrennt.**
 
 - **Erweiterungsprobe**: Setz „sehr“ oder „ganz“ vor das Adjektiv. Passt das und bleibt der Sinn gleich, schreibst du getrennt. Prüf zuerst, ob eine neue Bedeutung vorliegt.

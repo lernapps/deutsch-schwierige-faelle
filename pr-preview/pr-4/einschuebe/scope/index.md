@@ -1,6 +1,6 @@
 # Komma bei Einschüben
 
-## Das brauchst du hier
+## Das brauchst du hier: Attribute
 
 Ein Attribut erklärt ein Nomen genauer und gehört zum selben Satzglied (Adjektiv-, Genitiv- und Präpositionalattribut).
 
