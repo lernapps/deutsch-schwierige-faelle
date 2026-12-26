@@ -87,6 +87,9 @@ Bild: Der Satz „Bello bellt laut“ als drei Karten. Darunter hängt die Karte
 
 - Aufgabe `selber-fall` (unten)
 
+Gleich liegt ein Satz als Karten da. Die Karte mit dem dicken Rahmen ist das gebeugte Verb: Sie steht fest wie ein Pfosten, die
+anderen Karten liegen davor und dahinter.
+
 - Aufgabe `gemischt` (unten)
 
 ### Aufgabe zweiter-zaun

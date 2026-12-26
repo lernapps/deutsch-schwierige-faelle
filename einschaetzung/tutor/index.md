@@ -84,7 +84,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier: nachschlagen“
 - „Das brauchst du hier: Fremdwörter erkennen“
 - „Fremde Bausteine“ · Aufgaben A17, A18
-- „Varianten und Nachschlagen“ · Aufgaben A19, A20
+- „Varianten und Nachschlagen“ · nicht abgefragt
 - „Fremdwörter im ganzen Text“ · nicht abgefragt
 
 ## Die Aufgaben dieser Selbsteinschätzung
@@ -107,5 +107,3 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A16: Aufgabe nomen-wahl der Seite „Nomen und Verb“
 - A17: Aufgabe bausteine-wahl der Seite „Fremde Bausteine“
 - A18: Aufgabe bausteine-wahl der Seite „Fremde Bausteine“
-- A19: Aufgabe varianten-wahl der Seite „Varianten und Nachschlagen“
-- A20: Aufgabe varianten-wahl der Seite „Varianten und Nachschlagen“

@@ -49,8 +49,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du erkennst, wann kein Komma hingehört, und prüfst einen Text.
 
-Appositionen und Erläuterungen kannst du jetzt abgrenzen. Bevor du einen eigenen Text verschickst, etwa eine Einladung, fehlt noch
-eins: Nicht jeder Name neben einem Wort bekommt Kommas. Und am Ende prüfst du den ganzen Text, Frage für Frage.
+Appositionen und Erläuterungen kannst du jetzt abgrenzen. Bevor du einen eigenen Text verschickst, etwa eine Einladung, prüfst du
+ihn Frage für Frage. Dafür fehlt noch eins: Nicht jeder Name neben einem Wort bekommt Kommas.
 
 ### Zwei Begrüßungen
 
