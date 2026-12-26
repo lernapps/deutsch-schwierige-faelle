@@ -72,7 +72,7 @@ Steht nur „zu“ mit dem Verb da, darfst du wählen („Paul hofft(,) zu gewin
 wenigen Verben ist es anders: Nach „scheinen“, „brauchen“, „pflegen“ und „drohen“ steht keines, nach Verben wie „versuchen“,
 „probieren“ und „wagen“ darfst du wählen. Warum, zeigt die nächste Seite.
 
-**Merke: Gehört mehr als „zu“ und das Verb zur Gruppe, steht vor ihr ein Komma, außer bei diesen wenigen Verben.**
+**Merke: Gehört mehr als „zu“ und das Verb zur Gruppe, wird sie mit Komma abgetrennt, außer bei diesen wenigen Verben.**
 
 - **Verweiswort**: Ein Verweiswort wie „daran“, „darauf“, „es“ oder „dazu“ kündigt an, was gleich kommt.
 
@@ -117,10 +117,10 @@ wenigen Verben ist es anders: Nach „scheinen“, „brauchen“, „pflegen“
 - Aufgabe: „Er freut sich darauf, endlich Ferien zu haben.“ Woran erkennst du hier sofort, wo die Gruppe beginnt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil vor „endlich“ immer ein Komma steht – Vor einzelnen Wörtern steht nicht automatisch ein Komma.
-  - ✓ Weil „darauf“ auf die Gruppe zeigt – „darauf“ kündigt an, worauf er sich freut.
-  - ✗ Weil die Gruppe an einem Nomen hängt – Vor der Gruppe steht kein Nomen, an dem sie hängt.
-- Lösung: Weil „darauf“ auf die Gruppe zeigt
+  - ✗ Am Wort „endlich“: Davor steht immer ein Komma. – Vor einzelnen Wörtern steht nicht automatisch ein Komma.
+  - ✓ Am Wort „darauf“: Es zeigt auf die Gruppe. – „darauf“ kündigt an, worauf er sich freut.
+  - ✗ An einem Nomen, an dem die Gruppe hängt. – Vor der Gruppe steht kein Nomen, an dem sie hängt.
+- Lösung: Am Wort „darauf“: Es zeigt auf die Gruppe.
 - Erklärung: Das Verweiswort „darauf“ kündigt die Gruppe an.
 - Link: [../?via=tutor#grund-nennen](../?via=tutor#grund-nennen)
 

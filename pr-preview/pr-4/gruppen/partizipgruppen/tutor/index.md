@@ -50,7 +50,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 Am Satzanfang darfst du wählen, ein Nachtrag braucht zwei Kommas.
 
 Gruppen mit „zu“ kennst du nun. Die zweite Art hat ein **Partizip**, eine Verbform wie „lächelnd“ oder „erschöpft“. Damit beschreibst
-du beim Erzählen, wie es jemandem gerade geht: „Vom Training müde, setzt sich Ali.“
+du beim Erzählen, wie es jemandem gerade geht: „Laut keuchend, setzt sich Ali.“
 
 ### Ein Komma, ein anderer Ton
 
@@ -115,7 +115,7 @@ Verb ist nur Platz für einen Teil, und das ist „Ida“. Die Gruppe kann dort 
   - ✗ Ali, vom Rennen erschöpft setzt sich. – Ein Nachtrag braucht auch hinten ein Komma.
   - ✗ Ali vom Rennen erschöpft, setzt sich. – Vor dem Nachtrag fehlt das Komma.
 - Lösung: Vom Rennen erschöpft, setzt sich Ali.; Vom Rennen erschöpft setzt sich Ali.
-- Erklärung: Am Anfang darfst du wählen, als Nachtrag stehen zwei Kommas.
+- Erklärung: Am Anfang darfst du wählen, als Nachtrag mitten im Satz stehen zwei Kommas.
 - Link: [../?via=tutor#pz-welche](../?via=tutor#pz-welche)
 
 ### Aufgabe pz-gemischt

@@ -64,7 +64,7 @@ weglassen.
 
 **Merke: Ein fehlendes freiwilliges Komma ist kein Fehler.**
 
-Interaktiv: Die Komma-Checkliste hat sechs Fragen. Die sechste ist neu: Gibt es eine Gruppe mit „zu“ oder mit einem Partizip, Steht das Komma dort richtig?
+Interaktiv: Die Komma-Checkliste hat sechs Fragen. Die sechste ist neu: Gibt es eine Gruppe mit „zu“ oder mit einem Partizip? Steht das Komma dort richtig?
 
 ### Prüfen und antworten
 
@@ -184,7 +184,7 @@ Nr. | Text | Lösung | F1 | F2 | F3
 
 ### Aufgabe eigene-gruppen
 
-- Aufgabe: Lea bittet dich, ihre Nachricht an Sam zu prüfen. Schreib Lea: die Nachricht mit allen nötigen Kommas und warum du sie setzt. Der Satz „Ich versprach meinem Trainer oft zu üben.“ ist auch ohne Komma richtig, kann aber zweierlei heißen: Schreib beide Fassungen mit Komma auf und sag, was sie bedeuten. Lea ist außerdem unsicher, ob in „Du brauchst nicht zu warten.“ ein Komma fehlt. Antworte ihr.
+- Aufgabe: Lea bittet dich, ihre Nachricht an Sam zu prüfen. Schreib Lea zurück: Schick ihr die Nachricht mit allen nötigen Kommas und erkläre, warum du sie setzt. Der Satz „Ich versprach meinem Trainer oft zu üben.“ ist auch ohne Komma richtig, kann aber zweierlei heißen: Schreib beide Fassungen mit Komma auf und sag, was sie bedeuten. Lea ist außerdem unsicher, ob in „Du brauchst nicht zu warten.“ ein Komma fehlt. Antworte ihr.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
